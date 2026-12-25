@@ -168,10 +168,10 @@ H: El autor de Don Juan Tenorio tuvo, según se cuenta, un fantasma en la famili
 C: De niño entró en el cuarto de invitados y vio en el sillón a una señora de pelo empolvado y falda verde. «Yo soy tu abuela», le dijo. Años después la reconoció en un retrato: era doña Nicolasa, que había muerto antes de que él naciera.
 S: Zorrilla nació en esta casa en 1817 y vivió en ella sus siete primeros años. Hoy es un museo. La historia la contó él mismo en Recuerdos del tiempo viejo, sus memorias, que conocemos por la web municipal. Sus padres la tomaron por una alucinación. También se dice que era sonámbulo.
 P: Con una abuela así, llenar un drama de aparecidos era casi una obligación.
-# doncellas-simancas|Las siete doncellas de Simancas|leyendas|ley|1900|Ambientada en los siglos IX o X|Simancas|Valladolid|41.5904,-4.8268,m|Simancas|tributo,mancas,lope de vega,fuente-debil|https://www.hola.com/actualidad/20200302160898/lassietedoncellas/=¡Hola!, las siete doncellas
+# doncellas-simancas|Las siete doncellas de Simancas|leyendas|ley|1900|Ambientada en los siglos IX o X|Simancas|Valladolid|41.5904,-4.8268,m|Simancas|tributo,mancas,lope de vega|https://www.hola.com/actualidad/20200302160898/lassietedoncellas/=¡Hola!, las siete doncellas;https://etso.es/en/informes/analisis-estilometrico-las-doncellas-de-simancas=Proyecto ETSO: análisis de la autoría de la comedia
 H: Se cortaron una mano para que el emir no las quisiera, y el pueblo ganó un nombre.
 C: Siete jóvenes iban a ser entregadas a Abderramán como tributo. Encerradas en la torre, Leonor propuso que se mutilaran. El emir las rechazó: «Si mancas me las dais, mancas no las quiero». De ahí vendría Simancas.
-S: El nombre es muy anterior, porque la ciudad romana ya se llamaba Septimanca. El tributo de las cien doncellas es también una leyenda. Lope de Vega llevó la historia al teatro.
+S: El nombre es muy anterior, porque la ciudad romana ya se llamaba Septimanca. El tributo de las cien doncellas es también una leyenda. Hay una comedia, «Las doncellas de Simancas», atribuida a Lope de Vega, aunque un análisis informático de su estilo no la reconoce como suya.
 P: El juego de palabras funciona tan bien que delata a su inventor.
 # caballero-olmedo|El caballero de Olmedo|crimen|dis|1521|6 de noviembre de 1521|Olmedo|Valladolid|41.2890,-4.6840,z|El caballero de Olmedo|lope de vega,asesinato,romance|
 H: «Que de noche le mataron al caballero». Lo que no está claro es a qué caballero.
@@ -218,10 +218,10 @@ H: Los últimos templarios de Jerez, cuentan, no quisieron entregar el castillo.
 C: Las tropas de Fernando IV los acorralaron, y los supervivientes se encerraron en la torre. Se rindieron, pero los decapitaron y arrojaron sus cuerpos desde las almenas.
 S: El castillo sí perteneció al Temple, disuelto en 1312. El episodio se repite en guías y también en estudios, pero en lo que hemos leído nadie cita un documento de la época. No hemos podido confirmarlo.
 P: Un nombre como Torre Sangrienta parece una prueba. No lo es.
-# palacio-orive|Blanca y la puerta secreta de Orive|desapariciones|ley|1740|Hacia 1740|Córdoba|Córdoba|37.8856,-4.7740,e|Palacio de los Villalones (Córdoba)|palacio,fantasma,fuente-debil|https://owaytours.com/en/?p=64443=Oway Tours, leyendas de Córdoba (en inglés)
+# palacio-orive|Blanca y la puerta secreta de Orive|desapariciones|ley|1740|Hacia 1740|Córdoba|Córdoba|37.8856,-4.7740,e|Palacio de los Villalones (Córdoba)|palacio,fantasma,fuente-debil|https://owaytours.com/en/?p=64443=Oway Tours, leyendas de Córdoba (en inglés);https://turismodecordoba.org/palace-of-the-villalones-family-or-palace-of-orive=Turismo de Córdoba: palacio de Orive (en inglés)
 H: La hija del corregidor cruzó una puerta que no debía existir y no volvió.
 C: Blanca descubrió un paso oculto en su casa y entró. Su padre la buscó por todas partes, sin éxito. Los vecinos dicen que su figura pálida aún aparece por el palacio.
-S: El palacio de los Villalones u Orive es un edificio renacentista de Córdoba. No hemos encontrado ningún documento sobre la desaparición, y la versión que hemos leído procede de una web de visitas guiadas.
+S: El palacio de los Villalones u Orive lo construyó Hernán Ruiz II en 1560 y hoy es sede municipal de Cultura. La web oficial de turismo no menciona a Blanca. No hemos encontrado ningún documento sobre la desaparición, y la versión que hemos leído procede de una web de visitas guiadas.
 P: Sin un apellido ni una fecha segura, a Blanca es tan difícil encontrarla hoy como entonces.
 # facultad-cordoba|Los fantasmas de Filosofía y Letras|casas|ley|1971|Facultad desde 1971|Córdoba|Córdoba|37.8799,-4.7823,e|Hospital del Cardenal Salazar|universidad,hospital,monja,fuente-debil|https://www.upo.es/patio-colorado/2026/05/18/los-fantasmas-de-la-universidad-cordobesa/=Patio Colorado (UPO), los fantasmas de la universidad cordobesa
 H: Un secador que se enciende solo y una monja con candelabro, en un edificio lleno de apuntes.
