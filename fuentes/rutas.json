@@ -588,5 +588,37 @@
    "duende-zaragoza",
    "duende-esparto"
   ]
+ },
+ {
+  "id": "mascaras-invierno",
+  "t": "Diablos y máscaras de invierno",
+  "ic": "drama",
+  "dias": "De diciembre a carnaval",
+  "d": "Cuernos, cencerros y caras tiznadas para echar al invierno. Cada fiesta tiene su día: míralo en la ficha antes de viajar.",
+  "p": [
+   "carochos",
+   "vijanera",
+   "jarramplas",
+   "peliqueiros",
+   "joaldunak",
+   "miel-otxin",
+   "bielsa-trangas",
+   "diablos-luzon",
+   "endiablada",
+   "peropalo"
+  ]
+ },
+ {
+  "id": "semana-santa-extrema",
+  "t": "La Semana Santa más extrema",
+  "ic": "flame",
+  "dias": "Por etapas",
+  "d": "Penitentes sin nombre, esqueletos que bailan y tambores hasta el amanecer. Se celebran casi a la vez, así que elige una cada año.",
+  "p": [
+   "empalaos",
+   "picaos",
+   "romper-hora",
+   "verges"
+  ]
  }
 ]

@@ -1,0 +1,161 @@
+# paso-fuego|Descalzos sobre las brasas|fe|doc|1900|Noche de San Juan|San Pedro Manrique|Soria|42.0311,-2.2317,m|Paso del Fuego y Fiestas de las Móndidas|fuego,San Juan,rito,móndidas|
+H: Cruzan una alfombra de ascuas con otra persona a la espalda y no se queman.
+C: Se dice que lo hacían ya los celtíberos y que la Virgen protege los pies de quien pasa.
+S: Cada 23 de junio, a medianoche, los vecinos cruzan descalzos un sendero de ascuas de roble delante de la ermita de la Virgen de la Peña. Los tres primeros mozos llevan a cuestas a las tres móndidas. La explicación habitual es física: la pisada fuerte y breve corta por un momento la combustión. Se le atribuye un origen celtibérico, pero no está probado.
+P: El peso de la persona que va encima no lo empeora. Según esa explicación, ayuda. No lo intentes en casa.
+
+# empalaos|Los Empalaos|fe|doc|1600|Jueves Santo|Valverde de la Vera|Cáceres|40.1230,-5.4960,m|Valverde de la Vera|Semana Santa,penitencia,espadas,anonimato|https://www.cervantesvirtual.com/obra-visor/los-empalaos-un-tormento-secular/html=«Los Empalaos, un tormento secular», en la Biblioteca Virtual Cervantes
+H: De noche, un sonido de hierros avisa de que viene alguien atado a un madero.
+C: Nadie dice quién es el empalao. Si dos se cruzan en la calle, se arrodillan uno ante el otro.
+S: Los penitentes van descalzos, con el torso y los brazos atados con soga a un timón de arado. Llevan un velo, una corona de espinas, dos espadas cruzadas a la espalda y unos hierros que suenan al andar. Recorren así las catorce cruces del pueblo. El libro más antiguo que conserva su cofradía es de 1600.
+P: El velo guarda la identidad. En un pueblo pequeño, ese silencio compartido forma parte del rito.
+
+# picaos|Los Picaos|fe|doc|1551|Semana Santa y las dos fiestas de la Cruz|San Vicente de la Sonsierra|La Rioja|42.5640,-2.7600,m|San Vicente de la Sonsierra|penitencia,disciplinantes,cofradía,anonimato|https://en.wikipedia.org/wiki/Los_Picaos_de_San_Vicente_de_la_Sonsierra=Los Picaos, en Wikipedia (en inglés)
+H: Doce pinchazos, uno por cada apóstol.
+C: Unos encapuchados se azotan la espalda en plena calle. Después alguien les pincha con una bola de cera y cristales, y vuelven a la procesión.
+S: Los disciplinantes son voluntarios y su nombre no se hace público. Se golpean con una madeja entre diez y veinte minutos. Un ayudante les pincha después con la «esponja», una bola de cera con cristales, para que salga la sangre acumulada. Los estatutos de la cofradía se presentaron en 1551. En 1799 se intentó suprimir la práctica, sin éxito.
+P: En otros lugares, la penitencia pública con sangre desapareció. ¿Por qué aquí resistió?
+
+# verges|La Danza de la Muerte de Verges|fe|doc|1773|Jueves Santo|Verges|Girona|42.0620,3.0450,m|Danza de la muerte de Verges|esqueletos,Semana Santa,medieval,tambor|https://www.escapadarural.com/blog/la-danza-de-la-muerte-de-verges-una-semana-santa-desconocida/=La danza y sus personajes, en EscapadaRural;https://patrimoni.gencat.cat/en/node/1413=Ficha de la Generalitat (en inglés)
+H: Cinco esqueletos bailan a la luz de las antorchas con un reloj que no tiene agujas.
+C: La Muerte entra saltando en el pueblo cada Jueves Santo. El reloj está vacío porque puede llegar a cualquier hora.
+S: Bailan dos adultos y tres niños al ritmo de un tambor. Llevan una guadaña, una bandera, un reloj sin agujas y dos platos con ceniza. En la guadaña se lee «Nemini parco», «no perdono a nadie». El género es medieval, pero el texto de la Pasión de Verges es de 1773 y el origen exacto de la danza se discute.
+P: Estas danzas fueron comunes en media Europa. En Verges aún se puede ver una.
+
+# colacho|El diablo que salta sobre los bebés|fe|doc|1621|Domingo después del Corpus|Castrillo de Murcia|Burgos|42.3588,-4.0618,m|El Colacho|diablo,Corpus,bebés,máscara|
+H: Tumban a los recién nacidos en un colchón y un diablo salta por encima.
+C: El Colacho corre por el pueblo azotando a quien lo insulta. Es el diablo, y al final siempre pierde.
+S: Se celebra al menos desde 1621. El personaje viste una botarga amarilla y roja, lleva máscara y golpea con una cola de caballo. El domingo colocan en la calle a los niños nacidos ese año y los salta al paso de la procesión. La fiesta representa el mal vencido por la eucaristía. Cristina García Rodero la fotografió para «España oculta».
+P: Visto de lejos parece una locura. ¿Cuántos de los que miran desde la acera pasaron por ese colchón?
+
+# jarramplas|Jarramplas, el diablo de los nabos|leyendas|doc|1900|19 y 20 de enero|Piornal|Cáceres|40.1180,-5.8480,m|Jarramplas|máscara,invierno,castigo,tambor|
+H: Hay lista de espera para que te apedreen con nabos.
+C: Jarramplas era un ladrón de ganado y el pueblo lo castiga cada año.
+S: El personaje lleva un traje de cintas de colores y una máscara con cuernos y una nariz enorme. Recorre Piornal tocando un tamboril mientras los vecinos le lanzan nabos. Antes eran patatas. Debajo del traje va una armadura de fibra de vidrio o de carbono. La fiesta dura lo que él aguante. No hemos encontrado una fecha segura para su origen.
+P: Es un castigo que da prestigio: muchos padres apuntan a sus hijos desde pequeños.
+
+# peropalo|El Peropalo|leyendas|doc|1900|Carnaval|Villanueva de la Vera|Cáceres|40.1300,-5.4640,m|Peropalo|carnaval,muñeco,juicio,tambor|
+H: Lo fabrican en secreto, lo juzgan en el ayuntamiento y siempre sale culpable.
+C: Unos dicen que fue un bandido que forzaba a las mujeres. Otros, un traidor al que condenaron como hacía la Inquisición.
+S: Es un muñeco de paja de tamaño natural, vestido de negro, que preside los tres días de carnaval. Los peropaleros lo confeccionan de noche en un lugar secreto, entre redobles y coplas. Después lo pasean, lo juzgan y lo queman. Los antropólogos lo relacionan con ritos de invierno. No se conoce su origen.
+P: Un muñeco que muere cada año no necesita haber sido nadie.
+
+# escobazos|Los Escobazos|leyendas|doc|1900|7 de diciembre|Jarandilla de la Vera|Cáceres|40.1261,-5.6604,m|Los Escobazos|fuego,pastores,Inmaculada,antorchas|
+H: La noche del 7 de diciembre, los vecinos se golpean con escobas en llamas.
+C: Los cabreros bajaban de Gredos a oscuras con teas de retama, que alumbraban el camino y espantaban a los lobos. Al llegar las apagaban a golpes unos contra otros.
+S: La fiesta recuerda esa bajada de los pastores. Decayó a mediados del siglo XX con la emigración y la recuperaron los maestros con los niños de la escuela. Hoy se encienden grandes hogueras y se reparten escobazos de cintura para abajo, con ropa vieja, gorro y guantes.
+P: La tradición estuvo a punto de perderse y la salvó un trabajo escolar.
+
+# cascamorras|El Cascamorras, la misión imposible|leyendas|doc|1490|6 de septiembre|Baza|Granada|37.4900,-2.7720,m|Cascamorras|pintura negra,Virgen,rivalidad,Guadix|
+H: Si llega limpio a la iglesia, se lleva la Virgen. No ha llegado limpio nunca.
+C: En 1490, un obrero de Guadix picaba un muro en Baza y oyó una voz que decía «Ten piedad». Dentro estaba la Virgen. Las dos ciudades se la disputaron.
+S: Cada 6 de septiembre, un vecino de Guadix entra en Baza para recuperar la imagen y miles de personas lo cubren de pintura negra. Cuando vuelve a Guadix con las manos vacías, lo pintan otra vez. Los estudiosos no se ponen de acuerdo sobre el origen de la fiesta.
+P: Una disputa entre vecinos que acaba con todos igual de negros resulta bastante civilizada.
+
+# cipotegato|El Cipotegato|leyendas|doc|1704|27 de agosto|Tarazona|Zaragoza|41.9040,-1.7250,m|Cipotegato|tomates,bufón,máscara,fiestas|
+H: Sale del ayuntamiento a las doce en punto y lo recibe una lluvia de tomates.
+C: Cuentan que era un preso al que se le perdonaba la condena si cruzaba la ciudad bajo una lluvia de piedras.
+S: El archivo de la catedral lo documenta desde 1704. El historiador Javier Bona lo relaciona con el «Pellexo de Gato», que apartaba a los niños de la procesión del Corpus, y sostiene que no tiene nada que ver con un preso. Los tomates llegaron a mediados del siglo XX. Desde 1987 se elige por sorteo entre los jóvenes.
+P: La historia del preso es mejor. La del espantaniños tiene los papeles.
+
+# miel-otxin|Miel Otxin, el gigante quemado|leyendas|ley|1900|Carnaval|Lantz|Navarra|43.0000,-1.6180,m|Carnaval de Lanz|carnaval,gigante,bandido,hoguera|
+H: Cada martes de carnaval, el pueblo de Lantz ejecuta al mismo bandido.
+C: Miel Otxin robaba a todos y vivía con Zaldiko, medio hombre y medio caballo. Los vecinos se taparon la cara por miedo a las represalias, lo capturaron y lo quemaron.
+S: En la fiesta, un muñeco gigante recorre las calles al son del chistu y acaba en la hoguera mientras los vecinos bailan alrededor. Zaldiko derriba una y otra vez a Ziripot, un gordo vestido de sacos rellenos de helecho o hierba. Unos ven detrás a un bandido real y otros, la expulsión de los malos espíritus del invierno.
+P: No hemos encontrado un documento sobre ese bandido. El disfraz de los vecinos, que ocultaba a los captores, sí tiene lógica dentro del cuento.
+
+# bielsa-trangas|Las trangas de Bielsa|criaturas|doc|1900|Carnaval|Bielsa|Huesca|42.6330,0.2190,m|Carnaval de Bielsa|carnaval,cuernos,Pirineo,máscara|
+H: Cuernos de macho cabrío, cara negra y dientes de patata.
+C: Las trangas salen a asustar a los niños y a buscar a las madamas. El domingo, el pueblo juzga a un muñeco llamado Cornelio Zorrilla y lo quema.
+S: Las trangas son los mozos solteros. Visten pieles y grandes esquillas, se pintan con hollín y aceite y llevan un palo largo, la tranga, que da nombre al personaje. Se interpretan como un símbolo de fertilidad. El carnaval casi se perdió: en 1977 salieron tres trangas y ocho madamas.
+P: Con dentadura de patata aparecen también los diablos de Luzón, en Guadalajara. ¿Copia o costumbre común?
+
+# diablos-luzon|Los diablos de Luzón|criaturas|doc|1900|Carnaval|Luzón|Guadalajara|41.0260,-2.2820,m|Luzón (Guadalajara)|carnaval,diablos,hollín,cuernos|https://www.guiarepsol.com/es/viajar/vamos-de-excursion/carnaval-de-luzon-guadalajara/=El carnaval de Luzón, en Guía Repsol
+H: Persiguen a todo el mundo menos a quien lleva la cara tapada.
+C: Los diablos bajan tiznados y manchan a quien pillan. Solo respetan a las mascaritas, que van sin decir quiénes son.
+S: Los diablos se cubren de hollín y aceite, se ponen dientes tallados en patata y cargan una gran cornamenta. Las mascaritas visten trajes tradicionales y llevan la cara oculta con un tul blanco. Se habla de un origen muy antiguo, pero no hemos podido comprobar la fecha de su primera mención.
+P: En esta fiesta, el único refugio es el disfraz.
+
+# vijanera|La Vijanera, el primer carnaval del año|leyendas|doc|1982|Primer domingo de enero|Molledo|Cantabria|43.1560,-4.0300,m|La Vijanera|mascarada,oso,invierno,cencerros|
+H: El primer domingo del año, en Silió hay que dar caza al oso.
+C: Los zarramacos hacen sonar sus campanos para espantar a los malos espíritus. El oso representa el mal, y ellos lo capturan.
+S: Es una mascarada de invierno con más de 160 participantes, todos varones, que hacen también los papeles femeninos. Se interrumpió en 1937 y volvió en 1982. Hay quien la relaciona con las fiestas romanas del dios Jano, por el nombre. Julio Caro Baroja habló de una «danza salvaje». Su origen es incierto.
+P: Entre la última Vijanera antigua y la primera moderna pasaron 45 años. ¿Cuánto se recordó y cuánto se reinventó?
+
+# carochos|Los Carochos de Aliste|criaturas|doc|1900|Entre Navidad y Reyes|Riofrío de Aliste|Zamora|41.8080,-6.1720,m|Carochos|mascarada,diablo,invierno,aguinaldo|
+H: Once personajes entran en tu casa y el primero es un diablo.
+C: El carocho grande y el chiquito recorren el pueblo asustando a los vecinos y pidiendo el aguinaldo.
+S: «Carocho» viene del portugués y significa diablo u oscuro. La mascarada tiene once personajes, entre ellos el galán, la madama, el gitano, el ciego y la filandorra. Llaman a las puertas y a veces entran en las casas. Julio Caro Baroja estudió estas fiestas, muy repetidas en el norte de España.
+P: Los mismos personajes aparecen en muchos pueblos del norte. ¿Quién copió a quién?
+
+# patum|La Patum, el fuego de Berga|fe|doc|1525|Corpus|Berga|Barcelona|42.1043,1.8462,m|Patum de Berga|fuego,diablos,Corpus,Unesco|
+H: Diablos, gigantes, un águila y fuego al ritmo de un tambor.
+C: San Miguel pelea con los diablos, los cristianos con los árabes y un águila coronada baila porque Berga ya no tiene señor.
+S: La fiesta está documentada desde 1525 y se le atribuye un origen a finales del siglo XIV. El momento más intenso es el salto de los plens, los diablos cubiertos de fuego, que solo salen dos veces por noche. La Unesco la declaró patrimonio en 2005.
+P: Nació de los pequeños actos que acompañaban a la procesión del Corpus para enseñar religión. La gente se quedó con los diablos.
+
+# misteri-elx|El Misteri de Elche|fe|doc|1450|14 y 15 de agosto|Elche|Alicante|38.2669,-0.6983,e|Misterio de Elche|teatro medieval,Asunción,Virgen,Unesco|
+H: Un ángel baja del techo dentro de una granada dorada.
+C: El 29 de diciembre de 1370 llegó por mar un arca de madera con una imagen de la Virgen. De ahí, según la tradición, viene la fiesta.
+S: El Misteri es un drama cantado sobre la muerte y la Asunción de la Virgen, que se representa dentro de la basílica. Los estudios recientes lo sitúan en la segunda mitad del siglo XV. El Concilio de Trento prohibió el teatro en las iglesias, pero el papa Urbano VIII permitió este en 1632. Todos los papeles los hacen varones.
+P: Tiene cinco siglos y se sigue representando en el mismo pueblo y con las mismas fechas.
+
+# sibila|El Canto de la Sibila|fe|doc|1400|Nochebuena|Palma|Baleares|39.5675,2.6483,e|Canto de la Sibila|profecía,Nochebuena,espada,fin del mundo|
+H: En Nochebuena, una voz sola anuncia el fin del mundo con una espada en la mano.
+C: La sibila era una profetisa pagana. La Iglesia la adoptó porque sus versos parecían hablar del Juicio Final.
+S: Es un canto medieval que se difundió por el sudoeste de Europa. El Concilio de Trento lo hizo desaparecer casi en todas partes. En Mallorca se prohibió en 1572, pero volvió poco después, y allí se sigue cantando. El testimonio español más antiguo es un manuscrito de Córdoba del año 960. La Unesco lo declaró patrimonio en 2010.
+P: Es una profecía de fuego y juicio, cantada la noche en que casi todos esperan un villancico.
+
+# mayorga-vitor|El Vítor de Mayorga|fe|doc|1737|27 de septiembre|Mayorga|Valladolid|42.1670,-5.2630,m|Fiesta del Vítor|fuego,antorchas,reliquia,procesión|
+H: Una procesión nocturna alumbrada con odres de vino en llamas.
+C: Cuando llegó la reliquia de santo Toribio, el pueblo salió a buscarla de noche con todo lo que ardía.
+S: Los vecinos de Mayorga conmemoran la llegada de la reliquia de santo Toribio de Mogrovejo, arzobispo de Lima nacido allí. Se dan dos fechas para esa llegada, 1650 y 1737. Cuelgan de unos varales viejos pellejos de vino y les prenden fuego. Van con ropa gastada, sombrero de paja y guantes, para protegerse de la pez ardiendo. Acompañan el estandarte del santo hasta su ermita.
+P: Se conserva la forma de alumbrar de una época sin farolas.
+
+# sabucedo|Los caballos salvajes de Sabucedo|leyendas|doc|1700|Primer fin de semana de julio|A Estrada|Pontevedra|42.6060,-8.4080,m|Rapa das Bestas de Sabucedo|caballos,curro,San Lorenzo,monte|https://www.publico.es/actualidad/sabucedo-aldea-bella-bestia.html=La leyenda de las dos hermanas, en Público
+H: Tres personas sujetan a un caballo salvaje solo con las manos.
+C: En el siglo XVI, dos hermanas prometieron dos yeguas a san Lorenzo si las libraba de la peste. Se salvaron, el cura soltó las yeguas en el monte y de ellas desciende la manada.
+S: Los vecinos bajan los caballos del monte, los encierran en el curro y les cortan las crines. También los curan y desparasitan antes de soltarlos. Hay noticias de la fiesta desde principios del siglo XVIII. Algunos estudiosos creen que puede ser mucho más antigua por los petroglifos de la zona.
+P: Los caballos siguen viviendo libres en el monte el resto del año.
+
+# toro-jubilo|El Toro Jubilo|leyendas|dis|1900|Noche de noviembre|Medinaceli|Soria|41.1720,-2.4340,m|Medinaceli|toro de fuego,noche,hogueras,polémica|
+H: Una noche de noviembre sueltan en la plaza un toro con los cuernos encendidos.
+C: Se dice que es un rito pagano que ha sobrevivido a todas las religiones.
+S: Se celebra en noviembre en la plaza Mayor y se presenta como el único toro de fuego que queda en Castilla. Está declarado espectáculo taurino tradicional. El origen pagano se repite mucho, pero no hemos encontrado una prueba que lo respalde. Recibe críticas de quienes lo consideran maltrato.
+P: Que algo sea muy antiguo explica por qué se hace. Si debe seguir haciéndose es otra discusión.
+
+# incendio-santander|La noche que ardió Santander|historia|doc|1941|15 y 16 de febrero de 1941|Santander|Cantabria|43.4610,-3.8070,m|Incendio de Santander de 1941|incendio,viento sur,posguerra,ciudad|
+H: Empezó en la calle Cádiz y se paró cerca de la calle Sevilla. Lo llamaron «el andaluz».
+C: En plena posguerra hubo quien pensó en un sabotaje.
+S: Un temporal con rachas calculadas en más de 180 kilómetros por hora avivó el fuego, que se atribuye a un cortocircuito. Los aparatos de medición quedaron destruidos. Ardió casi todo el casco histórico, incluida la catedral, y miles de familias perdieron su casa. Murió una sola persona, un bombero madrileño.
+P: Se quemó una ciudad entera de noche y hubo una única víctima mortal. Quizá eso sea lo más difícil de creer.
+
+# celanova|La capilla que mide el equinoccio|simbolos|doc|940|Hacia 940|Celanova|Ourense|42.1524,-7.9565,e|Capilla de San Miguel de Celanova|equinoccio,mozárabe,geometría,luz|
+H: El cuerpo central no llega a los cuatro metros de largo, y el sol lo cruza dos veces al año.
+C: Al amanecer de los equinoccios, el sol atraviesa la capilla de lado a lado.
+S: San Rosendo la levantó entre 937 y 942 junto al monasterio y la dedicó a su hermano Froilán. Es mozárabe, con arcos de herradura. Está orientada al este para que el sol naciente cruce las ventanas en los equinoccios. Un investigador de la Universidad de Vigo defiende que sus proporciones siguen a Euclides.
+P: La luz se ve y se puede comprobar. Lo de Euclides es una interpretación de las medidas.
+
+# villasirga|La Virgen que hacía milagros en las Cantigas|fe|doc|1270|Siglo XIII|Villalcázar de Sirga|Palencia|42.3168,-4.5425,e|Iglesia de Santa María la Blanca (Villalcázar de Sirga)|templarios,Cantigas,Alfonso X,Camino de Santiago|https://cantigasdesantamaria.com/csm/218=La cantiga 218 (en inglés)
+H: Un rey le escribió doce canciones y otro iba allí a hacer penitencia.
+C: Un mercader alemán, enfermo y arruinado, viajó con unos peregrinos a Santiago. Lo abandonaron en Villasirga, llamó a la Virgen y se curó. Lo cuenta la cantiga 218.
+S: Alfonso X dedicó a esta Virgen doce de sus Cantigas y Sancho IV la visitó varias veces en Semana Santa. La encomienda templaria no está documentada antes de 1307, cinco años antes de que se disolviera la orden. Dentro está el sepulcro policromado del infante Felipe, hermano de Alfonso X.
+P: Era una competencia seria para Santiago, a pie de Camino y con el rey como propagandista.
+
+# pazo-oca|El barco de piedra del pazo de Oca|simbolos|doc|1750|Siglo XVIII|A Estrada|Pontevedra|42.7465,-8.3945,e|Pazo de Oca|jardín,barca de piedra,estanque,pazo|
+H: Un barco de piedra con marineros y cañones que nunca ha zarpado.
+C: En el jardín hay dos estanques, el de las Virtudes y el de las Vanidades, separados por un puente. Quien pasea tiene que elegir.
+S: El pazo tiene origen medieval, pero los edificios actuales son del siglo XVIII. En uno de los estanques hay una isla de piedra con forma de barca, plantada de hortensias y con dos marineros. Pertenece a la Fundación Casa de Medinaceli y lo llaman el «Versalles gallego».
+P: No hemos encontrado una explicación documentada del significado del jardín. Los nombres de los estanques invitan a buscársela.
+
+# foucellas|Foucellas, el nombre que se volvió apodo|historia|doc|1952|7 de agosto de 1952|Mesía|A Coruña|43.0900,-8.2600,z|Benigno Andrade|maquis,posguerra,garrote vil,sensible|
+H: Durante años, en Galicia a cualquier guerrillero lo llamaban «foucellas».
+C: Se le atribuía cualquier golpe de la guerrilla, estuviera él o no.
+S: Benigno Andrade tomó el apodo de su aldea. Se echó al monte tras el golpe de 1936 y dirigió una partida desde comienzos de los años cuarenta. Lo capturaron herido el 9 de marzo de 1952, en un tiroteo con tres muertos. Lo condenó un consejo de guerra y lo ejecutaron con garrote en A Coruña el 7 de agosto.
+P: Se le atribuyeron tantas acciones que cuesta distinguir las suyas de las que hicieron otros.
+
+# juanin|¿Quién mató a Juanín?|historia|dis|1957|24 de abril de 1957|Vega de Liébana|Cantabria|43.0943,-4.6436,e|Juanín|maquis,Liébana,emboscada,sensible|
+H: Uno de los últimos guerrilleros de Cantabria murió en una curva y no está claro quién disparó.
+C: Unos hablaron de una traición de su compañero, Paco Bedoya. Otros, de un chivatazo y de hombres que lo esperaban escondidos.
+S: Juan Fernández Ayala, «Juanín», murió el 24 de abril de 1957 en la curva del Molino. La muerte se atribuyó al guardia civil Leopoldo Rollán, pero nunca se ha demostrado que disparara él. Desde 1952 solo le acompañaba Bedoya, que murió en diciembre de ese mismo año en una trampa.
+P: El único compañero que podía aclararlo murió unos meses más tarde.
