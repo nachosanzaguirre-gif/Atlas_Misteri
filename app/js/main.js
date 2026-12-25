@@ -40,10 +40,10 @@ function pagina() {
   actual = h; callar(); J.salir(); borrarTrazo(); resaltar(null); cont.onclick = cont.onchange = null; document.body.classList.remove("de-noche"); cerrarFiltros();
   if (a === "azar") { const l = filtrar(); location.replace(`#/caso/${azar(l.length ? l : casos).id}`); return; }
   const alto = { "": "baja", caso: "media", ruta: "media", cerca: "media" }[a || ""] || "alta";
-  const v = { casos: () => V.listado(cont), caso: () => pintarFicha(cont, b), rutas: () => V.listaRutas(cont), ruta: () => V.ruta(cont, b), tiempo: () => V.tiempo(cont), jugar: () => (b ? J.jugar(cont, b) : J.menu(cont)), cuaderno: () => V.cuadernoV(cont), noche: () => V.noche(cont), cerca: () => V.cerca(cont) }[a] || (() => V.portada(cont));
+  const v = { casos: () => V.listado(cont), caso: () => pintarFicha(cont, b), rutas: () => V.listaRutas(cont), ruta: () => V.ruta(cont, b), tiempo: () => V.tiempo(cont), jugar: () => (b ? J.jugar(cont, b) : J.menu(cont)), cuaderno: () => V.cuadernoV(cont), noche: () => V.noche(cont), cerca: () => V.cerca(cont), acerca: () => V.acerca(cont) }[a] || (() => V.portada(cont));
   if (!(a === "jugar" && b === "donde")) hoja(alto);
   v();
-  document.querySelectorAll("#nav a").forEach((x) => { const on = x.dataset.v === ({ caso: "casos", ruta: "rutas", noche: "mapa", cerca: "mapa" }[a] || a || "mapa"); x.classList.toggle("on", on); if (on) x.setAttribute("aria-current", "page"); else x.removeAttribute("aria-current"); });
+  document.querySelectorAll("#nav a").forEach((x) => { const on = x.dataset.v === ({ caso: "casos", ruta: "rutas", noche: "mapa", cerca: "mapa", acerca: "mapa" }[a] || a || "mapa"); x.classList.toggle("on", on); if (on) x.setAttribute("aria-current", "page"); else x.removeAttribute("aria-current"); });
   document.title = `${cont.querySelector("h1")?.textContent || "Inicio"} · Atlas del misterio`;
   panel.scrollTop = ["casos", "tiempo", "rutas", "cuaderno"].includes(h) ? memoria.get(h) || 0 : 0;
 }

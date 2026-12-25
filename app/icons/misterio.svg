@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-label="Una persona con un farol camina de noche hacia un castillo en ruinas">
+  <!-- Ilustración original del Atlas del misterio -->
+  <defs>
+    <linearGradient id="c" x2="0" y2="1"><stop stop-color="#0c1c33"/><stop offset=".62" stop-color="#2b5268"/><stop offset="1" stop-color="#7d9a96"/></linearGradient>
+    <radialGradient id="l"><stop stop-color="#ffd27a" stop-opacity=".95"/><stop offset=".35" stop-color="#ffb74a" stop-opacity=".4"/><stop offset="1" stop-color="#ffb74a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="n"><stop stop-color="#cfdcd8" stop-opacity="0"/><stop offset=".5" stop-color="#cfdcd8" stop-opacity=".5"/><stop offset="1" stop-color="#cfdcd8" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="320" height="240" fill="url(#c)"/>
+  <circle cx="214" cy="66" r="40" fill="#f1e6c8"/><g fill="#ddcfaa"><circle cx="200" cy="54" r="8"/><circle cx="228" cy="80" r="10"/><circle cx="224" cy="48" r="4"/></g>
+  <g fill="#f1e6c8"><circle cx="30" cy="28" r="1.500"/><circle cx="72" cy="58" r="1.200"/><circle cx="108" cy="22" r="1.600"/><circle cx="146" cy="50" r="1.200"/><circle cx="286" cy="30" r="1.500"/><circle cx="300" cy="84" r="1.200"/><circle cx="48" cy="92" r="1.200"/></g>
+  <path d="M0 158l40-22 36 14 44-28 48 20 60-24 40 18 52-20v130H0z" fill="#274a5b"/>
+  <!-- cerro y castillo en ruinas -->
+  <path d="M96 240c22-50 60-86 104-90 50-4 92 26 120 62v28z" fill="#132a38"/>
+  <path d="M168 160V92h6v7h7v-7h7v7h7v-7h6v34l8-5 7 6 9-7 8 9 9-3v-46h6v6h7v-6h7v6h7v-6h6v80l-10 8h-90z" fill="#0b1b27"/>
+  <path d="M206 164v-14a10 10 0 0 1 20 0v14z" fill="#1f3c4b"/><path d="M179 116a4 4 0 0 1 8 0v11h-8z" fill="#ffc45e"/><path d="M253 106a4 4 0 0 1 7 0v10h-7z" fill="#1f3c4b"/>
+  <g fill="none" stroke="#0b1b27" stroke-width="2.200" stroke-linecap="round"><path d="M136 74q5-6 9 0q5-6 9 0M118 92q4-5 7 0q4-5 7 0M160 62q3-4 6 0q3-4 6 0"/></g>
+  <!-- niebla y camino -->
+  <rect y="160" width="320" height="14" fill="url(#n)"/><rect x="-60" y="182" width="300" height="10" fill="url(#n)"/>
+  <path d="M0 208c60-18 180-20 320 4v28H0z" fill="#081521"/><path d="M96 240c18-26 66-38 104-44 14-4 18-14 14-30h6c6 18 2 30-12 36-34 12-52 20-60 38z" fill="#4a6468" opacity=".7"/>
+  <!-- árbol seco -->
+  <path d="M30 240c4-40 2-62-4-84M27 176c10-10 20-12 26-26M29 194c-10-8-16-10-24-24M43 162c8 0 12-4 18-4M26 158c-2-8 2-16 0-24" fill="none" stroke="#050e17" stroke-width="5" stroke-linecap="round"/>
+  <!-- persona con farol -->
+  <circle cx="128" cy="196" r="46" fill="url(#l)"/>
+  <path d="M94 228c0-26 4-44 14-50 10 6 14 24 14 50z" fill="#050e17"/><path d="M99 180c-2-12 3-19 9-19s11 7 9 19c-5 5-13 5-18 0z" fill="#050e17"/>
+  <path d="M112 186l16-2" stroke="#050e17" stroke-width="5" stroke-linecap="round"/><path d="M128 184v5" stroke="#050e17" stroke-width="2"/><path d="M123 190h10l2 14h-14z" fill="#ffe2a0" stroke="#050e17" stroke-width="2" stroke-linejoin="round"/>
+</svg>

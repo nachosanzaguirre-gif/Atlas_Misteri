@@ -18,7 +18,21 @@ export function portada(r) {
   <p>Cada ficha separa lo que se cuenta de lo que se sabe. Los textos son propios y se han contrastado con los artículos y documentos enlazados. Si una cifra no aparece en el artículo de Wikipedia enlazado, la ficha lo avisa.</p>
   <p>La colección crece por tandas y no está cerrada. Se han dejado fuera los crímenes recientes con víctimas a las que este formato haría daño.</p>
   <p>Imágenes de Wikimedia Commons, con autor y licencia en cada una. Mapas del Instituto Geográfico Nacional (CC BY 4.0) y de OpenStreetMap. Iconos de Lucide.</p>
-  <p>Tus notas, sellos y puntuaciones se quedan en este dispositivo.</p></details></div>`;
+  <p>Tus notas, sellos y puntuaciones se quedan en este dispositivo.</p></details>
+  <a class="btn ancho" href="#/acerca">${ic("info")}Acerca de y contacto</a></div>`;
+}
+
+/** «Acerca de»: autor, contacto y qué es el atlas. */
+const AUTOR = "Nacho Sanz", CORREO = "nachosanzaguirre@gmail.com";
+export function acerca(r) {
+  r.innerHTML = `<a class="volver" href="#/">${ic("chevron-left")}Inicio</a><h1>Acerca de</h1>
+  <section class="autor"><img src="/icons/misterio.svg" width="320" height="240" alt="Una persona con un farol camina de noche hacia un castillo en ruinas">
+  <div><h2>${esc(AUTOR)}</h2><p>Autor del Atlas del misterio en España</p>
+  <a class="btn" href="mailto:${CORREO}?subject=${encodeURIComponent("Atlas del misterio")}">Escribir un correo</a>
+  <p class="correo"><a href="mailto:${CORREO}">${CORREO}</a></p></div></section>
+  <p>El atlas reúne <b class="mono">${casos.length}</b> casos de toda España. Cada ficha separa lo que se cuenta de lo que se sabe.</p>
+  <p>¿Has visto un error o conoces un caso que falta? Escribe al correo de arriba y, si puedes, añade la fuente.</p>
+  <p class="pie">La ilustración es original y está hecha para este atlas. Las fotos son de Wikimedia Commons, con su autor y su licencia en cada ficha.</p>`;
 }
 
 let tope = 40;

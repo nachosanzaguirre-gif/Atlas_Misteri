@@ -1,8 +1,8 @@
 // Código y datos: red primero, y la copia guardada si no hay conexión. Fotos y teselas: copia guardada primero, con límite.
-const VERSION = "3", SHELL = `misterio-${VERSION}`, FOTOS = "misterio-fotos", TESELAS = "misterio-teselas", LIMITE = { [FOTOS]: 900, [TESELAS]: 800 };
+const VERSION = "4", SHELL = `misterio-${VERSION}`, FOTOS = "misterio-fotos", TESELAS = "misterio-teselas", LIMITE = { [FOTOS]: 900, [TESELAS]: 800 };
 const ARCHIVOS = ["/", "/css/app.css", "/js/main.js", "/js/datos.js", "/js/mapa.js", "/js/ficha.js", "/js/vistas.js", "/js/juegos.js", "/js/esquemas.js",
   "/lib/leaflet/leaflet.js", "/lib/leaflet/leaflet.css", "/lib/markercluster/leaflet.markercluster.js", "/lib/markercluster/MarkerCluster.css",
-  "/data/casos.json", "/data/rutas.json", "/data/provincias.json", "/icons/sprite.svg", "/icons/icono.svg", "/manifest.webmanifest",
+  "/data/casos.json", "/data/rutas.json", "/data/provincias.json", "/icons/sprite.svg", "/icons/icono.svg", "/icons/misterio.svg", "/manifest.webmanifest",
   "/fonts/barlow-latin-400-normal.woff2", "/fonts/barlow-latin-500-normal.woff2", "/fonts/barlow-latin-600-normal.woff2", "/fonts/barlow-condensed-latin-600-normal.woff2",
   "/fonts/barlow-condensed-latin-700-normal.woff2", "/fonts/jetbrains-mono-latin-400-normal.woff2", "/fonts/jetbrains-mono-latin-700-normal.woff2"];
 self.addEventListener("install", (e) => e.waitUntil(caches.open(SHELL).then((c) => c.addAll(ARCHIVOS.map((u) => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting())));
