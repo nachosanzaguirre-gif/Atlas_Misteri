@@ -1,0 +1,221 @@
+# reventon-mundo|El río que revienta de noche|naturaleza|exp|1900|Sobre todo entre noviembre y marzo|Riópar|Albacete|38.4508,-2.4367,e|Reventón del río Mundo|cueva,río,cascada|https://www.iagua.es/blogs/pablo-albaladejo/como-se-produce-reventon-chorros-rio-mundo-1-2=Cómo se produce el reventón, iAgua
+H: Una cueva echa un hilo de agua y, de pronto, suelta un río entero.
+C: Hay quien culpa al viento del este y hasta quien lo relaciona con las mareas del cabo de Gata.
+S: El agua de la lluvia llena las galerías de la cueva hasta el techo, el sistema se ceba como un sifón y se vacía de golpe. El caudal puede pasar de 50 a 100.000 litros por segundo. Hace falta mucha lluvia y un cambio brusco de temperatura y presión, que suele llegar de noche. Lo del viento y las mareas no tiene pruebas.
+P: Se conoce el mecanismo, pero nadie puede darte cita. ¿Irías sin saber si toca?
+
+# cristo-bonillo|La cruz que sudó diecisiete días|fe|fe|1640|4 de marzo de 1640|El Bonillo|Albacete|38.9500,-2.5331,m|El Bonillo|crucifijo,sudor,milagro|https://www.ewtnnews.com/es/mundo/espana/la-historia-de-la-cruz-de-el-bonillo-viajo-de-roma-a-espana-obrando-milagros-a-su-paso=La historia de la cruz de El Bonillo, ACI Prensa
+H: Antón Díaz amasaba pan cuando vio que el Cristo de madera estaba sudando.
+C: Un fraile le había regalado el crucifijo, que según la tradición fue del papa Gregorio XV. El sudor siguió durante diecisiete días.
+S: Los agustinos que acudieron dijeron que solo estaba húmeda la figura, y la diócesis de Toledo dio el hecho por bueno en 1641. No hay más comprobación que la de entonces. El Bonillo lo celebra cada 4 de marzo, y en su museo parroquial hay un cuadro de Vicente López sobre el milagro.
+P: ¿Qué habrías mirado tú primero: la madera, la pintura o el horno?
+
+# munecas-ontur|Las muñecas de la tumba de Ontur|arqueologia|doc|1946|Siglo IV|Ontur|Albacete|38.6148,-1.4978,m|Ontur|romanos,juguetes,ámbar|https://cultura.castillalamancha.es/sites/default/files/2020-07/UN%20VERANO%20EN%20ALBACETE.%20CON%20LAS%20MU%C3%91ECAS%20ROMANAS.pdf=Las muñecas romanas, Museo de Albacete
+H: Cinco muñecas con brazos y piernas que se mueven, enterradas hace 1.600 años.
+C: Se cuenta que eran los juguetes de una niña romana.
+S: Aparecieron en 1946, durante unas obras en el barrio de Las Eras. Estaban rotas y desmontadas en una tumba donde había dos criaturas a los pies de un adulto. Cuatro son de hueso, aunque a menudo se lee que son de marfil, y la quinta es de ámbar. Junto a ellas había miniaturas de vidrio y bronce. Se pueden ver en el Museo de Albacete.
+P: No sabemos cómo se llamaba nadie en esa tumba. Sí sabemos con qué se jugaba.
+
+# esfinge-haches|La esfinge que salió del campo|arqueologia|doc|1947|Hacia el 500 a. C.|Bogarra|Albacete|38.6000,-2.1500,z|Esfinge de Haches|íberos,esfinge,escultura|https://cultura.castillalamancha.es/sites/default/files/2021-06/ESFINGE%20DE%20HACHES%20%28BOGARRA%29.pdf=Esfinge de Haches, Museo de Albacete
+H: Tiene cuerpo de felino, un ala y una sonrisa leve. Apareció trabajando la tierra.
+C: Las esfinges solían vigilar a los muertos y espantar lo malo.
+S: Es un sillar de esquina tallado por los íberos con rasgos de la escultura griega antigua. Lo más probable es que formara parte de un monumento funerario, como el de Pozo Moro, pero no se ha podido demostrar. También pudo ser una señal en el paisaje. Está en el Museo de Albacete. Las fuentes no coinciden en el año del hallazgo: 1947 o 1948.
+P: Queda una esquina del edificio. ¿Te imaginas el resto?
+
+# oliva-sabuco|¿Quién escribió el libro de Oliva Sabuco?|historia|dis|1587|1587|Alcaraz|Albacete|38.6664,-2.4903,m|Oliva Sabuco|libro,medicina,autoría|
+H: Una mujer de Alcaraz firmó un libro de medicina. Su padre dijo después que era suyo.
+C: Oliva Sabuco tenía 24 años cuando salió la «Nueva filosofía de la naturaleza del hombre». Relacionaba las enfermedades con las emociones y llevaba la contraria a los médicos antiguos.
+S: En su testamento, el padre declaró que había puesto el nombre de su hija «solo para darle la honra». El documento se dio a conocer a principios del siglo XX y dividió a los estudiosos. El libro volvió a publicarse a nombre de ella en 1588, 1589 y 1622. En el testamento de Oliva no se menciona la autoría.
+P: Hay una firma y un desmentido. ¿A cuál le das más peso y por qué?
+
+# cueva-nino-ayna|La cueva de los Niñotes|arqueologia|doc|1970|Paleolítico|Aýna|Albacete|38.5429,-2.1553,m|Cueva del Niño|pinturas,cueva,prehistoria|
+H: Los vecinos la llamaban la cueva de los Niñotes, por unos dibujos que nadie había estudiado.
+C: Según la gente del lugar, el nombre venía de los monigotes pintados en la roca.
+S: Se dio a conocer en 1970, y Martín Almagro Gorbea publicó el estudio un año después. Dentro hay pinturas del Paleolítico, muy raras en el interior de la Península, y una de las figuras se interpreta como una serpiente. La Unesco protege el arte de la cueva desde 1998.
+P: El nombre del lugar ya decía lo que había dentro.
+
+# granizo-hellin|El ángel que paraba el granizo|fe|fe|1576|Contado en 1576|Hellín|Albacete|38.5106,-1.7011,m|Hellín|tormenta,arcángel,cosechas|
+H: En Hellín tenían un arcángel contra el pedrisco.
+C: San Rafael apartaba las tormentas de granizo que destrozaban las cosechas de la villa.
+S: La creencia aparece en las Relaciones Topográficas que mandó hacer Felipe II, escritas en Hellín en 1576. Por eso la ciudad le dedica una fiesta, que hoy es el 24 de octubre. No hemos encontrado registros del tiempo de entonces con los que contrastarla.
+P: Solo recordamos las tormentas que no llegaron si alguien las apunta.
+
+# culebro-balzola|El culebro de Balzola|criaturas|ley|1900|Tradición oral|Dima|Vizcaya|43.1220,-2.7262,e|Cueva de Balzola|serpiente,cueva,mitología vasca|https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/245_1956_barandiaran_tradiciones-y-leyendas-pdf=José Miguel de Barandiaran, Tradiciones y leyendas;https://core.ac.uk/download/11496576.pdf=G. Arregi, Creencias en torno a ermitas y santuarios de Euskalerria
+H: Un soldado estaba muy lejos de casa. Lo trajo de vuelta un culebro.
+C: Un joven del caserío Iturriondobeitia estaba lejos de casa, «en tiempo de los moros». Un gran culebro de la cueva de Balzola lo trajo de vuelta. En la misma cueva vivían lamias, que sacaban sus sábanas de la casa de quien decía no tenerlas.
+S: Lo publicó José Miguel de Barandiaran. Otra tradición cuenta que las lamias perdieron su fuerza por el sonido de la campana de una ermita del barrio de Indusi. La cueva existe y hoy es una conocida zona de escalada, con normas para protegerla.
+P: Las lamias solo podían llevarse lo que alguien negaba tener. ¿A quién iba dirigido el cuento?
+
+# atxulaur|El toro de fuego de Atxulaur|tesoros|ley|1900|Tradición oral|Orozko|Vizcaya|43.0660,-2.7950,z|Orozco (Vizcaya)|tesoro,cueva,toro|https://pyrenaica.emf.eus/wp-content/uploads/hemeroteka/070/pdf/pyrenaica_070_22.pdf=Leyendas de Gorbea, revista Pyrenaica
+H: El tesoro seguía dentro. El problema era el toro.
+C: Un ladrón guardó su oro en una cueva de la peña de Atxulaur, en Itxina, y murió en Francia. Cuando fueron a buscarlo, un toro que echaba fuego cerraba la entrada. Volvieron con los huesos del ladrón, los dejaron en la cueva y pudieron llevarse el dinero.
+S: Es una leyenda del Gorbea, recogida en la revista de montaña Pyrenaica. No conocemos el nombre del ladrón ni una fecha. La peña de Atxulaur sí existe, en el macizo de Itxina.
+P: El guardián era el propio ladrón. ¿Quería el oro o quería volver?
+
+# supelegor|La segunda casa de Mari|criaturas|ley|1900|Tradición oral|Orozko|Vizcaya|43.0700,-2.8000,z|Orozco (Vizcaya)|cueva,buitres,mitología vasca|https://pyrenaica.emf.eus/wp-content/uploads/hemeroteka/070/pdf/pyrenaica_070_22.pdf=Leyendas de Gorbea, revista Pyrenaica;https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/245_1956_barandiaran_tradiciones-y-leyendas-pdf=José Miguel de Barandiaran, Tradiciones y leyendas;https://core.ac.uk/download/11496576.pdf=G. Arregi, Creencias en torno a ermitas y santuarios de Euskalerria
+H: Los pastores dejaban aquí las ovejas y las veían salir corriendo sin motivo.
+C: La cueva de Supelegor recibe a Mari cada seis años, cuando deja Anboto y se muda al Gorbea. La acompañan brujas y lamias convertidas en buitres. Un pastor puso cruces y cera bendita en su choza, y los buitres no lo dejaron en paz hasta que las quitó.
+S: Barandiaran apuntó en 1922 el relato de un pastor, Pedro María de Sautua: por la mañana veían en el barro huellas de pies de niño. Otro cuento de Zeberio habla de un gentil que perseguía a quien le robó el tesoro y se quedó clavado al oír una campana.
+P: Aquí lo sagrado estorba en vez de proteger. Es raro en una leyenda de pastores.
+
+# arretxinaga|Tres piedras gigantes dentro de una ermita|naturaleza|exp|1734|Ermita del siglo XVIII|Markina-Xemein|Vizcaya|43.2745,-2.4985,m|Marquina-Jeméin|piedras,ermita,boda|https://turismo.euskadi.eus/es/patrimonio-cultural/ermita-de-san-miguel-de-arretxinaga/webtur00-content/es/=Ermita de San Miguel de Arretxinaga, Turismo Euskadi
+H: Abres la puerta de la ermita y dentro hay tres rocas enormes apoyadas unas en otras.
+C: Quien quiera casarse antes de un año tiene que pasar tres veces por debajo.
+S: Parecen un dolmen, pero nadie las colocó: es una formación natural. Las rocas tienen más de 40 millones de años. La ermita es de planta hexagonal y se levantó a su alrededor en el siglo XVIII, porque la anterior estaba en ruinas. San Miguel está en el hueco del centro.
+P: ¿Hicieron la ermita por el santo o por las piedras?
+
+# argineta|Las tumbas sin dueño de Argiñeta|arqueologia|dis|883|Siglos VII-IX|Elorrio|Vizcaya|43.1399,-2.5360,e|Necrópolis de Arguiñeta|sarcófagos,estelas,cristianismo|
+H: Una veintena de sarcófagos de piedra en un prado, y solo un par de nombres.
+C: Las estelas llevan círculos y rayos que recuerdan al sol. Muchas veces se ha dicho que las piedras vienen del monte Oiz.
+S: Las tumbas no estaban así: se reunieron en el siglo XIX junto a la ermita de San Adrián, desde otras ermitas de la zona. Una inscripción nombra a un tal Momus y la era 921, que es el año 883. Otra recuerda a Paterna. Son de los textos cristianos más antiguos de Vizcaya. Las fuentes no se ponen de acuerdo ni en cuántos sepulcros hay.
+P: Al ordenarlas se perdió dónde estaba cada una. ¿Qué habríamos sabido?
+
+# regata-izaro|La isla que se ganó por el canto de un gallo|leyendas|ley|1900|Fecha desconocida|Bermeo|Vizcaya|43.4250,-2.6825,m|Isla de Ízaro|isla,regata,teja|
+H: Dos pueblos se jugaron una isla a remo. Uno de ellos despertó al gallo antes de hora.
+C: Bermeo y Mundaka discutían por Ízaro y acordaron salir al amanecer, con Elantxobe de juez. En Mundaka cuentan que los de Bermeo encendieron hogueras para que el gallo cantara antes. Ganaron, aunque perdieron a un remero.
+S: Las disputas entre los dos pueblos sí existieron, pero hay autores que dudan de que se corriera esa regata. Cada 22 de julio, el alcalde de Bermeo tira una teja al mar junto a la isla y dice que hasta allí llegan las goteras del pueblo.
+P: La isla es de Bermeo. ¿Le perdonarías lo del gallo?
+
+# llave-atxarte|El tesoro que era una llave|tesoros|ley|1900|Tradición oral|Abadiño|Vizcaya|43.1150,-2.6400,z|Abadiano|tesoro,lamias,ermita|https://core.ac.uk/download/11496576.pdf=G. Arregi, Creencias en torno a ermitas y santuarios de Euskalerria;https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/245_1956_barandiaran_tradiciones-y-leyendas-pdf=José Miguel de Barandiaran, Tradiciones y leyendas
+H: Buscaban oro envuelto en una piel de buey. Sacaron una llave.
+C: En Atxarte, junto a la ermita de Kristoandako, había un tesoro enterrado en la cueva. De un subterráneo cercano salían de noche lamias arrastrando cadenas. Cuando por fin cavaron, solo encontraron una llave grande.
+S: Lo recoge un estudio sobre creencias en torno a las ermitas vascas, que añade que la capilla se hizo para echar a las lamias. Barandiaran anotó otra historia del mismo valle: la señora del molino se llevó un peine del río y las lamias le gritaron hasta que lo devolvió.
+P: Nadie dice qué abría la llave.
+
+# ofrenda-busturia|Las entrañas para la dama de la peña|historia|ley|1340|Contado en el siglo XIV|Busturia|Vizcaya|43.3828,-2.6967,z|Busturia|mari,ofrenda,señores de vizcaya|https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/245_1956_barandiaran_tradiciones-y-leyendas-pdf=José Miguel de Barandiaran, Tradiciones y leyendas
+H: Los señores de Vizcaya dejaban vísceras de vaca sobre una roca. Por si acaso.
+C: En Busturia había que ofrecer a la dama las entrañas de las vacas que se mataban en la casa. Quien no lo hacía sufría algún daño.
+S: Barandiaran relaciona a esa dama con Mari y cita al conde don Pedro de Barcelos, un noble portugués del siglo XIV. El texto no demuestra que la ofrenda se hiciera: cuenta que se decía.
+P: ¿Miedo, costumbre o cortesía con la vecina de arriba?
+
+# lamia-ceanuri|La lamia que fue al velatorio|criaturas|ley|1931|Recogida en 1931|Zeanuri|Vizcaya|43.0989,-2.7494,z|Ceánuri|lamias,amor,muerte|https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/251_1957_barandiaran_tradiciones-y-leyendas-pdf=José Miguel de Barandiaran, Tradiciones y leyendas;https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/245_1956_barandiaran_tradiciones-y-leyendas-pdf=José Miguel de Barandiaran, Tradiciones y leyendas
+H: Entró en casa del muerto con una sábana guardada en una cáscara de nuez.
+C: Una lamia se enamoró de un muchacho de Gorostiaga, y él murió. Ella fue al velatorio, lo amortajó con una sábana que sacó de la nuez y se marchó cuando cantó el gallo.
+S: Se la contó Juan de Añibarro a Barandiaran en 1931. En el mismo pueblo, otro vecino le dijo que las mujeres temían a las lamias porque se creía que les gustaba su grasa.
+P: Un mismo pueblo contaba la historia de amor y la de miedo.
+
+# lavanderas-usansolo|Las que lavaban de noche en Usansolo|criaturas|ley|1931|Recogida en 1931|Galdakao|Vizcaya|43.2219,-2.8186,z|Usánsolo|lamias,río,peine|https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/245_1956_barandiaran_tradiciones-y-leyendas-pdf=José Miguel de Barandiaran, Tradiciones y leyendas
+H: Se las oía cantar en el río cuando todo el barrio dormía.
+C: Las lamias lavaban la ropa de noche en Lamiñarrieta. Una joven se llevó un peine y tuvo que devolverlo.
+S: Se lo contó Cándido Valle a Barandiaran en 1931. El peine robado se repite en Elorrio, Abadiño, Mañaria y Meñaka, y solo cambian la casa y la amenaza.
+P: Cuando una historia aparece en cinco pueblos, ¿viajó el cuento o viajaron las lavanderas?
+
+# gansos-lekeitio|El día de los gansos|historia|doc|1631|Cada 5 de septiembre|Lekeitio|Vizcaya|43.3639,-2.5049,m|Antzar Eguna|fiesta,puerto,animales|
+H: Saltan al agua para agarrarse a un ganso colgado de una cuerda.
+C: Se suele decir que viene de ritos primitivos, mucho más antiguos que los papeles.
+S: El primer documento localizado es de 1631 y habla de comprar gansos para las fiestas de agosto. Lo de los ritos es una suposición. Al principio los animales estaban vivos, desde 1986 se sacrificaban antes y desde 2022 solo se usan gansos artificiales.
+P: Han cambiado el ganso y la fiesta sigue igual de llena.
+
+# lagoa-cospeito|La villa hundida de Valverde|leyendas|ley|1900|Tradición oral|Cospeito|Lugo|43.2350,-7.5490,z|Cospeito|laguna,ciudad sumergida,mendigo|https://galiciaencantada.com/archivos/docs/LENDAS%20SANTUARIOS%20CHAIRA%20LUGO.pdf=José Manuel Blanco Prado, Lendas sobre algúns santuarios da Terra Chá (en gallego)
+H: Le negaron posada a una mendiga y el pueblo amaneció bajo el agua.
+C: Donde está la laguna de Cospeito había una villa llamada Valverde. Llegó un pobre pidiendo techo y nadie abrió. Era la Virgen. Las aguas se tragaron las casas, y en el monte apareció una capilla con su imagen.
+S: El etnógrafo José Manuel Blanco Prado la recoge entre las leyendas de los santuarios de la Terra Chá. Es un relato muy repetido: en Galicia se cuenta algo parecido de la laguna de Antela. No hemos encontrado noticia de restos de un pueblo.
+P: Si tu pueblo tuviera una laguna, ¿qué pecado le habrían inventado?
+
+# cierva-doiras|La cierva blanca de Doiras|leyendas|ley|1900|Tradición oral|Cervantes|Lugo|42.7828,-6.9850,e|Castillo de Doiras|castillo,cierva,anillo|https://osancareslucenses.deputacionlugo.org/wp-content/uploads/2023/09/Libro-historias-lendas-tradicions-Cervantes.pdf=Historias, lendas e tradicións de Cervantes, Diputación de Lugo (en gallego)
+H: Llevó a casa la pata de la cierva como trofeo. Tenía un anillo.
+C: Una joven desapareció en el monte. Su hermano mató una cierva blanca y, al mirar la pata, vio la mano de su hermana, que reconoció por el anillo. Entonces el animal se convirtió en el cuerpo de la muchacha.
+S: Es una leyenda sin fecha ni nombres comprobables. El castillo es del siglo XV. En 2024 lo compró el ayuntamiento de Cervantes con ayuda de la Diputación.
+P: La historia no dice quién la encantó. ¿Lo echas en falta?
+
+# lobishome-doiras|El hijo maldito de Doiras|criaturas|ley|1900|Tradición oral|Cervantes|Lugo|42.7828,-6.9850,m|Castillo de Doiras|hombre lobo,maldición,castillo|https://osancareslucenses.deputacionlugo.org/wp-content/uploads/2023/09/Libro-historias-lendas-tradicions-Cervantes.pdf=Historias, lendas e tradicións de Cervantes, Diputación de Lugo (en gallego);https://gl.wikipedia.org/wiki/Castelo_de_Doiras=Castelo de Doiras, Galipedia (en gallego)
+H: «Ya que tanto te gustan las mozas, así andes tras las lobas». Y anduvo.
+C: El hijo se marchó a la fiesta de Pedrafita contra la voluntad de su padre, y la maldición se cumplió: de noche era un lobo que atacaba al ganado. Una meiga explicó el remedio: había que herirlo sin matarlo. El padre ató un cebo a un tojo y le hizo un corte.
+S: Se cuenta del mismo castillo que la cierva blanca. No tiene fecha ni se sabe cómo se llamaban el padre y el hijo.
+P: El castigo por salir de fiesta era quedarse sin casa. ¿Quién crees que contaba esta historia?
+
+# muerto-cuatro-vivos|El muerto que mató a cuatro|leyendas|ley|1900|Tradición oral|Cervantes|Lugo|42.8900,-7.0700,z|Cervantes (Lugo)|entierro,caminos,ancares|https://osancareslucenses.deputacionlugo.org/wp-content/uploads/2023/09/Libro-historias-lendas-tradicions-Cervantes.pdf=Historias, lendas e tradicións de Cervantes, Diputación de Lugo (en gallego)
+H: En un sendero de Os Ancares, el único que no corría peligro era el del ataúd.
+C: Cuatro hombres llevaban un féretro por un paso estrecho de A Franxueira dos Olmos, en Vilaquinte. Uno tropezó y cayeron todos por la ladera.
+S: Lo recoge un libro de historias del municipio, que guarda otra parecida: dos vecinos volvían con un certificado de defunción, se durmieron en la nieve y murieron de frío. De ahí sale el dicho «en Cervantes, un muerto mató a dos vivos». No hemos encontrado partidas que confirmen ninguna.
+P: Quizá la leyenda explica algo sencillo: cómo eran esos caminos en invierno.
+
+# entierro-donis|«¿El trigo está cocido?»|leyendas|ley|1900|Tradición oral|Cervantes|Lugo|42.8600,-6.9016,m|Cervantes (Lugo)|entierro,humor,hambre|https://osancareslucenses.deputacionlugo.org/wp-content/uploads/2023/09/Libro-historias-lendas-tradicions-Cervantes.pdf=Historias, lendas e tradicións de Cervantes, Diputación de Lugo (en gallego)
+H: Iban a enterrar a un vivo, y él no tenía mucho interés en impedirlo.
+C: En Donís llevaban a enterrar vivo a un hombre muy pobre. Un vecino de Corneantes ofreció trigo para él. El hombre preguntó si estaba cocido. Le dijeron que era en grano. «Pues que siga el entierro», contestó, y se tumbó otra vez.
+S: Es un cuento de humor negro, sin nombres ni fecha.
+P: ¿Se ríe del vago o del hambre? Depende de quién lo cuente.
+
+# fuente-piornedo|La nube negra de Piornedo|fe|ley|1900|Tradición oral|Cervantes|Lugo|42.8500,-6.8700,z|Cervantes (Lugo)|fuente,curación,ancares|https://osancareslucenses.deputacionlugo.org/wp-content/uploads/2023/09/Libro-historias-lendas-tradicions-Cervantes.pdf=Historias, lendas e tradicións de Cervantes, Diputación de Lugo (en gallego)
+H: Nueve baños al día durante nueve días. Al final bajó una nube del Corno Maldito.
+C: María González estaba enferma y se bañó en un manantial de Piornedo. La nube la cubrió y, al irse, le dejó en el pecho las marcas por donde había salido el mal. La fuente lleva su nombre.
+S: Es tradición oral, recogida en un libro sobre el municipio de Cervantes. No consta qué enfermedad tenía ni cuándo ocurrió. El número nueve es habitual en los remedios populares.
+P: ¿Se curó por el agua, por el tiempo o por creer en ello? No hay forma de saberlo.
+
+# san-alberte|El bastonazo al demonio|fe|ley|1900|Tradición oral|Guitiriz|Lugo|43.1700,-7.8700,z|Guitiriz|demonio,exorcismo,capilla|https://galiciaencantada.com/archivos/docs/LENDAS%20SANTUARIOS%20CHAIRA%20LUGO.pdf=José Manuel Blanco Prado, Lendas sobre algúns santuarios da Terra Chá (en gallego)
+H: Pegó al demonio de la imagen y tuvieron que exorcizarlo a él.
+C: En la capilla de San Alberte, en San Breixo de Parga, la imagen del santo sujeta a un demonio. Un devoto le dio con el bastón y acabó necesitando a un cura. Otra vez, el caballo de un emigrante se quedó clavado dentro del templo hasta que rezaron.
+S: Los dos relatos figuran en un trabajo de José Manuel Blanco Prado sobre los santuarios de la Terra Chá. No llevan fecha.
+P: La lección es clara: al demonio, ni en broma.
+
+# corona-fuego|La corona al rojo del abad de Monforte|leyendas|ley|1600|Tradición oral|Monforte de Lemos|Lugo|42.5235,-7.5115,m|Monasterio de San Vicente del Pino|venganza,pasadizo,abad|https://turismo.ribeirasacra.org/en/the-crown-of-fire=The Crown of Fire, Turismo de Ribeira Sacra (en inglés)
+H: A los postres, el conde mandó traer una mitra de hierro sacada del fuego.
+C: El abad de San Vicente visitaba por un pasadizo a la hija del conde de Lemos, o a su esposa, según quién lo cuente. El conde volvió, se enteró y lo invitó a un banquete. Allí lo coronó.
+S: Los expertos descartan que ocurriera: el relato mezcla a condes y abades de épocas distintas. El investigador local Felipe Aira sí ha encontrado documentos sobre un pasadizo entre el palacio y el convento. En la iglesia está el sepulcro del abad Diego García, ennegrecido por quienes metían llamas para ver los huesos.
+P: El pasadizo era lo más novelesco de la historia y resulta que existía.
+
+# sargadelos|El linchamiento del marqués que no era marqués|crimen|doc|1809|2 de febrero de 1809|Ribadeo|Lugo|43.5372,-7.0431,z|Antonio Raimundo Ibáñez Llano y Valdés|cerámica,francesada,linchamiento|
+H: Fundó la fábrica de Sargadelos y murió arrastrado por un caballo.
+C: Lo acusaron de afrancesado. La multitud asaltó su casa, lo ató y animó al animal por las calles.
+S: Antonio Raimundo Ibáñez era un industrial con muchos enemigos políticos y económicos, y la guerra contra los franceses les dio la ocasión. Se le conoce como marqués de Sargadelos, pero no consta que tuviera el título. Sus fábricas siguieron funcionando hasta 1875.
+P: ¿Lo mataron por los franceses o por los hornos?
+
+# maragato|El fraile que desarmó al Maragato|crimen|doc|1806|10 de junio de 1806|Oropesa|Toledo|39.9192,-5.1778,z|Oropesa (Toledo)|bandolero,goya,fraile|https://fundaciongoyaenaragon.es/obra/el-maragato-amenaza-con-un-fusil-a-fray-pedro-de-zaldivia/168=El Maragato amenaza a fray Pedro, Fundación Goya en Aragón;https://www.diputacionavila.es/docus/desarrollo-rural/libros/el-rio-alberche.pdf=El río Alberche, Diputación de Ávila
+H: Goya pintó la captura en seis cuadros, casi como una tira de cómic.
+C: El bandolero encerró a la gente de una casa de El Verdugal. Un fraile le quitó el arma, le disparó y lo ató.
+S: Pedro Piñero, el Maragato, se había fugado de los trabajos forzados. Fray Pedro de Zaldivia lo redujo el 10 de junio de 1806, y lo ahorcaron en Madrid el 18 de agosto. Goya se basó en un folleto que salió un mes después de la captura. Los cuadros están en Chicago. En el Alberche, en Ávila, hay una cueva con el nombre del bandido.
+P: Un suceso, un folleto y seis imágenes. Es la crónica negra de 1806.
+
+# cucurrumachos|Los cucurrumachos de Navalosa|leyendas|dis|1900|Domingo de Carnaval|Navalosa|Ávila|40.4014,-4.9314,m|Navalosa|carnaval,máscaras,cencerros|https://www.diputacionavila.es/docus/desarrollo-rural/libros/el-rio-alberche.pdf=El río Alberche, Diputación de Ávila
+H: Cuernos, crines y cencerros. ¿Asustan a la gente o al mal?
+C: Los quintos salen con máscaras de pelo y astas y hacen sonar los cencerros. Hay quien ve ahí a los vetones y a los celtas.
+S: Las fuentes dan explicaciones opuestas: para unas representan el mal y para otras lo espantan. El origen no está determinado y lo celta es una propuesta. En la vecina Navalacruz salen los harramachos, cubiertos de ramas hasta confundirse con el monte.
+P: Pregunta a alguien del pueblo por qué lo hace. Puede que la respuesta sea «porque se ha hecho siempre».
+
+# beata-piedrahita|La beata que jugaba a las damas|fe|dis|1509|1508-1510|Piedrahíta|Ávila|40.4635,-5.3276,z|María de Santo Domingo|éxtasis,proceso,dominicos|
+H: Se quedaba rígida durante horas y luego explicaba teología a los teólogos.
+C: María de Santo Domingo decía que Cristo estaba con ella. En sus éxtasis extendía los brazos y no se movía. Impresionó hasta al rey Fernando el Católico.
+S: No tenía estudios y tuvo a la vez protectores y enemigos. El general de los dominicos sospechaba que la inspiraba el diablo. Pasó cuatro procesos entre 1508 y 1510 y la absolvieron, con el cardenal Cisneros a su favor. Le envió al rey la profecía de que conquistaría Jerusalén, y él murió días después.
+P: Le gustaban las damas y el ajedrez: veía en las fichas el camino hacia Dios.
+
+# reina-arevalo|La reina retirada en Arévalo|historia|dis|1455|1455-1496|Arévalo|Ávila|41.0667,-4.7167,z|Isabel de Portugal, reina de Castilla|reina,locura,palacio|
+H: La madre de Isabel la Católica pasó allí más de cuarenta años.
+C: Se dijo que Isabel de Portugal se había vuelto loca, y esa fama le ha durado hasta hoy.
+S: Antes había sido decisiva en la caída de don Álvaro de Luna, el hombre más poderoso de Castilla. Empezó a empeorar tras el nacimiento de su hija y más aún con el del infante Alfonso. Al enviudar se retiró a las Casas Reales de Arévalo, donde murió en 1496. Hoy los síntomas se relacionan con una depresión posparto, aunque nadie puede diagnosticarla a cinco siglos de distancia.
+P: ¿Cuántas «locas» de las crónicas eran mujeres enfermas a las que nadie supo tratar?
+
+# aunqueospese|El castillo de Aunqueospese|leyendas|ley|1490|Siglos XV-XVI|Mironcillo|Ávila|40.5330,-4.8300,z|Castillo de Aunqueospese|castillo,amor,nombre|https://www.turismocastillayleon.com/es/arte-cultura-patrimonio/castillos/castillo-aunqueospese=Castillo de Aunqueospese, Turismo de Castilla y León
+H: Hay castillos con nombre de santo o de monte. Este tiene nombre de respuesta.
+C: Don Álvar Dávila y Guiomar vivieron un amor imposible, y el castillo era su lugar de encuentro. El nombre sería un desafío a quienes se oponían.
+S: Lo que consta es menos romántico. Pedro Dávila lo reedificó en 1490 sobre tierras que había quitado al concejo de Ávila. La ciudad pleiteó y paró las obras, que acabó su hijo Esteban. El nombre puede venir de esas rivalidades. Es una propiedad privada.
+P: ¿A quién le tenía que pesar: al padre de la novia o al ayuntamiento?
+
+# cuevas-aguila|El agujero que echaba humo en Nochebuena|naturaleza|doc|1963|24 de diciembre de 1963|Arenas de San Pedro|Ávila|40.1546,-5.0722,e|Cuevas del Águila|cueva,descubrimiento,navidad|
+H: Cinco chavales vieron salir vaho del suelo y se metieron a mirar.
+C: Entraron por una gatera de unos sesenta centímetros, con cuerdas y linternas. Avanzaron agachados cincuenta o sesenta metros y salieron a una sala enorme. Tardaron casi cinco horas en encontrar la salida.
+S: El vaho se debe a la diferencia de temperatura: dentro hay unos 20 grados y fuera hacía mucho más frío. La sala principal mide unos 10.000 metros cuadrados. La cueva abrió al público en julio de 1964 y se visita en Ramacastañas.
+P: Ellos tuvieron suerte. Si ves un agujero que echa vaho, avisa antes de entrar.
+
+# virgen-chilla|El pastor de Chilla|fe|fe|1500|Tradición|Candeleda|Ávila|40.1900,-5.2900,z|Candeleda|aparición,pastor,gredos|https://www.diputacionavila.es/docus/desarrollo-rural/libros/el-rio-tietar.pdf=El río Tiétar, Diputación de Ávila
+H: Al pie de Gredos, una ermita recuerda la visita que tuvo un pastor.
+C: La Virgen se le apareció a un pastor de la zona y allí se levantó el santuario.
+S: El templo es del siglo XVI y la romería sigue siendo el segundo domingo de septiembre. No hemos encontrado un documento de la época que cuente la aparición. En el siglo XIX, el diccionario de Madoz anota otra costumbre de Candeleda: en una ermita cercana marcaban a los perros con hierro para librarlos de la rabia.
+P: Un pastor, un monte y una imagen. Compárala con las demás apariciones del atlas.
+
+# triste-condesa|La Triste Condesa|historia|doc|1453|1453-1488|Arenas de San Pedro|Ávila|40.2094,-5.0920,e|Juana Pimentel|castillo,viuda,firma|
+H: Firmaba así sus papeles, y así se llama todavía su castillo.
+C: El apodo hace pensar en una viuda encerrada llorando. Su marido, don Álvaro de Luna, fue decapitado en 1453.
+S: Juana Pimentel empezó a firmar como «la triste condesa» mientras reclamaba los bienes de su marido. Negoció con el rey Juan II y conservó su dote, que incluía Arenas. Después se enfrentó con armas a Enrique IV y no quiso recibirlo en Montalbán. Murió en 1488.
+P: El apodo da pena. Los documentos dan otra idea de ella.
+
+# san-segundo|El santo que apareció en 1519|fe|dis|1519|1519|Ávila|Ávila|40.6575,-4.7060,m|Segundo de Ávila|sepulcro,patrón,reliquias|
+H: Ávila no supo quién había sido su primer obispo hasta el siglo XVI.
+C: En una ermita junto al Adaja salió un sepulcro con el nombre de san Segundo, uno de los siete varones apostólicos. La ciudad lo hizo su patrón.
+S: Antes de 1519 no hay ningún dato ni tradición que sitúe al santo en Ávila. Hay quien lo sitúa en Abla, en Almería, donde también lo sacan en procesión.
+P: Dos pueblos y un santo. ¿Hace falta decidirse?
+
+# mesa-miranda|Las dos mil tumbas de La Osera|arqueologia|doc|1900|Siglos V-I a. C.|Chamartín|Ávila|40.7208,-4.9464,e|Mesa de Miranda|vetones,castro,necrópolis|
+H: Una ciudad de los vetones, vacía desde hace dos mil años y con todos sus muertos al lado.
+C: Se abandonó con la llegada de Roma, y el campo se quedó con las murallas.
+S: El castro de la Mesa de Miranda tiene tres recintos y cerca de tres kilómetros de muralla. En la necrópolis de La Osera se han documentado más de dos mil tumbas de incineración. Algunas llevaban puñales, jabalinas y broches.
+P: ¿Qué meterías en tu tumba para que supieran quién eras dentro de dos mil años?

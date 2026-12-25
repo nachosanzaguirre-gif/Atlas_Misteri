@@ -735,5 +735,38 @@
    "la-herradura-1562",
    "sirio"
   ]
+ },
+ {
+  "id": "lamias-vizcaya",
+  "t": "Lamias, gentiles y un culebro",
+  "ic": "sparkles",
+  "dias": "3 días",
+  "d": "De Anboto al Gorbea y a la costa, por las cuevas y los ríos donde Barandiaran situó a sus personajes. Casi todo son leyendas recogidas de viva voz.",
+  "p": [
+   "mari",
+   "llave-atxarte",
+   "arretxinaga",
+   "regata-izaro",
+   "lavanderas-usansolo",
+   "culebro-balzola",
+   "lamia-ceanuri",
+   "supelegor",
+   "atxulaur"
+  ]
+ },
+ {
+  "id": "ancares",
+  "t": "Cuentos de Os Ancares",
+  "ic": "mountain",
+  "dias": "2 días",
+  "d": "Un castillo con cierva y hombre lobo, un entierro con humor negro y una fuente que curaba. En invierno puede haber nieve en las carreteras.",
+  "p": [
+   "cebreiro",
+   "cierva-doiras",
+   "lobishome-doiras",
+   "muerto-cuatro-vivos",
+   "entierro-donis",
+   "fuente-piornedo"
+  ]
  }
 ]
