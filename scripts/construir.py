@@ -138,6 +138,7 @@ def main():
         if revision.get(c["id"]): c["rv"] = revision[c["id"]]
         if c["id"] in trazos: c["z"] = trazos[c["id"]]
         if "sensible" in c["tags"]: c["s"] = 1; c["tags"].remove("sensible")
+        if "fuente-debil" in c["tags"]: c["fd"] = 1; c["tags"].remove("fuente-debil")
         del c["donde"]
     def escribir(ruta, datos):
         with open(os.path.join(RAIZ, ruta), "w", encoding="utf8") as f:
