@@ -33,6 +33,7 @@ Las rutas están en `fuentes/rutas.json`, los recorridos sobre el mapa en `fuent
 
 ## Créditos
 
+- Cifras: `fuentes/revision.json` guarda las que siguen sin segunda fuente (la ficha lo avisa) y `fuentes/contrastadas.json`, las comprobadas en otra fuente enlazada en la ficha.
 - Imágenes: Wikimedia Commons. Autor y licencia de cada una, en su ficha y en `fuentes/imagenes.json`. Las miniaturas de `app/fotos/` son versiones reducidas de esas imágenes y conservan su licencia.
 - Mapas: Instituto Geográfico Nacional (CC BY 4.0) y OpenStreetMap (ODbL). Contornos provinciales: [es-atlas](https://github.com/martgnz/es-atlas), con datos del IGN.
 - [Leaflet](https://leafletjs.com), [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster), iconos [Lucide](https://lucide.dev), tipografías Barlow y JetBrains Mono (OFL).
