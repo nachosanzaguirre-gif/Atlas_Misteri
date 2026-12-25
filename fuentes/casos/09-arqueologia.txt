@@ -53,11 +53,11 @@ H: La figura más famosa de Canarias quizá no salió de Tara.
 C: Sería la diosa madre de los antiguos canarios, con los brazos y los muslos enormes, y habría presidido un templo en Telde.
 S: Es una terracota pintada con almagre y pulida, conservada en El Museo Canario. Procede de la colección del doctor Chil. La investigación reciente avisa de que su procedencia no está documentada, y el propio museo sugirió llamarla ídolo de Chil.
 P: ¿Mujer, hombre o las dos cosas? El cuerpo es ambiguo, y la cabeza, diminuta.
-# irulegi|La mano de Irulegi|arqueologia|dis|-70|Siglo I a. C.|Valle de Aranguren|Navarra|42.7640,-1.5320,m|Mano de Irulegui|vascones,escritura,euskera|
+# irulegi|La mano de Irulegi|arqueologia|dis|-70|Siglo I a. C.|Valle de Aranguren|Navarra|42.7640,-1.5320,m|Mano de Irulegui|vascones,escritura,euskera|https://www.eldiario.es/navarra/sorioneku-sorioneke-dudas-mano-irulegi-hallazgo-iba-revolucionar-origen-euskera_1_10824731.html=elDiario.es (2024): de sorioneku a sorioneke
 H: Una palabra de hace dos mil años que se parece a «zorioneko», afortunado en euskera.
 C: En noviembre de 2022 se presentó como el texto más antiguo en lengua vasca, un amuleto colgado en la puerta para dar buena suerte.
-S: Es una lámina de bronce con cuarenta signos en cinco palabras, hallada en 2021 en un poblado quemado durante las guerras de Sertorio. Solo la primera, «sorioneku», se pudo comparar con el euskera, y muchos lingüistas han rebajado esa lectura. El uso de un signo propio, en forma de T, apunta a una escritura vascónica.
-P: ¿Es vasco antiguo, íbero o algo intermedio? ¿Colgaba de los dedos o de la muñeca, como un trofeo?
+S: Es una lámina de bronce con cuatro líneas de texto, hallada en 2021 en un poblado quemado durante las guerras de Sertorio. La primera palabra se leyó «sorioneku» y se comparó con el euskera. En 2024, una nueva lectura propuso «sorioneke», y hay lingüistas que niegan la relación con «zorioneko». Un signo en forma de T, desconocido en otros textos ibéricos, sugiere una escritura propia de los vascones.
+P: ¿Es vasco antiguo, íbero o algo intermedio? ¿Amuleto en una puerta u ofrenda?
 # escritura-iberica|El plomo de Alcoy y la lengua que nadie entiende|arqueologia|abi|-350|Siglo IV a. C.|Alcoy|Alicante|38.7060,-0.4460,m|Plomo de La Serreta|íberos,escritura,idioma|
 H: Sabemos leer el ibérico en voz alta. No sabemos qué dice.
 C: Se ha intentado traducir con el vasco, el bereber, el etrusco y el húngaro. Cada cierto tiempo alguien anuncia que lo ha descifrado.
@@ -78,10 +78,10 @@ H: «¡Mira, papá, bueyes!». Los sabios de Europa dijeron que era un engaño.
 C: Se insinuó que Marcelino Sanz de Sautuola había pintado los bisontes, o que eran obra de un pintor francés alojado en casa del guía de la cueva.
 S: Su hija María, de ocho años, vio los bisontes en 1879. Los expertos franceses se negaron a aceptar que gente del Paleolítico pudiera pintar así. Sautuola murió en 1888 desacreditado. En 1902, Émile Cartailhac publicó su «Mea culpa de un escéptico». Un signo de la gran sala se ha fechado en unos 35.600 años.
 P: Un buen aviso para los escépticos: hay que serlo también con las propias certezas.
-# ardales|¿Pintaron los neandertales?|arqueologia|dis|-64000|Hace unos 65.000 años|Ardales|Málaga|36.8720,-4.8290,e|Cueva de Ardales|neandertal,pintura,cueva|
+# ardales|¿Pintaron los neandertales?|arqueologia|dis|-64000|Hace unos 65.000 años|Ardales|Málaga|36.8720,-4.8290,e|Cueva de Ardales|neandertal,pintura,cueva|https://pmc.ncbi.nlm.nih.gov/articles/PMC8379954=PNAS (2021): los pigmentos de Ardales, en inglés
 H: Unas manchas rojas en una estalagmita, veinte mil años antes de que llegara nuestra especie.
 C: Los neandertales no eran brutos: eran artistas. La noticia dio la vuelta al mundo en 2018.
-S: La revista Science publicó dataciones por uranio-torio de más de 64.000 años en Ardales, Maltravieso y La Pasiega. Otros especialistas cuestionan el método, porque la calcita puede perder uranio y parecer más vieja. En 2021, otro estudio en Ardales confirmó que el pigmento venía de fuera y que se aplicó en varias épocas.
+S: La revista Science publicó dataciones por uranio-torio de más de 64.000 años en Ardales, Maltravieso y La Pasiega. Otros especialistas cuestionan el método, porque la calcita puede perder uranio y parecer más vieja. En 2021, otro estudio en Ardales concluyó que el pigmento probablemente venía de fuera de la cueva y que se aplicó al menos en dos épocas.
 P: Si el dato es correcto, hay que repartir el invento del arte. El debate sigue abierto.
 # maltravieso|Las manos sin meñique|arqueologia|abi|-64000|Paleolítico|Cáceres|Cáceres|39.4574,-6.3709,e|Cueva de Maltravieso|mano,neandertal,cueva|
 H: Decenas de manos pintadas en una cueva de Cáceres, y a muchas les falta el dedo pequeño.

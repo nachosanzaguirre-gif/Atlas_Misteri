@@ -78,11 +78,11 @@ H: Pidió que colgaran su cabeza en la puerta de casa como castigo. Un azulejo r
 C: «La fermosa fembra» amaba a un caballero cristiano y le contó que su padre preparaba una revuelta. Todos los conjurados acabaron en la hoguera. Arrepentida, ordenó que al morir pusieran su calavera en la calle.
 S: Diego Susón, rico converso, fue ejecutado en 1481, en los primeros autos de la Inquisición de Sevilla. Que hubiera una conspiración armada se discute, porque los textos que la cuentan son posteriores y hostiles. La calle se llamó «de la Muerte» y hoy es calle Susona.
 P: ¿Existió la delatora, o se inventó para que la historia tuviera culpable y moraleja?
-# cabeza-pedro|La cabeza del rey don Pedro|leyendas|ley|1354|Siglo XIV|Sevilla|Sevilla|37.3910,-5.9890,e|Calle Cabeza del Rey Don Pedro|pedro i,sevilla,duelo|https://www.upo.es/patio-colorado/?p=7991=Universidad Pablo de Olavide: Pedro I y la ciudad de Sevilla
+# cabeza-pedro|La cabeza del rey don Pedro|leyendas|ley|1354|Siglo XIV|Sevilla|Sevilla|37.3910,-5.9890,e|Calle Cabeza del Rey Don Pedro|pedro i,sevilla,duelo|https://www.upo.es/patio-colorado/?p=7991=Universidad Pablo de Olavide: Pedro I y la ciudad de Sevilla;https://www.patrimoniodesevilla.es/la-leyenda-del-rey-pedro-i=Patrimonio de Sevilla: la leyenda del rey Pedro I
 H: El rey ordenó exponer la cabeza del asesino. El asesino era él.
 C: Una noche, Pedro I mató a un hombre en un duelo. Una vieja con un candil lo reconoció por el ruido de sus rodillas al andar. El rey prometió justicia y mandó poner en la esquina una caja cerrada. Dentro estaba su propio busto.
-S: La calle existe, y en ella hay una hornacina con un busto, del siglo XVII. Enfrente está la calle Candilejo. Para unos, Pedro fue el Cruel, y para otros, el Justiciero: los partidarios de su hermanastro, que lo mató, escribieron buena parte de su historia.
-P: El estudio de sus restos muestra una lesión ósea en una pierna. ¿Le crujían de verdad las rodillas?
+S: La calle existe, y en ella hay una hornacina con un busto, que no es el original. Cerca está la calle Candilejo. Para unos, Pedro fue el Cruel, y para otros, el Justiciero: los partidarios de su hermanastro, que lo mató, escribieron buena parte de su historia.
+P: Hay versiones con distinto muerto y distinta testigo. ¿Cuál fue la primera?
 # malmuerta|La torre de la Malmuerta|leyendas|dis|1408|1404-1408|Córdoba|Córdoba|37.8930,-4.7750,e|Leyenda de los comendadores de Córdoba|córdoba,torre,honor|
 H: Quien lea la inscripción entera al galope verá la torre convertirse en oro.
 C: Un noble mató a su mujer por celos. Era inocente. El rey lo condenó a construir la torre en su memoria, la de la «mal muerta».

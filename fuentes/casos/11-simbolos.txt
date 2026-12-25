@@ -13,10 +13,10 @@ H: En el fondo de un cañón, una ermita a la misma distancia de los dos extremo
 C: Los templarios la pusieron en un punto mágico, equidistante del cabo de Creus y del de Finisterre. El rosetón dibuja una estrella invertida, y en el solsticio la luz cae sobre una losa.
 S: Es una iglesia de transición del románico al gótico. Durante mucho tiempo se identificó con San Juan de Otero, una posesión del Temple, pero ningún documento lo prueba, y hay quien sitúa aquella encomienda en otro cerro, al norte de Soria. El pentáculo entrelazado era un motivo cristiano corriente. La equidistancia sale bien según qué puntos exactos elijas.
 P: Enfrente está la Cueva Grande, con grabados prehistóricos. Alguien consideró especial el sitio mucho antes.
-# eunate|Santa María de Eunate|simbolos|dis|1170|Siglo XII|Muruzábal|Navarra|42.6720,-1.7610,e|Iglesia de Santa María de Eunate|templarios,octógono,camino|
+# eunate|Santa María de Eunate|simbolos|dis|1170|Siglo XII|Muruzábal|Navarra|42.6720,-1.7610,e|Iglesia de Santa María de Eunate|templarios,octógono,camino|https://www.revista-autorenting.es/viajes-y-rutas/las-portadas-gemelas-de-santa-maria-de-eunate-y-san-miguel-de-olcoz=Autorenting: las portadas gemelas de Eunate y Olcoz
 H: Ocho lados desiguales y un claustro que no toca la iglesia, en medio de un campo de cereal.
-C: La levantaron los templarios copiando el Santo Sepulcro. Hay que dar tres vueltas descalzo alrededor para recibir la energía de la tierra. Un maestro gigante labró una portada igual en una noche.
-S: No hay documentos que la relacionen con el Temple. Aparecieron enterramientos con conchas de peregrino y una cofradía la cuidó desde antiguo, así que pudo ser capilla funeraria. Los errores de trazado, vistos con calma, son errores.
+C: La levantaron los templarios copiando el Santo Sepulcro. Otra leyenda explica por qué la iglesia de Olcoz tiene una portada casi igual, invertida como en un espejo: la labró una serpiente en la noche de San Juan, y el cantero la mandó allí de una patada.
+S: No hay documentos que la relacionen con el Temple. Aparecieron enterramientos con conchas de peregrino y una cofradía la cuidó desde antiguo, así que pudo estar ligada a los peregrinos.
 P: ¿Por qué construir algo tan cuidado y tan solo? El nombre se ha traducido como «cien puertas».
 # vera-cruz|La Vera Cruz de Segovia|simbolos|dis|1208|Consagrada en 1208|Segovia|Segovia|40.9556,-4.1326,e|Iglesia de la Vera Cruz (Segovia)|templarios,segovia,cámara|https://turismodesegovia.com/en/legends-segovia=Turismo de Segovia: leyendas, en inglés
 H: Doce lados, un edificio dentro de otro y dos cuartos a los que solo se entra con una escalera de mano.
@@ -33,10 +33,10 @@ H: Un quinto evangelio en árabe, dictado por la Virgen, sale de una cueva de Gr
 C: Los libros, escritos por discípulos de Santiago, contaban que los primeros cristianos de Granada eran árabes. Aparecieron junto con cenizas de mártires.
 S: Los escribieron, con mucha probabilidad, los moriscos Alonso del Castillo y Miguel de Luna, traductores del rey. Querían que la cultura árabe tuviera un sitio en la España cristiana cuando se acercaba la expulsión. Roma los condenó en 1682. El Vaticano los devolvió a Granada en el año 2000. La abadía del Sacromonte se construyó por ellos.
 P: Pocas falsificaciones tienen un motivo tan triste.
-# escorial|El Escorial y la boca del infierno|simbolos|ley|1563|1563-1584|San Lorenzo de El Escorial|Madrid|40.5890,-4.1477,e|Real Monasterio de San Lorenzo de El Escorial|felipe ii,salomón,perro negro|
+# escorial|El Escorial y la boca del infierno|simbolos|ley|1563|1563-1584|San Lorenzo de El Escorial|Madrid|40.5890,-4.1477,e|Real Monasterio de San Lorenzo de El Escorial|felipe ii,salomón,perro negro|https://ccasconm.blogspot.com/2017/02/bejar-y-la-leyenda-del-perro-negro-de.html=Pinceladas de Historia Bejarana: el perro negro de El Escorial
 H: Felipe II puso un monasterio encima de una entrada al infierno. Para taparla.
 C: Un perro negro aullaba por las noches durante las obras y aterraba a los obreros. El edificio copia el Templo de Salomón, y en la biblioteca hay libros de magia y alquimia que solo leía el rey.
-S: La historia del perro se atribuye a la crónica de fray José de Sigüenza, según la cual lo atraparon y lo ahorcaron. El rey tenía un laboratorio de destilación y reunió unas 7.500 reliquias. Las estatuas de David y Salomón presiden la entrada. La forma de parrilla recuerda a san Lorenzo.
+S: El perro sale en las crónicas del monasterio: era del marqués de Las Navas, y un fraile lo atrapó y lo colgó de un antepecho del claustro. El rey tenía un laboratorio de destilación y reunió unas 7.500 reliquias. Las estatuas de David y Salomón presiden la entrada. La forma de parrilla recuerda a san Lorenzo.
 P: ¿Hasta dónde influyó el Templo de Salomón? Los historiadores del arte siguen escribiendo sobre ello.
 # angel-caido|El Ángel Caído a 666 metros|simbolos|exp|1885|1877-1885|Madrid|Madrid|40.4110,-3.6824,e|Fuente del Ángel Caído|madrid,retiro,diablo|
 H: Una estatua del Diablo en el parque más querido de Madrid, a 666 metros sobre el nivel del mar.

@@ -13,11 +13,11 @@ H: Cruzaron el Atlántico sin escalas. Desaparecieron en el trayecto fácil, ent
 C: Mariano Barberán y Joaquín Collar salieron de Sevilla el 10 de junio y volaron unas cuarenta horas hasta Camagüey, en Cuba. Diez días después despegaron hacia la capital mexicana, donde los esperaba una multitud. Se cuenta que cayeron en la montaña, malheridos, y que gente de una comunidad indígena los dejó morir y los enterró.
 S: El último avistamiento se sitúa cerca de Villahermosa. En 1964, una investigación del diario Excélsior halló entre Puebla y Veracruz unos fragmentos que parecían de avión, pero no fue concluyente. Nunca se han identificado con seguridad ni el aparato ni los cuerpos.
 P: ¿Mar o montaña? Las dos hipótesis siguen vivas.
-# reina-regente|El crucero «Reina Regente»|desapariciones|exp|1895|9-10 de marzo de 1895|Tarifa|Cádiz|36.0000,-5.9000,z|Reina Regente (1888)|naufragio,armada,estrecho|
-H: Un barco de guerra con unos 420 hombres zarpa de Tánger por la mañana y no llega a Cádiz.
-C: Dos barcos lo vieron luchando contra las olas frente al cabo Espartel. Después, nada. Se dice que un marinero se salvó porque se había quedado borracho en Tánger. Otros hablaron de botellas con mensajes y de voces en la costa.
-S: El crucero tenía demasiado peso arriba por la artillería que se le había puesto, y lo sorprendió un temporal enorme. Aparecieron banderas, trozos de madera y algún objeto en las playas. El pecio se ha buscado varias veces, y no hay una localización confirmada de manera oficial.
-P: La causa parece clara. El lugar exacto donde descansan sus hombres, no.
+# reina-regente|El crucero «Reina Regente»|desapariciones|exp|1895|9-10 de marzo de 1895|Tarifa|Cádiz|36.0000,-5.9000,z|Reina Regente (1888)|naufragio,armada,estrecho|https://vidamaritima.com/2010/06/la-tragedia-del-reina-regente/=Vida Marítima: la tragedia del Reina Regente;https://www.divulgameteo.es/fotos/meteoroteca/Reina-Regente.pdf=Divulgameteo: el temporal del Reina Regente (PDF)
+H: Un barco de guerra con más de cuatrocientos hombres zarpa de Tánger por la mañana y no llega a Cádiz.
+C: Dos vapores, el Mayfield y el Matheus, se cruzaron con él en pleno temporal. Unos campesinos de Bolonia vieron esa tarde un barco de guerra atravesado a la mar. Se cuenta que un marinero se salvó porque se había quedado borracho en Tánger.
+S: Zarpó el 10 de marzo de 1895 a las diez y media pese a los avisos de mal tiempo. La hipótesis más extendida es que llevaba demasiado peso alto, sobre todo por sus cuatro grandes cañones, y era poco estable. También se ha hablado de una avería. El pecio se ha buscado, y no hay una localización confirmada.
+P: Sin el barco no se puede cerrar la causa. ¿Dónde descansan sus hombres?
 # lorca|¿Dónde está Lorca?|desapariciones|abi|1936|Agosto de 1936|Víznar|Granada|37.2430,-3.5480,z|Federico García Lorca|guerra civil,poeta,fosa,sensible|
 H: El desaparecido más famoso del mundo hispano está en algún lugar de una carretera de dos kilómetros.
 C: Un enterrador, Manuel Castilla, señaló un olivo entre Víznar y Alfacar. También se ha dicho que la familia lo sacó en secreto a los pocos días, o que está en un pozo cercano.
