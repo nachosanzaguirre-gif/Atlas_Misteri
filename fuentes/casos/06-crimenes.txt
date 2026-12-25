@@ -26,7 +26,7 @@ P: Resuelto el enigma, la pregunta que queda es cuántos casos parecidos no tuvi
 # gador|El crimen de Gádor|crimen|doc|1910|28 de junio de 1910|Gádor|Almería|36.9411,-2.4767,m|Crimen de Gádor|hombre del saco,tuberculosis,sensible|
 H: El hombre del saco existió, y tenía nombres y apellidos.
 C: Un vecino rico enfermo de tuberculosis pagó a un curandero, Francisco Leona, para que le consiguiera un remedio terrible: la sangre y la grasa de un niño sano. Metieron a Bernardo, de siete años, en un saco cuando volvía de bañarse.
-S: Todo salió a la luz porque los asesinos discutieron por el dinero y uno acabó denunciando dónde estaba el cadáver. Leona murió en la cárcel, y otros condenados fueron ejecutados por garrote. El caso consolidó en toda España la figura del hombre del saco.
+S: Leona intentó quedarse con la parte de un cómplice, Julio Hernández, y este contó a la Guardia Civil dónde estaba el cadáver. Leona murió en la cárcel, y el enfermo y otra curandera fueron ejecutados. El caso consolidó en toda España la figura del hombre del saco.
 P: La creencia en la sangre como medicina era vieja y europea. Aquí hubo quien la tomó en serio en pleno siglo XX.
 # garayo|El Sacamantecas de Vitoria|crimen|doc|1870|1870-1879|Vitoria-Gasteiz|Álava|42.8500,-2.6720,m|Juan Díaz de Garayo|asesino en serie,vitoria,sensible|
 H: Una niña lo vio por la calle, se asustó de su cara y gritó: «¡El Sacamantecas!». Y lo era.
@@ -44,8 +44,8 @@ C: Carmen Broto era la mujer rubia más vista en los locales de lujo de la posgu
 S: Jesús Navarro hijo confesó que la mataron para robarle las joyas. Su padre y un cómplice, Jaime Viñas, se suicidaron. Él fue condenado y salió de prisión años después. Juan Marsé se inspiró en el caso para «Si te dicen que caí».
 P: La explicación del robo es la oficial y la más simple. El rumor sobre los poderosos nunca se ha probado.
 # expreso|El crimen del expreso de Andalucía|crimen|doc|1924|11 de abril de 1924|Aranjuez|Madrid|40.0350,-3.6170,m|Crimen del expreso de Andalucía|tren,robo,garrote|
-H: Cinco ladrones, vino con narcóticos y un vagón cerrado que llega a Córdoba con dos muertos.
-C: El plan era dormir a los funcionarios del vagón correo y salir con el dinero. Los somníferos no hicieron efecto y los mataron a golpes. Bajaron del tren en Alcázar de San Juan y volvieron a Madrid en taxi.
+H: Un plan para dormir a dos funcionarios de Correos acaba con dos muertos en un vagón cerrado.
+C: El plan era dormir a los funcionarios del vagón correo y salir con el dinero. El encargado de comprar el vino con narcótico se jugó el dinero y entregó una bebida normal. Los mataron a golpes y a tiros. Bajaron del tren en Alcázar de San Juan y volvieron a Madrid en taxi.
 S: El taxista los reconoció en la prensa. Uno de los asaltantes, Antonio Teruel, se suicidó. Tres fueron ejecutados a garrote en menos de un mes, juzgados por un tribunal militar en plena dictadura de Primo de Rivera. Otro, José Donday, se salvó.
 P: El botín en metálico fue mucho menor de lo que esperaban.
 # jarabo|Jarabo|crimen|doc|1958|19-21 de julio de 1958|Madrid|Madrid|40.4180,-3.6760,z|José María Jarabo|madrid,garrote,sensible,años 50|
@@ -55,7 +55,7 @@ S: José María Jarabo quería recuperar una joya empeñada y una carta de una m
 P: Aquí hay pocas dudas sobre lo ocurrido. Lo raro es la fascinación que despertó.
 # villamediana|El asesinato del conde de Villamediana|crimen|abi|1622|21 de agosto de 1622|Madrid|Madrid|40.4163,-3.7067,e|Conde de Villamediana|poeta,corte,felipe iv|
 H: «Mentidero de Madrid, decidnos, ¿quién mató al conde?».
-C: Un hombre salió de un portal de la calle Mayor y le clavó una ballesta o un cuchillo en el coche. Se rumoreó que el poeta cortejaba a la reina: habría salido a la plaza con un traje cubierto de monedas de reales y el lema «Son mis amores».
+C: Un hombre salió de un portal de la calle Mayor y lo hirió de muerte en su coche. Se rumoreó que el poeta cortejaba a la reina: habría salido a la plaza con un traje cubierto de monedas de reales y el lema «Son mis amores».
 S: Juan de Tassis escribía sátiras feroces contra ministros y nobles. El crimen no se castigó. Narciso Alonso Cortés encontró documentos que lo relacionaban, después de muerto, con un proceso por sodomía. Hay unos versos atribuidos a Góngora que apuntan a un «impulso soberano».
 P: ¿Celos del rey, orden de Olivares, el proceso secreto o la venganza de un ofendido?
 # escobedo|El asesinato de Escobedo|crimen|dis|1578|31 de marzo de 1578|Madrid|Madrid|40.4152,-3.7120,e|Juan de Escobedo|felipe ii,éboli,antonio pérez|https://es.wikipedia.org/wiki/Alteraciones_de_Aragón=Wikipedia: Alteraciones de Aragón
@@ -83,15 +83,15 @@ H: Una neumonía nueva mata a un niño en Torrejón. Un ministro culpa a «un bi
 C: Pronto surgieron teorías alternativas: unos tomates de Almería tratados con pesticidas, un escape en la base estadounidense de Torrejón, un ensayo de armas químicas.
 S: Más de veinte mil personas enfermaron y murieron centenares. La epidemiología señaló un aceite de colza desnaturalizado para uso industrial, refinado y vendido a granel. Los tribunales condenaron a los responsables. La OMS respalda la relación con el aceite, aunque no se ha podido identificar con certeza la molécula exacta que causó el daño.
 P: Ese hueco científico real es donde crecen las teorías. No invalida los datos: quienes enfermaron habían consumido aquel aceite.
-# calixtino|El robo del Códice Calixtino|crimen|exp|2011|Julio de 2011 - julio de 2012|Santiago de Compostela|A Coruña|42.8803,-8.5440,e|Codex Calixtinus|robo,manuscrito,catedral|
+# calixtino|El robo del Códice Calixtino|crimen|exp|2011|Julio de 2011 - julio de 2012|Santiago de Compostela|A Coruña|42.8803,-8.5440,e|Codex Calixtinus|robo,manuscrito,catedral|https://orain.eus/es/actualidad/sociedad/2015/02/18/robo-codice-calixtino-santiago--diez-anos-prision/=Orain (2015): la condena
 H: El libro más valioso de Galicia desaparece de una cámara con la llave puesta.
 C: Se pensó en un encargo de un coleccionista millonario, en bandas internacionales y en guerras internas entre canónigos.
-S: Lo tenía el electricista de la catedral, Manuel Fernández Castiñeiras, despedido después de más de 25 años de trabajo. Estaba en un garaje de Milladoiro, envuelto en bolsas de plástico, junto con más de un millón de euros sacados poco a poco del templo. Fue condenado a diez años.
+S: Lo tenía el electricista de la catedral, Manuel Fernández Castiñeiras, despedido después de más de 25 años de trabajo. Estaba en un garaje de Milladoiro, envuelto en bolsas de plástico, y la policía recuperó también unos 1,7 millones de euros sacados poco a poco del templo. Fue condenado a diez años.
 P: El códice es la primera «guía» del Camino, del siglo XII, y también recoge música. Volvió casi intacto.
 # vellido|Vellido Dolfos y el portillo|crimen|dis|1072|7 de octubre de 1072|Zamora|Zamora|41.5010,-5.7560,e|Vellido Dolfos|cid,cerco de zamora,rey|
 H: Traidor en los romances y héroe para muchos zamoranos. En 2010 le cambiaron el nombre a la puerta.
-C: Con Zamora sitiada, Vellido salió fingiendo que desertaba. Convenció a Sancho II para enseñarle una entrada secreta y lo atravesó con una lanza mientras el rey hacía sus necesidades. El Cid lo persiguió, pero se había dejado las espuelas.
-S: Sancho murió durante el cerco de Zamora, y su hermano Alfonso VI heredó. Una crónica casi contemporánea habla de engaño, sin dar el nombre del asesino. Vellido y su familia pertenecen a los cantares. El «Portillo de la Traición» se llama hoy oficialmente «de la Lealtad».
+C: Con Zamora sitiada, Vellido salió fingiendo que desertaba. Convenció a Sancho II para enseñarle una entrada secreta y lo atravesó con el venablo del propio rey mientras el rey hacía sus necesidades. El Cid lo persiguió, pero se había dejado las espuelas.
+S: Sancho murió durante el cerco de Zamora, y su hermano Alfonso VI heredó. La «Historia Roderici», la crónica del Cid más cercana a los hechos, no habla de ninguna traición. Vellido y los detalles del crimen proceden de cantares posteriores. El «Portillo de la Traición» se llama hoy oficialmente «de la Lealtad».
 P: ¿Lo sabían Urraca y Alfonso? La jura de Santa Gadea, en la que el Cid se lo pregunta, también es leyenda.
 # nijar|El crimen que inspiró «Bodas de sangre»|crimen|doc|1928|22 de julio de 1928|Níjar|Almería|36.8657,-2.0750,e|Cortijo del Fraile|lorca,cortijo,boda|https://www.elespanol.com/reportajes/20181103/paca-curro-casimiro-bodas-sangre-lorca-no/350216032_0.html=El Español (2018): la vida de Francisca Cañadas
 H: La novia se fugó con su primo unas horas antes de la boda. A los ocho kilómetros había un hombre muerto.

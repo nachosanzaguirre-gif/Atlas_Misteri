@@ -3,21 +3,21 @@ H: Un rostro aparece en el cemento de una cocina. Lo pican y vuelve a salir.
 C: María Gómez Cámara vio formarse una cara en el suelo de su cocina, en la calle Real 5. Su hijo la destruyó con un pico y al poco apareció otra. Durante décadas surgieron más rostros, y las obras sacaron a la luz restos humanos antiguos bajo la casa.
 S: La casa se levanta en una zona con enterramientos antiguos, algo corriente en los cascos históricos. En 1972 la prensa ya habló de fraude con productos químicos. En 2007, Javier Cavanilles y Francisco Máñez defendieron en «Los caras de Bélmez» que los rostros se pintaron. Otros análisis no hallaron pintura en las muestras que examinaron.
 P: Nunca se ha hecho un estudio completo, con el suelo precintado y un laboratorio independiente aceptado por las dos partes.
-# linares|El palacio de Linares|casas|ley|1990|Leyenda del siglo XIX; psicofonías de 1990|Madrid|Madrid|40.4200,-3.6925,e|Palacio de Linares|palacio,fantasma,psicofonía|
+# linares|El palacio de Linares|casas|ley|1990|Leyenda del siglo XIX; psicofonías de 1990|Madrid|Madrid|40.4200,-3.6925,e|Palacio de Linares|palacio,fantasma,psicofonía|https://www.infobae.com/espana/agencias/2026/11/27/un-documental-revisa-la-leyenda-sobrenatural-del-palacio-de-linares-en-el-madrid-de-los-90/=Infobae (2026): las psicofonías de 1990
 H: «Raimundita» pasea por los salones de un palacio y llama a unos padres que eran hermanos.
-C: Se dice que José de Murga y Raimunda de Osorio descubrieron, ya casados, que eran hijos del mismo padre. Tuvieron una niña en secreto y la emparedaron. En 1990 se difundieron unas psicofonías grabadas en el edificio en las que se oía una voz: «Yo soy Raimunda».
-S: No hay ningún documento que pruebe el parentesco ni el nacimiento de esa hija. Los marqueses adoptaron a una ahijada, Raimunda Avecilla, que heredó. Las grabaciones llegaron a la prensa cuando el palacio se restauraba para ser la Casa de América, y se consideran un montaje.
-P: ¿Quién inventó la historia del incesto? Circulaba como rumor madrileño mucho antes de las cintas.
+C: Se dice que José de Murga y Raimunda de Osorio descubrieron, ya casados, que eran hijos del mismo padre. Tuvieron una niña en secreto y la emparedaron. En 1990 se difundieron unas psicofonías grabadas en el edificio atribuidas a la niña.
+S: Durante años nadie encontró documentos sobre el parentesco ni sobre esa hija. En 2009, la historiadora Carmen Maceiras publicó un libro que defiende que la leyenda tenía base. El palacio lo heredó una ahijada, Raimunda Avecilla, hija del administrador. Las grabaciones se difundieron cuando el edificio se restauraba, y se desmintieron poco después.
+P: El rumor corría por Madrid antes de las cintas. En junio de 1990, Torcuato Luca de Tena publicó en «ABC» un artículo para desmentirlo.
 # siete-chimeneas|La casa de las Siete Chimeneas|casas|ley|1570|Siglo XVI|Madrid|Madrid|40.4196,-3.6961,e|Casa de las Siete Chimeneas|palacio,fantasma,felipe ii|
 H: Una mujer de blanco camina por el tejado y señala hacia el Alcázar.
 C: Elena, hija de un montero del rey, se casó con el capitán Zapata, que murió en Flandes. Ella apareció muerta poco después y su cuerpo se esfumó. Los vecinos empezaron a ver una figura blanca con una antorcha entre las chimeneas, y se murmuró que había sido amante de Felipe II.
 S: El edificio existía ya antes de 1570 y hoy es sede del Ministerio de Cultura. Su documentación tiene lagunas, y ese hueco alimentó el relato. Se suele añadir que en unas obras del siglo XIX apareció un esqueleto de mujer con monedas del siglo XVI, dato repetido sin un documento claro que lo respalde.
 P: La mujer del tejado es uno de los fantasmas literarios más antiguos de Madrid. De Elena no hay rastro seguro en los archivos.
-# lercaro|Catalina Lercaro|casas|ley|1593|Finales del siglo XVI|San Cristóbal de La Laguna|Santa Cruz de Tenerife|28.4900,-16.3150,e|Catalina Lercaro|museo,fantasma,boda|
+# lercaro|Catalina Lercaro|casas|ley|1593|Finales del siglo XVI|San Cristóbal de La Laguna|Santa Cruz de Tenerife|28.4900,-16.3150,e|Catalina Lercaro|museo,fantasma,boda|https://naukas.com/2014/09/18/el-museo-de-historia-y-antropologia-de-tenerife-o-como-crear-una-casa-encantada/=Naukas (2014): cómo se creó la casa encantada
 H: El día de su boda, una joven se arroja al pozo del patio. La casa es hoy un museo.
 C: Catalina, de la rica familia genovesa Lercaro, fue obligada a casarse con un hombre mayor. Antes de la ceremonia se tiró al pozo. La Iglesia le negó sepultura en sagrado y la enterraron en una habitación. Vigilantes y visitantes del museo hablan de pasos y de una figura en el piso alto.
-S: La casa Lercaro es un edificio de finales del siglo XVI y alberga desde 1993 el Museo de Historia de Tenerife. Los estudios genealógicos no han encontrado a ninguna Catalina que encaje con el relato. La historia se hizo famosa en toda España con los programas de radio y televisión de los años 2000.
-P: ¿Hubo una muerte real detrás? El pozo existe; la novia, de momento, solo en la leyenda.
+S: La casa Lercaro es un edificio de finales del siglo XVI y alberga desde 1993 el Museo de Historia de Tenerife. El museo revisó los libros de entierros y no encontró a ninguna Catalina que muriera joven en la casa. En la versión más antigua que se conoce, la joven ni siquiera tenía nombre. La historia se hizo famosa con los programas de radio y televisión de los años 2000.
+P: El pozo del patio tampoco es un pozo: es un brocal traído de La Orotava. Allí hubo un aljibe para recoger la lluvia.
 # cortijo-jurado|El cortijo Jurado|casas|ley|1850|Mediados del siglo XIX|Málaga|Málaga|36.7126,-4.5295,e|Cortijo Jurado|cortijo,ruina,túnel|https://www.libertaddigital.com/chic/entretenimiento/2016-07-27/casas-encantadas-miedo-misterio-1940608/=Libertad Digital (2016): la leyenda de las cinco jóvenes
 H: Una mansión en ruinas a la salida de Málaga carga con cinco crímenes que nadie ha podido documentar.
 C: Entre 1890 y 1920, cinco chicas habrían desaparecido en los alrededores y sus cuerpos aparecieron en el Guadalhorce. La gente señaló a la familia Heredia, dueña del cortijo, y a un túnel que llevaba a la finca vecina, donde se celebraban ritos.
@@ -28,10 +28,10 @@ H: «¡Luz, que no veo!». La cocina hablaba, y la oyeron la policía, un juez y
 C: En un piso de la calle Gascón de Gotor, una voz salía del tiro de la cocina. Respondía preguntas, insultaba y adivinaba cuántas personas había en la habitación. Cuando un arquitecto midió el conducto, la voz le dictó el dato.
 S: La policía cortó la luz y el teléfono, registró el edificio y no halló a nadie. El juez Pablo de Pablos ordenó vigilancia y los forenses apuntaron a la criada, Pascuala Alcocer, de 16 años, a la que atribuyeron una «ventriloquia inconsciente». Se marchó de la casa y pasó el resto de su vida con esa etiqueta.
 P: Algunos testigos dijeron haber oído la voz cuando Pascuala no estaba. La casa fue derribada, y el edificio actual se llama Duende.
-# vallecas|El expediente Vallecas|casas|dis|1992|27 de noviembre de 1992|Madrid|Madrid|40.3790,-3.6640,z|El Expediente Vallecas|policía,güija,sensible,años 90|
+# vallecas|El expediente Vallecas|casas|dis|1992|27 de noviembre de 1992|Madrid|Madrid|40.3790,-3.6640,z|El Expediente Vallecas|policía,güija,sensible,años 90|https://www.valledelkas.com/reportajes/caso-vallecas-historia-real-atestado-veronica/=Valledelkas: el atestado y lo que cuentan los hermanos
 H: Un informe policial de 1992 deja escrito que los agentes presenciaron un «misterio inexplicable».
 C: Estefanía Gutiérrez murió en 1991, con 17 años, tiempo después de una sesión de güija en el instituto. Su familia empezó a sufrir ruidos, sombras y objetos que se movían. Una noche llamaron a la policía, y los agentes anotaron que un armario se abrió de golpe y que en el baño bajó la temperatura.
-S: La autopsia no aclaró la causa y habló de muerte súbita y sospechosa. Estefanía sufría crisis de tipo epiléptico. El informe policial existe y recoge lo que dijeron los agentes y la familia. Una serie documental de 2025 reunió testimonios según los cuales hubo trampas, acoso vecinal y periodistas que explotaron el duelo de la familia.
+S: La autopsia no aclaró la causa y habló de muerte súbita y sospechosa. Sus hermanos cuentan que recibía atención médica y que había antecedentes de epilepsia en la familia. El informe policial existe y recoge lo que dijeron los agentes y la familia. Una serie documental de 2025 reunió testimonios según los cuales hubo trampas, acoso vecinal y periodistas que explotaron el duelo de la familia.
 P: Antes de ser un «caso paranormal» fue la muerte de una adolescente que la medicina no supo explicar a los suyos.
 # ochate|Ochate, el pueblo maldito|pueblos|exp|1981|Leyenda creada en los años ochenta|Condado de Treviño|Burgos|42.7495,-2.6604,e|Ochate|despoblado,psicofonía,ovni,años 80|https://www.que.es/2026/06/10/ochate-trevino-pueblo-maldito-burgos/=Que.es: la historia de Ochate
 H: Tres epidemias mataron al mismo pueblo y ninguna tocó a los vecinos. O eso contaba una revista.
@@ -48,20 +48,20 @@ H: El museo del Guernica fue durante siglos un hospital, y los vigilantes noctur
 C: Ascensores que se mueven solos, puertas que se abren, voces en los sótanos. Unos vigilantes hicieron una güija y el espíritu dijo llamarse Ataúlfo. En las obras de los años ochenta aparecieron restos humanos, y se habla de tres monjas momificadas.
 S: El edificio de Sabatini fue el Hospital General de Madrid y funcionó hasta 1965. Allí murieron miles de enfermos, así que hallar enterramientos en su suelo entra dentro de lo normal. Los testimonios de los trabajadores salieron en la prensa en los noventa. El museo no los avala.
 P: Un hospital con siglos de muertos, pasillos enormes y turnos de noche: el escenario trabaja a favor del relato.
-# diputacion-granada|El fraile de la Diputación de Granada|casas|ley|1980|Años ochenta y noventa|Granada|Granada|37.1967,-3.6286,m|Diputación Provincial de Granada|edificio público,fantasma|
-H: Los funcionarios lo llaman el Padre Benito y lo describen con hábito.
-C: Limpiadoras, conserjes y guardias de la sede antigua de la Diputación contaron que una figura con hábito cruzaba los pasillos y que las máquinas de escribir sonaban solas. Los relatos se repitieron durante años y llegaron a los periódicos.
-S: Solo hay testimonios orales recogidos por periodistas y aficionados. Aficionados a la parapsicología visitaron el edificio y grabaron psicofonías, una técnica en la que el ruido se interpreta como palabras con mucha facilidad.
-P: Son historias de turno de noche contadas por gente que no ganaba nada con ellas. Eso las hace interesantes, pero no las prueba.
+# diputacion-granada|El Padre Benito de la antigua Diputación de Granada|casas|ley|1980|Años ochenta y noventa|Granada|Granada|37.1750,-3.6005,m||edificio público,fantasma|https://www.eldebate.com/espana/andalucia/20260327/edificio-inquietante-centro-granada-leyenda-antigua-diputacion_400359.html=El Debate (2026): la leyenda de la antigua Diputación;https://indyrock.es/misterio/fantasma_diputacion.htm=IndyRock: el fantasma de la Diputación
+H: Un edificio de oficinas ocupa el solar de una iglesia derribada, y dicen que el párroco sigue allí.
+C: Trabajadores y vigilantes del edificio de la calle Mesones hablaron de voces en salas vacías, ruidos en el sótano y luces que cambiaban solas. Cuando «Ideal» publicó un retrato en 1989, muchos lectores vieron en él al Padre Benito, el último párroco de la Magdalena.
+S: La iglesia de la Magdalena se derribó a finales del siglo XIX. Hubo después almacenes, y la Diputación ocupó el edificio en 1985; hoy es la sede del Catastro. En 1986, un grupo de parapsicólogos pasó allí tres noches con permiso y grabó una supuesta psicofonía. Todo son testimonios, sin ninguna prueba.
+P: En una grabación con ruido, el oído encuentra palabras con mucha facilidad, sobre todo si las espera.
 # sierra-espuna|El sanatorio de Sierra Espuña|casas|ley|1935|1935-1962|Alhama de Murcia|Murcia|37.8683,-1.5122,e|Antiguo Sanatorio de Tuberculosos de Sierra Espuña|sanatorio,ruina,tuberculosis|
 H: Un hospital de tuberculosos escondido en el pinar, con un cartel que prohíbe la entrada.
 C: Quienes se cuelan de noche hablan de una niña, de una enfermera y de ruido de camas en los pasillos vacíos. El sanatorio de El Berro es desde hace años un lugar fijo en las rutas de los cazadores de fantasmas.
 S: Funcionó como sanatorio entre 1935 y 1962. Después fue escuela-hogar y albergue juvenil, hasta que cerró en los noventa. El edificio está catalogado y en mal estado. Entrar es peligroso y no está permitido.
 P: Los enfermos subían aquí a respirar aire puro porque no había otro remedio eficaz. Su historia médica da más escalofríos que las psicofonías.
-# busot|El preventorio de Aigües|casas|ley|1900|Siglo XIX-años sesenta|Aigües|Alicante|38.5064,-0.3697,m|Preventorio de Aguas de Busot|sanatorio,balneario,ruina|
+# busot|El preventorio de Aigües|casas|ley|1900|Siglo XIX-años sesenta|Aigües|Alicante|38.5064,-0.3697,m|Preventorio de Aguas de Busot|sanatorio,balneario,ruina|https://www.eldebate.com/espana/comunidad-valenciana/alicante/20231228/misterioso-preventorio-aguas-busot-paso-hotel-lujo-sanatorio-ninos-tuberculosos_163097.html=El Debate (2023): historia del preventorio
 H: Primero fue un balneario de lujo; después, un preventorio para niños con tuberculosis en la familia.
 C: Se cuenta que en las salas vacías se oyen llantos infantiles y que en las fotos aparecen siluetas en las ventanas. Es uno de los edificios abandonados más grabados por los programas de misterio.
-S: El conde de Casa Rojas impulsó el hotel balneario Miramar en el siglo XIX, aprovechando aguas termales. En los años treinta pasó al Estado y se usó como preventorio antituberculoso infantil hasta los sesenta. A los preventorios iban niños sanos con riesgo de contagio, de modo que la idea de una mortandad masiva no se sostiene sin datos.
+S: El conde de Casa Rojas impulsó el hotel balneario Miramar en el siglo XIX, aprovechando aguas termales. El Estado lo compró en 1936 y después de la guerra fue preventorio infantil contra la tuberculosis. Las fuentes no coinciden en la fecha de cierre, que una parte sitúa en los años sesenta. A los preventorios iban niños sanos con riesgo de contagio, de modo que la idea de una mortandad masiva no se sostiene sin datos.
 P: Hoy es una ruina con riesgo de derrumbe, pendiente de rehabilitación.
 # torax|El Hospital del Tórax|casas|ley|1952|1952-1997|Terrassa|Barcelona|41.5941,2.0071,e|Hospital del Tórax (Tarrasa)|hospital,cine,suicidio,sensible|
 H: Un hospital con tan mala fama que acabó siendo plató de películas de terror.
@@ -73,25 +73,25 @@ H: Por la segunda estación más grande de Europa pasaron refugiados, espías y 
 C: Durante años corrió el rumor de que en la estación se escondía un tesoro alemán. Los viejos ferroviarios recordaban cajas muy pesadas que cambiaban de tren de noche, camino de Portugal.
 S: En el año 2000, Jonathan Díaz, conductor de autobús, encontró entre los papeles abandonados de la estación documentos de aduanas que registraban toneladas de oro en tránsito desde Suiza entre 1942 y 1943. El jefe de la aduana francesa, Albert Le Lay, ayudó a escapar a cientos de personas y pasó mensajes a los aliados. La estación, de 1928, es hoy un hotel.
 P: Se sabe que el oro pasó. El destino final de una parte sigue siendo objeto de investigación.
-# cervantes-almeria|Conchita Robles y el Teatro Cervantes|casas|ley|1922|21 de enero de 1922|Almería|Almería|36.8371,-2.4636,e|Teatro Cervantes de Almería|teatro,fantasma,crimen,sensible|
+# cervantes-almeria|Conchita Robles y el Teatro Cervantes|casas|ley|1922|21 de enero de 1922|Almería|Almería|36.8371,-2.4636,e|Teatro Cervantes de Almería|teatro,fantasma,crimen,sensible|https://historiamujeres.es/vidas/ROBLES-CONCHA.pdf=Historia de Mujeres: vida y muerte de Concha Robles, PDF
 H: El público aplaudió los disparos: creyó que eran parte de la función.
-C: La actriz Conchita Robles representaba «Santa Isabel de Ceres» cuando su marido, el comandante Carlos Verdugo, entró entre bastidores y le disparó. Desde entonces se habla de pasos, luces y una presencia en el escenario.
-S: El crimen es real y salió en toda la prensa. Con la actriz murió Manuel Aguilar, un muchacho que estaba entre bastidores. El marido intentó suicidarse, sobrevivió y fue juzgado. Los fenómenos son relatos posteriores de trabajadores y visitantes.
+C: La actriz Conchita Robles representaba «Santa Isabel de Ceres» cuando Carlos Berdugo, comandante de Caballería, entró entre bastidores y le disparó. Era su marido, estaban separados y ella había pedido el divorcio. Desde entonces se habla de pasos, luces y una presencia en el escenario.
+S: El crimen es real. Murió también Manuel Aguilar, de 16 años, que estaba entre bastidores. El asesino se disparó en la cabeza y sobrevivió. Un consejo de guerra lo juzgó en 1924, y al año siguiente ingresó en prisión en las islas Chafarinas. Los fenómenos son relatos posteriores de trabajadores y visitantes.
 P: Hoy lo llamaríamos violencia machista. La leyenda del fantasma ha conservado el nombre de ella y casi ha borrado el del asesino.
 # hornillos|El palacio de «Los otros»|casas|exp|1904|1904 / 2001|Arenas de Iguña|Cantabria|43.1901,-4.0594,m|Palacio de los Hornillos|cine,palacio|
 H: La casa encantada más famosa del cine español existe, y está en un prado de Cantabria.
 C: Desde que Alejandro Amenábar rodó aquí «Los otros», con Nicole Kidman, mucha gente se acerca a Las Fraguas convencida de que el palacio tuvo siempre fama de encantado.
 S: Lo diseñó el británico Ralph Selden Wornum, el mismo arquitecto del palacio de Miramar de San Sebastián, y se terminó hacia 1904 para los duques de Santo Mauro. Es una propiedad privada sin tradición de fantasmas conocida antes de la película de 2001.
 P: Un caso limpio de leyenda nacida de la ficción. Puede verse desde fuera, pero no se visita.
-# san-servando|La mano negra de San Servando|casas|ley|1300|Edad Media (leyenda)|Toledo|Toledo|39.8604,-4.0156,e|Castillo de San Servando|castillo,fantasma,toledo|
-H: Un caballero cruel recibe en una sola noche la visita de todas sus víctimas.
-C: Don Nuño Alvear se refugió en el castillo una noche de tormenta. Fueron entrando un peregrino, una dama y una niña, que le recordaron sus crímenes. Por la mañana lo encontraron muerto con una expresión de espanto.
-S: El castillo fue antes monasterio, ligado a los cluniacenses y a los templarios, y tuvo mucha historia militar. Estuvo a punto de ser demolido en el siglo XIX y hoy es albergue juvenil. El cuento sigue el modelo romántico de los aparecidos que juzgan a un vivo.
-P: No hay rastro documental de don Nuño Alvear. Los estudiantes que duermen aquí conocen bien la historia.
-# palacio-justicia-jaen|El preso del castillo de Santa Catalina|casas|ley|1980|Relatos de los años ochenta|Jaén|Jaén|37.7680,-3.8000,e|Castillo de Santa Catalina (Jaén)|parador,castillo,fantasma|
-H: Alguien pide ayuda desde el otro lado de la pared, pero al otro lado no hay habitación.
-C: Un huésped del parador llamó a recepción porque oía lamentos y una voz que pedía ayuda en la 22. Se dice que es «el Terrible Lagarto», un bandolero preso que murió de hambre en las mazmorras.
-S: El parador, abierto en 1965, está junto al castillo auténtico y es una construcción moderna de aire medieval. La historia del bandolero se conoce por tradición oral y por folletos turísticos. No se ha localizado un preso con ese nombre.
+# san-servando|La última guardia de Nuño Alvear|casas|ley|1300|Edad Media (leyenda)|Toledo|Toledo|39.8604,-4.0156,e|Castillo de San Servando|castillo,fantasma,toledo|https://www.paseartetoledo.es/blog/castillo-de-san-servando/=Pasearte Toledo: el castillo y su leyenda;https://www.paseostoledomagico.es/castillo-san-servando-toledo/=Paseos Toledo Mágico: otra versión
+H: Llaman a la puerta del castillo en plena noche. Fuera espera una anciana de negro.
+C: Don Nuño Alvear, templario con muchos crímenes a la espalda, hacía guardia una noche de noviembre. Abrió a una anciana con bastón que dijo ser la Muerte y venía a cobrarle sus culpas. En las llamas de la chimenea vio todo lo que había hecho. Por la mañana lo encontraron muerto junto al fuego.
+S: El castillo fue antes monasterio. La presencia de los templarios se repite mucho, pero no hay constancia documental de que tuvieran aquí una encomienda. En el siglo XIX sirvió de polvorín y hoy es albergue juvenil.
+P: No hemos encontrado ningún documento sobre don Nuño Alvear. En otra versión aparece atravesado por su propia espada.
+# palacio-justicia-jaen|La habitación 22 del parador de Jaén|casas|ley|1980|Relatos de los años ochenta|Jaén|Jaén|37.7680,-3.8000,e|Castillo de Santa Catalina (Jaén)|parador,castillo,fantasma|https://www.idealista.com/news/vacacional/hoteles-con-encanto/2026/11/06/922866-el-misterio-de-la-habitacion-22-del-parador-de-jaen-voces-de-mujer-y-una=Idealista News (2026): la habitación 22
+H: Un huésped presentó una reclamación: lo habían despertado unos golpes y la voz de una mujer.
+C: La voz se atribuye a una joven que murió de amor en el castillo. El parador tiene otro fantasma, «el Terrible Lagarto», un preso que habría muerto de hambre en las mazmorras y que hoy pasea por los salones sin molestar a nadie.
+S: El parador se construyó en los años sesenta junto al castillo auténtico, con aspecto medieval. En 1984 lo visitó un grupo de parapsicólogos. No hay pruebas de ningún fenómeno, y no hemos encontrado ningún documento sobre un preso con ese apodo.
 P: Como en Cardona, la leyenda convive sin problemas con la reserva de habitaciones.
 # casa-muertes|La Casa de las Muertes|casas|exp|1500|Hacia 1500|Salamanca|Salamanca|40.9657,-5.6665,e|Casa de las Muertes|salamanca,calavera,crimen|
 H: Cuatro calaveras de piedra adornan la fachada, y a la casa no le han faltado cadáveres.
@@ -103,10 +103,10 @@ H: Detrás de los azulejos del andén descansan los frailes de un convento desap
 C: Al excavar la estación, los obreros dieron con los esqueletos de los mercedarios. Sin saber qué hacer con ellos, los colocaron tras los muros. Quien espera el último tren oye a veces quejidos.
 S: La plaza ocupa el solar del convento de la Merced, demolido en el siglo XIX tras la desamortización. Allí vivió el dramaturgo Tirso de Molina. La estación abrió en 1921 con el nombre de Progreso. La presencia de los restos tras los andenes es un dato repetido en la historia del metro.
 P: Lo raro no es que haya huesos: bajo media Madrid hubo cementerios conventuales.
-# coroneles|La casa de los Coroneles|casas|ley|1650|Siglo XVII|La Oliva|Las Palmas|28.6066,-13.9252,e|Casa de los Coroneles|mansión,canarias|
+# coroneles|La casa de los Coroneles|casas|ley|1650|Siglo XVII|La Oliva|Las Palmas|28.6066,-13.9252,e|Casa de los Coroneles|mansión,canarias|https://www.kanaren-insel.org/kanarische-inseln/fuerteventura/casa-de-los-coroneles/=Kanaren-Insel: 117 ventanas, en alemán
 H: Dicen que tiene una ventana por cada día del año. Contadlas.
 C: Desde esta mansión, una familia mandó sobre Fuerteventura durante siglo y medio. La tradición le atribuye 365 puertas y ventanas, un coronel implacable y sombras que cruzan el patio.
-S: Fue la residencia de los coroneles de milicias, el poder militar y económico de la isla desde comienzos del siglo XVIII. El número real de huecos es mucho menor. Hoy está restaurada y es un centro cultural abierto al público.
+S: Fue la residencia de los coroneles de milicias, el poder militar y económico de la isla desde comienzos del siglo XVIII. Una guía cuenta 117 ventanas. Hoy está restaurada y es un centro cultural abierto al público.
 P: El exagerado calendario de ventanas es una leyenda viajera: se cuenta igual de palacios de media Europa.
 # requesens|El castillo de Requesens|casas|ley|1893|Reconstruido a finales del siglo XIX|La Jonquera|Girona|42.4466,2.9444,e|Castillo de Requesens|castillo,ruina,cataluña|
 H: Un castillo medieval que casi todo es del siglo XIX, perdido en un alcornocal junto a la frontera.

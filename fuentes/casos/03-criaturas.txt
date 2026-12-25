@@ -23,7 +23,7 @@ H: Grita en la montaña cuando se acerca la tormenta, para que los pastores reco
 C: Es enorme, peludo y fuerte, con una melena que le llega a las rodillas. Vive en lo más hondo del bosque, protege a las ovejas y conoce secretos que los humanos le robaron con astucia: la siembra del trigo, la sierra, la soldadura.
 S: Pertenece a la familia europea de los hombres salvajes. A veces se lee que es un recuerdo de los neandertales, una idea bonita sin ninguna prueba: ninguna tradición oral conocida puede seguirse durante cuarenta mil años.
 P: El bosque de Irati es un buen sitio para entender por qué alguien necesitó imaginarlo.
-# tartalo|Tartalo, el cíclope de Zegama|criaturas|ley|1000|Mitología vasca|Zegama|Guipúzcoa|42.9750,-2.2900,z|Ojáncanu|cíclope,cueva,anillo|
+# tartalo|Tartalo, el cíclope de Zegama|criaturas|ley|1000|Mitología vasca|Zegama|Guipúzcoa|42.9750,-2.2900,z|Tartalo|cíclope,cueva,anillo|https://en.wikipedia.org/wiki/Tartalo=Wikipedia en inglés: Tartalo
 H: Un gigante de un solo ojo, dos hermanos y un anillo que grita «¡Aquí estoy!».
 C: Tartalo encerró a dos hermanos en su cueva y se comió a uno. El otro le quemó el ojo con el asador y escapó cubierto con una piel de oveja. El gigante le lanzó un anillo mágico que delataba dónde estaba, y el joven se cortó el dedo para librarse.
 S: El argumento es el de Ulises y Polifemo, un cuento conocido de Irlanda al Cáucaso. Los folcloristas lo han estudiado como ejemplo de relato que viaja durante milenios. La variante del anillo parlante aparece también en otros países.
@@ -61,7 +61,7 @@ P: ¿Cuántos trasgos eran ratones, vigas que crujen o vecinos con ganas de baja
 # dip|El dip de Pratdip|criaturas|ley|1600|Desde el siglo XVII en retablos|Pratdip|Tarragona|41.0510,0.8710,m|Dip (mitología)|vampiro,perro,cataluña|
 H: Un pueblo lleva en su escudo un perro vampiro cojo.
 C: Los dips salían de noche y chupaban la sangre del ganado y de los borrachos que volvían tarde. Eran negros, peludos y cojos, como toda criatura del diablo.
-S: El animal aparece en el escudo local y en un retablo de los siglos XVI-XVII. La lectura vampírica se popularizó con la novela «Les històries naturals» (1960) de Joan Perucho. Antes de esa fecha no hay pruebas firmes de que la leyenda se contara así.
+S: El animal aparece en el escudo local y en dos retablos, uno de 1602 y otro de 1730. La lectura vampírica se popularizó con la novela «Les històries naturals» (1960) de Joan Perucho. Antes de esa fecha no hay pruebas firmes de que la leyenda se contara así.
 P: ¿Fue el perro el que dio nombre al pueblo, o el nombre del pueblo el que creó al perro?
 # pesanta|La pesanta|criaturas|exp|1700|Tradición catalana|La Garrotxa|Girona|42.1820,2.4900,z|Pesanta|perro,sueño,cataluña|
 H: Despiertas, no puedes moverte y algo pesa sobre tu pecho.
@@ -113,10 +113,10 @@ H: Perros lanudos y enormes que salen de noche de los barrancos.
 C: Los antiguos canarios temían a unos demonios con forma de perro grande y pelo largo que vivían en cuevas hondas y atacaban a hombres y ganado.
 S: Las crónicas de la conquista y los primeros historiadores de las islas recogen la palabra y la descripción. Los perros existían en las islas antes de los europeos, tal y como muestra la arqueología. También en Tenerife se citan seres similares con otro nombre.
 P: No sabemos cuánto tradujeron los cronistas a su propio demonio cristiano lo que oyeron.
-# garoe|El Garoé, el árbol que daba agua|criaturas|exp|1610|Hasta 1610|Valverde|Santa Cruz de Tenerife|27.7960,-17.9440,e|Garoé|árbol,agua,el hierro,canarias|
+# garoe|El Garoé, el árbol que daba agua|criaturas|exp|1610|Hasta 1610|Valverde|Santa Cruz de Tenerife|27.7960,-17.9440,e|Garoé|árbol,agua,el hierro,canarias|https://elblog.bintercanarias.com/blog/el-arbol-garoe-en-el-hierro-el-arbol-sagrado-que-dio-agua-a-toda-una-isla=Binter: la leyenda de Agarfa;https://www.elmuseocanario.com/images/documentospdf/piezadelmes/2023/piezamayo2023.pdf=El Museo Canario (2023): el Garoé, PDF
 H: Un solo árbol daba de beber a una isla entera sin ríos.
-C: Los bimbaches de El Hierro recogían el agua que caía de sus hojas y la guardaban en albercas. Según la leyenda, taparon el árbol para ocultárselo a los castellanos y una joven enamorada, Agarfa, reveló el secreto.
-S: Era un tilo canario. Sus hojas atrapaban las gotas de niebla del mar de nubes, un fenómeno real que hoy se llama precipitación horizontal y se estudia con captanieblas. Un huracán lo derribó en 1610. En 1949 se plantó otro en el mismo sitio.
+C: Los bimbaches de El Hierro recogían el agua que caía de sus hojas y la guardaban en albercas. Según la leyenda, taparon el árbol para ocultárselo a los castellanos y una joven enamorada de un soldado reveló el secreto. Unas versiones la llaman Agarfa y otras Guarazoca.
+S: Era un tilo canario. Sus hojas atrapaban las gotas de niebla del mar de nubes, un fenómeno real que hoy se llama precipitación horizontal y se estudia con captanieblas. Cayó en 1610: la versión habitual culpa a un temporal, y El Museo Canario cree más probable que cediera el terreno encharcado. En 1949 se plantó otro en el mismo sitio.
 P: Resuelto el prodigio, sigue siendo uno de los lugares más emocionantes de Canarias.
 # serrana|La Serrana de la Vera|criaturas|ley|1550|Romance del siglo XVI|Garganta la Olla|Cáceres|40.1110,-5.7770,m|La Serrana de la Vera|bandolera,romance,extremadura|
 H: Llevaba a los hombres a su cueva, los emborrachaba y al amanecer había un muerto más.
@@ -163,8 +163,8 @@ H: Un dragón pasea por la ciudad con un maniquí encima que dicta la moda del v
 C: Santa Marta amansó con agua bendita a un monstruo que aterrorizaba Tarascón, en Provenza. En España, su figura salió en las procesiones del Corpus para representar el pecado derrotado, entre gigantes y cabezudos.
 S: Fue habitual en Sevilla, Madrid, Toledo y otras ciudades hasta que Carlos III prohibió danzas y gigantones en el Corpus en 1780. Granada la mantiene viva y su salida es uno de los momentos esperados de la feria.
 P: ¿Por qué lo que más gente atraía de una procesión sagrada era el monstruo?
-# drac-na-coca|El drac de na Coca|criaturas|exp|1776|1776|Palma|Baleares|39.5680,2.6490,e||dragón,cocodrilo,mallorca|https://mallorcaglobalmag.es/drac-na-coca-parc-de-la-mar/=Mallorca Global: la leyenda del drac
+# drac-na-coca|El drac de na Coca|criaturas|exp|1776|1776|Palma|Baleares|39.5680,2.6490,e||dragón,cocodrilo,mallorca|https://mallorcaglobalmag.es/drac-na-coca-parc-de-la-mar/=Mallorca Global: la leyenda del drac;https://senderismosostenible.es/la-leyenda-del-drac-de-na-coca/=Senderismo Sostenible: la leyenda y el museo
 H: El dragón de Palma existe, está disecado y es un cocodrilo.
 C: Un monstruo salía de las cloacas de la ciudad vieja y se decía que se comía a los niños. El capitán Bartomeu Coch se lo encontró una noche mientras cortejaba a su novia, na Coca, y lo mató con la espada.
-S: El animal momificado se conserva en Palma y se trata de un cocodrilo de pequeño tamaño. La explicación más aceptada es que llegó en un barco y escapó en el puerto.
+S: El animal disecado se conserva en el Museo Diocesano de Palma, y se trata de un cocodrilo. La explicación más aceptada es que llegó en un barco y escapó en el puerto.
 P: Es el raro caso de leyenda de dragón con el dragón en una vitrina.
