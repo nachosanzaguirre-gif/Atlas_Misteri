@@ -620,5 +620,35 @@
    "romper-hora",
    "verges"
   ]
+ },
+ {
+  "id": "caza-brujas",
+  "t": "La gran caza de brujas catalana",
+  "ic": "scale",
+  "dias": "4 días",
+  "d": "De la primera ley contra las brujas a la última condenada que recordó la leyenda. En Cataluña mandaron más los tribunales locales que la Inquisición.",
+  "p": [
+   "aneu",
+   "cosme-soler",
+   "salvadora-cervera",
+   "napa",
+   "viladrau",
+   "brujas-terrassa",
+   "bardiera",
+   "gueraula"
+  ]
+ },
+ {
+  "id": "ultimos-vecinos",
+  "t": "El último que apagó la luz",
+  "ic": "key-round",
+  "dias": "4 días",
+  "d": "Pueblos que se vaciaron y conservan el nombre de quien se quedó hasta el final, o de quien volvió. Casi todos están en ruinas: míralos desde fuera.",
+  "p": [
+   "castil-carrias",
+   "navapalos",
+   "villaflores",
+   "la-estrella"
+  ]
  }
 ]
