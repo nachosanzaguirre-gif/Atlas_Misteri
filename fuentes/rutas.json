@@ -969,5 +969,60 @@
    "momia-galera",
    "diosa-galera"
   ]
+ },
+ {
+  "id": "zamora-santos",
+  "t": "Reliquias y santos de Zamora",
+  "ic": "church",
+  "dias": 1,
+  "d": "Un anillo en un pez, una cabeza equivocada y una cruz de carne.",
+  "p": [
+   "anillo-atilano",
+   "cabeza-atilano",
+   "cruz-carne",
+   "cabeza-diego",
+   "hiniesta-perdiz"
+  ]
+ },
+ {
+  "id": "montes-mari",
+  "t": "Las montañas de Mari",
+  "ic": "mountain",
+  "dias": 2,
+  "d": "Guipúzcoa por dentro: un dragón, una dama en llamas y una sima que sopla.",
+  "p": [
+   "maldicion-txindoki",
+   "dama-murumendi",
+   "gaiztozulo",
+   "dragon-mondragon"
+  ]
+ },
+ {
+  "id": "alicante-mar",
+  "t": "Alicante, del mar a la cueva",
+  "ic": "compass",
+  "dias": 2,
+  "d": "Un barco sin nadie, otro lleno de gente y dos cuevas con tesoro.",
+  "p": [
+   "llop-mari",
+   "stanbrook",
+   "canelobre",
+   "barco-benidorm",
+   "cueva-calaveras"
+  ]
+ },
+ {
+  "id": "madrid-bulos",
+  "t": "Madrid se lo creyó",
+  "ic": "scroll-text",
+  "dias": 1,
+  "d": "Bulos, estafas y un retrato falso. Alguno acabó en tragedia.",
+  "p": [
+   "retrato-cervantes",
+   "timo-estampita",
+   "baldomera",
+   "frailes-envenenadores",
+   "caramelos-envenenados"
+  ]
  }
 ]

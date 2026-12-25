@@ -468,11 +468,6 @@ H: Eran hijas de musulmán y cristiana. La ley solo les reconocía una religión
 C: Ante el juez se negaron a dejar el cristianismo. Las decapitaron. Sus restos acabaron en el monasterio de Leyre.
 S: La muerte se sitúa el 21 de octubre de 851. Según la ley islámica, los hijos de matrimonios mixtos eran musulmanes desde que nacían. Hay seis fuentes documentales y no todo cuadra: una donación en Leyre que las menciona lleva fecha de 842, nueve años antes de su martirio.
 P: Un documento que recuerda a unas mártires antes de que mueran tiene mal alguna fecha.
-# guimar-piramides|Las pirámides de Güímar|arqueologia|dis|1991|Siglo XIX|Güímar|Santa Cruz de Tenerife|28.3208,-16.4136,e|Pirámides de Güímar|pirámides,canarias,solsticio|
-H: Thor Heyerdahl las vio y pensó en un puente entre Egipto y América.
-C: Seis pirámides escalonadas junto al mar señalan el solsticio. Serían la huella de un pueblo navegante y olvidado.
-S: La teoría más aceptada las fecha en el siglo XIX y las relaciona con los montones de piedra que se hacían al limpiar los campos. El complejo principal sí está alineado con los solsticios: el del verano se ve ponerse dos veces. Pero la orientación, por sí sola, no permite fecharlas.
-P: Alguien pudo orientarlas a propósito en el siglo XIX. Es menos exótico, pero sigue siendo una buena pregunta.
 # barranco-badajoz|La niña de las peras|desapariciones|ley|1900|Leyenda de los siglos XIX-XX|Güímar|Santa Cruz de Tenerife|28.3028,-16.4444,m|Barranco de Badajoz|canarias,tiempo,seres blancos,fuente-debil|https://servicio.mapama.gob.es/en/desarrollo-rural/temas/caminos-naturales/ccnnyleyendas_paginas_tcm38-501500.pdf=Leyendas de los Caminos Naturales, Ministerio de Agricultura;https://en.wikipedia.org/wiki/Ni%C3%B1a_de_las_Peras=La Niña de las Peras en Wikipedia, en inglés
 H: Fue a por fruta y volvió décadas después, con la misma edad.
 C: Un ser vestido de blanco la invitó a entrar en una cueva del barranco, donde había otros como él. Al salir, sus padres eran ancianos.

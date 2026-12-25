@@ -13,6 +13,7 @@ VEREDICTOS = ["doc", "exp", "fra", "ley", "abi", "dis", "fe"]
 CCAA = {
     "Andalucía": "Almería Cádiz Córdoba Granada Huelva Jaén Málaga Sevilla", "Aragón": "Huesca Teruel Zaragoza",
     "Asturias": "Asturias", "Baleares": "Baleares", "Canarias": "Las_Palmas Santa_Cruz_de_Tenerife", "Cantabria": "Cantabria",
+    "Ceuta": "Ceuta", "Melilla": "Melilla",
     "Castilla-La Mancha": "Albacete Ciudad_Real Cuenca Guadalajara Toledo",
     "Castilla y León": "Ávila Burgos León Palencia Salamanca Segovia Soria Valladolid Zamora",
     "Cataluña": "Barcelona Girona Lleida Tarragona", "Comunidad Valenciana": "Alicante Castellón Valencia",

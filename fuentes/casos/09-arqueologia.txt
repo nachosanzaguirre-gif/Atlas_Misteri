@@ -48,11 +48,6 @@ H: Un cura leyó en las rocas de El Hierro un mensaje que todavía no entendemos
 C: Se han visto en ellos símbolos atlantes, vikingos, fenicios y hasta señales para naves espaciales.
 S: Los descubrió Aquilino Padrón en 1873, sobre coladas de lava. Hay figuras geométricas y signos líbico-bereberes, emparentados con el alfabeto que usan todavía los tuareg. Se reconocen las letras, pero los textos son cortos y no se han traducido con seguridad.
 P: Se necesitan más inscripciones largas. La visita se hace con guía, y es la única forma de proteger el lugar.
-# tara|El ídolo de Tara|arqueologia|doc|1000|Época prehispánica|Las Palmas de Gran Canaria|Las Palmas|28.0996,-15.4154,e|Ídolo de Tara|canarias,diosa,museo|
-H: La figura más famosa de Canarias quizá no salió de Tara.
-C: Sería la diosa madre de los antiguos canarios, con los brazos y los muslos enormes, y habría presidido un templo en Telde.
-S: Es una terracota pintada con almagre y pulida, conservada en El Museo Canario. Procede de la colección del doctor Chil. La investigación reciente avisa de que su procedencia no está documentada, y el propio museo sugirió llamarla ídolo de Chil.
-P: ¿Mujer, hombre o las dos cosas? El cuerpo es ambiguo, y la cabeza, diminuta.
 # irulegi|La mano de Irulegi|arqueologia|dis|-70|Siglo I a. C.|Valle de Aranguren|Navarra|42.7640,-1.5320,m|Mano de Irulegui|vascones,escritura,euskera|https://www.eldiario.es/navarra/sorioneku-sorioneke-dudas-mano-irulegi-hallazgo-iba-revolucionar-origen-euskera_1_10824731.html=elDiario.es (2024): de sorioneku a sorioneke
 H: Una palabra de hace dos mil años que se parece a «zorioneko», afortunado en euskera.
 C: En noviembre de 2022 se presentó como el texto más antiguo en lengua vasca, un amuleto colgado en la puerta para dar buena suerte.

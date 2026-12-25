@@ -343,11 +343,6 @@ H: Nueve mil soldados de Napoleón acabaron en una isla sin apenas comida.
 C: Circularon historias de canibalismo entre un grupo que vivía apartado en las cuevas, los llamados tártaros.
 S: Eran prisioneros de la batalla de Bailén. Las capitulaciones prometían llevarlos a Francia, pero en abril de 1809 los embarcaron hacia Cabrera. Cocían plantas, a veces venenosas. En 1814, al firmarse la paz, quedaban vivos unos 3600. Un monolito de 1847 los recuerda.
 P: La mayoría negó el canibalismo. El hambre no se discute.
-# faisanes|La isla que cambia de país|historia|doc|1659|Desde 1659|Irún|Guipúzcoa|43.3428,-1.7655,e|Isla de los Faisanes|fronteras,islas,curiosidades|
-H: Medio año es España y medio año es Francia.
-C: Se llama isla de los Faisanes, pero el nombre no viene de los faisanes.
-S: Está en el Bidasoa, mide unos 6820 metros cuadrados y nadie vive en ella. Aquí se firmó la Paz de los Pirineos el 7 de noviembre de 1659, después de 24 conferencias. Los dos países se turnan cada seis meses. El nombre vendría de «Paussans», por el peaje que se pagaba al cruzar.
-P: Es el condominio más pequeño del mundo.
 # san-simon|La isla de San Simón|historia|doc|1936|Siglos XII-XX|Redondela|Pontevedra|42.3073,-8.6286,e|Isla de San Simón|sensible,islas,guerra civil|
 H: Un poeta medieval la cantó y siglos después fue un campo de concentración.
 C: Mendinho dejó un solo poema conocido, y ocurre en esta isla.

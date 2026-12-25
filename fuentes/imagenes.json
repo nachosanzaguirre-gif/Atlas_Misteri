@@ -4413,26 +4413,6 @@
 "p": "Laderas de El Julan."
 }
 ],
-"tara": [
-{
-"f": "Idolo de Chil.jpg",
-"w": 915,
-"h": 1143,
-"a": "File:Idolo guanche Museo Canario.jpg: Florival fr derivative work: Koppchen",
-"l": "CC BY 2.5",
-"lu": "https://creativecommons.org/licenses/by/2.5",
-"p": "Der Ídolo de Chil auch Ídolo de Tara genannt ist eine 26 cm hohe, 20 cm breite und 10 cm tiefe Tonfigur. Sie wurde auf der Insel Gran Canaria gefunden und stamm"
-},
-{
-"f": "El Museo Canario 2880.jpg",
-"w": 907,
-"h": 960,
-"a": "El Museo Canario",
-"l": "CC BY 3.0",
-"lu": "https://creativecommons.org/licenses/by/3.0",
-"p": "Fragmento de ídolo hallado en Tara (Telde) en 1957. El Museo Canario, Las Palmas de Gran Canaria."
-}
-],
 "irulegi": [
 {
 "f": "Irulegiko eskua - Nafarroako Gobernuaren irudi galeria 16.jpg",
@@ -12458,25 +12438,6 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"faisanes": [
-{
-"f": "Irun - Isla de los Faisanes sobre el río Bisasoa 01.jpg",
-"w": 1598,
-"h": 1092,
-"a": "Zarateman",
-"l": "CC0",
-"p": "Isla de los Faisanes sobre el río Bisasoa, vista desde el lado español (Irún)",
-"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-},
-{
-"f": "Traite-Pyrenees.jpg",
-"w": 1900,
-"h": 1293,
-"a": "Jacques Laumosnier",
-"l": "Public domain",
-"p": "La entrevista de Luis XIV y Felipe IV en la isla de los Faisanes. Velázquez intervino en su preparación."
-}
-],
 "san-simon": [
 {
 "f": "Arquipélago de San Simón 2.JPG",
@@ -16535,42 +16496,6 @@
 "l": "CC BY-SA 3.0",
 "p": "Retablo de las Santas Nunilo y Alodia",
 "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
-}
-],
-"guimar-piramides": [
-{
-"f": "Güímar BW 1.JPG",
-"w": 3872,
-"h": 2592,
-"a": "Berthold Werner",
-"l": "Public domain",
-"p": "Pyramids in Güímar, Tenerife"
-},
-{
-"f": "Pyramiden Guimar1.JPG",
-"w": 2592,
-"h": 1944,
-"a": "Autor no indicado",
-"l": "CC BY-SA 3.0",
-"p": "Una de las pirámides.",
-"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
-},
-{
-"f": "Güímar BW 5.JPG",
-"w": 3872,
-"h": 2592,
-"a": "Berthold Werner",
-"l": "Public domain",
-"p": "Pirámides de Güímar."
-},
-{
-"f": "Pyramids of Güímar 02.JPG",
-"w": 3072,
-"h": 2304,
-"a": "myself (User:Piotrus)",
-"l": "CC BY-SA 3.0",
-"p": "Otra de las pirámides vista de cerca.",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0"
 }
 ],
 "barranco-badajoz": [
@@ -32287,6 +32212,618 @@
 "l": "CC BY-SA 4.0",
 "p": "Vista de la localidad de Albuñol, en la provincia de Granada (España)",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"hiniesta-perdiz": [
+{
+"f": "20101027 La Hiniesta.jpg",
+"w": 4032,
+"h": 3024,
+"a": "Antramir",
+"l": "CC BY-SA 3.0",
+"p": "Vista de la iglesia de la localidad de La Hiniesta, cerca de la ciudad de Zamora (España)",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"anillo-atilano": [
+{
+"f": "San Atilano.jpg",
+"w": 458,
+"h": 600,
+"a": "Unknown, Aragonese",
+"l": "Public domain",
+"p": "Saint Atilanus, painting at Tarazona cathedral"
+},
+{
+"f": "Tarazona - Iglesia de San Atilano (Centro Sociocultural) 1.jpg",
+"w": 1200,
+"h": 1600,
+"a": "Zarateman",
+"l": "CC0",
+"p": "Iglesia de San Atilano en Tarazona, su ciudad natal.",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+}
+],
+"cabeza-atilano": [
+{
+"f": "Zamora - Iglesia de San Pedro y San Ildefonso 11.jpg",
+"w": 1476,
+"h": 1773,
+"a": "Zarateman",
+"l": "CC0",
+"p": "Zamora - Iglesia de San Pedro y San Ildefonso",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+},
+{
+"f": "Zamora S Pedro y S Ildefonso 02 Planta.jpg",
+"w": 2362,
+"h": 3390,
+"a": "Grosasm",
+"l": "CC BY-SA 4.0",
+"p": "Aprox. a la planta y marcas de cantero1 Fachada Norte, 2 Fachada sur, 3 Fachada este, 4 Fachada oeste, 8 Nave central.",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"cruz-carne": [
+{
+"f": "Zamora cathedral 2021 - north façade.jpg",
+"w": 5917,
+"h": 3945,
+"a": "Fernando",
+"l": "CC BY-SA 4.0",
+"p": "Zamora cathedral 2021 - north façade",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Zamora cathedral 2021 - dome.jpg",
+"w": 3479,
+"h": 3479,
+"a": "Fernando",
+"l": "CC BY-SA 4.0",
+"p": "Interior de la cúpula",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Zamora cathedral 2021 - St Ildefonso chapel.jpg",
+"w": 5353,
+"h": 4000,
+"a": "Fernando",
+"l": "CC BY-SA 4.0",
+"p": "Capilla de San Ildefonso",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"dragon-mondragon": [
+{
+"f": "Mondragon - Ayuntamiento 1.jpg",
+"w": 1280,
+"h": 960,
+"a": "Zarateman",
+"l": "CC0",
+"p": "ayuntamiento de Arrasate-Mondragón (Guipúzcoa, País Vasco, España)",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+},
+{
+"f": "Arrasate-mondragon (2).jpg",
+"w": 739,
+"h": 989,
+"a": "Hhmb",
+"l": "CC BY-SA 3.0",
+"p": "Portal de Iturriotz (Arrasate, Gipuzkoa)",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Mondragon - S, Juan Bautista 06.jpg",
+"w": 2288,
+"h": 1712,
+"a": "Zarateman",
+"l": "CC0",
+"p": "Iglesia parroquial de San Juan Bautista, Arrasate/Mondragón (Guipúzcoa, País Vasco, España)",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+}
+],
+"dama-murumendi": [
+{
+"f": "Mari euskal jainkosa.jpg",
+"w": 500,
+"h": 500,
+"a": "Josu Goñi Etxabe",
+"l": "CC BY-SA 2.5",
+"p": "Representación de Mari.",
+"lu": "https://creativecommons.org/licenses/by-sa/2.5"
+},
+{
+"f": "Cueva de Mari entrada 1.JPG",
+"w": 2048,
+"h": 1536,
+"a": "No se ha podido leer automáticamente información sobre el autor; se asume que es Txo (segú",
+"l": "Public domain",
+"p": "Entrada de Mariurrika Kobea, en Anboto, morada principal de Mari."
+},
+{
+"f": "Eguzkilorea, Euskal Herria - Basque Country.jpg",
+"w": 3822,
+"h": 2548,
+"a": "Garuna bor-bor",
+"l": "CC BY-SA 2.0",
+"p": "Eguzkilore en la puerta de un caserío en el País Vasco.",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0"
+}
+],
+"maldicion-txindoki": [
+{
+"f": "Txindoki 1990 02.jpg",
+"w": 1060,
+"h": 707,
+"a": "LBM1948",
+"l": "CC BY-SA 4.0",
+"p": "Pico Txindoki desde el Valle de Urtxubi. Abalcisqueta, Guipúzcoa, Comunidad Autónoma Vasca, España",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Txindoki1.jpg",
+"w": 5806,
+"h": 1438,
+"a": "No se ha podido leer automáticamente información sobre el autor; se asume que es Txo (segú",
+"l": "Public domain",
+"p": "Vista del Txindoki y su arista"
+},
+{
+"f": "Txindoki cumbre.JPG",
+"w": 2048,
+"h": 1536,
+"a": "No se ha podido leer automáticamente información sobre el autor; se asume que es Txo (segú",
+"l": "Public domain",
+"p": "Cumbre del Txindoki"
+}
+],
+"gaiztozulo": [
+{
+"f": "Arantzazu fachada 2.JPG",
+"w": 1536,
+"h": 2048,
+"a": "No se ha podido leer automáticamente información sobre el autor; se asume que es Txo (segú",
+"l": "Public domain",
+"p": "Irudia/Image: Arantzazu santutegia, Oñati, Gipuzkoa"
+},
+{
+"f": "Oñate - Ayuntamiento 2.jpg",
+"w": 1200,
+"h": 1600,
+"a": "Zarateman",
+"l": "CC0",
+"p": "Ayuntamiento de Oñate, Guipúzcoa (País Vasco, España)",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+}
+],
+"cristo-lezo": [
+{
+"f": "Lezo - Gurutze Santuaren Plaza 5.jpg",
+"w": 2000,
+"h": 1208,
+"a": "Zarateman",
+"l": "CC0",
+"p": "Gurutze Santuaren Plaza (Lezo, Guipúzcoa)",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+}
+],
+"sitio-hondarribia": [
+{
+"f": "Hondarribia 08.jpg",
+"w": 6216,
+"h": 1768,
+"a": "Calips",
+"l": "CC BY-SA 3.0",
+"p": "Puerta de Sta Maria",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Fuenterrabia - Barrio de la Marina.jpg",
+"w": 1280,
+"h": 960,
+"a": "Zarateman",
+"l": "CC0",
+"p": "Barrio de la Marina (Hondarribia, Gipúzkoa)",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+},
+{
+"f": "Gailurra jaizkibel.JPG",
+"w": 4608,
+"h": 3456,
+"a": "Joxemai",
+"l": "CC BY-SA 4.0",
+"p": "Summit of Jaizkibel",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"san-sebastian-1813": [
+{
+"f": "Denis Dighton Storming of San Sebastian.jpg",
+"w": 1200,
+"h": 681,
+"a": "Denis Dighton",
+"l": "Public domain",
+"p": "Denis Dighton (1792-1827) painting \"The Storming of San Sebastian\" in National Trust for Scotland Collection."
+},
+{
+"f": "The-Siege-of-San-Sebastian-p.jpg",
+"w": 854,
+"h": 640,
+"a": "anónimo",
+"l": "Public domain",
+"p": "Grabado del sitio de San Sebastián (1813)"
+},
+{
+"f": "William Barnes Wollen, Colin Campbell at the Siege of San Sebastián in 1813.jpg",
+"w": 405,
+"h": 600,
+"a": "William Barnes Wollen",
+"l": "Public domain",
+"p": "Colin Campbell encabezando a los “Desesperados” en el asedio de San Sebastián, 1813. Pintura de William Barnes Wollen."
+}
+],
+"lope-aguirre": [
+{
+"f": "Gurutzea.jpg",
+"w": 1243,
+"h": 1877,
+"a": "Txarrana",
+"l": "CC BY-SA 4.0",
+"p": "Cruz de madera en recuerdo de Lope de Aguirre, con la inscripción \"Rebelde hasta la muerte\", en la calle Lope Agirre de Oñati.",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Flag Hoisted by Lope de Aguirre (1561).png",
+"w": 5000,
+"h": 3600,
+"a": "Motiv888",
+"l": "CC BY 4.0",
+"p": "La bandera de Lope de Aguirre era de tafetán negro con dos espadas rojas en cruz",
+"lu": "https://creativecommons.org/licenses/by/4.0"
+}
+],
+"barco-benidorm": [
+{
+"f": "Balcón del Mediterráneo, Benidorm, España, 2014-07-02, DD 21.JPG",
+"w": 4204,
+"h": 3107,
+"a": "Diego Delso",
+"l": "CC BY-SA 3.0",
+"p": "Balcón del Mediterráneo, Benidorm, España",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Benidorm pueblo.jpg",
+"w": 4000,
+"h": 3000,
+"a": "Ostrosio",
+"l": "CC BY 4.0",
+"p": "Benidorm pueblo en noviembre",
+"lu": "https://creativecommons.org/licenses/by/4.0"
+},
+{
+"f": "Isla de Benidorm, España, 2014-07-02, DD 59.JPG",
+"w": 5587,
+"h": 2976,
+"a": "Diego Delso",
+"l": "CC BY-SA 3.0",
+"p": "Isla de Benidorm, auténtico símbolo natural de la ciudad",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"cueva-calaveras": [
+{
+"f": "Cueva de las Calaveras, Benidoleig, Alicante, España, 2022-08-14, DD 18-20 HDR.jpg",
+"w": 7515,
+"h": 5010,
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"p": "Cueva de las Calaveras, Benidoleig, Alicante, España",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Cueva de las Calaveras.jpg",
+"w": 1798,
+"h": 2721,
+"a": "Emilio del Prado",
+"l": "CC BY-SA 2.0",
+"p": "Cueva de las Calaveras, en Bordeleig, Alicante, España.",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0"
+},
+{
+"f": "Cueva de las Calaveras, Benidoleig, Alicante, España, 2022-08-14, DD 24-26 HDR.jpg",
+"w": 5708,
+"h": 5708,
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"p": "Cueva de las Calaveras, Benidoleig, Alicante, España",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Cueva de las Calaveras, Benidoleig, Alicante, España, 2022-08-14, DD 27-29 HDR.jpg",
+"w": 5770,
+"h": 8655,
+"a": "Diego Delso",
+"l": "CC BY-SA 4.0",
+"p": "Cueva de las Calaveras, Benidoleig, Alicante, España",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"canelobre": [
+{
+"f": "La grotte de canelobre - panoramio (6).jpg",
+"w": 4000,
+"h": 3000,
+"a": "chisloup",
+"l": "CC BY 3.0",
+"p": "la grotte de canelobre",
+"lu": "https://creativecommons.org/licenses/by/3.0"
+}
+],
+"llop-mari": [
+{
+"f": "Tabarca (2005).jpg",
+"w": 2592,
+"h": 1944,
+"a": "Jnordmark de Wikipedia en inglés",
+"l": "Public domain",
+"p": "Vista de la ciudad desde el Campo."
+},
+{
+"f": "Tabarca Island-Alicante (Spain) - 48502403002 (cropped).jpg",
+"w": 4424,
+"h": 3321,
+"a": "Jose A.",
+"l": "CC BY 2.0",
+"p": "Isla de Tabarca-Alicante (España)",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+},
+{
+"f": "1772~. Tabarca. Plano del Archivo Histórico Nacional.jpg",
+"w": 1091,
+"h": 701,
+"a": "DesconocidoUnknown author",
+"l": "Public domain",
+"p": "Plano original de la fortificación tal y como se proyectó, que se conserva en el Archivo Histórico Nacional."
+}
+],
+"sant-jordi-alcoi": [
+{
+"f": "Toni el rei.jpg",
+"w": 681,
+"h": 1500,
+"a": "Francisco Laporta Valor",
+"l": "Public domain",
+"p": "Toni, el rey, de Francisco Laporta Valor (Alcoy, 1850–1914), caracterizado como Al-Azraq. Diseño del traje del alférez de la filà Chano, 1903."
+}
+],
+"lirios-alcoi": [
+{
+"f": "Verge dels Lliris.JPG",
+"w": 2112,
+"h": 2816,
+"a": "RafaRufino",
+"l": "Public domain",
+"p": "Detalle de los azulejos"
+},
+{
+"f": "Font Roja Ermita.JPG",
+"w": 2112,
+"h": 2816,
+"a": "RafaRufino",
+"l": "Public domain",
+"p": "Fachada del Santuario"
+}
+],
+"stanbrook": [
+{
+"f": "Stanbrook Oran 3.jpg",
+"w": 807,
+"h": 1327,
+"a": "Author unknown",
+"l": "CC BY-SA 3.0",
+"p": "Exiliados republicanos hacinados en la cubierta del buque Stanbrook.",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Lancer ship (1909).jpg",
+"w": 900,
+"h": 500,
+"a": "Clive Ketley",
+"l": "Public domain",
+"p": "Imagen del SS Lancer (después llamado Stanbrook) en 1909."
+},
+{
+"f": "Captain Archibald Dickson Uniform.jpg",
+"w": 1045,
+"h": 1600,
+"a": "Author unknown",
+"l": "CC BY-SA 3.0",
+"p": "Archibald Dickson en la etapa de oficial de la marina mercante.",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"barbudo": [
+{
+"f": "Los bandidos célebres españoles-818-jaime barbudo.jpg",
+"w": 1129,
+"h": 1520,
+"a": "Anónimo siglo XIX-Biblioteca Nacional de España",
+"l": "Public domain",
+"p": "Ilustración de Rafael del Castillo, Los bandidos célebres españoles episodios históricos referentes a los más famosos bandidos / reunidos por Álvaro Carrillo e ilustrados con cromo"
+}
+],
+"agramonte": [
+{
+"f": "El Moncayo.Zaragoza..jpg",
+"w": 3445,
+"h": 2027,
+"a": "Miguel Ángel García.",
+"l": "CC BY 2.0",
+"p": "",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+},
+{
+"f": "Moncayo desde Tarazona.jpg",
+"w": 3039,
+"h": 2014,
+"a": "Autor no indicado",
+"l": "CC BY-SA 3.0",
+"p": "",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"poltergeist-gracia": [
+{
+"f": "Barcelona - Gràcia. Carrer de la Perla.jpg",
+"w": 5184,
+"h": 3456,
+"a": "Fred Romero",
+"l": "CC BY 2.0",
+"p": "Barcelona - Gràcia. Carrer de la Perla",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+},
+{
+"f": "004 Torre del Rellotge, pl. de la Vila de Gràcia (Barcelona).jpg",
+"w": 2976,
+"h": 3968,
+"a": "Enric",
+"l": "CC BY-SA 4.0",
+"p": "Torre del Rellotge de Gràcia (Barcelona)",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"emparedada-ubeda": [
+{
+"f": "Casa de las Torres 01.jpg",
+"w": 4512,
+"h": 2989,
+"a": "Paco Consuegra",
+"l": "CC BY-SA 3.0 es",
+"p": "Esta es una fotografía de un monumento declarado en el registro de bienes de interés cultural del patrimonio histórico español con el código RI-51-0000192.",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+},
+{
+"f": "Úbeda - Casa de las Torres.jpg",
+"w": 2848,
+"h": 4288,
+"a": "Wikiro",
+"l": "CC BY-SA 3.0 es",
+"p": "Estado actual de la Casa de las Torres, emplazada hacia 1520 sobre el antiguo solar de los Dávalos, Condestables de Castilla, exiliados a Italia desde Valencia donde se tuvieron qu",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+},
+{
+"f": "2002-10-26 11-15 Andalusien, Lissabon 132 Baeza.jpg",
+"w": 1600,
+"h": 1200,
+"a": "Allie_Caulfield",
+"l": "CC BY 2.0",
+"p": "Patio de la Casa las Torres.",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+}
+],
+"villasinda": [],
+"retrato-cervantes": [
+{
+"f": "Cervantes Jáuregui.jpg",
+"w": 1443,
+"h": 1893,
+"a": "Atribuido a Juan de Jáuregui",
+"l": "Public domain",
+"p": "Supuesto retrato del insigne escritor español Miguel de Cervantes Saavedra (1547-1615), autor de la obra Don Quijote de la Mancha, atribuido a Juan de Jáuregui. Aunque Cervantes es"
+},
+{
+"f": "Alleged portrait of Miguel de Cervantes.jpg",
+"w": 250,
+"h": 326,
+"a": "DesconocidoUnknown author",
+"l": "Public domain",
+"p": "Alleged portrait of Miguel de Cervantes"
+},
+{
+"f": "Sede de la Real Academia Española.jpg",
+"w": 4508,
+"h": 3566,
+"a": "Fernando",
+"l": "CC BY-SA 4.0",
+"p": "Seat of the Royal Spanish Academy, in Madrid.",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"frailes-envenenadores": [
+{
+"f": "Carlos múgica-horrible matanza de los jesuitas.jpg",
+"w": 1666,
+"h": 1231,
+"a": "Carlos Múgica y Pérez",
+"l": "Public domain",
+"p": "Horrible matanza de los jesuitas en la iglesia de San Isidro de Madrid, litografía de Carlos Múgica para La estafeta de Palacio de Ildefonso Antonio Bermejo, t. I, Madrid, 1871-187"
+},
+{
+"f": "1902, Historia de España en el siglo XIX, vol 3, La degollación de los frailes, en San Francisco el Grande (Madrid), R. Pulido.jpg",
+"w": 2923,
+"h": 1898,
+"a": "Ramón Pulido",
+"l": "Public domain",
+"p": "La degollación de los frailes, en San Francisco el Grande (Madrid). Reproducción de una obra de Ramón Pulido."
+},
+{
+"f": "Basílica de San Francisco el Grande (Madrid) 14.jpg",
+"w": 4220,
+"h": 2821,
+"a": "Luis García (Zaqarbal)",
+"l": "CC BY-SA 3.0",
+"p": "Basílica de San Francisco el Grande",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"caramelos-envenenados": [
+{
+"f": "Calle de Bravo Murillo, Madrid (cropped).JPG",
+"w": 2448,
+"h": 1836,
+"a": "Asqueladd",
+"l": "CC BY-SA 3.0",
+"p": "Calle de Bravo Murillo",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Mercado de Tetuán Street Play - 4 (cropped).jpg",
+"w": 1411,
+"h": 1059,
+"a": "r2hox from Madrid, Spain",
+"l": "CC BY-SA 2.0",
+"p": "Calle Marqués de Viana, Mercado de Tetuán. Reformado y decorado con un mural obra de Pablo S. Herrero y David de la Mano. Madrid, España.",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0"
+}
+],
+"falso-modena": [
+{
+"f": "Panorámica de Ceuta desde el mirador de Isabel II.jpg",
+"w": 4319,
+"h": 1619,
+"a": "Mario Sánchez Bueno",
+"l": "CC BY-SA 2.0",
+"p": "Panorámica de Ceuta desde el mirador de Isabel II (compuesta por 29 imágenes)",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0"
+},
+{
+"f": "Casa de los Dragones, Ceuta edited.jpg",
+"w": 4756,
+"h": 3456,
+"a": "Mario Sánchez Bueno from Ceuta, España",
+"l": "CC BY-SA 2.0",
+"p": "Casa de los Dragones, Ceuta, España",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0"
+},
+{
+"f": "Murallas meriníes de Ceuta.jpg",
+"w": 2048,
+"h": 1536,
+"a": "carlos corzo",
+"l": "CC BY-SA 3.0",
+"p": "Murallas meriníes",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
 }
 ]
 }

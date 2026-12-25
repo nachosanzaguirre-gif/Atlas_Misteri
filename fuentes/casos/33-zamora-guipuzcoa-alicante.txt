@@ -1,0 +1,168 @@
+# hiniesta-perdiz|El halcón, la perdiz y la Virgen|fe|ley|1290|1290, según el privilegio|La Hiniesta|Zamora|41.5525,-5.7988,e|La Hiniesta|rey,caza,virgen|
+H: Un rey fue a por una perdiz y encontró una Virgen.
+C: Sancho IV cazaba por tierras de Zamora. Su halcón abatió una perdiz y el rey fue a recogerla. Entre la retama, que también se llama hiniesta, había una pequeña imagen de la Virgen.
+S: La aparición es leyenda. Los hechos que la acompañan son más firmes: en 1290 el rey libró de impuestos a los pobladores y se levantó una iglesia con una portada magnífica. La imagen sigue siendo motivo de una romería el lunes de Pentecostés.
+P: Busca la retama en el nombre del pueblo.
+
+# anillo-atilano|El anillo que volvió dentro de un pez|leyendas|ley|900|Hacia el año 900, según la leyenda|Zamora|Zamora|41.4988,-5.7481,m|Atilano de Zamora|obispo,anillo,duero,pez|
+H: Tiró su anillo al Duero y se lo sirvieron para cenar.
+C: El obispo Atilano se marchó a Jerusalén a hacer penitencia. Al cruzar el puente arrojó su anillo al río: si lo recuperaba, estaría perdonado. Volvió dos años después, de incógnito. Al abrir un pez que le dieron de limosna, encontró el anillo, y las campanas tocaron solas.
+S: Atilano fue el primer obispo de Zamora y es uno de sus patronos. El anillo en el pez es un motivo muy antiguo: Heródoto ya lo contaba del tirano Polícrates. El punto del mapa señala el puente actual, posterior al santo.
+P: ¿Qué tirarías tú al río para pedir perdón?
+
+# cabeza-atilano|«Yo no soy Ildefonso»|fe|dis|1260|1260-1496|Zamora|Zamora|41.5006,-5.7511,e|Iglesia de San Pedro y San Ildefonso|reliquias,robo,toledo|https://www.educa.jcyl.es/educacyl/cm/gallery/recursos_jcyl/am/6_33iglesiaszamora/paginas/leyendas_english.htm=Leyendas de las iglesias de Zamora (Educacyl), en inglés;https://revistas.ucm.es/index.php/ANHA/article/download/72178/4564456554828/4564456600111=Elena Muñoz Gómez, los cuerpos de Ildefonso y Atilano (2020)
+H: Los toledanos robaron la cabeza de un santo. Era la del otro.
+C: En 1260 aparecieron en San Pedro de Zamora los cuerpos de Ildefonso, arzobispo de Toledo, y de Atilano. Toledo los quería de vuelta. Un clérigo se llevó una cabeza y, en plena ceremonia, la cabeza habló: «No soy Ildefonso, soy Atilano».
+S: La disputa entre las dos ciudades fue real y duró siglos. En 1496 los restos pasaron a urnas de plata y se repartieron las llaves entre varias autoridades. Una historiadora que ha revisado el caso no encontró el hallazgo en los documentos del obispo de entonces. Cree que el relato se construyó después, con fines políticos.
+P: ¿Por qué estar tan seguros de cuál era cuál?
+
+# cruz-carne|La Cruz de Carne|fe|fe|1350|Siglo XIV, según la tradición|Zamora|Zamora|41.4989,-5.7544,m|Catedral de Zamora|peste,reliquia,ángel|https://revistas.upsa.es/index.php/salmanticensis/article/download/667/495=Elena Muñoz Gómez, La Cruz de Carne (Salmanticensis, 2022);https://www.educa.jcyl.es/educacyl/cm/gallery/recursos_jcyl/am/6_33iglesiaszamora/paginas/leyendas_english.htm=Leyendas de las iglesias de Zamora (Educacyl), en inglés
+H: Mide como una hostia pequeña y está hecha de carne.
+C: Durante la peste, el monje Ruperto rezaba bajo un olivo. Un ángel le entregó una cruz de carne. La sacaron en procesión y los enfermos sanaron. El abad prometió que la peste no volvería mientras la ciudad la conservara.
+S: La reliquia existe y está en la catedral, adonde llegó tras la desamortización. Una investigación de 2022 la describe como carne curada, envuelta en un lienzo antiguo. La primera descripción conocida es de 1611. No hay documentos que prueben que sea del siglo XIV.
+P: En 2022, después de otra epidemia, alguien volvió a estudiarla.
+
+# dragon-mondragon|El dragón que dio nombre a Mondragón|criaturas|ley|1260|Villa fundada en 1260|Mondragón|Guipúzcoa|43.0680,-2.4880,z|Mondragón|dragón,herreros,nombre|https://toponhisp.org/node/5880=El nombre de Mondragón (Toponhisp)
+H: Los herreros del valle contra un monstruo llamado Herensuge.
+C: Un dragón vivía en el monte Santa Bárbara y aterrorizaba a los vecinos de Arrasate. Los ferrones de la comarca lo vencieron. La villa tomó su nombre: Mondragón, el monte del dragón.
+S: Seguramente fue al revés. Alfonso X fundó la villa en 1260 y le puso un nombre sonoro, de moda entonces, que recuerda a otros de Francia e Italia. Los historiadores creen que la leyenda nació después, para explicarlo. El nombre vasco, Arrasate, es anterior.
+P: Un nombre bonito también puede inventar un monstruo.
+
+# dama-murumendi|La dama que ardió a la puerta de la iglesia|leyendas|ley|1900|Tradición oral|Beasain|Guipúzcoa|43.0620,-2.2130,z|Mari (diosa)|mari,fuego,caserío|https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/236_1955_barandiaran_tradiciones-y-leyendas-pdf=J. M. de Barandiarán, Tradiciones y leyendas (1955);https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/251_1957_barandiaran_tradiciones-y-leyendas-pdf=J. M. de Barandiarán, Tradiciones y leyendas (1957)
+H: Tenía siete hijos y nunca había ido a misa.
+C: Un hombre del caserío Muruguene se casó con una mujer misteriosa. Un día decidió llevarla a la iglesia en carro, atada con cuerdas. Al llegar, ella se envolvió en llamas y salió volando hacia el monte Murumendi. Desde entonces se la ve cruzar entre las montañas.
+S: Es una de las historias de Mari, la gran figura de la mitología vasca. José Miguel de Barandiarán publicó versiones de varios pueblos en 1955 y 1957, con cambios de uno a otro. En Isasondo se contaba que el cura subía cada siete años a decir misa junto a su cueva.
+P: En una versión, uno de sus hijos se hizo sacerdote.
+
+# maldicion-txindoki|La niña que se llevaron a la cueva de Txindoki|leyendas|ley|1900|Tradición oral|Amezketa|Guipúzcoa|43.0239,-2.0869,e|Txindoki|mari,maldición,cueva|https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/236_1955_barandiaran_tradiciones-y-leyendas-pdf=J. M. de Barandiarán, Tradiciones y leyendas (1955)
+H: Su madre la maldijo por faltar a misa. Alguien escuchó.
+C: En la casa Iraregi de Amezketa vivía una muchacha llamada Mari que no fue a misa. La madre, enfadada, deseó que se la llevara el diablo. Se la llevó a la cueva del Txindoki. La familia intentó rescatarla con rosarios y un altar, sin conseguirlo.
+S: La versión la recogió Barandiarán. En muchos relatos vascos Mari nace así, de una maldición dicha sin pensar. La montaña es una de sus moradas más conocidas; a sus pies está la ermita de la Virgen de los Remedios.
+P: Cuidado con lo que se dice en casa cuando hay cuevas cerca.
+
+# gaiztozulo|Gaiztozulo, el agujero malo de Oñati|naturaleza|ley|1900|Tradición oral|Oñati|Guipúzcoa|43.0050,-2.4050,z|Oñate|mari,sima,fraile|https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/236_1955_barandiaran_tradiciones-y-leyendas-pdf=J. M. de Barandiarán, Tradiciones y leyendas (1955);https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/245_1956_barandiaran_tradiciones-y-leyendas-pdf=J. M. de Barandiarán, Tradiciones y leyendas (1956)
+H: Bajaron a un fraile con una cuerda para recuperar un cordero.
+C: En el fondo de la sima encontró a la dama montada en el animal robado. Le echó agua bendita y ella huyó. A unos cazadores que tiraron piedras al agujero, el viento y una nube que salieron de dentro los derribaron.
+S: Barandiarán publicó varias historias de esta sima del monte Aloña en 1955 y 1956. Las cuevas profundas respiran: el aire entra y sale por la diferencia de temperatura con el exterior, y puede verse como niebla. Eso puede ayudar a entender la nube, aunque es una suposición nuestra. El punto del mapa es aproximado.
+P: No tires piedras a una sima. Puede haber alguien.
+
+# cristo-lezo|El Cristo que no quiso irse de Lezo|fe|fe|1450|Siglo XV, según la leyenda|Lezo|Guipúzcoa|43.3211,-1.8989,m|Lezo|cristo,tormenta,disputa|https://www.escapadarural.com/blog/cristos-imberbes-de-espana/=Los cristos imberbes de España (Escapada Rural)
+H: Llegó flotando en un cajón. Tres pueblos se lo disputaron.
+C: La talla apareció en la bahía de Pasaia. Lezo, Pasaia y Errenteria la querían. Mientras discutían, el Cristo desapareció del cajón y fue solo hasta Lezo. Un vecino de Pasaia se lo llevó y se levantó una tormenta que no paró hasta que volvió.
+S: Es una leyenda. La talla es famosa por representar a Cristo sin barba, algo poco habitual en España. Hay un detalle curioso: al limpiarla se descubrió que sí tenía un poco.
+P: ¿Cuántas imágenes del atlas han elegido ellas mismas su iglesia? Unas cuantas.
+
+# sitio-hondarribia|Dos meses y dieciséis mil proyectiles|historia|doc|1638|1 de julio a 7 de septiembre de 1638|Hondarribia|Guipúzcoa|43.3629,-1.7915,m|Fuenterrabía|asedio,alarde,franceses|https://es.wikipedia.org/wiki/Sitio_de_Fuenterrab%C3%ADa=Sitio de Fuenterrabía
+H: Quedaron unos trescientos. No se rindieron.
+C: Un ejército francés de miles de hombres rodeó la ciudad por tierra y por mar. Se dice que cayeron 16.000 proyectiles dentro de las murallas y que solo sobrevivieron trescientas personas, casi todas mujeres y niños.
+S: El asedio de 1638 está documentado. Las cifras son redondas y conviene tomarlas con cautela. Cada septiembre, el Alarde celebra que la ciudad resistió. La patrona es la Virgen de Guadalupe, que tiene su santuario en el monte Jaizkibel.
+P: La isla de los Faisanes, donde se firmó la paz, está a un paso. También tiene ficha.
+
+# san-sebastian-1813|La ciudad que quemaron sus aliados|historia|doc|1813|31 de agosto de 1813|San Sebastián|Guipúzcoa|43.3240,-1.9845,m|Asedio de San Sebastián|incendio,wellington,napoleón,sensible|
+H: Entraron a liberarla y ardió durante siete días.
+C: Las tropas británicas y portuguesas tomaron San Sebastián, ocupada por los franceses. Después la saquearon. Un soldado inglés señaló una casa en llamas y le dijo a un vecino: «Recuérdalo, mañana todas estarán así».
+S: Hubo asesinatos y violaciones, contados por testigos. Se destruyeron unos seiscientos edificios y se salvó un puñado de casas. El Ayuntamiento y los vecinos publicaron un manifiesto contra la conducta de las tropas. Los supervivientes se reunieron en Zubieta y decidieron reconstruir la ciudad.
+P: La calle que se salvó lleva la fecha: 31 de Agosto.
+
+# lope-aguirre|Lope de Aguirre, el traidor que se hizo príncipe|historia|doc|1561|1561|Oñati|Guipúzcoa|43.0050,-2.4300,z|Lope de Aguirre|conquista,rebelión,fantasma|
+H: Firmó una carta al rey con su apodo: «el Traidor».
+C: Buscaba El Dorado por el Amazonas. Acabó matando a sus jefes, declarando la guerra a Felipe II y asesinando a su propia hija antes de que lo atraparan. En Venezuela, los fuegos fatuos son su alma y la de sus hombres.
+S: La rebelión está documentada. El 23 de marzo de 1561 hizo firmar a 186 hombres una declaración que lo proclamaba príncipe del Perú, y el 26 de octubre lo mataron. Se suele decir que nació en Araotz, en Oñati, pero un cronista del siglo XVI lo hace de Aramaio, en Álava.
+P: De una de las expediciones más crueles salieron una película y varias novelas.
+
+# barco-benidorm|El barco sin tripulación de Benidorm|historia|doc|1740|15 de marzo de 1740|Benidorm|Alicante|38.5340,-0.1310,m|Benidorm|barco,virgen,fuego,archivo|https://es.hispanopedia.com/wiki/Virgen_del_Sufragio=Virgen del Sufragio, con los expedientes de Simancas (Hispanopedia);https://elespanol.com/alicante/vivir/20211116/virgen-sufragio-benidorm-resurgio-cenizas-50-anos-representacion/627438081_0.html=La Virgen que resurgió de las cenizas (El Español, 2021)
+H: Llegó a la deriva y sin nadie a bordo. Lo quemaron por miedo.
+C: Temían que la tripulación hubiera muerto de peste y prendieron fuego al barco sin sacar nada. Entre las cenizas, unos niños que buscaban clavos encontraron intacta una imagen de la Virgen.
+S: El barco existió. En 1963, Pere Maria Orts encontró los expedientes en el archivo de Simancas. Unos marineros lo remolcaron a la playa, hubo una investigación y se quemó el 5 de abril de 1740 por orden de la autoridad. Se aprovechó hasta el hierro de las cenizas. El hallazgo de los niños pertenece a la tradición.
+P: De la tripulación no sabemos nada.
+
+# cueva-calaveras|Doce calaveras y un rey moro|tesoros|ley|1768|1768|Benidoleig|Alicante|38.7917,-0.0325,z|Benidoleig|cueva,tesoro,calaveras|https://www.cuevascastellon.uji.es/articulos/paisatgeiconflictesocial_covesillegendesvalencianes.pdf=Joan Borja, coves i llegendes valencianes, en valenciano;https://www.valenciabonita.es/2018/05/06/cueva-de-las-calaveras/=Cueva de las Calaveras (Valencia Bonita)
+H: Buscaban agua y encontraron doce muertos.
+C: Un rey moro se escondió en la cueva con su tesoro y ciento cincuenta mujeres, huyendo del Cid, y nadie salió. El tesoro sigue encantado. Para conseguirlo hace falta un ritual con un gato y vencer a un gigante armado con una maza.
+S: Lo del ritual ya lo contaba Gaspar Escolano en 1611. En 1768 aparecieron doce calaveras, y de ahí el nombre. Cavanilles escribió que debían de ser de campesinos que murieron buscando agua. La cueva estuvo habitada en la prehistoria y sirvió de polvorín en la Guerra Civil. Hoy se visita.
+P: El tesoro de verdad era el agua.
+
+# canelobre|El taller de aviones escondido en una cueva|naturaleza|doc|1936|1936-1939|Busot|Alicante|38.5103,-0.4114,e|Cuevas de Canelobre|cueva,guerra civil,aviones,tesoro|https://elespanol.com/alicante/vivir/20220919/sagrada-familia-alicante-cueva-bovedas-altas-espana/703929672_0.html=Las cuevas del Canelobre (El Español, 2022);https://www.cuevascastellon.uji.es/articulos/paisatgeiconflictesocial_covesillegendesvalencianes.pdf=Joan Borja, coves i llegendes valencianes, en valenciano
+H: Bajo una bóveda de setenta metros se reparaban aviones.
+C: En la montaña llamada Cabeçó d’Or hay un tesoro morisco. Quien lo coge, muere.
+S: El oro no ha aparecido, pero la cueva guardó otro secreto. Durante la Guerra Civil, el bando republicano la usó como taller de aviación y abrió el túnel por el que hoy entran los visitantes. Lo del descubrimiento por los árabes en el siglo X se repite mucho; no hemos encontrado en qué documento se basa.
+P: La estalagmita que da nombre a la cueva parece un candelabro.
+
+# llop-mari|El último lobo marino de Tabarca|criaturas|ley|1890|Finales del siglo XIX, según la leyenda|Alicante|Alicante|38.1650,-0.4800,m|Isla de Tabarca|foca monje,cueva,isla|https://alicanteplaza.es/pirates-presoners-llops-marins-i-sara-montiel-tots-els-mites-de-la-placa-gran-de-tabarca=Los mitos de la plaza Gran de Tabarca (Alicante Plaza), en valenciano;https://www.cuevascastellon.uji.es/articulos/paisatgeiconflictesocial_covesillegendesvalencianes.pdf=Joan Borja, coves i llegendes valencianes, en valenciano
+H: Aulló tres días y tres noches.
+C: Una pareja de lobos marinos se refugió en una cueva de la isla para tener a su cría. Los pescadores temían por las redes y los atacaron de noche. La hembra murió. El macho lloró tres días hasta morir también. Algunas noches de luna llena todavía se le oye.
+S: El «llop marí» es la foca monje, que vivió en estas costas y hoy está en peligro de extinción. Hay cuevas con el mismo nombre en El Campello y Xàbia. La historia se cuenta como leyenda; no conocemos una fecha comprobada para la última foca de la isla.
+P: A veces el monstruo del cuento era la víctima.
+
+# sant-jordi-alcoi|El día equivocado de san Jorge en Alcoy|fe|ley|1276|1276|Alcoy|Alicante|38.6985,-0.4735,m|Al-Azraq|batalla,santo,fiesta|https://www.uv.es/pedrose/historia1.html=Orígenes de la fiesta de Alcoy (Universitat de València);https://es.wikipedia.org/wiki/Moros_y_Cristianos_de_Alcoy=Moros y Cristianos de Alcoy
+H: La fiesta celebra el 23 de abril. La batalla pudo ser el 5 de mayo.
+C: El caudillo Al-Azraq atacó Alcoy durante la misa. Sobre las almenas apareció un jinete en un caballo blanco que disparaba flechas. Los cristianos reconocieron a san Jorge; los musulmanes, a un guerrero sagrado. Una flecha mató a Al-Azraq.
+S: El ataque de 1276 y la muerte del caudillo son históricos. Investigaciones recientes lo sitúan el 5 de mayo, y no el día del santo. La fiesta con compañías de moros y cristianos está descrita en 1668, casi cuatro siglos después.
+P: Al-Azraq significa «el Azul», por el color de sus ojos.
+
+# lirios-alcoi|La Virgen dentro de los lirios|fe|fe|1653|21 de agosto de 1653|Alcoy|Alicante|38.6611,-0.5098,m|Virgen de los Lirios|lirios,virgen,montaña|https://aquimediosdecomunicacion.com/2022/09/06/prodigios-en-las-boscosas-alturas=Prodigios en las boscosas alturas (Aquí, 2022)
+H: Miró el bulbo de un lirio y vio una figura.
+C: El clérigo Antoni Bonaventura Guerau paseaba por la Font Roja días después de predicar sobre «el lirio entre las espinas». Encontró lirios blancos entre las aliagas. Al mirar los bulbos, vio en ellos la imagen de la Virgen.
+S: Se abrió un proceso que llegó hasta Felipe IV. El momento importa: España discutía con pasión sobre la Inmaculada, y Guerau la defendía. Hoy llamaríamos pareidolia a ver figuras en formas naturales, aunque el milagro es cuestión de fe.
+P: El bosque de la Font Roja merece el viaje con lirios o sin ellos.
+
+# stanbrook|El último barco de Alicante|historia|doc|1939|28 de marzo de 1939|Alicante|Alicante|38.3385,-0.4880,z|Stanbrook|guerra civil,exilio,barco,sensible|
+H: Iba a cargar naranjas y azafrán. Se llevó a la gente.
+C: El capitán Archibald Dickson vio a miles de refugiados en el puerto. Le habían prohibido evacuar civiles. Dejó subir a todos los que cupieron y puso rumbo a Orán.
+S: Fue la última gran evacuación republicana desde Alicante. Zarpó con 2.638 personas a bordo. Más de 15.000 quedaron después atrapadas en el puerto y acabaron en campos de concentración. Un submarino alemán hundió el Stanbrook en noviembre de ese mismo año. Dickson murió en el naufragio.
+P: Otro barco, el triple de grande, salió horas después con unas treinta personas.
+
+# barbudo|Jaime el Barbudo, entre bandido y soldado|crimen|doc|1824|1783-1824|Crevillent|Alicante|38.2480,-0.8100,z|Jaime el Barbudo|bandolero,sierra,cueva|https://www.cuevascastellon.uji.es/articulos/paisatgeiconflictesocial_covesillegendesvalencianes.pdf=Joan Borja, coves i llegendes valencianes, en valenciano
+H: Mató a un bandolero y tuvo que hacerse bandolero.
+C: Jaime Alfonso guardaba una finca en Catral cuando mató al Zurdo de un trabucazo. La banda juró vengarse y él se echó al monte. En la sierra de Crevillent todavía hay cuevas con su nombre.
+S: Nació en Crevillent en 1783. Luchó contra los franceses, volvió a robar y murió ahorcado en Murcia el 5 de julio de 1824. Como otros bandoleros, pasó a las novelas mejorado.
+P: Un pastor, un soldado y un bandido en cuarenta años.
+
+# agramonte|El hotel que nunca abrió: Agramonte|casas|ley|1939|1939-1978|Tarazona|Zaragoza|41.8150,-1.8150,z|Tarazona|sanatorio,moncayo,ruina|https://zaguan.unizar.es/record/106516/files/TAZ-TFG-2018-4892.pdf=Trabajo sobre lugares de misterio de Zaragoza (Universidad de Zaragoza, 2018);https://www.enjoyzaragoza.es/sanatorio-de-agramonte/=Sanatorio de Agramonte (Enjoy Zaragoza)
+H: Iba a ser un hotel de lujo. Llegaron los tuberculosos.
+C: Quienes se acercan a las ruinas del Moncayo hablan de ruidos y presencias, en el edificio y en el cementerio de al lado.
+S: La Guerra Civil paró las obras del hotel. En 1939 abrió como sanatorio para enfermos de tuberculosis, atendido por las Hermanas de la Caridad de Santa Ana, y cerró en 1978. Los relatos de fantasmas aparecen en prensa y blogs recientes. No hemos encontrado ninguno de cuando funcionaba.
+P: Está vallado y en ruina. Se mira desde fuera.
+
+# poltergeist-gracia|Los muebles que se movían en Gràcia|casas|abi|1935|10 de febrero de 1935|Barcelona|Barcelona|41.3990,2.1575,m|Villa de Gracia|poltergeist,piso,policía|https://beteve.cat/va-passar-aqui/poltergeist-a-gracia/=El poltergeist de Gràcia (betevé), en catalán;https://www.foreverbarcelona.com/haunted-barcelona-houses-places/=Lugares encantados de Barcelona (Forever Barcelona), en inglés
+H: Un tercer piso, una familia y golpes noche tras noche.
+C: Los muebles se movían y las lámparas se encendían solas en el 43 de la calle Francisco Giner. Vino la policía. Se llegó a contar que granizó dentro del patio.
+S: Hay que leerlo con cautela: las dos fuentes que hemos leído son un programa local que entrevista a una parapsicóloga y una web de rutas. Ambas apuntan al hijo adolescente de la familia. La familia se marchó y los ruidos cesaron. No hemos podido leer la prensa de 1935.
+P: Si te pasara a ti, ¿a quién llamarías primero?
+
+# emparedada-ubeda|La emparedada de la Casa de las Torres|casas|ley|1550|Siglo XVI, según la leyenda|Úbeda|Jaén|38.0105,-3.3745,m|Casa de las Torres|emparedada,palacio,novela|https://www.rutasliterariasjaen.es/?p=2844=La Casa de las Torres (Rutas literarias de Jaén);https://revistas.uned.es/index.php/ETFVII/article/download/2414/2287/5668=Arsenio Moreno, El palacio ubetense del siglo XVI (2003)
+H: Aparecieron unos restos en una obra. La ciudad les puso nombre.
+C: Andrés Dávalos vistió a su mujer, Ana de Orozco, con un hábito de monja. Le puso un rosario en las manos y la emparedó viva.
+S: Se cuenta que a principios del siglo XX unas obras sacaron a la luz el cadáver de una mujer. Dávalos existió y fue el promotor del palacio. Un estudio histórico detallado del edificio no menciona ni el crimen ni el hallazgo. Antonio Muñoz Molina llevó la historia a «El jinete polaco».
+P: Hoy es una escuela de arte.
+
+# villasinda|Pamela-Leonor y la trampa de clavos|casas|ley|1945|Años cuarenta|León|León|42.5990,-5.5690,m||palacio,hotel,asesina|https://www.diariodeleon.es/cultura/250530/2049614/ajetreada-historia-palacio-villasinda.html=La ajetreada historia del palacio de Villasinda (Diario de León, 2025);https://www.diariodeleon.es/articulo/cultura/la-ciudad-de-las-almas-en-pena/201712170500001732316.html=La ciudad de las almas en pena (Diario de León, 2017)
+H: Los clientes del hotel oían pasos. Una mujer cruzaba la habitación.
+C: Pamela-Leonor, hermanastra de un conde, atraía a los jóvenes a su cama y después los hacía caer en una trampa llena de clavos. Uno la arrastró con él al foso.
+S: El palacio de Villasinda es del siglo XVII. Un incendio lo destruyó casi entero en 1907 y solo quedaron las dos torres. En los años cuarenta era el Hotel París, y de entonces vienen los relatos, reunidos por el coleccionista Pepe Muñiz. El propio periódico que los publicó avisa de que son difíciles de comprobar.
+P: ¿Cuánto influye saber la leyenda antes de oír unos pasos?
+
+# retrato-cervantes|La cara falsa de Cervantes|fraudes|dis|1910|1910-1911|Madrid|Madrid|40.4150,-3.6909,m|Real Academia Española|cervantes,retrato,academia|https://ojs.uv.es/index.php/IMAGO/article/download/9100/9084=Los retratos de Cervantes (Imago, Universitat de València)
+H: Todos sabemos cómo era Cervantes. En realidad, nadie lo sabe.
+C: En 1910 el restaurador José Albiol dio a conocer un cuadro con dos letreros: el nombre de Cervantes y la firma de Juan de Jáuregui, con fecha de 1600. Encajaba con lo que el escritor había contado de sí mismo.
+S: La Academia lo aceptó como regalo y lo colgó en su salón de actos. Albiol fue propuesto para una plaza de profesor. Varios cervantistas dudaron desde el principio, y el estudio que hemos leído da el retrato por falso. Hay al menos otras cinco caras de Cervantes sin fundamento.
+P: Busca su retrato en internet y mira cuál sale primero.
+
+# frailes-envenenadores|El bulo del agua envenenada|crimen|exp|1834|17 de julio de 1834|Madrid|Madrid|40.4128,-3.7069,m|Matanza de frailes en Madrid de 1834|bulo,cólera,convento,sensible|https://theobjective.com/cultura/2024-11-17/bulos-historia-espana-madrid/=Bulos en la historia de Madrid (The Objective, 2024)
+H: La ciudad enfermaba. Alguien dijo que los frailes habían envenenado las fuentes.
+C: El cólera mataba a cientos de personas al día. Un rumor señaló a los religiosos, sobre todo a los jesuitas. La multitud asaltó los conventos.
+S: Murieron 73 frailes en unas doce horas. No había veneno: el cólera se transmite por el agua contaminada, algo que entonces no se sabía. Hubo 79 procesados y dos ejecuciones, por robo y no por asesinato. Los historiadores siguen discutiendo si fue un estallido espontáneo o hubo alguien detrás.
+P: El agua sí mataba. La explicación era otra.
+
+# caramelos-envenenados|Los caramelos envenenados que no existieron|crimen|exp|1936|4 de mayo de 1936|Madrid|Madrid|40.4606,-3.7000,z|Tetuán (Madrid)|bulo,república,convento,sensible|https://theobjective.com/cultura/2024-11-17/bulos-historia-espana-madrid/=Bulos en la historia de Madrid (The Objective, 2024);https://difp.ie/volume-4/1936/disturbances-in-madrid/1703=Informe del diplomático irlandés Leopold Kerney en Madrid, mayo de 1936, en inglés
+H: Un rumor sobre caramelos acabó con iglesias ardiendo.
+C: Se dijo que unas monjas y unas señoras repartían caramelos envenenados a los niños. Varios habrían muerto.
+S: Lo desmintieron el ministro de la Gobernación y las propias organizaciones socialistas y comunistas de Madrid. No sirvió. Según el diplomático irlandés Leopold Kerney, ardieron cinco iglesias y dos conventos, y mucha gente seguía creyéndolo. Hubo decenas de heridos y mujeres apaleadas por la calle.
+P: Compáralo con el bulo del agua de 1834. Cambian los caramelos, no la historia.
+
+# falso-modena|El falso príncipe de Módena|fraudes|doc|1749|1748-1750|Ceuta|Ceuta|35.8890,-5.3160,m|Ceuta|impostor,príncipe,fuga|https://elfarodeceuta.es/nuestro-pequeno-nicolas/=El falso príncipe de Ceuta (El Faro de Ceuta);https://en.wikipedia.org/wiki/Charles_de_Tubi%C3%A8res_de_Caylus=El impostor en la Martinica (Wikipedia, en inglés);https://reunido.uniovi.es/index.php/CESXVIII/article/download/12531/11493/24471=Reseña de Impostores, de Antonio Calvo Maturana (2017)
+H: Lo descubrió un periódico: el duque de verdad estaba en otra parte.
+C: En 1748 un joven desembarcó en la Martinica con otro nombre. Pronto dijo ser Hércules de Este, heredero de Módena. Vivió a cuerpo de rey y pasó a Portugal y a España. Lo detuvieron en Sevilla y en mayo de 1749 lo desterraron a Ceuta.
+S: Allí vivió con cierto trato de favor, hasta que las noticias de la Gaceta dejaron su historia sin sentido. El final no está claro. Una crónica ceutí dice que huyó en barco y llegó a Roma. El historiador Antonio Calvo Maturana, según la reseña de su libro, lo cree francés y preso casi cuarenta años en el Peñón de Vélez.
+P: Dos finales para el mismo impostor. ¿Cuál te crees?
+
