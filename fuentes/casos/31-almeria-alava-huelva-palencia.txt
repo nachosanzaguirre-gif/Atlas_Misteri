@@ -1,0 +1,173 @@
+# terremoto-1522|El terremoto que borró Almería|naturaleza|doc|1522|22 de septiembre de 1522|Almería|Almería|36.8410,-2.4660,z|Terremoto de Almería de 1522|terremoto,catedral,ciudad|
+H: La ciudad se cayó entera. La Alhambra se agrietó, a más de cien kilómetros.
+C: Aquel día el suelo destrozó Almería y otras ochenta poblaciones. Cayó casi todo el barrio de la Almedina, parte de la Alcazaba y la mezquita mayor convertida en catedral.
+S: Se le calcula una magnitud de entre 6,8 y 7, aunque entonces no había aparatos para medirla. Murieron al menos 2.500 personas, según las estimaciones. El obispo decidió levantar otra catedral en un sitio nuevo: es la de hoy, con aspecto de fortaleza.
+P: La Almería que paseas existe porque la anterior se hundió.
+
+# flechas-vera|La flecha que eligió dónde vivir|leyendas|ley|1518|Terremoto del 9 de noviembre de 1518|Vera|Almería|37.2470,-1.8730,z|Vera (Almería)|terremoto,flechas,fundación|https://es.wikipedia.org/wiki/Cerro_del_Esp%C3%ADritu_Santo_(Vera)=Cerro del Espíritu Santo, la Vera desaparecida
+H: Tres arqueros dispararon. Donde cayó la flecha se levantó el pueblo.
+C: Vera estaba en lo alto del cerro del Espíritu Santo. Un terremoto la destruyó de noche y mató a unas 150 personas. Los supervivientes pidieron permiso al rey y dejaron la decisión a sus arcos.
+S: El terremoto y el traslado son históricos. La flecha es relato popular: el sitio nuevo se eligió por motivos defensivos y se trazó en cuadrado, con murallas y ocho torres. La ciudad vieja sigue bajo el cerro.
+P: ¿Dónde caería la flecha si la lanzaras tú desde el castillo?
+
+# pantano-nijar|El pantano que se llenó de barro|fraudes|doc|1850|Inaugurado el 8 de mayo de 1850|Níjar|Almería|36.9842,-2.1611,e|Embalse de Isabel II|presa,ruina,accionistas|
+H: Un millar de accionistas pagó una presa en uno de los lugares más secos de España.
+C: La empresa prometía regar 18.000 hectáreas. La reina le prestó su nombre y hubo inauguración con autoridades, pero faltaba el ayuntamiento de Níjar, que nunca quiso la obra. El muro ni siquiera estaba acabado.
+S: En poco más de una década, los sedimentos ocupaban casi la mitad del embalse. Casi ningún accionista tenía relación con la provincia. Un estudio lo llama «empresa frustrada». No hay pruebas de que fuera una estafa desde el principio.
+P: ¿Mala suerte, malos cálculos o ganas de creer?
+
+# espada-boabdil|La espada que Boabdil tiró al mar|tesoros|ley|1494|Octubre de 1494, según la leyenda|Adra|Almería|36.7480,-3.0220,z|Adra|boabdil,espada,mar|
+H: El último rey de Granada se despidió desde un barco. Se dice que dejó algo en el agua.
+C: Boabdil partió de Adra hacia Fez casi tres años después de entregar Granada. Ya en el mar, miró por última vez la costa y arrojó su espada.
+S: La partida desde Adra figura en un borrador de carta del secretario real Hernando de Zafra. Lo de la espada es leyenda. Hay varias atribuidas a Boabdil en museos y ninguna se encontró en Adra.
+P: Tiene un suspiro en Granada y una espada en Adra. ¿Qué más perdió por el camino?
+
+# juegos-purchena|Las olimpiadas del rey morisco|historia|doc|1569|1569|Purchena|Almería|37.3490,-2.3610,z|Purchena|moriscos,juegos,rebelión|https://es.wikipedia.org/wiki/Juegos_Moriscos_de_Aben_Humeya=Juegos Moriscos de Aben Humeya
+H: En plena guerra, un rey rebelde organizó unos juegos.
+C: Aben Humeya había levantado a los moriscos contra Felipe II. En Purchena convocó pruebas de lucha, carrera, salto, honda y tiro con arco, y también de danza y canto.
+S: Los describió Ginés Pérez de Hita, un cronista que mezclaba historia y literatura, así que los detalles hay que tomarlos con cuidado. En 1570 Juan de Austria recuperó Purchena y los moriscos fueron expulsados. El pueblo volvió a celebrar los juegos en 1993.
+P: ¿Qué celebraban, si estaban a punto de perderlo todo?
+
+# bombardeo-almeria|La venganza de Hitler sobre Almería|historia|doc|1937|31 de mayo de 1937|Almería|Almería|36.8330,-2.4500,z|Bombardeo de Almería|guerra civil,barcos,sensible|
+H: Un acorazado y cuatro destructores alemanes dispararon contra una ciudad con la que Alemania no estaba en guerra.
+C: Dos días antes, aviones republicanos habían atacado el acorazado Deutschland en Ibiza. Hitler ordenó la represalia y eligió Almería.
+S: Murieron 31 personas, hubo unos 150 heridos y se destruyeron unos 200 edificios. El barco principal fue el Admiral Scheer. El ataque está documentado.
+P: Fue una represalia contra gente que no había tenido nada que ver.
+
+# cristo-escucha|El Cristo que decía «escucha»|fe|fe|1900|Tradición oral|Almería|Almería|36.8382,-2.4673,z|Catedral de Almería|cristo,voz,pared,fuente-debil|https://matadornetwork.com/es/8-leyendas-de-almeria-que-probablemente-no-conocias/=Eva Castillo, Leyendas de Almería (Matador, 2019)
+H: Una palabra salía de la pared, siempre la misma.
+C: En una casa de Almería se oía decir «escucha». Al final abrieron el muro y apareció una talla de Cristo que alguien había emparedado.
+S: Solo lo hemos encontrado en una página divulgativa. Según ella, la imagen original se destruyó en la Guerra Civil y la actual es de Jesús de Perceval, el pintor que hizo famoso el indalo. No hemos dado con un documento del hallazgo.
+P: Tallas escondidas que alguien descubre siglos después hay por toda España. Que hablen es menos común.
+
+# cristo-dalias|El fuego después de los cohetes|fe|doc|1993|19 de septiembre de 1993|Dalías|Almería|36.8210,-2.8700,z|Dalías|incendio,cristo,cohetes|
+H: Miles de cohetes para recibir al Cristo. Después ardió la iglesia.
+C: Dalías lanza miles de cohetes durante la procesión del Cristo de la Luz. En 1993, al terminar, un incendio destruyó el interior del templo y dañó muchísimo la imagen.
+S: La restauración de la iglesia duró diez años. La fuente que hemos leído no dice qué causó el fuego. La fiesta sigue celebrándose el tercer domingo de septiembre.
+P: La ficha no culpa a los cohetes, porque no hemos encontrado quien lo pruebe.
+
+# silo-okina|El silo de Okina, donde nacen las tormentas|naturaleza|ley|1900|Tradición oral|Bernedo|Álava|42.7600,-2.5600,z|Oquina|sima,mari,tormenta,toro|https://pyrenaica.emf.eus/wp-content/uploads/aldizkariak/298/artikulua_6262.pdf=Josu Granja, Mitología del silo de Okina (revista Pyrenaica);https://www.eusko-ikaskuntza.eus/PDFAnlt/folkl/020027079r.pdf=Gerardo López de Guereñu, Folklore de la montaña alavesa (Anuario de Eusko Folklore, 1963);https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/245_1956_barandiaran_tradiciones-y-leyendas-pdf=José Miguel de Barandiarán, Tradiciones y leyendas (1956)
+H: Las nubes entran por la boca de la sima y salen convertidas en piedra.
+C: En esta sima de los montes de Vitoria vive Mari, según unos. Si tiras una piedra, sale un toro rojo. En el fondo hay un becerro de oro. Una joven se arrojó dentro y sus pendientes aparecieron en una fuente.
+S: Es una cavidad de unos 32 metros. Tres trabajos distintos recogen sus leyendas. López de Guereñu cuenta que los vecinos la taparon y volvió a abrirse. Las historias de objetos que reaparecen en una fuente se repiten en muchas simas.
+P: Si vas, no tires piedras. Por el toro y por quien pueda estar abajo.
+
+# toro-arluzea|El toro de oro del carbonero|tesoros|ley|1900|Tradición oral|Arraia-Maeztu|Álava|42.7400,-2.5450,z|Arlucea|toro,cueva,carbonero|https://www.eusko-ikaskuntza.eus/PDFAnlt/folkl/020027079r.pdf=Gerardo López de Guereñu, Folklore de la montaña alavesa (Anuario de Eusko Folklore, 1963);https://pyrenaica.emf.eus/wp-content/uploads/aldizkariak/298/artikulua_6262.pdf=Josu Granja, Mitología del silo de Okina (revista Pyrenaica)
+H: Vio un toro de oro y fue a contarlo. Ese fue su error.
+C: Un carbonero entró en una cueva del monte Kapildui y encontró un toro dorado. Avisó al pueblo, subieron todos y allí no había nada. Los vecinos quisieron lincharlo.
+S: López de Guereñu la sitúa en Arluzea. Barandiarán recogió otra versión en la que el carbonero es de Berrozi y simplemente huye. La cueva se llama del Toro.
+P: ¿Qué habrías hecho tú: callarte o contarlo?
+
+# ballena-korres|La ballena de Korres|pueblos|ley|1900|Tradición oral|Arraia-Maeztu|Álava|42.6981,-2.4333,z|Corres|mote,ballena,crecida,una-fuente|https://www.eusko-ikaskuntza.eus/PDFAnlt/folkl/020027079r.pdf=Gerardo López de Guereñu, Folklore de la montaña alavesa (Anuario de Eusko Folklore, 1963)
+H: Una ballena bajaba por el río, en plena montaña de Álava.
+C: Una crecida arrastró un odre de vino. Los vecinos lo vieron flotar y creyeron que era una ballena. Desde entonces los llaman «balleneros».
+S: Es un cuento para explicar un mote. Se cuentan otros parecidos de pueblos vecinos en muchas comarcas de España, casi siempre contados por el pueblo de al lado. En Korres hay además una cueva de la Ballena.
+P: ¿Cómo llaman al tuyo en el pueblo de al lado?
+
+# una-san-fausto|La uña robada de san Fausto|fe|fe|1558|Culto documentado en 1558|Campezo|Álava|42.6738,-2.4041,z|Bujanda|reliquia,viento,robo|https://www.eusko-ikaskuntza.eus/PDFAnlt/folkl/020027079r.pdf=Gerardo López de Guereñu, Folklore de la montaña alavesa (Anuario de Eusko Folklore, 1963)
+H: Se llevó una uña del santo y el viento no paró hasta que la devolvió.
+C: La ladrona era una anciana de Labraza. También se cuenta que dos guardas intentaron desnudar la imagen del santo y quedaron ciegos.
+S: En Bujanda se guarda el cuerpo de san Fausto Labrador, que la tradición considera incorrupto. Su cofradía ya existía en 1558. En 1596 un matrimonio regaló un relicario de plata en agradecimiento por el nacimiento de su hija. Los castigos son tradición oral recogida en 1963.
+P: Robar reliquias fue una costumbre muy extendida. Aquí funcionó la devolución.
+
+# amilamias-lezao|Las amilamias de Lezao|criaturas|ley|1900|Tradición oral|Salvatierra/Agurain|Álava|42.8278,-2.3719,z|Arrízala|amilamia,cueva,peine,una-fuente|https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/245_1956_barandiaran_tradiciones-y-leyendas-pdf=José Miguel de Barandiarán, Tradiciones y leyendas (1956)
+H: Rubias, tímidas y capaces de sacar harina de un cedazo vacío.
+C: Viven en la gruta de Lezao, en la sierra de Entzia, junto a un estanque que usan como espejo. Huyen de los hombres y a veces ayudan a los pobres. Un pastor las sorprendió peinándose con un peine de oro.
+S: Barandiarán toma el relato de Federico Baraibar, que estudió las palabras propias de Álava. Las amilamias son parientes de las lamias vascas. El texto no cuenta qué ocurrió con el pastor.
+P: Cerca está el dolmen de Sorginetxe, la casa de las brujas. Buen vecindario.
+
+# judimendi|La promesa del Monte de los Judíos|historia|doc|1492|1492-1952|Vitoria-Gasteiz|Álava|42.8475,-2.6600,z|Judimendi|judíos,cementerio,promesa|
+H: Vitoria prometió no construir en un cementerio. Más de cuatro siglos después, alguien se lo recordó.
+C: Al ser expulsados, los judíos de Vitoria cedieron su cementerio a la ciudad con una condición: que nadie edificara ni labrara allí. En el siglo XX el ayuntamiento quiso usar el terreno. La comunidad judía de Bayona protestó.
+S: El ayuntamiento dio marcha atrás y plantó árboles. En 1952 firmó con el Consistorio de Bayona un acuerdo que sustituía al de 1492. Hoy es un parque con olivos y una escultura de la artista israelí Yaël Artsi, instalada en 2004.
+P: ¿Cuántas promesas de hace cinco siglos siguen cumpliéndose?
+
+# epona-markinez|La amazona de la cueva de Santa Leocadia|simbolos|dis|1000|Fecha discutida|Bernedo|Álava|42.7010,-2.5650,z|Marquínez|cueva,relieve,epona|
+H: Una mujer a caballo tallada en una cueva. Quién es depende de a quién preguntes.
+C: En la peña Askana, junto a Markinez, hay dos relieves toscos: una mujer montada y un hombre de pie. Se han interpretado como Epona, la diosa celta de los caballos, y uno de sus fieles.
+S: El artículo que hemos leído los considera anteriores a la cristianización, pero también los sitúa entre las cuevas medievales de Álava. La identificación con Epona es una interpretación, no hay inscripción que la confirme. Una verja los protege.
+P: Sin un nombre escrito, ¿verías una diosa o una vecina a caballo?
+
+# zapatero-cinta|El zapatero y la Virgen de la Cinta|fe|fe|1400|Siglo XV, según la tradición|Huelva|Huelva|37.2779,-6.9442,e|Santuario de Nuestra Señora de la Cinta|zapatero,cinta,colón|
+H: El Niño Jesús va desnudo, pero con zapatos. Hay un motivo.
+C: Juan Antonio, un zapatero de Huelva, regalaba calzado a los niños pobres. Un día le dio un dolor fuerte en el costado. Invocó a la Virgen, apareció una cinta, se la ciñó y el dolor se fue. Un amigo pintó la escena y puso zapatos al Niño.
+S: Es la leyenda de la patrona de Huelva, contada en los azulejos del santuario. Lo de Colón tiene más base: el 3 de marzo de 1493, en plena tormenta, hizo el voto de peregrinar hasta aquí.
+P: Busca los zapatos en el cuadro.
+
+# hallazgo-rocio|La Virgen que volvió sola a la marisma|fe|fe|1400|Siglo XV, según la leyenda|Almonte|Huelva|37.1313,-6.4830,e|Virgen del Rocío|virgen,cazador,marisma|
+H: Un hombre entró en un zarzal donde solo entraban las fieras.
+C: Encontró una imagen de la Virgen sobre el tronco de un árbol, vestida de lino. La cargó hacia Almonte y se durmió por el camino. Al despertar, no estaba: había vuelto a su árbol. Allí le hicieron una ermita.
+S: Lo cuentan las reglas de la hermandad de Almonte de 1758. Otra versión da nombre al cazador, Gregorio Medina, y lo hace de Villamanrique. El culto es más antiguo que la leyenda: en 1349 ya se dejaba dinero para una obra en Santa María de las Rocinas.
+P: Dos pueblos, dos descubridores. ¿A quién le conviene cada versión?
+
+# ayamonte-1755|El día que el mar entró en Ayamonte|naturaleza|doc|1755|1 de noviembre de 1755|Ayamonte|Huelva|37.2130,-7.4070,z|Ayamonte|maremoto,terremoto,sensible|https://es.wikipedia.org/wiki/Terremoto_de_Lisboa_de_1755=Terremoto de Lisboa de 1755
+H: Pasó el terremoto. Media hora larga después llegó el agua.
+C: El mar y el Guadiana se salieron, cubrieron la marisma y entraron por las calles. Cuando todo parecía terminado, vino lo peor.
+S: Un informe de la época habla de más de mil muertos o desaparecidos en Ayamonte y de cuatrocientos en Lepe. El recuento oficial de toda España es menor, 1.275, así que las cifras no encajan. Isla Cristina empezó a poblarse de forma estable a partir de aquel terremoto.
+P: Si en la costa notas un temblor largo, aléjate del mar y sube.
+
+# tharsis-nombre|El pueblo bautizado como Tartessos|arqueologia|doc|1853|Desde 1853|Alosno|Huelva|37.5997,-7.1200,z|Cuenca minera de Tharsis-La Zarza|tartessos,minas,nombre|
+H: Un ingeniero francés buscaba cobre y encontró un nombre.
+C: Ernest Deligny visitó la sierra de Alosno en 1853 y vio que allí había habido minería antigua. Decidió que aquellas minas debían recuperar su nombre y las llamó Tharsis.
+S: El nombre es del siglo XIX, no una herencia directa de la Antigüedad. La minería sí es muy antigua: en Cabezo Juré, en el mismo término, se han excavado fundiciones prehistóricas de cobre. Que esto fuera la Tartessos de los textos no está demostrado.
+P: Un topónimo puede parecer una prueba y ser una decisión de empresa.
+
+# corta-atalaya|Corta Atalaya, el agujero de Riotinto|naturaleza|doc|1907|1907-1992|Minas de Riotinto|Huelva|37.7033,-6.6028,e|Corta Atalaya|mina,cráter,agua|
+H: Tiene forma de cráter y no cayó nada del cielo.
+C: Desde el borde parece el impacto de un meteorito: una elipse de más de un kilómetro, con escalones y agua en el fondo.
+S: Lo excavaron personas para sacar cobre. Mide 1.200 metros de largo, 900 de ancho y 345 de profundidad. La Rio Tinto Company empezó en 1907 y la extracción acabó en 1992. Se considera la mina a cielo abierto más grande de Europa.
+P: ¿Cuántas torres de tu ciudad cabrían dentro, una encima de otra?
+
+# mora-curavacas|El pozo que se tragó a la novia|leyendas|ley|1900|Tradición oral|Triollo|Palencia|42.9890,-4.6640,z|Curavacas|lago,amor,moro,una-fuente|https://dialnet.unirioja.es/descarga/articulo/2486349.pdf=Laurentino Ruesga Herreros, Las leyendas del Lago de Curavacas
+H: Se asomó para mirarse en el agua y ya no volvió.
+C: Un moro y una cristiana huían hacia Liébana. Junto al pozo de Curavacas ella se inclinó, resbaló y desapareció. Él vagó por los puertos haciendo penitencia, pidió el bautismo y la Virgen se le apareció junto a una fuente.
+S: El pozo es una laguna glaciar al pie del pico Curavacas. La leyenda tiene versiones que no coinciden en el pueblo: unas llevan al moro a Cardaño y otras a Redondo. Un romance añade que viajó a Roma y fundó un monasterio.
+P: Para llegar hay una buena caminata de alta montaña. Mírate en el agua desde lejos.
+
+# serpiente-curavacas|Diez libras de cera por una serpiente|criaturas|ley|1900|Tradición oral|Velilla del Río Carrión|Palencia|42.9700,-4.7500,z|Cardaño de Arriba|serpiente,lago,voto,una-fuente|https://dialnet.unirioja.es/descarga/articulo/2486349.pdf=Laurentino Ruesga Herreros, Las leyendas del Lago de Curavacas
+H: Perdido en la nieve, de noche, delante de un lago. Y del lago salió algo.
+C: Un carretero de Llánaves dejó a su hijo en el carro y fue a buscar ayuda. Llegó al lago, estalló una tormenta y apareció una serpiente. Prometió cera a san Lorenzo si se salvaba. Al llegar a Cardaño encontró a su hijo sano: lo había llevado un desconocido llamado Lorenzo.
+S: San Lorenzo es el patrón de Cardaño de Arriba. Según Laurentino Ruesga, el pueblo leonés de Portilla de la Reina entregaba cada año cera a Cardaño por aquel voto. No hemos visto documentos del pago.
+P: ¿La leyenda explica el tributo, o el tributo necesitaba una leyenda?
+
+# teja-enrique|El rey niño y la teja|historia|doc|1217|6 de junio de 1217|Palencia|Palencia|42.0110,-4.5360,z|Enrique I de Castilla|rey,accidente,cadáver|https://es.wikipedia.org/wiki/Tariego_de_Cerrato=Tariego de Cerrato, donde se escondió el cadáver
+H: Tenía trece años, jugaba con otros niños y era el rey de Castilla.
+C: Una teja le dio en la cabeza en el palacio del obispo de Palencia. Su tutor, Álvaro Núñez de Lara, escondió el cadáver en el castillo de Tariego para que nadie supiera que el rey había muerto.
+S: La muerte de Enrique I por el golpe es un hecho aceptado y se cuenta como accidente. El secreto duró poco. Su hermana Berenguela se enteró, heredó la corona y la cedió a su hijo, Fernando III, que acabaría uniendo Castilla y León.
+P: Sin aquella teja, el mapa de España podría haber sido otro.
+
+# fuente-recesvinto|El agua que curó a Recesvinto|fe|ley|661|Año 661|Venta de Baños|Palencia|41.9208,-4.4724,e|Iglesia de San Juan de Baños|visigodos,agua,curación|
+H: Al rey le dolía el riñón. Bebió, se curó y mandó hacer una iglesia.
+C: Recesvinto volvía de derrotar a los vascones cuando se detuvo enfermo en Baños de Cerrato. El agua de un manantial lo curó y él levantó el templo de San Juan Bautista como agradecimiento.
+S: La iglesia existe y la lápida del rey la fecha en el año 661. La historia de la curación no tiene respaldo histórico ni arqueológico. La fuente de San Juan sigue junto al templo.
+P: Mira los arcos: las columnas de mármol son reutilizadas y ya eran viejas entonces.
+
+# milagro-fromista|La hostia que no se despegaba|fe|fe|1453|1453|Frómista|Palencia|42.2672,-4.4067,z|Frómista|eucaristía,excomunión,milagro|
+H: El cura tiró, pero la forma seguía pegada al plato.
+C: Pedro Fernández de Teresa pidió un préstamo, no lo devolvió a tiempo y lo excomulgaron. Pagó, pero se calló la excomunión. Más tarde, enfermo, quiso comulgar y la hostia no se soltó de la patena hasta que lo confesó.
+S: Es una tradición que dio a Frómista el sobrenombre de «Villa del Milagro». El prestamista era judío y en este relato no tiene culpa de nada: la falta es del deudor. A la puerta de la casa se enseña la «piedra del milagro».
+P: Un milagro con moraleja: paga y cuéntalo todo.
+
+# caballo-san-telmo|La caída que creó a san Telmo|fe|ley|1220|Siglo XIII|Palencia|Palencia|42.0120,-4.5330,z|Pedro González Telmo|caballo,barro,marineros|
+H: Quiso lucirse delante de toda Palencia. El caballo tenía otros planes.
+C: Pedro González, natural de Frómista, desfilaba para estrenar cargo en la catedral. Espoleó al caballo para arrancar aplausos y acabó en el barro, entre carcajadas. Humillado, dejó los honores y se hizo fraile dominico.
+S: Pedro González Telmo existió y murió en Tui en 1246. La caída la cuentan sus biografías y no podemos comprobarla. Los marineros lo adoptaron como patrón. Aunque todo el mundo lo llama santo, la Iglesia solo lo ha beatificado.
+P: Un patrón del mar nacido en plena Tierra de Campos.
+
+# galerias-astudillo|El laberinto bajo Astudillo|arqueologia|exp|1300|Origen medieval, fecha discutida|Astudillo|Palencia|42.1920,-4.2945,z|Astudillo|galerías,bodegas,subterráneo|
+H: Bajo las calles hay más de dos kilómetros de pasadizos de piedra.
+C: Tienen bóvedas de cañón y apuntadas, bien construidas. Sobre su origen y su uso se han contado toda clase de leyendas.
+S: Los vecinos las han usado siempre para criar vino. El pueblo tiene además bodegas tradicionales excavadas en los cerros. No hemos encontrado un estudio que feche toda la red.
+P: ¿Escondite, vía de escape o la bodega más elegante de Castilla?
+
+# toros-carrion|Los toros que salvaron a las doncellas|leyendas|ley|1100|Alta Edad Media, según la leyenda|Carrión de los Condes|Palencia|42.3380,-4.6020,m|Carrión de los Condes|doncellas,toros,tributo|https://es.wikipedia.org/wiki/Tributo_de_las_cien_v%C3%ADrgenes=El tributo de las cien doncellas, una leyenda
+H: Las llevaban como tributo. Aparecieron unos toros.
+C: Carrión tenía que entregar doncellas a los reyes moros. Unos toros intervinieron a tiempo y quedaron libres.
+S: La iglesia románica de Santa María se relaciona con este milagro. El tributo es una leyenda que apareció siglos después de los hechos, apoyada en un documento falso del siglo XII. Está en el atlas también con Clavijo.
+P: Simancas lo cuenta de otra forma, y allí las doncellas se salvaron solas.
+
+# las-gobas|Cinco siglos en las cuevas de Las Gobas|arqueologia|doc|600|Siglos VI-XI|Condado de Treviño|Burgos|42.6745,-2.6277,e|Las Gobas|cuevas,adn,viruela|https://sciencedaily.com/releases/2024/08/240828154921.htm=El ADN de Las Gobas, Universidad de Estocolmo (2024)
+H: Vivían en la roca, se casaban entre ellos y algunos murieron a golpe de espada.
+C: En Laño hay iglesias, viviendas y tumbas excavadas en la piedra. Una comunidad pequeña resistió allí desde el siglo VI hasta el XI, casi sin mezclarse con nadie.
+S: Un estudio de 2024 analizó el ADN de 39 personas enterradas. Encontró aislamiento, matrimonios entre parientes, heridas probablemente de espada y un caso de viruela parecida a la del norte de Europa. Los autores creen que la enfermedad llegó por Europa y no por el mundo islámico.
+P: ¿Quién los atacó? El ADN cuenta mucho, pero eso no.

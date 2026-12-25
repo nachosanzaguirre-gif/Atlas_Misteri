@@ -880,5 +880,50 @@
    "caballo-veiga",
    "pedra-moura-nocelo"
   ]
+ },
+ {
+  "id": "almeria-desastres",
+  "t": "Almería, tierra de sacudidas",
+  "ic": "moon-star",
+  "dias": 3,
+  "d": "Dos ciudades caídas, un pantano fallido y la última mirada de Boabdil.",
+  "p": [
+   "flechas-vera",
+   "pantano-nijar",
+   "terremoto-1522",
+   "bombardeo-almeria",
+   "cristo-dalias",
+   "espada-boabdil"
+  ]
+ },
+ {
+  "id": "montana-alavesa",
+  "t": "Simas y cuevas de la Montaña Alavesa",
+  "ic": "moon-star",
+  "dias": 2,
+  "d": "Un toro de oro, una ballena de tierra adentro y la boca por donde salen las tormentas.",
+  "p": [
+   "judimendi",
+   "silo-okina",
+   "toro-arluzea",
+   "ballena-korres",
+   "una-san-fausto",
+   "epona-markinez",
+   "las-gobas"
+  ]
+ },
+ {
+  "id": "palencia-prodigios",
+  "t": "Palencia, reyes y prodigios",
+  "ic": "moon-star",
+  "dias": 2,
+  "d": "Un rey muerto por una teja, un agua que cura y una hostia que no se despega.",
+  "p": [
+   "fuente-recesvinto",
+   "teja-enrique",
+   "galerias-astudillo",
+   "milagro-fromista",
+   "toros-carrion"
+  ]
  }
 ]

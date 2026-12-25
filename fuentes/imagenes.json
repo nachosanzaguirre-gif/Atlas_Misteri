@@ -30716,5 +30716,795 @@
 "p": "Carta Puebla de Cervera del Maestre (1235)",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0"
 }
+],
+"terremoto-1522": [
+{
+"f": "Mapa Intensidades Terremoto Almería 1522.png",
+"w": 1800,
+"h": 1300,
+"a": "Almju",
+"l": "CC BY-SA 4.0",
+"p": "Mapa de Intensidades del terremoto de Almería de 1522",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"flechas-vera": [
+{
+"f": "Cerro Espiritu Santo 1999.jpg",
+"w": 678,
+"h": 452,
+"a": "Catibel",
+"l": "CC BY-SA 3.0",
+"p": "Cerro del Espíritu Santo",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+},
+{
+"f": "Vista de Vera 013.jpg",
+"w": 4608,
+"h": 3456,
+"a": "Ismael Olea",
+"l": "CC BY 4.0",
+"p": "Vista de la localidad",
+"lu": "https://creativecommons.org/licenses/by/4.0"
+},
+{
+"f": "20220719 Paseo wikicronistas 47.jpg",
+"w": 4080,
+"h": 3072,
+"a": "Ismael Olea",
+"l": "CC BY 4.0",
+"p": "Casa Orozco",
+"lu": "https://creativecommons.org/licenses/by/4.0"
+}
+],
+"pantano-nijar": [
+{
+"f": "Embalse de Isabel II.jpg",
+"w": 3072,
+"h": 2304,
+"a": "ANE",
+"l": "CC BY-SA 4.0",
+"p": "Fotografía de la presa del presa de Isabel II en Níjar, Almería, España, vista desde el sureste.",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Canal Isabel II (Níjar).jpg",
+"w": 3072,
+"h": 2304,
+"a": "ANE",
+"l": "CC BY-SA 4.0",
+"p": "Canal de distribución del embalse.",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"espada-boabdil": [
+{
+"f": "Adra, en Almería (España).jpg",
+"w": 1672,
+"h": 940,
+"a": "dePoniente GDP Almería Occ.",
+"l": "CC BY 2.0",
+"p": "Adra",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+},
+{
+"f": "Muralla de Adra (9391843589).jpg",
+"w": 1350,
+"h": 1800,
+"a": "dePoniente GDP Almería Occ.",
+"l": "CC BY 2.0",
+"p": "Murallas de Adra (siglo XVI)",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+},
+{
+"f": "La Torre de Guainos (14087786225).jpg",
+"w": 4928,
+"h": 2773,
+"a": "dePoniente GDP Almería Occ.",
+"l": "CC BY 2.0",
+"p": "La torre de Guaínos de época nazarí (siglo XIII-XIV)",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+}
+],
+"juegos-purchena": [
+{
+"f": "Purchena 18.jpg",
+"w": 4608,
+"h": 3456,
+"a": "19Tarrestnom65",
+"l": "CC BY-SA 4.0",
+"p": "Purchena",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Casa consistorial Purchena 01.jpg",
+"w": 4000,
+"h": 1800,
+"a": "Carlosjvives",
+"l": "CC BY-SA 4.0",
+"p": "La casa consistorial, ubicada en la antigua casa del fiscal, actual sede del Ayuntamiento de Purchena",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Purchena 49.jpg",
+"w": 4608,
+"h": 3456,
+"a": "19Tarrestnom65",
+"l": "CC BY-SA 4.0",
+"p": "Fragmento de la muralla de la Alcazaba",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"bombardeo-almeria": [
+{
+"f": "Admiral Scheer in Gibraltar.jpg",
+"w": 5876,
+"h": 4600,
+"a": "U.S. Navy",
+"l": "Public domain",
+"p": "The German cruiser (\"pocket battleship\") Admiral Scheer in port at Gibraltar, circa 1936. Note the Spanish Civil War neutrality markings (red, white & black stripes) painted on her"
+},
+{
+"f": "Refugios Almería banco.JPG",
+"w": 3648,
+"h": 2736,
+"a": "Schumi4ever",
+"l": "CC BY-SA 3.0",
+"p": "Vista del interior de las galerías de los refugios subterráneos de Almería.",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Refugios subterráneos de Almería 02.JPG",
+"w": 2048,
+"h": 1536,
+"a": "Manuel Gutiérrez Labouret",
+"l": "CC0",
+"p": "Vista de los refugios antes de su restauración",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+}
+],
+"cristo-escucha": [
+{
+"f": "Almeria Cathedral 2023 - Main façade panorama.jpg",
+"w": 6901,
+"h": 3337,
+"a": "Fernando",
+"l": "CC BY-SA 4.0",
+"p": "Almeria Cathedral 2023 - Main façade panorama",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Iglesia catedral de la encarnación.jpg",
+"w": 5184,
+"h": 3456,
+"a": "Elena Martinez Chacon",
+"l": "CC BY-SA 3.0 es",
+"p": "Vista en escorzo",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+},
+{
+"f": "Almeria Cathedral 2023 - altar 2.jpg",
+"w": 4832,
+"h": 3866,
+"a": "Fernando",
+"l": "CC BY-SA 4.0",
+"p": "Altar Mayor",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"cristo-dalias": [
+{
+"f": "Cerron de Dalias Almeria Spain.jpg",
+"w": 4128,
+"h": 3096,
+"a": "Jpery",
+"l": "CC BY-SA 4.0",
+"p": "Restos arqueológicos de El Cerrón",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"silo-okina": [
+{
+"f": "Puerto de Oquina u Okina (Álava, España).JPG",
+"w": 2272,
+"h": 1704,
+"a": "Ramajero",
+"l": "CC BY-SA 4.0",
+"p": "Panorámica desde la cima del puerto de Oquina",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Okinako haitzartea.jpg",
+"w": 700,
+"h": 469,
+"a": "Kurtsik",
+"l": "CC BY-SA 3.0",
+"p": "Bosque en el término de Oquina, en el camino que une esta localidad con la población burgalesa de Sáseta",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Okina 02.jpg",
+"w": 3589,
+"h": 2342,
+"a": "Basotxerri",
+"l": "CC BY-SA 4.0",
+"p": "Vista de Okina. Álava, País Vasco, España",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"toro-arluzea": [
+{
+"f": "Arluzea san justirako bidetik.jpg",
+"w": 3264,
+"h": 2448,
+"a": "Asier Sarasua Garmendia, Assar",
+"l": "CC BY-SA 4.0",
+"p": "Arluzearen ikuspegia San Justi mendirako bidetik",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Arluzearen ikuspegia.jpg",
+"w": 3840,
+"h": 2160,
+"a": "Jakinsaro ( http://www.argazkiak.org/jakinsaro/ )",
+"l": "CC BY-SA 3.0",
+"p": "Vista de la iglesia de San Martín",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"ballena-korres": [
+{
+"f": "Korres, panorámica 2.jpg",
+"w": 4000,
+"h": 3000,
+"a": "Mentxuwiki",
+"l": "CC BY-SA 4.0",
+"p": "Korres-Corres, concejo del municipio de Arraya-Maestu (Álava)",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Korres - Iglesia 02.jpg",
+"w": 3448,
+"h": 4592,
+"a": "Basotxerri",
+"l": "CC BY-SA 4.0",
+"p": "Vista de la iglesia de San Esteban",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"una-san-fausto": [
+{
+"f": "Panorámica de Bujanda.jpg",
+"w": 4000,
+"h": 1800,
+"a": "Mentxuwiki",
+"l": "CC BY-SA 4.0",
+"p": "Panorámica de Bujanda",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"amilamias-lezao": [
+{
+"f": "ARRIZALA IMG 4137 QUINTAS (23997265966).jpg",
+"w": 3948,
+"h": 2221,
+"a": "AFA Hirigintza / DFA Urbanismo",
+"l": "CC BY 2.0",
+"p": "ARRIZALA_IMG_4137_QUINTAS",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+},
+{
+"f": "Arrizalako eliza.jpg",
+"w": 2560,
+"h": 1920,
+"a": "Unai Fdz. de Betoño",
+"l": "CC BY-SA 3.0",
+"p": "Vista de la iglesia de San Esteban",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"judimendi": [
+{
+"f": "Convivencia by Yael Artsi .jpg",
+"w": 1080,
+"h": 1080,
+"a": "Mentxuwiki",
+"l": "CC BY-SA 3.0",
+"p": "Convivencia by Yael Artsi",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Vitoria - Parque de Judimendi 06.jpg",
+"w": 1536,
+"h": 2048,
+"a": "Zarateman",
+"l": "CC0",
+"p": "Memorial del antiguo cementerio judío en Judimendi",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+},
+{
+"f": "Judizmendi - Vitoria 2.jpg",
+"w": 4600,
+"h": 1920,
+"a": "No se ha podido leer automáticamente información sobre el autor; se asume que es Yrithinnd",
+"l": "CC BY 2.5",
+"p": "Parque de Judimendi.",
+"lu": "https://creativecommons.org/licenses/by/2.5"
+}
+],
+"epona-markinez": [
+{
+"f": "Detalle de la diosa Epona.JPG",
+"w": 975,
+"h": 1310,
+"a": "Markinez",
+"l": "CC BY-SA 3.0",
+"p": "Relieve de la diosa Epona en la cueva de Santa Leocadia.",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Cueva artificial en Markinez.JPG",
+"w": 4000,
+"h": 3000,
+"a": "Markinez",
+"l": "CC BY-SA 3.0",
+"p": "Cueva artificial de Marquínez.",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Markinez.jpg",
+"w": 3878,
+"h": 2028,
+"a": "Markinez",
+"l": "CC BY-SA 3.0",
+"p": "Vista de Marquinez",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Markinez en invierno.jpg",
+"w": 3056,
+"h": 2292,
+"a": "Markinez",
+"l": "CC BY-SA 3.0",
+"p": "Marquínez en invierno",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"zapatero-cinta": [
+{
+"f": "Azulejo Ermita de la Cinta, Huelva.JPG",
+"w": 2382,
+"h": 1449,
+"a": "Calapito",
+"l": "Public domain",
+"p": "Azulejo de la nave lateral"
+},
+{
+"f": "Santuario de la Cinta.JPG",
+"w": 1920,
+"h": 1080,
+"a": "EjMalta",
+"l": "CC BY-SA 3.0 es",
+"p": "Ermita Santuario de Nuestra Señora de la Cinta",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+},
+{
+"f": "Cristaleras Ermita la Cinta, Huelva.JPG",
+"w": 1688,
+"h": 2226,
+"a": "Calapito",
+"l": "Public domain",
+"p": "Vidriera con un episodio de la leyenda del moro"
+},
+{
+"f": "Virgen de la Cinta, Huelva.JPG",
+"w": 1064,
+"h": 1496,
+"a": "Calapito",
+"l": "Public domain",
+"p": "Imagen mural de la Virgen de la Cinta"
+}
+],
+"hallazgo-rocio": [
+{
+"f": "Hallazgo de la Virgen del Rocío.jpg",
+"w": 3061,
+"h": 2797,
+"a": "CarlosVdeHabsburgo",
+"l": "CC BY-SA 4.0",
+"p": "Representación de la leyenda del hallazgo de la Virgen del Rocío. Azulejo en Villamanrique de la Condesa.",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Azulejo Virgen del Rocío 1696.jpg",
+"w": 2465,
+"h": 3461,
+"a": "CarlosVdeHabsburgo",
+"l": "CC BY-SA 4.0",
+"p": "Azulejo de la Virgen del Rocío de 1696. Museo Tesoro en el interior de la ermita.",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Virgen del Rocio.jpg",
+"w": 3872,
+"h": 2592,
+"a": "José Carrasco",
+"l": "CC BY-SA 3.0 es",
+"p": "Esta es una fotografía de un monumento declarado en el registro de bienes de interés cultural del patrimonio histórico español con el código 210050045.",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+},
+{
+"f": "Ermita de El Rocio.JPG",
+"w": 2592,
+"h": 3872,
+"a": "José Carrasco",
+"l": "CC BY-SA 3.0 es",
+"p": "El Rocío durante la romería",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+}
+],
+"ayamonte-1755": [
+{
+"f": "Ayamonte reflected.jpg",
+"w": 3869,
+"h": 3672,
+"a": "Bert Kaufmann from Roermond, Netherlands",
+"l": "CC BY 2.0",
+"p": "Ayamonte - Spain",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+},
+{
+"f": "Ayamonte Palacio del Marqués R01.jpg",
+"w": 2236,
+"h": 1705,
+"a": "Marc Ryckaert",
+"l": "CC BY-SA 4.0",
+"p": "Ayamonte (province of Huelva, Andalusia, Spain): former residence of the lords of Ayamonte (Palacio del Marqués de Ayamonte), now studio and museum of the painter Florencio Aguiler",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Puente Internacional 397.jpg",
+"w": 2048,
+"h": 1536,
+"a": "Autor no indicado",
+"l": "CC BY-SA 4.0",
+"p": "Puente Internacional del Guadiana",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"tharsis-nombre": [
+{
+"f": "Corta Filón Centro - Tharsis.jpg",
+"w": 1437,
+"h": 958,
+"a": "kdperico",
+"l": "CC BY-SA 2.0",
+"p": "Vista de la Corta Filón Centro de las minas de Tharsis, Alosno (España).",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0"
+},
+{
+"f": "Cabezo Jure1.jpg",
+"w": 1004,
+"h": 761,
+"a": "Ayuntamiento de Alosno",
+"l": "CC BY-SA 3.0",
+"p": "Piezas arqueológicas procedentes del yacimiento de Cabezo Juré.",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+},
+{
+"f": "Tharsis 1986 01.jpg",
+"w": 1051,
+"h": 695,
+"a": "LBM1948",
+"l": "CC BY-SA 4.0",
+"p": "Minas de Tharsis (Alosno, Huelva, Andalucía, España)",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Instalación Minera - La Zarza.jpg",
+"w": 1400,
+"h": 1200,
+"a": "Diego López Román",
+"l": "CC BY-SA 2.0",
+"p": "Instalaciones abandonadas del Pozo Algaida en la mina de La Zarza, antigua población minera de Huelva (España).",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0"
+}
+],
+"corta-atalaya": [
+{
+"f": "Corta Atalaya1.jpg",
+"w": 7048,
+"h": 4568,
+"a": "Vtornet",
+"l": "CC BY-SA 3.0",
+"p": "Foto antigua de Corta Atalaya, cuando se encontraba en explotación.",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+},
+{
+"f": "Minas de Riotinto 52 Atalaya by-dpc.jpg",
+"w": 4928,
+"h": 3264,
+"a": "David Perez",
+"l": "CC BY 4.0",
+"p": "Corta de la Atalaya en Minas de Riotinto. (Huelva, España).",
+"lu": "https://creativecommons.org/licenses/by/4.0"
+},
+{
+"f": "Corta Atalaya, Riotinto, Huelva, España, 2021 09.jpg",
+"w": 5184,
+"h": 3888,
+"a": "Benjamín Núñez González",
+"l": "CC BY-SA 4.0",
+"p": "Corta Atalaya, Riotinto, Huelva, España año 2021",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"mora-curavacas": [
+{
+"f": "Curavacas.JPG",
+"w": 2560,
+"h": 1920,
+"a": "Goldorak",
+"l": "CC BY-SA 3.0",
+"p": "Imagen del Pico Curavacas",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+},
+{
+"f": "Curavacas contemplado desde el pueblo de Vidrieros (Palencia).jpg",
+"w": 4000,
+"h": 3000,
+"a": "Teofrasto820",
+"l": "CC BY-SA 4.0",
+"p": "Curavacas contemplado desde el pueblo de Vidrieros (Palencia)",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Pico Curavacas.JPG",
+"w": 2560,
+"h": 1920,
+"a": "Goldorak",
+"l": "CC BY-SA 3.0",
+"p": "Vertiente norte del Curavacas. A la derecha se aprecia Peña Prieta.",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+},
+{
+"f": "Curavacas y Hoya Continua.jpg",
+"w": 2272,
+"h": 1704,
+"a": "Rodelar",
+"l": "CC BY-SA 3.0",
+"p": "Vista del pico desde la localidad de Puentetoma, junto a Aguilar de Campoo. A la izquierda asoma el pico Hoya Continua (2391 m).",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"serpiente-curavacas": [
+{
+"f": "Cardaño de Arriba, 2009.jpg",
+"w": 800,
+"h": 600,
+"a": "Jpdelav",
+"l": "CC BY-SA 4.0",
+"p": "Localidad de Cardaño de Arriba",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Iglesiacardaño.jpg",
+"w": 700,
+"h": 525,
+"a": "Jpdelav",
+"l": "CC BY-SA 4.0",
+"p": "La Iglesia de San Lorenzo",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Agujascardano.jpg",
+"w": 640,
+"h": 428,
+"a": "Jpdelav",
+"l": "CC BY-SA 4.0",
+"p": "Las Agujas de Cardaño, situadas entre el Pico Cuartas y el Pico Las Lomas.",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"teja-enrique": [
+{
+"f": "Sepulcro del rey Enrique I de Castilla. Monasterio de las Huelgas de Burgos (España).jpg",
+"w": 750,
+"h": 596,
+"a": "Lancastermerrin88",
+"l": "CC BY-SA 4.0",
+"p": "La reina Berenguela hizo enterrar a su hermano en Las Huelgas.",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Selo de cera de Berengaria de Castela (1215).jpg",
+"w": 640,
+"h": 386,
+"a": "Francisco Javier de Santiago y Palomares",
+"l": "Public domain",
+"p": "Sello de la reina Berenguela, hermana mayor y heredera de Enrique. Reinó en su nombre tras la muerte de su madre."
+}
+],
+"fuente-recesvinto": [
+{
+"f": "SAN JUAN DE BAÑOS.JPG",
+"w": 3097,
+"h": 1989,
+"a": "Roinpa",
+"l": "CC BY-SA 4.0",
+"p": "Iglesia visigoda de San Juan de Baños en la localidad de Baños de Cerrato, municipo de Venta de Baños, provincia de Palencia, Comunidad de Castilla y León, España",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "SAN JUAN DE BAÑOS LápidaDeConsagración.JPG",
+"w": 3330,
+"h": 2442,
+"a": "Roinpa",
+"l": "CC BY-SA 4.0",
+"p": "Lápida de consagración",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "SAN JUAN DE BAÑOS INTERIOR.JPG",
+"w": 3648,
+"h": 2736,
+"a": "Roinpa",
+"l": "CC BY-SA 4.0",
+"p": "Arquerías",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Basílica de San Juan de Baños de Cerrato.jpg",
+"w": 4100,
+"h": 2306,
+"a": "José Luis Filpo Cabana",
+"l": "CC BY-SA 4.0",
+"p": "Fachada meridional",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"milagro-fromista": [
+{
+"f": "Frómista - Letras 1.jpg",
+"w": 2042,
+"h": 794,
+"a": "Zarateman",
+"l": "CC0",
+"p": "Frómista (Palencia)",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+},
+{
+"f": "Fromista, Iglesia de San Martín de Tours-PM 32767.jpg",
+"w": 1000,
+"h": 712,
+"a": "PMRMaeyaert",
+"l": "CC BY-SA 3.0 es",
+"p": "Iglesia de San Martín de Tours",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+},
+{
+"f": "Fromista - Iglesia de Santa Maria del Castillo 09.jpg",
+"w": 1500,
+"h": 1076,
+"a": "Zarateman",
+"l": "CC0",
+"p": "Iglesia de Santa María del Castillo",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+}
+],
+"caballo-san-telmo": [
+{
+"f": "San Telmo representacion con cirio y barco.jpg",
+"w": 912,
+"h": 1516,
+"a": "Alejo Fernández",
+"l": "Public domain",
+"p": "San Telmo o San Pedro González Telmo, patrón de los marineros. Esta representación corresponde a un retablo que se encuentra en el Alcázar de Sevilla."
+}
+],
+"galerias-astudillo": [
+{
+"f": "Plaza mayor1ast.jpg",
+"w": 3631,
+"h": 2363,
+"a": "LBleye",
+"l": "CC BY-SA 3.0",
+"p": "Lateral Plaza Mayor Astudillo Palencia",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+},
+{
+"f": "Astudillo - Santa Eugenia 1.JPG",
+"w": 1300,
+"h": 975,
+"a": "Zarateman",
+"l": "CC0",
+"p": "Iglesia de Santa Eugenia",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+},
+{
+"f": "Astudillo - Real Mº Santa Clara 01.jpg",
+"w": 1000,
+"h": 750,
+"a": "Zarateman",
+"l": "CC BY-SA 3.0 es",
+"p": "Real Monasterio de Santa Clara en Astudillo (Palencia) fundado por María de Padilla",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+}
+],
+"toros-carrion": [
+{
+"f": "Carrión de los Condes - Iglesia de Santiago 04.JPG",
+"w": 2304,
+"h": 1536,
+"a": "Zarateman",
+"l": "CC0",
+"p": "Iglesia de Santiago, en Carrión de los Condes (Palencia)",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+},
+{
+"f": "Real Monasterio de San Zoilo. Claustro renacentista.jpg",
+"w": 3568,
+"h": 2376,
+"a": "José Luis Filpo Cabana",
+"l": "CC BY-SA 4.0",
+"p": "El piso superior es de Pedro de Torres, Juan de Bobadilla y Pedro Cícero.",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "CarriónDeLosCondes 001 Ayuntamiento.JPG",
+"w": 1936,
+"h": 1296,
+"a": "Valdavia",
+"l": "CC BY-SA 3.0",
+"p": "Ayuntamiento de Carrión de los Condes (Palencia, Castilla y León).",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Carrión de los Condes, iglesia de Santa María del Camino-PM 34922.jpg",
+"w": 1000,
+"h": 667,
+"a": "PMRMaeyaert",
+"l": "CC BY-SA 3.0 es",
+"p": "Iglesia de Santa María del Camino o de la Victoria; Carrión de los Condes; Castilla y León, Palencia, Spain; ref: PM_034922_E_Carrion_de_los_Condes; ; La nave",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+},
+{
+"f": "Corpus Carrión.jpg",
+"w": 2048,
+"h": 1536,
+"a": "Wikicar12",
+"l": "CC BY-SA 4.0",
+"p": "Alfombras florales en Carrión de los Condes",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Carrión de Los Condes 011 Carrión river.JPG",
+"w": 2750,
+"h": 1170,
+"a": "Valdavia",
+"l": "CC BY-SA 3.0",
+"p": "Puente sobre el río Carrión en Carrión de los Condes (Palencia, Castilla y León).",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "MTN25-0197c4-2008-Carrion de los Condes.jpg",
+"w": 7874,
+"h": 5161,
+"a": "Centro Nacional de Información Geográfica",
+"l": "CC BY 4.0",
+"p": "Fragmento de la hoja 197 del Mapa Topográfico Nacional de España de 2008 en el que se representa parte de Carrión de los Condes",
+"lu": "https://creativecommons.org/licenses/by/4.0"
+}
+],
+"las-gobas": [
+{
+"f": "Cueva en Gobas de Laño.jpg",
+"w": 600,
+"h": 399,
+"a": "Iapmetoj",
+"l": "CC BY-SA 4.0",
+"p": "Cueva en Gobas de Laño",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
 ]
 }
