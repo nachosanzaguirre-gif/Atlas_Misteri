@@ -1,0 +1,475 @@
+# estraperlo|El estraperlo, la ruleta trucada|fraudes|fra|1934|1934-1935|San Sebastián|Guipúzcoa|43.3235,-1.9795,m|Estraperlo|juego,política,república|
+H: Una palabra que todavía usamos para el mercado negro salió de una ruleta eléctrica.
+C: Unos empresarios extranjeros trajeron una ruleta eléctrica a un país donde el juego estaba prohibido. La llamaron Straperlo, por los apellidos Strauss y Perlowitz.
+S: En 1934 los promotores llegaron a un acuerdo económico con políticos del Partido Radical para explotar el aparato en el casino de San Sebastián, el primero donde se instaló. Según la versión de Strauss, el presidente Alejandro Lerroux se llevaría el 25 % de los beneficios. La policía prohibió el juego al comprobar que era un fraude: la rueda se controlaba con un botón. El 28 de octubre de 1935 las Cortes votaron la culpabilidad de varios dirigentes radicales. De aquel escándalo viene la palabra estraperlo.
+P: La lista de porcentajes la conocemos por el propio Strauss, que era parte interesada.
+# elmyr|Elmyr de Hory, el falsificador de Ibiza|fraudes|fra|1976|1906-1976|Ibiza|Baleares|38.9089,1.4328,z|Elmyr de Hory|arte,falsificación|
+H: Se le atribuyen más de mil cuadros falsos. Orson Welles le dedicó una película.
+C: Un húngaro afincado en Ibiza pintaba obras al estilo de Picasso o Matisse que acababan vendidas como auténticas. Él siempre afirmó que era inocente.
+S: Pintaba los cuadros sin firmar y es posible que las firmas las pusiera su marchante. Su historia se hizo famosa con un libro de Clifford Irving y con el documental Fraude, de Welles. En España lo condenaron a dos meses de cárcel, entre otros cargos por homosexualidad. Murió en Ibiza el 11 de diciembre de 1976. Según el artículo enlazado, se suicidó poco después de saber que iba a ser extraditado para juzgarlo por falsificación.
+P: Si no firmaba los cuadros, ¿quién ponía las firmas? Esa es la parte de la historia que sigue abierta.
+# erik-belga|Erik el Belga, el ladrón de iglesias|fraudes|doc|1979|Años setenta y ochenta|Roda de Isábena|Huesca|42.2833,0.5333,m|Erik el Belga|arte,robo,patrimonio|
+H: En diciembre de 1979 desapareció de Roda de Isábena la silla románica de San Ramón.
+C: Se le atribuyen robos por media España: la silla de San Ramón, las tablas de Berruguete de Paredes de Nava, la Virgen de Revilla en Baltanás. Al parecer encargaba muchos golpes a bandas locales y no aparecía por allí.
+S: Se llamaba René Alphonse van den Berghe. Lo detuvieron en 1982 y pactó colaborar en la recuperación de piezas. Según el artículo enlazado, devolvió 1500 obras en 35 meses y salió de prisión en 1985; sus 14 juicios pendientes quedaron en nada por prescripción. Se instaló en Málaga, publicó sus memorias y murió en 2020.
+P: Parte de lo que se cuenta procede de sus propias memorias, así que conviene leerlo con cuidado.
+# ali-bey|Alí Bey, el espía que entró en La Meca|historia|doc|1806|1767-1818|Barcelona|Barcelona|41.3829,2.1774,z|Domingo Badía|espías,viajes|
+H: Un catalán se hizo pasar por príncipe sirio y recorrió el mundo musulmán a sueldo de Godoy.
+C: En 1803 apareció en Marruecos Alí Bey el-Abbasí, un príncipe educado en Europa que decía descender de los abasíes y quería peregrinar a La Meca.
+S: Era Domingo Badía, nacido en Barcelona en 1767. Había presentado a Godoy un proyecto de viaje científico que se aprobó con otro fin: ganarse la confianza del sultán de Marruecos o, si no era posible, contactar con sus enemigos. Lo deportaron de Marruecos en 1805, siguió viaje y en diciembre de 1806 salió hacia La Meca. Fue uno de los primeros europeos en visitarla y describió sus ceremonias.
+P: Su plan político fracasó. Lo que ha quedado es el relato del viaje.
+# enric-marco|Enric Marco, el deportado que nunca lo fue|fraudes|fra|2005|1921-2022|Barcelona|Barcelona|41.3950,2.1650,z|Enric Marco|impostores,memoria|
+H: Contó durante años su paso por un campo nazi en el que nunca estuvo preso.
+C: Enric Marco se presentaba como superviviente de Flossenbürg, asistía a los homenajes a los deportados y recibió la Creu de Sant Jordi en 2001.
+S: El historiador Benito Bermejo descubrió la mentira y Marco la admitió en 2005 y devolvió la medalla. Había visitado Flossenbürg aprovechando un viaje a Kiel. Por aquel campo solo pasaron catorce españoles y quedaban pocos vivos que pudieran desmentirlo.
+P: Tuvo que ser un historiador quien comprobara lo que todos habían dado por bueno.
+# medina-conde|El canónigo que inventaba antigüedades|fraudes|fra|1774|1754-1774|Málaga|Málaga|36.7200,-4.4197,z|Cristóbal Medina Conde|falsificación,arqueología|
+H: Falsificó reliquias, inscripciones y hasta su propio árbol genealógico.
+C: En las excavaciones de la alcazaba de Granada de 1754 fueron saliendo reliquias e inscripciones que probaban la antigüedad cristiana de la ciudad.
+S: Cristóbal Medina Conde las fabricaba junto a Juan de Flores y otros cómplices. En 1774, siendo ya canónigo en Málaga, lo condenaron a cuatro años de reclusión en un convento. También descubrieron que había falsificado su linaje para entrar como familiar del Santo Oficio. Le prohibieron publicar con su nombre y lo hizo con el de un sobrino, Cecilio García de la Leña.
+P: Sus obras sobre Málaga se siguieron leyendo. ¿Cuánto se puede creer a un historiador que ya ha mentido? El caso de la alcazaba tiene su propia ficha.
+# ripperda|Ripperdá, el ministro que se fugó del Alcázar|historia|doc|1728|1726-1737|Segovia|Segovia|40.9525,-4.1325,e|Juan Guillermo Ripperdá|fugas,corte|
+H: Pasó de ministro de Felipe V a preso, y de preso a fugitivo con ayuda de una doncella.
+C: Un barón holandés llegó a manejar los asuntos del reino, cayó en desgracia y desapareció de una de las fortalezas más vigiladas de Castilla.
+S: Ripperdá negoció el Tratado de Viena y recibió un ducado. En mayo de 1726 renunció a sus cargos, acusado de malversación. Se refugió en la embajada británica, de donde lo sacaron por la fuerza para encerrarlo en el Alcázar de Segovia. El 30 de agosto de 1728 se fugó con ayuda de Josefa Ramos, doncella de la alcaidesa. Huyó a Portugal y a Inglaterra, y murió en Tetuán en 1737.
+P: Nunca llegó a probarse el delito de lesa majestad por el que estaba preso.
+# luis-candelas|Luis Candelas, el bandido de Madrid|crimen|doc|1837|1804-1837|Madrid|Madrid|40.4086,-3.7010,z|Luis Candelas|bandoleros|
+H: Presumía de no tener delitos de sangre. No le sirvió de nada.
+C: Las coplas lo pintan como un ladrón galante de Lavapiés, con amantes influyentes que lo sacaban de la cárcel en cuanto entraba.
+S: Nació en Madrid en 1804, hijo de un carpintero, y estudió en San Isidro. Lo perdió asaltar el taller de la modista de la reina. Acusado de más de cuarenta robos, lo juzgaron el 2 de noviembre de 1837 y pidió clemencia a María Cristina, que se la negó. Murió en el garrote cuatro días después, con 33 años.
+P: La Naranjera, una de sus amantes célebres, está a medio camino entre la historia y la fábula. Con el propio Candelas pasa algo parecido.
+# serrallonga|Serrallonga, el bandolero de las Guillerías|crimen|doc|1634|1594-1634|Viladrau|Girona|41.8477,2.3903,m|Joan Sala i Ferrer|bandoleros|
+H: En las Guillerías todavía se baila la vida y la muerte de un ladrón del siglo XVII.
+C: Dice la leyenda que robaba a los ricos para repartir entre los pobres y que rescató a su amada de un bando enemigo.
+S: Joan Sala i Ferrer nació en la masía La Sala de Viladrau en 1594 y tomó el apodo de la masía de su mujer. Actuó en la sierra entre 1622 y 1634. Tras su captura lo torturaron durante meses en el castillo de Savassona y lo ejecutaron en Barcelona en enero de 1634.
+P: El artículo enlazado advierte de que la tradición lo llenó de virtudes que no tuvo en vida.
+# siete-ninos-ecija|Los siete niños de Écija|crimen|dis|1817|1814-1818|Écija|Sevilla|37.5411,-5.0794,z|Los siete niños de Écija|bandoleros|
+H: Siempre eran siete, por muchos que cayeran.
+C: Cuando uno moría o lo apresaban, otro ocupaba su puesto. Así dominaron la carretera entre Sevilla y Córdoba.
+S: La cuadrilla nació de una guerrilla contra los franceses. En julio de 1817 un edicto abrió la campaña contra ellos y en año y medio capturaron a siete, pero ninguno figuraba en el edicto. Tres eran de Écija. Ejecutaron a la mayor parte. Pablo de Aroca, alias Ojitos, consiguió escapar.
+P: Si los siete capturados no eran los del edicto, ¿quiénes eran los siete niños?
+# tragabuches|Tragabuches, el torero que se echó al monte|crimen|abi|1814|1780-después de 1817|Ronda|Málaga|36.7372,-5.1647,z|Tragabuches|bandoleros,sensible|
+H: Es el bandolero de la cuadrilla de Écija al que nadie volvió a ver.
+C: Iba a torear a Málaga, se cayó del caballo y volvió a casa antes de lo previsto. Encontró a su compañera, la bailaora María «la Nena», con un sacristán. Los mató a los dos y huyó a la sierra.
+S: José Ulloa había tomado la alternativa en 1802 y vivía del contrabando con Gibraltar. Los crímenes ocurrieron en 1814. Después se unió a los siete niños de Écija hasta 1817. Capturaron y ejecutaron a la cuadrilla, menos a él. Su rastro se pierde ahí.
+P: La copla que se le atribuye culpa a la mujer. Los muertos fueron ella y el sacristán.
+# pasos-largos|Pasos Largos, el último bandolero|crimen|doc|1934|1873-1934|El Burgo|Málaga|36.7897,-4.9478,z|Pasos Largos|bandoleros,sensible|
+H: Cuando la Guardia Civil le pidió que se rindiera, contestó: «Pos máteme».
+C: En la serranía de Ronda se contaba que desarmó a dos guardias y luego les devolvió las armas para que sus jefes no los castigaran.
+S: Juan Mingolla Gallardo nació en El Burgo en 1873 y volvió de la guerra de Cuba en 1898. Asesinó con saña a un padre y a su hijo, y se escondió en las cuevas de la sierra. Con más de sesenta años robó una escopeta y volvió al monte. Murió en un tiroteo en la cueva de Sopalmillo el 18 de marzo de 1934.
+P: Se le considera el último bandolero que actuó en la serranía. El bandido compasivo de las historias y el autor de aquel doble crimen eran la misma persona.
+# diego-corrientes|El cráneo de Diego Corrientes|crimen|doc|1781|1757-1781|Sevilla|Sevilla|37.3905,-5.9800,z|Diego Corrientes Mateos|bandoleros|
+H: Dos siglos después de su muerte, su cabeza apareció en una iglesia con el garfio todavía clavado.
+C: «El que a los ricos robaba y a los pobres socorría»: así recuerda la tradición a los bandidos como él. Repartía parte de lo robado y los vecinos lo protegían.
+S: Nació en Utrera en 1757 y robaba caballos. Lo prendieron en Portugal y lo ahorcaron en Sevilla en 1781, con 23 años. Descuartizaron el cadáver y repartieron los trozos por donde había actuado. La cabeza se enterró en la iglesia de San Roque. Apareció a finales del siglo XX, durante una restauración, con el garfio en el cráneo.
+P: El hallazgo confirma el castigo. La generosidad con los pobres solo la conocemos por la tradición.
+# pernales|El Pernales y la copla que lo perdonó|crimen|doc|1907|1879-1907|Villaverde de Guadalimar|Albacete|38.4569,-2.5167,m|El Pernales|bandoleros,sensible|
+H: Maltrataba a su familia y acabó convertido en un Robin Hood.
+C: «Ya mataron al Pernales, ladrón en Andalucía, el que a los ricos robaba y a los pobres socorría».
+S: Francisco Ríos González nació en Estepa en 1879. El artículo enlazado le atribuye malos tratos a su mujer y a sus hijas y otros actos de crueldad. En 1907 intentó huir a América y no lo consiguió. La Guardia Civil lo sorprendió comiendo en un olivar, cerca de Villaverde de Guadalimar, el 31 de agosto. Está enterrado en Alcaraz.
+P: El héroe de la copla nació después de su muerte.
+# cucaracha|El Cucaracha, bandido de los Monegros|crimen|doc|1875|1838-1875|Lanaja|Huesca|41.7728,-0.3283,z|El Cucaracha|bandoleros|
+H: Toda la banda cayó el mismo día y en la misma paridera.
+C: En la tierra seca de los Monegros, Mariano Gavín se hizo famoso con una cuadrilla de apodos sonoros: el Cerrudo, el Herrero de Osso, el Molinero de Belver, el Guarnicionero de Alcolea.
+S: Nació en Alcubierre en 1838. El 28 de febrero de 1875 la Guardia Civil emboscó a la banda en una paridera de Lanaja y los mató a tiros a todos.
+P: La emboscada está documentada. No hemos encontrado una fuente fiable para muchas de las hazañas que se le cuentan.
+# pepa-a-loba|Pepa a Loba, ¿una bandolera o varias?|crimen|abi|1860|Siglo XIX|Monterroso|Lugo|42.7930,-7.8340,z|Pepa a Loba|bandoleros,mujeres|
+H: Toda Galicia cuenta historias de una mujer que mandaba su propia banda.
+C: Asaltaba caminos y robaba a caciques y curas al frente de una cuadrilla.
+S: La prueba más sólida de que existió es una mención de Concepción Arenal, que visitó la cárcel de A Coruña. El escritor Carlos Reigosa cree que nació en el norte de Pontevedra en la década de 1830 y que actuó desde Monterroso hasta la costa. Otra teoría dice que hubo varias mujeres con el mismo apodo.
+P: El punto del mapa señala Monterroso, uno de los lugares que cita Reigosa. No se conoce un escenario exacto.
+# caracremada|Caracremada, el maquis al que marcó un rayo|historia|doc|1963|1908-1963|Castellnou de Bages|Barcelona|41.8348,1.8365,m|Ramon Vila Capdevila|maquis,sensible|
+H: Un rayo le quemó la cara de niño y mató a su madre a su lado.
+C: Las cicatrices le dieron el apodo de Caracremada, «cara quemada». También lo llamaban Passos Llargs.
+S: Ramon Vila Capdevila nació en Peguera en 1908. Después de la guerra escapó de un campo de internamiento francés y volvió a España. Los alemanes lo detuvieron en 1943. Tras la guerra mundial actuó con el maquis en Cataluña. El 7 de agosto de 1963 la Guardia Civil le tendió una emboscada y murió de un disparo. Está enterrado en Castellnou de Bages.
+P: Se le suele llamar el último maquis de Cataluña, aunque el artículo enlazado no usa esa expresión.
+# mateo-morral|La muerte de Mateo Morral|crimen|dis|1906|31 de mayo-2 de junio de 1906|Madrid|Madrid|40.4152,-3.7130,m|Mateo Morral|sensible,anarquismo,atentados|
+H: La bomba iba escondida en un ramo de flores. El final de quien la lanzó sigue en discusión.
+C: El anarquista Mateo Morral esperó el cortejo de la boda de Alfonso XIII en el balcón de una pensión de la calle Mayor y lanzó un ramo.
+S: El ramo tropezó con el tendido del tranvía. Los reyes salieron ilesos y murieron 25 personas. Dos días después lo reconocieron en una venta de Torrejón de Ardoz. La versión oficial dice que mató al guarda que lo conducía y se suicidó. Un estudio forense de cuatro fotografías del cadáver pone en duda ese relato.
+P: Las fotos no bastan para explicar qué ocurrió, pero sí para discutir la versión del sumario.
+# cura-merino|El cura Merino y el corsé de la reina|historia|doc|1852|2 de febrero de 1852|Madrid|Madrid|40.4180,-3.7143,e|Martín Merino y Gómez|atentados,corte|
+H: Las ballenas de un corsé salvaron la vida de Isabel II.
+C: Un sacerdote entró en el Palacio Real, donde nadie desconfió de su sotana, y sacó un estilete delante de la reina.
+S: Isabel II iba a misa tras dar a luz. La cuchillada quedó amortiguada por los bordados del traje y las ballenas del corsé. Martín Merino declaró que había actuado solo. Lo despojaron de sus órdenes y lo ejecutaron cinco días después. Las autoridades quemaron el cuerpo, esparcieron las cenizas en la fosa común y destruyeron el puñal para que no quedaran reliquias.
+P: Hubo quien habló de una conspiración del clero. Merino confesó haber actuado en solitario.
+# galeote|El cura que mató al obispo|crimen|doc|1886|18 de abril de 1886|Madrid|Madrid|40.4128,-3.7069,e|Cayetano Galeote|sensible|
+H: El primer obispo de Madrid murió a manos de uno de sus curas, en la escalinata de su catedral.
+C: Era Domingo de Ramos. Cayetano Galeote esperaba entre la multitud, convencido de que el obispo le había arruinado la vida.
+S: Narciso Martínez Izquierdo había aprobado su destitución en la capilla donde trabajaba. Galeote le disparó tres tiros en San Isidro y el obispo murió al día siguiente. Lo condenaron a muerte, pero un nuevo informe médico lo declaró enajenado. Pasó más de tres décadas en el manicomio de Leganés, donde murió en 1922.
+P: Benito Pérez Galdós escribió sobre el caso para un diario de Buenos Aires. Es una buena puerta de entrada a cómo se vivió.
+# hildegart|Hildegart, la hija del experimento|crimen|doc|1933|9 de junio de 1933|Madrid|Madrid|40.4280,-3.7090,z|Aurora Rodríguez Carballeira|sensible,república|
+H: Aurora Rodríguez planeó una hija que cambiara el mundo. La mató cuando quiso ser libre.
+C: Se dijo que Aurora, la madre, había desaparecido durante la guerra sin dejar rastro.
+S: Aurora concibió a Hildegart como un experimento, para que fuera la mujer del futuro. La hija empezó a tener ideas y vida propias. El 9 de junio de 1933 la madre le disparó cuatro veces mientras dormía. La condenaron a 26 años. Su historial médico apareció en 1977 y aclaró su final: murió en el psiquiátrico de Ciempozuelos el 28 de diciembre de 1955.
+P: El punto del mapa es aproximado, en Madrid. El misterio de su desaparición lo resolvió un archivo.
+# prisciliano|Prisciliano, ¿el muerto de Compostela?|fe|dis|385|Siglo IV|Santiago de Compostela|A Coruña|42.8806,-8.5449,e|Prisciliano|herejes,tumbas,camino de Santiago|
+H: Hay quien cree que los peregrinos llevan siglos visitando la tumba de un hereje.
+C: Los discípulos de Prisciliano llevaron sus restos desde Tréveris hasta su tierra. Siglos después apareció en Galicia un sepulcro que se atribuyó al apóstol Santiago.
+S: Prisciliano, obispo de Ávila, fue acusado de practicar magia, torturado y decapitado en Tréveris en 385. En 1900 Louis Duchesne sugirió que podía ser él quien está enterrado en Compostela. Unamuno y Sánchez-Albornoz se hicieron eco de la idea.
+P: Es una hipótesis popular y sin prueba arqueológica directa. Tampoco está demostrado que los restos sean del apóstol.
+# virila|San Virila y los trescientos años|leyendas|ley|900|Leyenda medieval|Yesa|Navarra|42.6357,-1.1723,e|Virila de Navarra|monasterios,tiempo|
+H: Salió a pasear, escuchó un ruiseñor y volvió tres siglos tarde.
+C: Al abad de Leyre le resultaba incomprensible el gozo eterno. Un día se sentó junto a una fuente a escuchar un ruiseñor y se durmió. Al volver, nadie lo reconocía. En los archivos encontraron que un abad Virila había desaparecido trescientos años antes.
+S: Es una leyenda sobre un abad del monasterio de Leyre. En Galicia se cuenta casi la misma de san Ero, en el monasterio de Armenteira, recogida en la cantiga 103 de Alfonso X el Sabio.
+P: Quedarse dormido y despertar en otro tiempo es un motivo que aparece en muchos relatos. ¿Conoces otro?
+# roldan-salto|El salto de Roldán|leyendas|ley|778|Leyenda carolingia|Loporzano|Huesca|42.2470,-0.3700,z|Salto de Roldán|Roldán,montañas|
+H: Dos peñas enfrentadas y un caballo que cruzó el vacío.
+C: Rodeado en la peña Amán, Roldán espoleó a su caballo. El animal voló hasta la peña de enfrente y dejó sus huellas marcadas en la roca.
+S: Son dos moles de conglomerado de 1123 y 1124 metros, San Miguel y Amán, con el río Flumen en medio. Las modeló el agua. En lo alto hubo fortificaciones: en 941 las asaltó García Sánchez I de Pamplona y las recuperó al año siguiente el señor musulmán de Zaragoza.
+P: La batalla de Roncesvalles ocurrió lejos de aquí. Roldán ha dado nombre a muchas brechas y saltos.
+# puig-campana|El tajo del Puig Campana|leyendas|ley|778|Leyenda carolingia|Finestrat|Alicante|38.5972,-0.1958,e|Puig Campana|Roldán,montañas,islas|
+H: A la montaña le falta un trozo, y en Benidorm te dirán que es la isla.
+C: Roldán peleaba con un jefe moro en la cima. Descargó su espada Durandarte, el enemigo la esquivó y un pedazo de monte rodó hasta el mar. En otra versión, Roldán corta la montaña para alargar el día, porque su amada iba a morir con el último rayo de sol.
+S: El Puig Campana mide 1410 metros y su cima tiene un tajo muy visible desde la costa. La isla de Benidorm queda enfrente, en el mar.
+P: Las dos versiones explican la misma muesca. La leyenda parte del paisaje y luego busca un héroe.
+# lago-carucedo|La ondina del lago de Carucedo|leyendas|ley|100|Leyenda sin fecha|Carucedo|León|42.4894,-6.7811,e|Lago de Carucedo|lagos,ninfas,Roldán|
+H: Un lago nacido de las lágrimas de una ninfa. O de una mina romana.
+C: La ondina Carissia se enamoró del general Tito Carissio, que dirigía las obras de Las Médulas. Él no la quiso y ella lloró hasta formar el lago. En la noche de San Juan sale a esperarlo. También se dice que en el fondo está Durandarte, la espada de Roldán.
+S: El lago se formó por la explotación romana de Las Médulas. Tiene unos 5 kilómetros de perímetro y 9 metros de profundidad máxima.
+P: La leyenda acierta en lo principal: sin los romanos no habría lago.
+# bernardo-carpio|Bernardo del Carpio, el vencedor de Roldán|historia|ley|808|Leyenda medieval|Aguilar de Campoo|Palencia|42.7922,-4.2736,z|Bernardo del Carpio|Roldán,héroes,tumbas|
+H: Carlos I visitó su tumba y se llevó la espada. El problema es que quizá nunca existió.
+C: Hijo secreto de una hermana de Alfonso II y del conde de Saldaña, derrotó a los francos en Roncesvalles para que el rey liberara a su padre. Solo pudo verlo cuando ya estaba muerto.
+S: No hay una palabra sobre Bernardo en las crónicas latinas hasta 1236. Los estudiosos creen que hacia 1200 circularon poemas sobre él. En 1522 Carlos I visitó su supuesta tumba en una gruta de Aguilar de Campoo y se llevó la espada, que se conserva en la Real Armería de Madrid.
+P: El historiador Vicente José González García defiende que existió y que participó en otra batalla, en 808.
+# covadonga|Covadonga, trescientos contra un ejército|historia|dis|722|718 o 722|Cangas de Onís|Asturias|43.3089,-5.0556,m|Batalla de Covadonga|batallas,reyes|
+H: Los cristianos hablaron de un milagro. Los musulmanes, de treinta asnos salvajes.
+C: Pelayo se refugió con sus hombres en la cueva del monte Auseva y derrotó a un ejército enorme. Al huir, una ladera se desplomó sobre los vencidos.
+S: La fecha se discute entre 718 y 722. Muchos historiadores aceptan que hubo un enfrentamiento, pero no su tamaño. Las cifras cristianas tienen valor simbólico. El cronista al-Maqqari cuenta que los musulmanes despreciaron a los refugiados: «Treinta asnos salvajes, ¿qué daño pueden hacernos?».
+P: Las dos versiones se escribieron mucho después y cada una tenía sus motivos.
+# cien-doncellas|El tributo de las cien doncellas|leyendas|ley|783|Leyenda del siglo XII|Clavijo|La Rioja|42.3480,-2.4260,z|Tributo de las cien vírgenes|reyes,documentos falsos|
+H: Un tributo atroz, una batalla milagrosa y un documento inventado.
+C: El rey Mauregato habría prometido al emir de Córdoba cien doncellas, cincuenta nobles y cincuenta plebeyas. Ramiro I se negó a pagar y venció en Clavijo con ayuda del apóstol Santiago.
+S: La historia aparece por primera vez en el Privilegio de los votos, un documento urdido entre 1160 y 1175 por un cardenal compostelano para justificar privilegios de su iglesia. Los hechos que narra serían de los siglos VIII y IX.
+P: El documento era falso y tuvo efectos reales: servía para defender privilegios.
+# guadalete|¿Dónde está el rey Rodrigo?|historia|abi|711|711|El Puerto de Santa María|Cádiz|36.6000,-6.2167,z|Batalla de Guadalete|reyes,batallas,desaparecidos|
+H: Encontraron su caballo, asaetado, a la orilla del río. A él, nunca.
+C: El último rey godo perdió el reino en una batalla y se esfumó.
+S: En 711 las tropas de Táriq vencieron a Rodrigo, traicionado por los partidarios de Witiza. Según el relato recogido en el artículo enlazado, el caballo apareció junto al río y el cadáver no se halló. La muerte en combate se considera probable.
+P: El lugar exacto de la batalla se discute y el punto del mapa es orientativo.
+# blanca-borbon|Blanca de Borbón, la reina encerrada|historia|dis|1361|1353-1361|Jerez de la Frontera|Cádiz|36.6806,-6.1394,m|Blanca de Borbón|reyes,sensible|
+H: Reina de Castilla con catorce años, abandonada enseguida y presa hasta su muerte.
+C: Pedro I ordenó a su médico que la envenenara. El alcaide se negó a permitirlo y lo sustituyeron por un ballestero, que cumplió la orden.
+S: Se casó en 1353. Pasó por Arévalo, el Alcázar de Toledo, el castillo de Sidueña y el alcázar de Jerez, donde murió en 1361. Hay historiadores que sitúan su muerte en Medina Sidonia, quizá por confusión entre Sidonia y Sidueña.
+P: Muchos relatos sobre Pedro I los escribieron sus enemigos. La reclusión está documentada; las circunstancias de su muerte se discuten.
+# alvaro-luna|La caída de Álvaro de Luna|historia|doc|1453|2 o 3 de junio de 1453|Valladolid|Valladolid|41.6520,-4.7285,m|Álvaro de Luna|reyes,corte|
+H: Mandó en Castilla durante décadas y murió decapitado ante el público.
+C: Su influencia sobre Juan II era tan grande que la gente la atribuyó a un hechizo.
+S: Condestable de Castilla y maestre de Santiago, cayó en 1453, cuando el rey cedió a las presiones de la corte. Lo detuvieron en Burgos, lo juzgaron en un proceso que el artículo enlazado llama parodia de justicia y lo decapitaron en la plaza de Valladolid. Hoy descansa en la catedral de Toledo.
+P: No hacía falta un hechizo: era hábil con las armas, buen poeta y había sabido ganarse al rey desde joven.
+# carlos-viana|Carlos de Viana, el príncipe milagroso|historia|exp|1461|23 de septiembre de 1461|Barcelona|Barcelona|41.3841,2.1770,z|Carlos de Viana|reyes,venenos|
+H: Murió joven y enfrentado a su padre. La calle lo hizo santo.
+C: Le habían advertido de que su padre, Juan II de Aragón, quería envenenarlo. Cuando murió, en Barcelona empezaron a hablar de los milagros de «sant Karles de Catalunya».
+S: Carlos llevaba años en conflicto con su padre por la corona de Navarra. Lo detuvieron, Cataluña se levantó en su favor y volvió a Barcelona en marzo de 1461. Murió en septiembre, con 40 años. Según la autopsia citada en el artículo enlazado, tenía una tuberculosis avanzada.
+P: El rumor del veneno acompañó a muchas muertes de príncipes. Aquí hay un informe médico que apunta en otra dirección.
+# enrique-iv|Enrique IV y el secreto de la Beltraneja|historia|abi|1474|1425-1474|Guadalupe|Cáceres|39.4528,-5.3275,e|Enrique IV de Castilla|reyes,medicina|
+H: De si el rey era impotente dependía quién heredaba Castilla.
+C: Sus enemigos llamaron a su hija Juana «la Beltraneja», por Beltrán de la Cueva, a quien señalaban como padre. Se habló incluso de una fecundación con una cánula de oro.
+S: Gregorio Marañón estudió en 1930 las descripciones del rey y le atribuyó una enfermedad endocrina. Otros testimonios afirman que era capaz de tener relaciones. La paternidad de Juana no está zanjada. Al rey lo enterraron en Guadalupe.
+P: Quien ganó la guerra por el trono fue Isabel, y las crónicas las escribieron los vencedores. También el destino de su testamento es dudoso.
+# cortejo-juana|El cortejo nocturno de Juana la Loca|historia|dis|1507|1506-1509|Tordesillas|Valladolid|41.5009,-5.0005,z|Juana I de Castilla|reyes,muertos|
+H: Una reina viajó de noche durante meses con el ataúd de su marido.
+C: Se contó que estaba tan loca de amor que no se separaba del féretro de Felipe el Hermoso.
+S: Felipe murió en Burgos en 1506 y Juana quiso llevarlo a Granada, como él había pedido. El traslado duró ocho meses por tierras de Castilla, viajando de noche. Su padre, Fernando el Católico, la encerró en Tordesillas en 1509. En el siglo XIX, Bergenroth halló documentos en Simancas y defendió que no estaba loca.
+P: Declararla incapaz convenía a su padre y luego a su hijo. Eso no aclara cuál era su estado, pero obliga a leer con cuidado los testimonios.
+# cesar-borgia|La tumba pisoteada de César Borgia|historia|doc|1507|1507-1953|Viana|Navarra|42.5151,-2.3718,e|César Borgia|tumbas,Borgia|
+H: Un obispo mandó enterrarlo en la calle para que lo pisaran personas y bestias.
+C: «Aquí yace en poca tierra el que toda le temía», decía su epitafio.
+S: El hijo del papa Alejandro VI murió cerca de Viana el 12 de marzo de 1507, con 31 años, y lo enterraron en la iglesia de Santa María. A mediados del siglo XVI un obispo de Calahorra mandó sacarlo de allí y ponerlo bajo la calle Mayor. En 1884 aparecieron los que se suponen sus restos. Se exhumaron de nuevo en 1945 y desde 1953 están bajo una lápida a los pies de la portada, fuera del templo.
+P: Los huesos se le atribuyen por el lugar donde estaban.
+# servet|Miguel Servet, quemado por dos iglesias|historia|doc|1553|1553|Villanueva de Sigena|Huesca|41.7153,-0.0089,z|Miguel Servet|herejes,medicina|
+H: Entre páginas de teología escondió una de las grandes ideas de la medicina.
+C: Lo condenaron los católicos y lo quemaron los protestantes. Vivió años en Francia con otro nombre, Michel de Villeneuve.
+S: Nació en Villanueva de Sigena hacia 1509 o 1511. En su Christianismi Restitutio, un libro de teología, describió la circulación pulmonar. Rechazaba la Trinidad. Un tribunal católico lo sentenció a muerte en ausencia y lo quemó en efigie. Lo detuvieron en Ginebra y murió en la hoguera el 27 de octubre de 1553.
+P: Creía que el alma residía en la sangre. Por eso su descripción de los pulmones está en un libro de teología.
+# jorge-manrique|La muerte de Jorge Manrique|historia|doc|1479|24 de abril de 1479|Castillo de Garcimuñoz|Cuenca|39.6603,-2.3800,z|Castillo de Garcimuñoz|poetas,guerra|
+H: El poeta de las Coplas a la muerte de su padre cayó por una lanzada en un ribazo.
+C: El enemigo, con espíritu caballeresco, le envió a sus propios cirujanos.
+S: Durante la guerra por la corona de Castilla, Manrique combatía por los Reyes Católicos contra el marqués de Villena. Lo hirieron debajo de los riñones a tres kilómetros del castillo. Murió poco después en Santa María del Campo Rus y lo enterraron en Uclés, junto a su padre.
+P: Castillo de Garcimuñoz tiene hoy poco más de cien habitantes.
+# consuegra|El hijo del Cid murió en Consuegra|historia|doc|1097|Agosto de 1097|Consuegra|Toledo|39.4528,-3.6078,e|Castillo de Consuegra|Cid,castillos|
+H: El Cid solo tuvo un hijo varón. Lo perdió aquí, luchando contra los almorávides.
+C: El castillo llegó a manos de Alfonso VI por un pacto matrimonial, ligado a la princesa sevillana Zaida.
+S: En agosto de 1097 los almorávides vencieron a Alfonso VI ante Consuegra. Allí murió Diego Rodríguez, único hijo varón de Rodrigo Díaz. En el siglo XII los cristianos recuperaron el castillo y pasó a la orden de San Juan.
+P: El artículo enlazado no cuenta qué hacía el hijo del Cid en el ejército del rey.
+# monte-medulio|El monte Medulio|historia|abi|-22|22 a. C.|Peña Sagra|Cantabria|43.1840,-4.5236,z|Monte Medulio|Roma,cántabros,lugares perdidos|
+H: Sabemos cómo acabaron los sitiados. No sabemos en qué monte.
+C: Rodeados por los romanos, los cántabros celebraron un último banquete y después se mataron con veneno de tejo, con fuego o unos a otros.
+S: Fuentes clásicas cuentan el asedio dirigido por Cayo Furnio y describen un foso de unos 23 kilómetros. El lugar se discute. Hay propuestas en Cantabria, como Peña Sagra, y otras lo llevan a Galicia por la mención del río Minio.
+P: El punto del mapa señala solo una de las hipótesis.
+# numancia|Numancia|arqueologia|doc|-133|133 a. C.|Garray|Soria|41.8096,-2.4443,m|Numancia|Roma,celtíberos,asedios|
+H: Trece meses de hambre dentro de un cerco de nueve kilómetros.
+C: Antes que rendirse, los numantinos prefirieron morir. De ahí viene la «resistencia numantina».
+S: Tras veinte años de ataques fallidos, Roma envió a Escipión Emiliano, que rodeó la ciudad con torres, fosos y empalizadas. En el verano de 133 a. C. la mayoría optó por el suicidio y algunos se entregaron como esclavos. La ciudad se repobló y siguió habitada en época romana.
+P: Casi todo lo que se visita es posterior al asedio. De la ciudad destruida hay pocas referencias arqueológicas.
+# pico-sacro|El dragón del Pico Sacro|leyendas|ley|900|Leyenda medieval|Boqueixón|A Coruña|42.8071,-8.4467,e|Pico Sacro|camino de Santiago,dragones,cuevas|
+H: Una cueva atraviesa la cumbre. La tradición puso dentro un dragón.
+C: La reina Lupa envió aquí a los discípulos de Santiago a buscar bueyes para llevar el cuerpo del apóstol. Les salió un dragón, lo vencieron rezando y rociaron el monte con agua bendita. Los bueyes eran salvajes y se amansaron.
+S: El relato está en el Códice Calixtino. Una zanja, probablemente artificial, parte la cresta y se llama Rúa da Raíña Lupa. No se sabe cuándo se abrió ni para qué. La cueva tiene dos bocas y no puede recorrerse sin equipo de espeleología.
+P: El nombre de monte sagrado podría ser anterior al relato cristiano.
+# wifredo|Las cuatro barras de sangre|leyendas|ley|897|Leyenda del siglo XVI|Barcelona|Barcelona|41.3752,2.1690,z|Wifredo el Velloso|reyes,escudos|
+H: Un emperador, un conde herido y cuatro dedos manchados de sangre.
+C: Tras una batalla, el conde Wifredo pidió un emblema para su escudo dorado. El emperador mojó la mano en la herida y pasó cuatro dedos por el escudo.
+S: La historia aparece en 1555, en una crónica del valenciano Pere Antoni Beuter, inspirada en otra castellana de 1492. Wifredo murió en 897. El emblema se documenta mucho más tarde, en los sellos de los condes de Barcelona.
+P: Más de seis siglos separan al conde de la primera versión conocida de la leyenda.
+# conchas|La onza de oro de la Casa de las Conchas|simbolos|ley|1500|Leyenda sin fecha|Salamanca|Salamanca|40.9629,-5.6663,e|Casa de las Conchas (Salamanca)|tesoros,palacios|
+H: Una de las conchas de la fachada escondería una moneda de oro.
+C: Se cuenta que hay una onza de oro bajo una de las conchas. Otra versión dice que la familia escondió allí sus joyas.
+S: Nadie sabe con seguridad por qué se eligieron las conchas. Se ha propuesto que los Maldonado presumían de su vínculo con la orden de Santiago. El artículo enlazado recuerda que era costumbre poner monedas en los cimientos para atraer la suerte.
+P: Mirar bajo las conchas no es una opción: es un edificio protegido.
+# butron|Butrón, un castillo medieval del siglo XIX|casas|exp|1878|Siglo XIX|Gatica|Vizcaya|43.3717,-2.9145,e|Castillo de Butrón|castillos,arquitectura|
+H: Parece salido de un cuento bávaro porque se diseñó para parecerlo.
+C: Torres, almenas y un bosque alrededor: es fácil imaginarlo en plena guerra de banderizos.
+S: En la Edad Media hubo aquí una casa torre de los Butrón. El castillo actual es una recreación del marqués de Cubas en el siglo XIX, hecha «con gran dosis de fantasía» y al modo de los castillos de Baviera. Ha pasado por varias manos y en 2021 se vendió por 4 millones de euros.
+P: El escenario es falso y la historia del lugar no. Es una propiedad privada: no entres sin permiso.
+# lamias|Las lamias del agua|criaturas|ley|1900|Tradición oral|Mondragón|Guipúzcoa|43.0656,-2.4900,z|Lamia (mitología vasca)|mitología vasca,ríos|
+H: Se peinan junto al arroyo con un peine de oro. Mírales los pies.
+C: Son mujeres muy hermosas que viven en pozas, cuevas y puentes. Las delata un rasgo animal: patas de pato, de gallina o de cabra. En la costa tienen cola de pez.
+S: Son personajes de la tradición oral vasca y su aspecto cambia de un pueblo a otro. En Garagartza, en Mondragón, hay una escultura de una lamia, y ahí está situado el punto del mapa.
+P: El rasgo animal funciona como aviso para quien se deja llevar por la belleza.
+# gaueko|Gaueko, el dueño de la noche|criaturas|ley|1900|Tradición oral|Ataun|Guipúzcoa|42.9781,-2.1813,z|Gaueko|mitología vasca,noche|
+H: «La noche para los de la noche y el día para los del día».
+C: En un caserío de Ataun, una hilandera aceptó el reto de ir de noche a la fuente. Se oyó un grito en el bosque y la brisa trajo la frase de Gaueko.
+S: Es la personificación de la noche en la mitología vasca, desde la medianoche hasta el amanecer. Puede ser una presencia invisible o un lobo negro. Contra los espíritus se colgaba en la puerta un eguzkilore, la flor seca de la carlina: el intruso tenía que contar sus pelos y lo sorprendía el día.
+P: El eguzkilore se sigue viendo en las puertas de muchos caseríos.
+# sugaar|Sugaar, la serpiente de fuego|criaturas|ley|1900|Tradición oral|Ataun|Guipúzcoa|42.9950,-2.1700,z|Sugaar|mitología vasca,serpientes,cuevas|
+H: El consorte de Mari vive bajo tierra, en las cuevas de Ataun.
+C: Cambia de forma y suele aparecer como hombre, serpiente o dragón. Tiene moradas en las cuevas de Amunda y Atarreta.
+S: Su nombre se ha explicado de dos maneras: serpiente macho o llama de fuego. También lo llaman Maju. Con Mari tuvo dos hijos, Atarrabi, el bondadoso, y Mikelatz, el perverso. Una tradición lo hace padre de Jaun Zuria, primer señor legendario de Vizcaya.
+P: La leyenda de Jaun Zuria tiene su propia ficha en el atlas.
+# busgosu|El Busgosu, señor del bosque|criaturas|ley|1900|Tradición oral|Cangas del Narcea|Asturias|43.1770,-6.5490,z|Busgosu|mitología asturiana,bosques|
+H: Guía al pastor perdido y persigue al leñador.
+C: Medio hombre y medio cabra, reina sobre todo lo que vive en el bosque. Su beso causa la tisis a leñadores y cazadores.
+S: Hay dos tradiciones. En el oriente se parece al Musgosu de Cantabria, que ayuda a los pastores y arregla sus cabañas. En el occidente es un guardián temible del bosque.
+P: El punto del mapa es orientativo, en el occidente de Asturias. Un ser así protegía el monte mejor que cualquier ordenanza.
+# trenti|Los trentis de Cantabria|criaturas|ley|1900|Tradición oral|Cabuérniga|Cantabria|43.2300,-4.3000,z|Trenti|mitología cántabra,duendes|
+H: Si algo te tira de la falda entre los bardales, ya sabes quién es.
+C: Van vestidos de hojas, musgo y raíces. Se esconden en los matorrales para dar tirones y pellizcos a las muchachas, y luego salen corriendo.
+S: Son duendes de la mitología cántabra. A pesar de las bromas ayudan a la gente sin que se entere: buscan el ganado perdido tras la tormenta y auxilian a las ancianas.
+P: No tienen un lugar propio en la tradición, así que el punto del mapa es orientativo.
+# guajona|La Guajona, la vampira cántabra|criaturas|ley|1900|Tradición oral|Vega de Liébana|Cantabria|43.1100,-4.6400,z|Guajona|mitología cántabra,vampiros|
+H: Tiene un solo diente, negro y afilado, que le llega por debajo de la barbilla.
+C: Es una vieja delgada cubierta con un manto negro. De noche entra sin ruido en las casas y chupa la sangre a niños y jóvenes dormidos. No los mata: se despiertan pálidos y cansados.
+S: Pertenece al folclore cántabro y tiene una pariente asturiana, la guaxa. El artículo enlazado la considera uno de los pocos mitos de vampiros que hay en España.
+P: Un niño que se levanta pálido y agotado pedía una explicación, y esta era una. El punto del mapa es orientativo.
+# butoni|El Butoni|criaturas|ley|1900|Tradición oral|Valencia|Valencia|39.4500,-0.3600,z|Butoni|asustaniños|
+H: Si no te acabas la merienda, vendrá el Butoni.
+C: Es un espíritu o demonio menor que se lleva a los niños que no duermen o no comen.
+S: Es un personaje del imaginario valenciano que cambia de nombre según la comarca: Botoni en la Safor, Bataroni en la Ribera, Butatoni en el Camp de Morvedre. En los últimos años ha vuelto en un cómic de 2014, en un cortometraje y en el juego de cartas La Fallera Calavera.
+P: ¿Con quién te asustaban a ti?
+# marraco|Lo Marraco de Lleida|criaturas|doc|1957|Desde 1907; figura actual de 1957|Lleida|Lleida|41.6148,0.6260,z|Marraco|dragones,fiestas|
+H: Un dragón verde de dos toneladas que echa humo por la nariz.
+C: Se le atribuye un origen antiquísimo, como dios de los ilergetes y padre espiritual de Indíbil.
+S: El artículo enlazado recoge esa historia, pero lo que se puede fechar es más reciente. En 1551 un dragón salió en la procesión de la Asunción. En 1907 se construyó un Marraco municipal, en 1941 otro, y el actual es de 1957. Mide 8,5 metros de largo.
+P: Entre el dios ibero y el dragón de 1551 hay un vacío enorme. No hemos encontrado pruebas que lo llenen.
+# martinico|El Martinico de Mondéjar|criaturas|ley|1799|Siglo XVIII|Mondéjar|Guadalajara|40.3239,-3.1083,z|Martinico|duendes|
+H: Un duende cabezón con hábito de fraile que cambia las cosas de sitio.
+C: Entra en las casas, gasta bromas y prefiere dejarse ver por los niños.
+S: Es el duende más característico de Castilla. Goya los dibujó en sus Caprichos y Calderón describió uno como «fraile tamañito». Tuvieron fama los de Mondéjar, La Guardia, Villaluenga de la Sagra y Cazalegas. El padre Feijoo combatió la creencia en sus ensayos.
+P: Calderón ya sospechaba que algunos duendes eran amantes escondidos en casa ajena.
+# tio-camunas|El Tío Camuñas existió|criaturas|exp|1811|1762-1811|Camuñas|Toledo|39.4289,-3.4589,z|Tío Camuñas|asustaniños,guerrilla|
+H: Antes de asustar a los niños, asustó a los soldados de Napoleón.
+C: «¡Que viene el tío Camuñas!» es una amenaza que se oye en varios lugares de España para asustar a los niños. En Asturias dicen que vive en los tejados o los desvanes.
+S: Francisco Sánchez Fernández, Francisquete, nació en Camuñas en 1762. Se cree que era correo. Reunió a treinta jinetes contra los franceses y actuó entre Madridejos y Despeñaperros. Según la tradición, eran ellos quienes gritaban la frase al verlo llegar. Lo fusilaron en Belmonte el 13 de noviembre de 1811.
+P: Es un caso raro: el asustaniños tiene fecha de nacimiento, biografía y calle en su pueblo.
+# joaldunak|Los joaldunak de Ituren|criaturas|doc|1900|Última semana de enero|Ituren|Navarra|43.1289,-1.7072,z|Joaldun|carnaval,máscaras,fiestas|
+H: Cada enero, unos cencerros enormes despiertan al invierno.
+C: El ruido expulsa a los malos espíritus y fuerza el despertar de la naturaleza.
+S: Los hombres de Ituren y Zubieta visten enaguas, pieles de oveja y gorros cónicos con cintas, y llevan dos grandes cencerros a la espalda que deben sonar a la vez. No se conoce el origen. Hay personajes parecidos en Bielsa, Silió y Zamora, y también en Cerdeña, Eslovenia o Bulgaria.
+P: Que se parezcan no prueba un origen común. Es una fiesta viva a la que se puede asistir.
+# machu-lanu|El Machu Lanú y la Genti de Muerti|criaturas|ley|1900|Tradición oral|Nuñomoral|Cáceres|40.4075,-6.2461,z|Mitología extremeña|Las Hurdes,apariciones|
+H: Primero se levanta un vendaval. Después aparece él, erguido sobre dos patas.
+C: El Machu Lanú tiene cuerpo de macho cabrío, rostro casi humano y voz de caverna. La Genti de Muerti son dos ancianos a caballo. Si les preguntas quiénes son, contestan «somos Genti de Muerti» y se desvanecen dejando un olor a humedad de sepulcro.
+S: Son personajes de la tradición oral de Las Hurdes. El Machu Lanú sobrevive además como máscara del carnaval hurdano.
+P: El artículo enlazado cita a un vecino que decía habérselo encontrado. Es un testimonio recogido por folcloristas.
+# caldas-reyes|El tesoro que se vendió a escondidas|tesoros|doc|1940|20 de diciembre de 1940|Caldas de Reyes|Pontevedra|42.6028,-8.6383,z|Tesoro de Caldas de Reyes|oro,prehistoria,expolio|
+H: Dos hombres se repartieron con una balanza un tesoro de la Edad del Bronce.
+C: Un vecino encontró el oro trabajando el campo. Él y el apoderado de la finca lo partieron en dos y empezaron a venderlo poco a poco.
+S: Seis meses después alguien los delató y la Guardia Civil requisó lo que quedaba: 14,9 kilos, hoy en el Museo de Pontevedra. El descubridor habló de unos 27 kilos en total. Aproximadamente la mitad se había vendido y fundido.
+P: Otra versión eleva el hallazgo a unos 50 kilos. Lo fundido ya no se puede estudiar.
+# tomares|Diecinueve ánforas llenas de monedas|tesoros|abi|2016|28 de abril de 2016|Tomares|Sevilla|37.3739,-6.0450,z|Tesoro de Tomares|monedas,Roma|
+H: Seiscientos kilos de bronce romano aparecieron durante unas obras en un parque.
+C: ¿Quién guarda unas 50 000 monedas y no vuelve por ellas?
+S: Salieron a la luz en el Parque del Olivar del Zaudín. Son monedas de bronce de finales del siglo III y principios del IV, con los rostros de Maximiano, Constancio I, Diocleciano y Galerio. Se guardan en el Museo Arqueológico de Sevilla.
+P: El artículo enlazado no da una explicación cerrada de por qué se enterraron.
+# ria-huelva|Las espadas del fondo de la ría|tesoros|abi|1923|Marzo de 1923|Huelva|Huelva|37.2440,-6.9600,z|Depósito de la ría de Huelva|armas,edad del bronce|
+H: Una draga sacó del barro casi cuatrocientas piezas de la Edad del Bronce.
+C: Pudieron ser la carga de un barco hundido o las ofrendas de un enterramiento en el mar.
+S: Las primeras piezas aparecieron en marzo de 1923, cerca del muelle de la Compañía de Tharsis. Son 397, sobre todo armas y adornos, fechadas entre 1000 y 850 a. C. Casi todas están en el Museo Arqueológico Nacional. Las que se cedieron a la Junta del Puerto acabaron en paradero desconocido y algunas han reaparecido en manos de la familia del descubridor.
+P: Hay dos teorías y las dos encajan con los datos: el barro no guardó el contexto.
+# bronce-luzaga|El bronce perdido de Luzaga|tesoros|abi|1880|Finales del siglo XIX|Luzaga|Guadalajara|40.9744,-2.4342,m|Bronce de Luzaga|celtíberos,escritura,desaparecidos|
+H: Tenemos el texto. La placa, nadie sabe dónde está.
+C: Se supone que sigue en una colección privada de Soria.
+S: Era una placa de bronce de 16 por 15 centímetros, con 123 signos celtibéricos en ocho líneas. Apareció a finales del siglo XIX en las ruinas que rodean el pueblo. Los investigadores no se ponen de acuerdo en la traducción completa. La mayoría cree que es un pacto de hospitalidad entre ciudades de la zona, una de ellas Lutia.
+P: Un bronce perdido no admite nuevas pruebas ni nuevas lecturas. Dependemos de las copias.
+# valbanera|El Valbanera|desapariciones|doc|1919|10 de septiembre de 1919|Las Palmas de Gran Canaria|Las Palmas|28.1450,-15.4150,z|Valbanera|sensible,naufragios,emigración|
+H: Cientos de pasajeros se bajaron una escala antes de lo previsto. Eso los salvó.
+C: Se dijo que los buzos no encontraron ningún cadáver a pesar de que las lanchas salvavidas seguían en su sitio.
+S: El vapor salió de Barcelona hacia las Antillas e hizo escala en Canarias, de donde zarpó con 1142 pasajeros. En Santiago de Cuba bajaron 742 personas, aunque la mayoría tenía billete para La Habana. Un huracán le impidió entrar en La Habana el 9 de septiembre y se hundió cerca de Florida. Murieron 488 personas. Estaba a solo doce metros de profundidad, con un mástil fuera del agua. Otras fuentes hablan de unos 200 cuerpos en las literas.
+P: El punto del mapa recuerda la escala en Canarias. El barco se hundió al otro lado del Atlántico.
+# serpent|El Serpent y el cementerio de los ingleses|desapariciones|doc|1890|10 de noviembre de 1890|Camariñas|A Coruña|43.1700,-9.1700,z|HMS Serpent (1887)|sensible,naufragios,Costa da Morte|
+H: De 176 marinos llegaron vivos a la costa tres. Dos llevaban chaleco salvavidas.
+C: Durante la noche, dos supervivientes caminaron entre los cadáveres de sus compañeros hasta que vieron una casa.
+S: El crucero británico buscaba la luz del cabo Vilán y chocó de noche contra la punta do Boi. Llevaba 25 chalecos. A Burton y Luxon los acogió el párroco de Javiña; a Gould lo encontró el alcalde de Camariñas. El mar siguió devolviendo cadáveres durante días y se enterraron junto a la playa. La corte marcial concluyó que hubo un error de navegación.
+P: Es un lugar de duelo. Si vas, trátalo como un cementerio.
+# salvora|Las heroínas de Sálvora|desapariciones|doc|1921|2 de enero de 1921|Ribeira|A Coruña|42.4736,-9.0117,m|Santa Isabel (vapor)|sensible,naufragios,islas|
+H: «Estamos encima de las rocas de Sál…». Ahí se cortó el mensaje.
+C: Mientras el vapor se hundía de noche, unas muchachas de la isla salieron en barca a buscar náufragos.
+S: El Santa Isabel chocó a la 1:30 a 200 metros de Sálvora. María Fernández Oujo, de 14 años, Josefa Parada, de 16, y Cipriana Oujo, de 24, rescataron en varios viajes a entre 15 y 20 personas. Murieron 213 y se salvaron 56, entre ellas el capitán.
+P: Paula Cons llevó la tragedia al cine en La isla de las mentiras.
+# sirio|El Sirio y el bajo de Fuera|desapariciones|dis|1906|4 de agosto de 1906|Cabo de Palos|Murcia|37.6450,-0.6500,m|Sirio (1883)|sensible,naufragios,emigración|
+H: Nadie sabe cuántos murieron, porque no todos los pasajeros figuraban en las listas.
+C: ¿Por qué un trasatlántico navegaba a plena tarde tan cerca de unos bajos que todo el mundo evitaba?
+S: El barco italiano llevaba emigrantes a América y encalló en el bajo de Fuera. Después se supo que el capitán embarcaba pasaje de forma ilegal a lo largo de la costa. Él y parte de la tripulación fueron de los primeros en subir a un bote. Los pescadores organizaron el rescate. Vicente Buigues, patrón del Joven Miguel, salvó a unas 400 personas.
+P: Las cifras oficiales de muertos se quedan cortas, al no contar a los que viajaban sin papeles.
+# submarino-c3|El submarino C-3|desapariciones|exp|1936|12 de diciembre de 1936|Málaga|Málaga|36.6600,-4.3600,z|C-3 (1929)|sensible,guerra civil,submarinos|
+H: Se hundió casi al instante, a la vista de Málaga. Solo flotaron tres hombres.
+C: El submarino republicano navegaba en superficie a primera hora de la tarde cuando desapareció de golpe.
+S: Dos marineros vaciaban los restos de la comida en cubierta y el capitán García Viñas estaba en la torreta. Se salvaron los tres y murieron 37 tripulantes. Lo hundió el submarino alemán U-34 dentro de la Operación Úrsula. El casco está a 70 metros de profundidad.
+P: Al comandante alemán, Harald Grosse, lo condecoraron por el ataque. El mensaje que envió a su base es una de las pruebas.
+# los-rodeos|Los Rodeos, 27 de marzo de 1977|desapariciones|exp|1977|27 de marzo de 1977|San Cristóbal de La Laguna|Santa Cruz de Tenerife|28.4880,-16.3459,e|Desastre aéreo de Tenerife|sensible,aviación,niebla|
+H: Dos aviones gigantes, una sola pista y una niebla que lo tapaba todo.
+C: Se ha contado como una cadena de casualidades imposibles.
+S: Murieron 583 personas. Aquel día habían desviado varios vuelos desde Gran Canaria por una explosión en su aeropuerto. Entre la niebla, el avión de KLM empezó a despegar sin autorización mientras el de Pan Am seguía en la pista. Su copiloto había advertido un poco antes de que faltaba el permiso. La respuesta de la torre, un «Okay», no detuvo la maniobra.
+P: Es una de las tragedias que más se estudian para entender cómo se comunican las personas bajo presión.
+# dan-air-1008|El vuelo 1008 de Dan-Air|desapariciones|exp|1980|25 de abril de 1980|La Esperanza|Santa Cruz de Tenerife|28.3981,-16.4181,e|Vuelo 1008 de Dan-Air|sensible,aviación|
+H: Aceptaron una maniobra que no figuraba en ninguna carta.
+C: El avión volaba entre nubes y nadie en cabina vio la montaña hasta el final.
+S: El Boeing 727 venía de Mánchester con 146 personas y ninguna sobrevivió. La torre le pidió una espera no reglamentada y la tripulación no tenía carta para ella. El avión tomó un camino distinto y recibió permiso para bajar a 1500 metros. Chocó contra el monte de La Esperanza a las 13:21.
+P: La causa registrada reparte la responsabilidad entre el piloto y el controlador.
+# cabrera|Los prisioneros de Cabrera|historia|doc|1809|1809-1814|Isla de Cabrera|Baleares|39.1419,2.9458,m|Isla de Cabrera|sensible,islas,guerra|
+H: Nueve mil soldados de Napoleón acabaron en una isla sin apenas comida.
+C: Circularon historias de canibalismo entre un grupo que vivía apartado en las cuevas, los llamados tártaros.
+S: Eran prisioneros de la batalla de Bailén. Las capitulaciones prometían llevarlos a Francia, pero en abril de 1809 los embarcaron hacia Cabrera. Cocían plantas, a veces venenosas. En 1814, al firmarse la paz, quedaban vivos unos 3600. Un monolito de 1847 los recuerda.
+P: La mayoría negó el canibalismo. El hambre no se discute.
+# faisanes|La isla que cambia de país|historia|doc|1659|Desde 1659|Irún|Guipúzcoa|43.3428,-1.7655,e|Isla de los Faisanes|fronteras,islas,curiosidades|
+H: Medio año es España y medio año es Francia.
+C: Se llama isla de los Faisanes, pero el nombre no viene de los faisanes.
+S: Está en el Bidasoa, mide unos 6820 metros cuadrados y nadie vive en ella. Aquí se firmó la Paz de los Pirineos el 7 de noviembre de 1659, después de 24 conferencias. Los dos países se turnan cada seis meses. El nombre vendría de «Paussans», por el peaje que se pagaba al cruzar.
+P: Es el condominio más pequeño del mundo.
+# san-simon|La isla de San Simón|historia|doc|1936|Siglos XII-XX|Redondela|Pontevedra|42.3073,-8.6286,e|Isla de San Simón|sensible,islas,guerra civil|
+H: Un poeta medieval la cantó y siglos después fue un campo de concentración.
+C: Mendinho dejó un solo poema conocido, y ocurre en esta isla.
+S: En la Edad Media pasaron por ella templarios y franciscanos, y en 1589 la saqueó la flota de Drake. Más tarde fue lazareto para las tripulaciones que llegaban a Vigo. Desde 1936 se usó como campo de concentración y exterminio de presos políticos. Después acogió a niños huérfanos.
+P: Hoy está deshabitada y se visita en grupo, en barco desde Cesantes o Chapela. Es también un lugar de memoria.
+# columbretes|Las islas de las serpientes|naturaleza|doc|-20|Desde la Antigüedad|Islas Columbretes|Castellón|39.8981,0.6853,m|Islas Columbretes|islas,volcanes,serpientes|
+H: Griegos y romanos las bautizaron con la misma advertencia.
+C: Estrabón y Plinio hablaron de la asombrosa cantidad de serpientes que las habitaban.
+S: Son un archipiélago volcánico a 49 kilómetros de la costa. Las llamaron Ophiusa y Colubraria, y el nombre actual viene de coluber, serpiente en latín. A mediados del siglo XIX se construyó un faro en la Illa Grossa y se instalaron allí algunas familias.
+P: Los nombres antiguos guardan a veces datos de naturaleza que nadie más apuntó.
+# ojos-guadiana|Cuando ardieron los ojos del Guadiana|naturaleza|exp|1984|Desde 1984|Villarrubia de los Ojos|Ciudad Real|39.1300,-3.6000,z|Ojos del Guadiana|ríos,acuíferos|
+H: El río dejó de brotar y la tierra empezó a arder por debajo.
+C: Se decía que el Guadiana se escondía y volvía a salir, y que su cauce era el puente más grande del mundo.
+S: El agua salía del acuífero 23. La sobreexplotación lo secó y los Ojos dejaron de manar en 1984. Las turberas que quedaron al aire entraron en combustión espontánea, con humo, hollín y hundimientos de varios metros. En enero de 2012 volvió a verse agua.
+P: La antigua leyenda del río que desaparece tiene su propia ficha. Esta es la versión en la que lo hicimos desaparecer nosotros.
+# terremoto-1884|El terremoto de la Navidad de 1884|naturaleza|doc|1884|25 de diciembre de 1884|Arenas del Rey|Granada|36.9578,-3.8942,z|Terremoto de Granada de 1884|sensible,terremotos|
+H: Unos segundos en la noche de Navidad bastaron para borrar un pueblo.
+C: En Arenas del Rey se derrumbó el 90 % de las casas.
+S: Tuvo una magnitud estimada de entre 6,2 y 6,5 y afectó a unos cien pueblos de Granada y Málaga. Murieron entre 1050 y 1200 personas según las fuentes. Alhama de Granada fue la localidad con más víctimas, 463. Arenas del Rey se reconstruyó en otro lugar.
+P: El artículo enlazado da dos duraciones distintas, 10 y 20 segundos. Los datos de un terremoto tan antiguo son estimaciones.
+# meteorito-madrid|El meteorito que asustó a Madrid|naturaleza|exp|1896|10 de febrero de 1896|Madrid|Madrid|40.4300,-3.6900,z|Meteorito de Madrid|meteoritos,cielo|
+H: Un estruendo a la una de la tarde y una bola de luz sobre la capital.
+C: Se vio cruzar el cielo de suroeste a noreste y se oyó un trueno larguísimo. Hubo al menos un herido.
+S: Era una condrita ordinaria de tipo L6. En los días siguientes se recogieron unos 5 kilos de fragmentos en las afueras. La roca original pudo superar los 100. Parte se conserva en el Museo Nacional de Ciencias Naturales.
+P: Un objeto brillante, un estampido y miles de testigos: hoy lo llamaríamos ovni hasta que apareciera la piedra.
+# galerna-1878|La galerna del Sábado de Gloria|naturaleza|doc|1878|20 de abril de 1878|Santander|Cantabria|43.4900,-3.8000,z|Galerna del Sábado de Gloria|sensible,mar,tormentas|
+H: Salieron a por sardinas con viento suave. A las diez de la mañana el mar cambió.
+C: Los pescadores notaron que en tierra soplaba ya el viento del sur.
+S: La galerna sorprendió a las lanchas en el Cantábrico oriental, en barcas sin cubierta. Murieron 322 personas de Cantabria, Vizcaya y Guipúzcoa. Muchas familias quedaron en la ruina.
+P: Las familias lo vieron desde los acantilados, sin poder hacer nada.
+# soplao|El Soplao, la cueva que respiraba|naturaleza|exp|1975|Desde 1975|Rionansa|Cantabria|43.2964,-4.4100,e|Cueva de El Soplao|cuevas,minas|
+H: Hay estalactitas que crecen hacia los lados, como si la gravedad no fuera con ellas.
+C: Los mineros llamaban «soplaos» a los huecos de los que salía un golpe de aire al perforar.
+S: La cueva apareció durante los trabajos de una mina. Unos espeleólogos cántabros descubrieron su valor a partir de 1975. Tiene unos 20 kilómetros y destaca por sus helictitas, formaciones que se retuercen en cualquier dirección. Se entra en un tren minero.
+P: Las helictitas tienen explicación física, aunque a primera vista parezcan imposibles.
+# teneguia|El Teneguía, 24 días de fuego|naturaleza|doc|1971|26 de octubre-18 de noviembre de 1971|Fuencaliente de La Palma|Santa Cruz de Tenerife|28.4740,-17.8510,m|Teneguía|volcanes,guanches|
+H: El volcán tomó el nombre de una roca con grabados aborígenes.
+C: Los antiguos habitantes de La Palma dejaron petroglifos en el roque de Teneguía. El volcán nació al lado.
+S: La erupción empezó el 26 de octubre de 1971 y duró 24 días, la más corta de las registradas en La Palma. El roque quedó rodeado por las coladas de 1677 y aún conserva los grabados. Hasta 2021 fue la última erupción en tierra de España.
+P: ¿Qué veían en aquella roca quienes la grabaron, en una tierra que ya había ardido?
+# sau|El campanario de Sau|pueblos|doc|1962|Desde los años sesenta|Vilanova de Sau|Barcelona|41.9653,2.4100,m|San Román de Sau|pantanos,iglesias|
+H: Cuando falta el agua, la torre sale del pantano.
+C: Un campanario del siglo XI asoma en mitad del embalse en los años secos.
+S: El pueblo de San Román de Sau quedó bajo el pantano en la década de 1960. La iglesia es románica lombarda y su torre tiene tres pisos. Aprovechando sequías se restauró la torre, y en 1973 se trasladó a Sabadell una ermita cercana.
+P: Lo que se ve de la torre dice a simple vista cómo va el embalse.
+# mediano|La dama del lago|pueblos|doc|1969|29 de abril de 1969|La Fueva|Huesca|42.3123,0.1922,m|Mediano (Huesca)|pantanos,iglesias|
+H: El agua entró en el pueblo y ya no se fue.
+C: A la iglesia, con la torre sobresaliendo del embalse, la llaman la dama del lago.
+S: El embalse se empezó en 1929. El 29 de abril de 1969 las lluvias y la apertura del embalse inundaron Mediano. Entre 1978 y 1979 unas maniobras militares destruyeron gran parte de los edificios. La iglesia es del siglo XVI. También hay un esconjuradero, una construcción desde la que se combatían las tormentas.
+P: Los esconjuraderos aparecen en otros pueblos del Pirineo aragonés. Este acabó junto a un pantano.
+# esco-ruesta|Escó y Ruesta, el precio de Yesa|pueblos|doc|1960|Años sesenta|Sigüés|Zaragoza|42.6188,-1.0583,m|Escó|pantanos,despoblación|https://es.wikipedia.org/wiki/Ruesta=Wikipedia: Ruesta
+H: El pantano se llevó los campos. Sin campos, los pueblos se vaciaron.
+C: En la ladera sobre el embalse quedan las casas de Escó. Al otro lado, las torres del castillo de Ruesta.
+S: Para el embalse de Yesa se expropiaron las tierras y las casas. Unas mil cuatrocientas personas de Ruesta, Escó y Tiermas tuvieron que marcharse. Muchas acabaron en los pueblos nuevos del canal de Bardenas.
+P: Tiermas y sus baños tienen su propia ficha. Las ruinas son frágiles: míralas desde fuera.
+# covaciella|Los bisontes de La Covaciella|arqueologia|doc|1994|14 000 años; hallada en 1994|Cabrales|Asturias|43.3180,-4.8750,z|Cueva de La Covaciella|arte rupestre,cuevas|
+H: Una voladura abrió un agujero en la carretera. Dentro había bisontes.
+C: La entrada llevaba cerrada muchísimo tiempo. Eso explica lo bien que se conservan las pinturas.
+S: La cueva apareció en 1994 durante unas obras. Una galería de cuarenta metros acaba en una sala con pinturas magdalenienses de unos 14 000 años. Se consideran los bisontes mejor conservados del Cantábrico. Está cerrada al público.
+P: Lo que la ha protegido es haber estado sellada. Por eso no se visita.
+# ekain|Los caballos de Ekain|arqueologia|doc|1969|Magdaleniense; hallada en 1969|Deva|Guipúzcoa|43.2360,-2.2760,z|Cueva de Ekain|arte rupestre,cuevas|
+H: Uno de los conjuntos de caballos más bellos de la prehistoria.
+C: No se sabe para qué los pintaron ni quién podía entrar a verlos.
+S: Se descubrió en 1969. El arqueólogo Jesús Altuna destacó su panel de los caballos entre todo el arte francocantábrico. En la cueva apareció también la figura de un ave recortada en una costilla, algo muy poco habitual. Es Patrimonio de la Humanidad desde 2008.
+P: Interpretar un dibujo sin conocer la lengua ni las ideas de quien lo hizo tiene un límite.
+# altxerri|Altxerri, los dibujos más viejos|arqueologia|dis|1956|Hasta 39 000 años; hallada en 1956|Aia|Guipúzcoa|43.2690,-2.1360,z|Cueva de Altxerri|arte rupestre,cuevas|
+H: Una galería alta podría guardar pinturas de hace 39 000 años.
+C: La cueva estuvo cegada hasta que una cantera la abrió por casualidad.
+S: Apareció al buscar piedra para una carretera en 1956. Conserva unos ciento veinte grabados, 92 de animales, sobre todo bisontes. Un estudio de 2013 dató las pinturas de la galería superior en unos 39 000 años, lo que las pondría entre las más antiguas de Europa.
+P: Datar pinturas tan viejas es difícil y los récords cambian con cada método nuevo.
+# castillo-manos|Las manos de El Castillo|arqueologia|abi|-38000|Más de 40 000 años|Puente Viesgo|Cantabria|43.2920,-3.9650,m|Cueva de El Castillo|arte rupestre,cuevas,manos|
+H: Más de cincuenta manos en negativo, y la mayoría podrían ser de mujer.
+C: Alguien apoyó la mano en la roca y sopló pigmento alrededor. El motivo no lo sabemos.
+S: Algunas pinturas de la cueva superan los 40 000 años y podrían estar entre las más antiguas conocidas. El arqueólogo Dean R. Snow analizó las manos y concluyó que la mayoría eran de mujeres. En la cueva también apareció un resto neandertal.
+P: El resultado cuestiona la vieja idea de que los artistas de las cavernas eran hombres.
+# tito-bustillo|Tito Bustillo|arqueologia|doc|1968|33 000-10 000 a. C.; hallada en 1968|Ribadesella|Asturias|43.4600,-5.0680,m|Cueva de Tito Bustillo|arte rupestre,cuevas|
+H: La cueva lleva el nombre de uno de sus descubridores, que murió tres semanas después.
+C: En un rincón hay signos rojos que se interpretan como vulvas y como una invocación a la fecundidad.
+S: La encontraron en 1968 unos jóvenes de Ribadesella con el grupo de espeleología Torreblanca. Celestino Fernández Bustillo, uno de ellos, murió poco después en un accidente de montaña y rebautizaron la cueva en su honor. Es Patrimonio de la Humanidad.
+P: Lo de la fecundidad es una interpretación moderna. Los signos no traen leyenda.
+# nerja|Las focas de Nerja|arqueologia|dis|1959|Hallada el 12 de enero de 1959|Nerja|Málaga|36.7620,-3.8449,e|Cueva de Nerja|arte rupestre,cuevas,neandertales|
+H: Cinco chicos fueron a coger murciélagos y encontraron una de las grandes cuevas de España.
+C: En 2012 se anunció que unas pinturas de focas podían tener 42 000 años y ser obra de neandertales.
+S: Los cinco amigos de Maro y Nerja entraron por un pozo llamado la Mina. La fecha de 2012 salió de restos orgánicos asociados a las pinturas. Un estudio de 2017 la rebajó a entre 20 000 y 18 000 años, lo que las haría obra de Homo sapiens.
+P: Buen ejemplo de cómo funciona la ciencia: el titular llegó a todas partes y la corrección, a muchas menos.
+# pileta|La Pileta|arqueologia|doc|1905|Paleolítico; hallada en 1905|Benaoján|Málaga|36.6910,-5.2700,m|Cueva de la Pileta|arte rupestre,cuevas|
+H: Un campesino siguió a los murciélagos porque buscaba guano.
+C: José Bullón vio las primeras pinturas y llamó al sitio cueva de los Letreros.
+S: Ocurrió en 1905. La estudiaron Willoughby Verner, Henri Breuil y Hugo Obermaier. Tiene caballos, cabras, toros, peces, una foca, un bisonte y signos abstractos que nadie ha sabido leer. Ayudó a entender cómo se extendió el arte paleolítico hacia el sur.
+P: ¿Qué hace una foca pintada en la serranía de Ronda? Tal vez alguien la había visto en la costa.
+# letreros|El hechicero de los Letreros|arqueologia|abi|-3000|Neolítico y Edad del Cobre|Vélez-Blanco|Almería|37.6758,-2.0959,m|Cueva de los Letreros|arte rupestre,hechiceros|
+H: En un abrigo de Almería hay una figura a la que llaman el Brujo.
+C: Se le ha visto como un hechicero en plena ceremonia.
+S: Está en un abrigo del Maimón Grande, en Vélez-Blanco. En el panel hay también figuras formadas por dos triángulos, ciervos, cabras y soles. Es Patrimonio de la Humanidad desde 1998, con el resto del arte rupestre del arco mediterráneo.
+P: «Brujo» es el nombre que le pusimos nosotros. El Indalo, su vecino más famoso, tiene ficha aparte.
+# los-millares|Los Millares|arqueologia|doc|-3200|3200-2200 a. C.|Santa Fe de Mondújar|Almería|36.9640,-2.5220,m|Los Millares|edad del cobre,tumbas|
+H: Cuatro líneas de muralla hace cinco mil años. ¿De quién se defendían?
+C: Se calcula que llegaron a vivir aquí entre 1000 y 1600 personas.
+S: Lo descubrieron con las obras del ferrocarril Almería-Linares, a finales del siglo XIX, y lo investigaron Luis Siret y Pedro Flores. Tenía unas 80 tumbas colectivas y una doble línea de fortines que vigilaba los accesos. Se abandonó hacia el 2200 a. C.
+P: Es una de las claves para entender la Edad del Cobre en Europa. El motivo de tanta muralla sigue abierto a interpretación.
+# dombate|Los ídolos de Dombate|arqueologia|abi|-3700|Neolítico|Cabana de Bergantiños|A Coruña|43.1910,-8.9680,m|Dolmen de Dombate|dólmenes,arte rupestre|
+H: Veinte pequeños ídolos esperaban en fila a la entrada de la tumba.
+C: Estaban de cara al corredor, como si vigilaran a quien entrara.
+S: Todas las losas de la cámara y del corredor estuvieron pintadas, en negro y rojo sobre un fondo blanco, con dibujos geométricos. Bajo el monumento más visible hubo otro anterior. En 2009 se descubrió un drenaje que indica problemas de inundación desde el principio.
+P: Que estaban colocados a propósito es seguro. Para qué servían no lo sabemos.
+# barona|El castro de Baroña|arqueologia|doc|-50|Siglos I a. C.-I d. C.|Porto do Son|A Coruña|42.6950,-9.0320,m|Castro de Baroña|castros,mar|
+H: Un poblado de la Edad del Hierro metido en el mar.
+C: Está en una pequeña península y solo se llega por un istmo.
+S: Quedan restos de una veintena de casas redondas u ovaladas. Lo protegían dos murallas y un foso de cuatro metros de ancho y tres de profundidad en el istmo. Estuvo ocupado entre los siglos I a. C. y I d. C.
+P: ¿Por qué vivir justo ahí? El foso y las murallas apuntan a la defensa.
+# vascos|Ciudad de Vascos|arqueologia|dis|1085|Siglos IX-XII|Navalmoralejo|Toledo|39.7560,-5.1000,z|Ciudad de Vascos|al-Ándalus,ciudades perdidas|
+H: Una ciudad andalusí entera, abandonada y sin nombre seguro.
+C: Sus calles, su alcazaba y sus murallas quedaron vacías y nadie volvió a vivir allí.
+S: Estuvo habitada entre los siglos IX y XII, cerca de minas de hierro. Quizá pasó a los cristianos hacia 1085 y poco después quedó desierta: los repobladores prefirieron las vegas del Tajo. Se ha propuesto que fuera la Nafza de las fuentes árabes. El nombre actual podría venir del distrito de Basak.
+P: No la destruyó una catástrofe. Dejó de tener sentido vivir en ella.
+# balazote|La Bicha de Balazote|arqueologia|dis|-550|Siglo VI a. C.|Balazote|Albacete|38.8850,-2.1400,z|Bicha de Balazote|iberos,esculturas|
+H: Cuerpo de toro y cara de hombre con barba. Guardaba una tumba.
+C: Así figuraba ya en los archivos de la comisión provincial de monumentos.
+S: Es una escultura ibera con influencia griega arcaica. Se la relaciona con Aqueloo, dios griego de los ríos, adaptado como protector de la tumba o guía de los muertos. Mide 93 centímetros de largo y la cabeza no está tallada del todo por el lado derecho.
+P: El significado sale de comparar con Grecia y Oriente. Los iberos no nos dejaron el suyo por escrito, o no sabemos leerlo.
+# castulo|Cástulo y el mosaico de los Amores|arqueologia|doc|2012|Hallazgo de 2012|Linares|Jaén|38.0360,-3.6240,m|Cástulo|iberos,Roma,Aníbal|
+H: Más de 750 000 teselas forman la alfombra de piedra que apareció cerca de Linares.
+C: De esta ciudad ibera habría salido Himilce, la princesa que se casó con Aníbal.
+S: Las crónicas hablan de ese matrimonio, que selló la alianza de Cástulo con Cartago. De aquella época se conoce poco. En 2012 salió a la luz un mosaico romano muy bien conservado, con el Juicio de Paris y animales en las esquinas.
+P: De Himilce sabemos el nombre por los autores antiguos. La arqueología todavía no la ha encontrado.
