@@ -1,0 +1,210 @@
+# ainielle|Ainielle, el pueblo de La lluvia amarilla|pueblos|doc|1971|Abandonado en 1971|Biescas|Huesca|42.5703,-0.2397,e|Ainielle|pirineo,novela,despoblados|
+H: El último vecino cerró la puerta en 1971. Después llegó una novela y ya nadie ha olvidado el nombre.
+C: Contra las tormentas, los vecinos sacaban en procesión un relicario con restos de muchos santos.
+S: El pueblo aparece por primera vez en un documento de 1062. En los años sesenta se vendió al Patrimonio Forestal, y el último habitante dejó Casa O Rufo en 1971. Julio Llamazares situó aquí La lluvia amarilla, el monólogo del último hombre del pueblo.
+P: La novela es ficción, pero mucha gente sube a buscar a su protagonista entre las ruinas.
+# mequinenza|Mequinenza, el pueblo que se mudó entero|pueblos|doc|1968|Hacia 1968-1970|Mequinenza|Zaragoza|41.3619,0.2971,e|Pueblo viejo de Mequinenza|embalses,ebro,minas|
+H: Tenía minas de carbón, barcos y miles de vecinos. Hoy conserva calles sin casas.
+C: Se suele contar que Mequinenza está bajo las aguas del Ebro.
+S: El embalse de Ribarroja obligó a dejar el pueblo, pero el agua no llegó a cubrirlo del todo. Las casas se demolieron. Quedó en pie la escuela, que ahora es museo. A comienzos del siglo XX vivían aquí unas 3500 personas, y en 1936 había 16 llaúts, las barcas que bajaban el lignito por el río.
+P: Los vecinos protestaron hasta conseguir compensaciones. ¿Qué se puede compensar cuando desaparece un pueblo?
+# fayon|La torre de Fayón|pueblos|doc|1967|Inundado en 1967|Fayón|Zaragoza|41.2403,0.3329,m|Fayón|embalses,ebro,iglesia|
+H: Del pueblo viejo asoma la torre de la iglesia, sola en medio del agua.
+C: Vista desde la orilla, parece el resto de una ciudad de leyenda.
+S: El embalse de Ribarroja inundó el pueblo en 1967. En 1960 tenía 1683 habitantes. En 1970, el pueblo nuevo tenía 601.
+P: Unas mil personas menos en diez años. Esa cifra explica mejor que la torre lo que pasó aquí.
+# otero-sariegos|Otero de Sariegos, el pueblo de los pájaros|pueblos|doc|1900|Hoy deshabitado|Villafáfila|Zamora|41.8222,-5.6063,e|Otero de Sariegos|lagunas,aves,despoblados|
+H: Aquí ya no vive nadie, pero hay visitas todo el año: vienen a ver aves.
+C: El apellido del pueblo se ha relacionado con «Saliegos», la gente que producía sal.
+S: Hasta el siglo XVII los documentos lo llamaban Otero de Serigo o de Seriego. Por eso hay quien lee el nombre como «cerro de Serigo». Hoy está deshabitado, junto a las lagunas de Villafáfila.
+P: No hemos encontrado la fecha en que se marchó el último vecino.
+# fraguas|Fraguas, el pueblo que quisieron resucitar|pueblos|doc|2013|1968 y 2013-2023|Monasterio|Guadalajara|41.0048,-3.1254,e|Fraguas (Guadalajara)|expropiación,repobladores,juicio|
+H: El Estado lo vació en 1968. Cuarenta y cinco años después, unos jóvenes intentaron volver a habitarlo y acabaron en un juzgado.
+C: Para unos era una ocupación ilegal de monte público. Para otros, una forma de devolver la vida a un pueblo perdido.
+S: El colectivo Fraguas Revive llegó en 2013. En 2018, seis personas fueron condenadas a un año y medio de prisión y a pagar la demolición. Un informe del CSIC advirtió en 2021 de los problemas legales del derribo. En febrero de 2023 el grupo anunció que abandonaba el proyecto.
+P: ¿De quién es un pueblo cuando ya no queda nadie dentro?
+# roden|Rodén, la otra ruina de la guerra|pueblos|doc|1937|Verano de 1937|Fuentes de Ebro|Zaragoza|41.4957,-0.6538,e|Rodén|guerra civil,ruinas|https://www.territoriomudejar.es/en/patrimonio/ancient-village-of-roden/=Territorio Mudéjar: el pueblo viejo de Rodén
+H: Belchite se lleva las visitas. Cerca de allí, Rodén lleva en ruinas los mismos años.
+C: Las casas parecen vaciadas a propósito: no queda una viga ni el marco de una ventana.
+S: El pueblo quedó destruido en el verano de 1937. Los soldados republicanos se llevaron la madera de puertas, ventanas y techos para reforzar las trincheras del frente de Belchite. Regiones Devastadas levantó un pueblo nuevo al pie del cerro. Las ruinas están protegidas desde 2017.
+P: Según Territorio Mudéjar, solo tres pueblos de España se conservan como ruina monumental de la guerra: Belchite, Corbera de Ebro y este.
+# castrotorafe|Castrotorafe, la ciudad que se quedó sin puente|pueblos|doc|1688|Siglos XII-XVIII|San Cebrián de Castro|Zamora|41.7223,-5.7965,e|Castrotorafe|orden de santiago,ruinas,despoblados|
+H: Tuvo murallas, castillo y fuero propio. En 1751 le quedaba un habitante: un ermitaño.
+C: El recinto amurallado sigue ahí, junto al Esla, sin una sola casa dentro.
+S: Alfonso VII le dio fuero en 1129 y después pasó a la Orden de Santiago. Empezó a decaer en el siglo XV, cuando se hundió el puente. También se culpó a lo insano del lugar. En 1688 se describía como «arrasada y sin habitación». Es Monumento Nacional desde 1931.
+P: Una ciudad puede depender de una sola obra. Aquí fue un puente.
+# minas-horcajo|El Horcajo, la ciudad de la plata|pueblos|doc|1911|1858-1963|Almodóvar del Campo|Ciudad Real|38.5135,-4.4416,e|Minas del Horcajo|minas,plata,despoblados|
+H: Unas 4500 personas llegaron a vivir en este valle de Sierra Morena. Ahora quedan ruinas y muy pocos vecinos.
+C: Paredes sin techo, chimeneas y escombreras forman un pueblo fantasma de la fiebre de la plata.
+S: Desde 1858 se explotaron aquí filones de galena con plata. La mina paró en 1911, cuando ya bajaba a 600 metros. Se intentó reabrir en 1951 y cerró en 1963. El tren de vía estrecha funcionó hasta 1970.
+P: Se fue la plata y se fue el pueblo. ¿Cuántos sitios que hoy parecen fijos dependen de una sola cosa?
+# lanuza|Lanuza, ida y vuelta|pueblos|doc|1978|1976-1978|Sallent de Gállego|Huesca|42.7563,-0.3151,e|Lanuza|embalses,pirineo|
+H: Lo vaciaron por un embalse, lo saquearon y sus antiguos vecinos lo recuperaron.
+C: Muchos pueblos expropiados del Pirineo acabaron en ruinas. Este tiene otra vez tejados y fiestas.
+S: El embalse, de 1976, dejó el pueblo sin habitantes en 1978. En los años noventa, los antiguos moradores recuperaron las casas que no habían quedado bajo el agua. Desde 1992 acoge el festival Pirineos Sur. De aquí salieron nueve justicias de Aragón.
+P: Lanuza volvió porque sus vecinos quisieron volver, y porque el agua dejó casas a las que hacerlo.
+# argusino|Argusino, borrado en 1967|pueblos|doc|1967|17 de septiembre de 1967|Villar del Buey|Zamora|41.2711,-6.2694,m|Argusino|embalses,iglesia|
+H: Dinamitaron la iglesia con sus pinturas murales dentro, tapadas con cal.
+C: El pueblo entero está bajo el embalse de Almendra, con su cementerio.
+S: Los vecinos fueron desalojados y las casas arrasadas en septiembre de 1967. El último sacerdote, con la ayuda de varios vecinos, había sacado antes una talla gótica y el retablo. Cada año, la asociación Argusino Vive reúne a quienes nacieron allí y a sus familias.
+P: Lo que sostiene al pueblo ahora es una reunión anual. ¿Cuánto dura un lugar en la memoria de quienes no lo vieron?
+# mansilla|Mansilla, el pueblo que asoma en septiembre|pueblos|doc|1959|Inundado hacia 1959|Mansilla de la Sierra|La Rioja|42.1533,-2.9450,m|Mansilla de la Sierra|embalses,rioja,románico|
+H: Cuando baja el embalse, a finales del verano, vuelven a verse las calles.
+C: Entre septiembre y octubre suelen aparecer las ruinas de la iglesia.
+S: El pueblo viejo quedó inundado y en 1959 se estrenó el nuevo. En 1900 tenía unos 600 habitantes. El puente de Suso se trasladó piedra a piedra en el año 2000. Se conserva la ermita románica de Santa Catalina.
+P: Si vas, mira antes el nivel del embalse. El pueblo solo aparece cuando falta agua.
+# fantova|Fantova, una torre sin pueblo|pueblos|doc|960|Siglos X-XI|Graus|Huesca|42.2757,0.4394,e|Fantova|castillos,despoblados,frontera|
+H: Una torre redonda vigila un pueblo donde no queda nadie.
+C: Desde el cerro se domina la antigua frontera entre cristianos y musulmanes.
+S: La torre es del siglo XI. La iglesia de Santa Cecilia fue consagrada en el año 960. Con el tiempo los vecinos se mudaron más abajo, a La Puebla de Fantova.
+P: Aquí no hubo catástrofe. La gente se fue mudando al llano.
+# moya|Moya, siete iglesias para nadie|pueblos|doc|1835|Siglos XII-XX|Moya|Cuenca|39.9483,-1.3653,e|Moya (Cuenca)|castillos,ruinas,septenario|https://es.wikipedia.org/wiki/Virgen_de_Tejeda=Wikipedia: la Virgen de Tejeda y el Septenario
+H: Una ciudad amurallada en lo alto de un cerro, con castillo, iglesias y ningún vecino.
+C: Cada siete años las ruinas se llenan de gente: es el Septenario, y la Virgen de Tejeda vuelve a la villa.
+S: Moya tuvo cinco recintos de muralla, ocho puertas y siete iglesias. Mandaba sobre 36 pueblos. Fue perdiendo población desde el siglo XIX, y las casas se desmontaron poco a poco hasta bien entrado el XX. Las ruinas están protegidas desde 1982.
+P: Una ciudad que solo existe unos días cada siete años sigue siendo, a su manera, una ciudad.
+# castellar-meca|Meca, la ciudad tallada en la roca|arqueologia|abi|-400|Siglos V-II a. C.|Ayora|Valencia|38.9600,-1.1551,e|Poblado íbero Castellar de Meca|iberos,carriles,aljibes|
+H: Los carros dejaron en la roca unos surcos tan hondos que todavía se puede caminar por dentro.
+C: Una de las cuevas se llama del Rey Moro. El nombre de Meca y el tamaño de los aljibes ayudaron a imaginar una ciudad fabulosa.
+S: Es una ciudad ibérica de unas 15 hectáreas, a más de 1200 metros de altitud. Tiene más de cien depósitos excavados en la piedra. El mayor, El Trinquete, mide 29 por 5 metros y puede guardar más de 2000 metros cúbicos. Hubo gente hasta la Edad Media, y en el siglo XV ya estaba desierta.
+P: No está claro si todos los depósitos eran para agua. Algunos pudieron ser graneros o almacenes.
+# aceredo|Aceredo, la aldea que vuelve con la sequía|pueblos|doc|1992|1992 y 2021-2022|Lobios|Ourense|41.8700,-8.1500,z||embalses,sequía,frontera|https://www.escapadarural.com/blog/aceredo-pueblo-sumergido-en-galicia/=EscapadaRural: Aceredo;https://www.euronews.com/travel/2022/02/17/spanish-ghost-village-re-emerges-after-30-years-underwater=Euronews: la aldea reaparece (en inglés)
+H: Treinta años después de hundirse, la aldea salió del agua con sus coches oxidados y una fuente que todavía manaba.
+C: Las fotos dieron la vuelta al mundo como las de un pueblo fantasma.
+S: El embalse portugués de Lindoso cerró sus compuertas en enero de 1992. Algunos vecinos no quisieron vender y esperaron a que el agua entrara en casa. Uno hizo huelga de hambre. La sequía de finales de 2021 dejó las casas al descubierto, y las lluvias de octubre de 2022 volvieron a taparlas.
+P: Si las sequías se repiten, Aceredo saldrá más veces. Quizá dejemos de verlo como un fantasma.
+# rey-jibaros|Alfonso Graña, el gallego que fue rey de los jíbaros|historia|dis|1922|1878-1934|Avión|Ourense|42.3750,-8.2500,z|Alfonso Graña|amazonas,emigración,aventureros|
+H: Emigró desde Ourense, se perdió en la selva peruana y volvió con remeros y dos balsas cargadas.
+C: Cuentan que los jíbaros lo salvaron porque la hija del jefe se encaprichó de él, y que al morir el jefe heredó el mando. En la prensa fue Alfonso I, rey de la Amazonia.
+S: Llegó a Iquitos en 1910 y entró en la selva en 1922. Sus historias salieron de allí gracias al librero gallego Cesáreo Mosquera, y Víctor de la Serna las publicó en España. En 1933 bajó por los rápidos el cuerpo embalsamado de un piloto peruano y dos hidroaviones desmontados.
+P: Lo del título de rey llega a través de amigos y periodistas. ¿Cómo lo habrían contado los jíbaros?
+# red-hugh|Red Hugh O'Donnell, el príncipe sin dedos|desapariciones|abi|1602|10 de septiembre de 1602|Valladolid|Valladolid|41.6520,-4.7270,m|Red Hugh O'Donnell|irlanda,venenos,tumbas|https://www.irishtimes.com/culture/heritage/dig-for-remains-of-red-hugh-o-donnell-in-spain-reveals-16-skeletons-1.4296839=The Irish Times: los 16 esqueletos (en inglés)
+H: En 2020, unos arqueólogos buscaban en el centro de Valladolid un esqueleto sin los dedos gordos de los pies.
+C: El rebelde irlandés murió en Simancas cuando venía a pedir otra invasión al rey de España. Durante siglos se contó que lo había envenenado un agente de los ingleses, James Blake.
+S: Hoy se acepta que lo mató una infección de parásitos. Lo enterraron en el convento de San Francisco, el mismo donde estuvo Colón, derribado en el siglo XIX. La excavación de 2020 encontró 16 esqueletos, pero ninguno se identificó como el suyo en las noticias que hemos leído.
+P: El suelo de una calle comercial puede guardar a un príncipe. Falta poder demostrarlo.
+# hms-captain|El Captain, un naufragio anunciado|desapariciones|doc|1870|Noche del 6 al 7 de septiembre de 1870|Fisterra|A Coruña|42.6150,-9.3900,z|HMS Captain (1870)|sensible,naufragios,costa da morte|
+H: Un ingeniero avisó de que aquel barco volcaría. El inventor iba a bordo cuando volcó.
+C: Uno de los barcos más nuevos de la Marina británica desapareció en una noche frente a Finisterre.
+S: Cowper Coles había diseñado un buque con torretas, mástiles y una cubierta muy baja. Edward Reed, jefe de construcción naval, advirtió de que era inseguro. Volcó en un temporal y se hundió en tres minutos. Murieron 482 personas, entre ellas Coles.
+P: El peligro estaba escrito en informes. ¿Por qué nadie lo detuvo?
+# san-antonio-cortado|El santo que cortaron a cuchillo|crimen|doc|1874|Noviembre de 1874|Sevilla|Sevilla|37.3858,-5.9932,m|La visión de San Antonio de Padua (Murillo)|robos,arte,murillo|
+H: En noviembre de 1874, al Murillo de la catedral le faltaba san Antonio.
+C: Alguien había recortado la figura del santo y había dejado en la pared el resto del cuadro.
+S: El trozo apareció en Nueva York. El hombre que lo había comprado a un anticuario supo de dónde venía y lo entregó gratis a la embajada española. Volvió a Sevilla en 1875 y el cuadro se restauró al año siguiente. Décadas antes, el cabildo ya había evitado que se lo llevaran los franceses: entregó otro Murillo a cambio.
+P: Míralo de cerca en la capilla bautismal. ¿Se nota la herida?
+# robles-pazos|José Robles, el traductor que desapareció|desapariciones|abi|1937|Diciembre de 1936 y 1937|Valencia|Valencia|39.4699,-0.3763,z|José Robles Pazos|sensible,guerra civil,dos passos|
+H: Su amigo John Dos Passos vino a buscarlo a España. Nadie quiso decirle qué había pasado.
+C: Lo único que le dijeron fue que lo habían detenido por «espía fascista». No lo creyó. Hemingway se burló de sus escrúpulos y ahí acabó su amistad.
+S: Robles, profesor y traductor de Dos Passos, era de izquierdas y hacía de intérprete para el general soviético Gorev. En diciembre de 1936, en Valencia, unos agentes comunistas lo detuvieron en su casa. Su mujer pudo verlo dos veces. Después desapareció. Ignacio Martínez de Pisón reconstruyó el caso en Enterrar a los muertos.
+P: No se conoce la fecha de su muerte ni dónde está su cuerpo.
+# submarino-c5|El C-5, el submarino que no volvió|desapariciones|abi|1936|31 de diciembre de 1936|Ribadesella|Asturias|43.5500,-5.0600,z|C-5 (1930)|sensible,submarinos,guerra civil|
+H: Salió el último día de 1936 y nadie volvió a verlo.
+C: Se ha dicho que su comandante, José María de Lara, lo hundió a propósito para que la República lo perdiera.
+S: El submarino republicano desapareció en el Cantábrico con su tripulación. Meses antes había atacado al acorazado España y los torpedos fallaron. La teoría del sabotaje está discutida. Tres tripulantes se salvaron porque se habían quedado en tierra.
+P: Sin el pecio, la avería, el ataque y el sabotaje siguen siendo hipótesis.
+# jaume-ferrer|Jaume Ferrer, el navegante de un solo dibujo|desapariciones|abi|1346|10 de agosto de 1346|Palma|Baleares|39.5696,2.6502,z|Jaume Ferrer (navegante)|navegantes,mapas,áfrica|
+H: Lo poco que se sabe de él está escrito junto a un barco pintado en un mapa.
+C: Zarpó de Mallorca hacia el Río de Oro, en la costa africana, casi un siglo antes de las grandes exploraciones portuguesas.
+S: El Atlas catalán, de 1375, lo dibuja en su galera y anota que partió el 10 de agosto de 1346. No dice qué fue de él. No consta que volviera.
+P: ¿Fracaso o descubrimiento sin contar? Los dos dejan el mismo silencio.
+# tumba-velazquez|La tumba perdida de Velázquez|desapariciones|abi|1811|1660, 1811 y 1999|Madrid|Madrid|40.4168,-3.7115,e|Iglesia de San Juan Bautista (Madrid)|tumbas,pintores,josé bonaparte|https://www.ancient-origins.net/history-famous-people/gone-without-trace-searching-tomb-famous-artist-diego-velazquez-007005=Ancient Origins: la búsqueda de la tumba (en inglés)
+H: El pintor más famoso de España está en algún lugar bajo una plaza de Madrid. O no está.
+C: Una cruz en la plaza de Ramales recuerda el sitio.
+S: Velázquez murió en agosto de 1660 y lo enterraron en la capilla de su amigo Gaspar de Fuensalida, en la iglesia de San Juan. José Bonaparte mandó derribarla entre 1810 y 1811 para abrir espacio junto al palacio. Lo buscaron en los años sesenta, en 1999-2000 y en 2015, sin éxito.
+P: A Cervantes también lo buscaron en Madrid, y el resultado sigue en discusión. ¿Merece la pena volver a intentarlo?
+# garbo|Garbo, el espía que murió dos veces|historia|doc|1944|1912-1988|Barcelona|Barcelona|41.3874,2.1686,z|Joan Pujol|espías,segunda guerra mundial,desembarco|
+H: Los alemanes le dieron la Cruz de Hierro. Los británicos, la Orden del Imperio. El mismo año.
+C: En 1949 llegó la noticia de que había muerto de malaria en Angola.
+S: El barcelonés Joan Pujol fue agente doble y ayudó a engañar a los alemanes sobre el desembarco de Normandía. Su muerte era falsa: vivía en Venezuela y su nueva familia no conocía su pasado. El escritor Nigel West lo localizó en los años ochenta. Murió de verdad en Caracas en 1988.
+P: Engañó a un ejército y luego a los suyos. ¿Cuál de los dos secretos le costaría más?
+# saltes|Saltés, la isla de dos ciudades perdidas|arqueologia|dis|1052|Siglos X-XI|Huelva|Huelva|37.2003,-6.9553,m|Isla Saltés|tartessos,islam,marismas|
+H: Una isla de marismas frente a Huelva, con una ciudad islámica bajo tierra y la sospecha de otra anterior.
+C: Avieno habló en el siglo IV de una isla entre dos ríos, y muchos han visto aquí la capital de Tartessos.
+S: Lo comprobado es la ciudad islámica de los siglos X y XI, capital de un pequeño reino. Empezó a vaciarse a partir de 1052. También hay restos romanos ligados a la pesca. La capital de Tartessos no ha aparecido.
+P: ¿Pesa más un poema antiguo o la falta de restos?
+# schulten|Schulten y la Tartessos que no estaba|arqueologia|exp|1923|Década de 1920|Almonte|Huelva|36.9200,-6.4200,z|Adolf Schulten|tartessos,doñana,buscadores|
+H: Un sabio alemán buscó una ciudad de leyenda en las dunas de Doñana. Encontró otra.
+C: Leyendo a Avieno, Schulten se convenció de que Tartessos estaba en la desembocadura del Guadalquivir.
+S: Excavó en Doñana y halló un poblado romano en el Cerro del Trigo. Él creyó que debajo estaba la ciudad mítica, pero nunca la encontró. Aun así, su libro Tartessos hizo famosa la búsqueda. Lo tradujeron al español en 1924.
+P: Buscar en el sitio equivocado también puede abrir un campo de estudio.
+# turegano|Antonio Pérez en Turégano|historia|doc|1585|1585|Turégano|Segovia|41.1581,-4.0053,e|Castillo de Turégano|castillos,felipe ii,fugas|
+H: Sus amigos lograron entrar en el castillo para liberarlo. El alcalde los convenció de que se fueran.
+C: Antonio Pérez, el secretario caído de Felipe II, conocía demasiados secretos.
+S: Estuvo preso aquí en 1585. Sus partidarios se instalaron en Muñoveros y consiguieron entrar, pero desistieron. El castillo guarda otra rareza: tiene una iglesia dentro, la de San Miguel.
+P: Pérez logró huir años más tarde, camino de Aragón. ¿Qué les diría aquel alcalde?
+# blanca-navarra|La reina Blanca, enterrada donde no quería|historia|abi|1441|1 de abril de 1441|Santa María la Real de Nieva|Segovia|41.0705,-4.4064,e|Blanca I de Navarra|tumbas,adn,reyes|
+H: Pidió descansar en Ujué. Murió de paso en Segovia, y hoy no se sabe dónde está.
+C: En la iglesia de Nieva hay una tumba con su nombre.
+S: Blanca I de Navarra murió aquí en 1441, y con los años se olvidó el lugar del entierro. Los huesos que aparecieron en unas obras se le atribuyeron sin pruebas. El ADN no confirmó que fueran suyos. Tampoco eran del príncipe de Viana, su hijo, los restos guardados en Poblet con su nombre.
+P: Madre e hijo, dos tumbas con nombre y dos desconocidos dentro. ¿Quiénes serán?
+# almaden-forzados|Almadén, la condena del mercurio|historia|doc|1566|1566-1803|Almadén|Ciudad Real|38.7667,-4.8167,m|Almadén|sensible,minas,cárceles|
+H: Había una pena temida: trabajar en la mina de mercurio de Almadén.
+C: Los presos salían encadenados desde la cárcel de Toledo.
+S: Desde 1566 la mina usó forzados, además de esclavos. Primero fueron 30 y en el siglo XVII, 60 u 80. El mercurio servía para sacar plata del mineral. Un incendio de 1755 se atribuyó a los presos, que desde entonces dejaron de trabajar bajo tierra. De la Real Cárcel de Forzados, de 1754, ya no queda nada en pie. Las minas son Patrimonio Mundial desde 2012.
+P: La mina tiene fama en todo el mundo. De casi ninguno de sus forzados conocemos el nombre.
+# castillo-guadiana|El castillo que se borró del mapa|arqueologia|exp|1999|1215 y 1999|Argamasilla de Alba|Ciudad Real|39.1292,-3.0889,z||castillos,la mancha,quijote|https://www.eldiario.es/clm/castillo-fantasma-dehesas-manchegas-Cervantes_0_1037297112.html=elDiario.es: el castillo fantasma
+H: Los documentos hablaban de un castillo. En el llano no se veía ninguno.
+C: Estaba en plena Mancha, cerca de donde la tradición sitúa la cárcel de Cervantes, la cueva de Medrano.
+S: El castillo de Santa María del Guadiana figura en documentos desde 1215. Su rastro se perdió hasta que el arqueólogo Jesús Manuel Molero localizó los muros en 1999. Se excava desde 2016.
+P: En la tierra de los gigantes que eran molinos, aquí pasó lo contrario: donde no se veía nada había un castillo.
+# decapitado-cabezas|Los dos muertos de las astas de ciervo|arqueologia|abi|-200|Finales del siglo III o principios del II a. C.|Valdepeñas|Ciudad Real|38.7090,-3.4200,m|Cerro de las Cabezas|iberos,rituales,decapitados|https://archaeologymag.com/2026/06/iberian-burial-decapitated-man-and-deer-antlers/=Archaeology Magazine: el estudio de 2026 (en inglés)
+H: Dos hombres junto a la muralla, uno sin cabeza, y seis astas de ciervo alrededor.
+C: En 2010 la prensa habló de dos niños decapitados en este yacimiento, víctimas de un sacrificio para fundar un barrio. Cuatro años después, el análisis concluyó que eran adultos.
+S: Un estudio de 2026, todavía sin revisión de otros expertos, describe un acto preparado: primero las astas, luego los cuerpos y al final la cabeza, apoyada en el brazo de su dueño. Uno murió por un corte en el muslo. Los iberos incineraban a sus muertos, y a estos no. Los autores lo llaman una «mala muerte».
+P: ¿Castigo, aviso o protección para una ciudad que vivía sus últimos años?
+# cason|El Casón y la noche del miedo|desapariciones|dis|1987|5-10 de diciembre de 1987|Fisterra|A Coruña|42.9300,-9.2900,z||sensible,naufragios,costa da morte|https://en.wikipedia.org/wiki/Cason=Wikipedia: Cason (en inglés);https://www.publico.es/luzes/fisterra-casi-acaba-mundo.html=Luzes: cuando Fisterra casi se acaba
+H: Un barco ardía frente a Fisterra, nadie sabía qué llevaba dentro y miles de personas huyeron de noche.
+C: Corrió que la carga era nuclear. Alguien vio un bidón con la etiqueta de material radiactivo.
+S: Murieron 23 de los 31 tripulantes. El barco llevaba productos químicos, entre ellos sodio, que arde al tocar el agua. El 10 de diciembre salieron de sus casas entre 12 000 y 20 000 vecinos, según la fuente. La comisión parlamentaria llegó a decir que quizá nadie conocía la carga completa.
+P: Las explosiones se entienden. La confusión oficial de aquellos días sigue siendo difícil de explicar.
+# zulema|La fuente de la Zulema|leyendas|ley|1900|Tradición recogida por José Nogales|Aracena|Huelva|37.8911,-6.5611,z|Aracena|moros,amor,fuentes|https://www.upo.es/patio-colorado/2026/05/26/la-fuente-de-la-zulema-y-un-amor-imposible/=Universidad Pablo de Olavide: la fuente de la Zulema
+H: Un padre enterró a su hija hasta el cuello, y de sus lágrimas nació una fuente.
+C: Zulema era hija de Mohamed, el alcaide musulmán, y se enamoró de un cristiano. Su padre la castigó enterrándola viva con la cabeza fuera.
+S: El escritor José Nogales la recogió en sus Tradiciones de Aracena. No hemos encontrado ningún documento que hable de una Zulema real.
+P: Fuentes que nacen del llanto hay muchas. ¿Qué cuenta más esta, un amor o un castigo?
+# boton-balisa|El Botón de Balisa|leyendas|ley|1900|Tradición oral|Santa María la Real de Nieva|Segovia|41.0224,-4.4190,z|Balisa|brujas,piedras,geología|https://www.geologiadesegovia.info/wp-content/uploads/2022/03/Diez-Herrero-2013-Lazos-38-Etnogeologia.pdf=Díez Herrero (2013): etnogeología de Segovia
+H: No muevas la piedra: debajo vive una bruja.
+C: Quien aparte el gran bloque redondo de granito la dejará suelta.
+S: El geólogo Andrés Díez Herrero recogió la creencia en un trabajo sobre las leyendas que inspiran las rocas de Segovia. Los bolos de granito se redondean solos, por la alteración de la roca.
+P: ¿Alguien habrá intentado moverla?
+# casas-viejas|Casas Viejas y la choza de Seisdedos|crimen|doc|1933|11-12 de enero de 1933|Benalup-Casas Viejas|Cádiz|36.3428,-5.8092,m|Sucesos de Casas Viejas|sensible,república,anarquismo|
+H: La primera versión decía que habían muerto en un tiroteo. No era verdad.
+C: Los informes contaban que todos los campesinos habían caído en el asalto a la choza de Francisco Cruz, «Seisdedos».
+S: Tras un levantamiento anarquista, los guardias incendiaron la choza. María Silva, su nieta, escapó con un niño en brazos. Después, el capitán Rojas mandó detener a otras doce personas, que fueron fusiladas allí mismo, esposadas. Los informes ocultaron esos fusilamientos. Con los heridos que murieron más tarde, las víctimas fueron 28 campesinos y tres guardias.
+P: El 2 de febrero el Gobierno aún defendía en las Cortes la versión falsa. ¿Cuántas otras no se han corregido nunca?
+# niebla-polvora|Niebla y el primer trueno de pólvora|historia|dis|1262|Julio de 1261 a marzo de 1262|Niebla|Huelva|37.3614,-6.6779,e|Niebla (España)|asedios,alfonso x,pólvora|https://core.ac.uk/download/51399086.pdf=José María Alcántara Valle (2015), artículo académico
+H: Dicen que aquí se usó la pólvora por primera vez en una guerra de Occidente.
+C: Durante el largo asedio de Alfonso X, unos cañones rudimentarios habrían ayudado a rendir la villa.
+S: El cerco está documentado y acabó con la rendición. La Crónica de Alfonso X dice que el rey mandó poner «muchos engennos», y el historiador José María Alcántara los interpreta como máquinas para lanzar piedras. En lo que hemos leído de su estudio no se menciona la pólvora.
+P: No hemos localizado una fuente de la época que hable de truenos en Niebla. Si la conoces, cambiaría la ficha.
+# san-lesmes|La San Lesmes, la carabela perdida|desapariciones|abi|1526|1 de junio de 1526|Córdoba|Córdoba|37.8882,-4.7794,z|Francisco de Hoces|navegantes,pacífico,naufragios|https://en.wikipedia.org/wiki/Robert_Adrian_Langdon=Wikipedia: Robert Langdon y la carabela perdida (en inglés)
+H: Se perdió en el Pacífico en 1526. Cuatro siglos después aparecieron unos cañones en un atolón.
+C: Unos dicen que la tripulación llegó a Tahití, y otros, que a Nueva Zelanda o a Australia, mucho antes que ningún otro europeo.
+S: El cordobés Francisco de Hoces mandaba la carabela cuando una tormenta la empujó muy al sur, hacia el mar que en España lleva su nombre. Algunos autores creen imposible que llegara tan al sur. Enfermó y lo relevaron. En junio de 1526 el barco desapareció en otro temporal. En 1929 se hallaron cañones españoles antiguos en Amanu, y Robert Langdon los atribuyó a la San Lesmes en un libro de 1975.
+P: Los cañones existen. El viaje posterior es una hipótesis.
+# malsin-ribadavia|El malsín de Ribadavia|brujeria|doc|1606|1606|Ribadavia|Ourense|42.2882,-8.1431,m|Ribadavia|sensible,inquisición,judíos|https://arquivosdegalicia.xunta.gal/sites/default/files/publicacion/documentos/67-inquisicion-de-galicia-castellano.pdf=Arquivos de Galicia: la Inquisición de Galicia
+H: Denunció a unas 200 personas. Empezó por su familia, y no perdonó ni a su madre muerta.
+C: Al delator se le llamaba malsín. En Ribadavia ese papel tiene nombre: Jerónimo Bautista de Mena.
+S: Sus denuncias llevaron a 40 vecinos ante el tribunal de la Inquisición de Santiago en 1606, acusados de practicar el judaísmo en secreto. La judería sigue siendo el centro de la Festa da Istoria.
+P: No sabemos qué lo movió: ¿miedo, dinero, rencor?
+# hornachos-sale|Los corsarios de Hornachos|historia|doc|1627|1609-1668|Hornachos|Badajoz|38.5556,-6.0697,m|Hornachos|moriscos,piratas,marruecos|https://en.wikipedia.org/wiki/Republic_of_Sal%C3%A9=Wikipedia: República de Salé (en inglés)
+H: Expulsados de un pueblo de Badajoz, fundaron una república pirata en Marruecos.
+C: Años después quisieron volver a casa y ofrecieron al rey de España la ciudad entera a cambio.
+S: Los moriscos de Hornachos se instalaron en Salé, junto a la actual Rabat. En abril de 1627 echaron al gobernador del sultán y quedaron casi independientes. En 1631 mandaron a Felipe IV una propuesta: entregarían la plaza si les dejaban regresar a Hornachos. No hubo acuerdo. Su independencia terminó en 1668.
+P: Los echaron de su pueblo y seguían queriendo volver. ¿De dónde eran?
+# alumbrados-llerena|Los alumbrados de Llerena|brujeria|doc|1579|1573-1579|Llerena|Badajoz|38.2375,-6.0153,m|Alumbrados|inquisición,extremadura|https://getd.libs.uga.edu/pdfs/fowler_jessica_j_200908_ma.pdf=Jessica J. Fowler (2009), tesis sobre los alumbrados (en inglés)
+H: Clérigos y devotos de Extremadura acabaron ante la Inquisición, que reunió el testimonio de 346 personas.
+C: Se acusó a los clérigos de despreciar las normas de la Iglesia y de aprovecharse de mujeres en el confesionario. El dominico Alonso de la Fuente vio detrás algo del demonio.
+S: Hernando Álvarez, sacerdote y cabecilla según la acusación, fue detenido en 1573. El auto de fe se celebró en Llerena el 14 de junio de 1579, y a él le tocaron cuatro años de galeras. La historiadora Jessica Fowler pide cautela con algunas afirmaciones de Fuente.
+P: Casi todo lo que sabemos lo escribieron quienes los perseguían.
+# antolin|El jabalí y la cripta de San Antolín|leyendas|ley|1034|Hacia 1034|Palencia|Palencia|42.0113,-4.5379,e|Cripta de San Antolín|catedrales,visigodos,reyes|
+H: Un rey persiguió a un jabalí hasta una cueva y encontró una iglesia olvidada.
+C: Sancho el Mayor cazaba entre las ruinas cuando recibió la revelación de que debía restaurar el templo del mártir.
+S: Bajo la catedral de Palencia hay una cripta de verdad. Su parte más antigua es visigótica, del siglo VII, y la otra se añadió en el XI. Se cree que guardó reliquias de san Antolín, pero algunos historiadores lo dudan. La escalera del siglo XVI lleva esculpida la leyenda del rey.
+P: Un animal que guía hasta un lugar sagrado sale en muchas leyendas. Aquí al menos el lugar existe.
+# becerril|El nicho que se enciende en invierno|simbolos|doc|2015|Solsticio de invierno|Becerril de Campos|Palencia|42.1083,-4.6417,m|Becerril de Campos|solsticio,astronomía,luz|https://www.eldiario.es/castilla-y-leon/cultura/ruina-estrellas-iglesia-palencia-revive-centro-astronomico_1_9039264.html=elDiario.es: de la ruina a las estrellas
+H: Una vez al año, el sol entra en esta iglesia y llena un nicho pintado con estrellas rojas.
+C: Parece hecho a propósito por los antiguos constructores.
+S: Ocurre en el solsticio de invierno, en la iglesia de San Pedro. El edificio estaba en ruinas y reabrió en 2015 como centro de astronomía, con un péndulo de Foucault y una línea meridiana nueva. No hemos encontrado un estudio que aclare si el efecto del nicho se buscó en su día.
+P: ¿Intención o casualidad? Antes de responder habría que medir y revisar qué ha cambiado en el edificio.

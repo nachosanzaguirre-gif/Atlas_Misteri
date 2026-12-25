@@ -251,6 +251,7 @@
    "serpent",
    "costa-muerte",
    "finisterre",
+   "cason",
    "barona"
   ]
  },
@@ -451,7 +452,7 @@
   "id": "falsarios",
   "t": "Gran tour de los falsarios",
   "ic": "drama",
-  "dias": 9,
+  "dias": "9 días",
   "d": "Un cervantes de mercadillo, vasijas prehistóricas recién hechas y un sarcófago egipcio con Hércules dentro. Nueve paradas para aprender a desconfiar.",
   "p": [
    "buscapie",
@@ -469,7 +470,7 @@
   "id": "tesoros-azar",
   "t": "Tesoros encontrados sin querer",
   "ic": "gem",
-  "dias": 8,
+  "dias": "8 días",
   "d": "Un cabrero, un niño, unos hermanos bajo la tormenta y dos buceadores. Nadie buscaba nada, y mira lo que apareció.",
   "p": [
    "ebora",
@@ -486,7 +487,7 @@
   "id": "ovnis-resueltos",
   "t": "Ovnis con explicación",
   "ic": "rocket",
-  "dias": 5,
+  "dias": "5 días",
   "d": "Globos franceses, el planeta Venus y un cohete soltando combustible. Casos en los que alguien se tomó la molestia de averiguarlo.",
   "p": [
    "asturias-1969",
@@ -494,6 +495,43 @@
    "globos-1968",
    "girona-1969",
    "venus-valencia-1969"
+  ]
+ },
+ {
+  "id": "bajo-el-agua",
+  "t": "Pueblos bajo el agua",
+  "ic": "house",
+  "dias": "Por etapas",
+  "d": "Doce pueblos que se llevó un embalse. Algunos asoman cuando baja el agua, otros se mudaron piedra a piedra y uno volvió a la vida.",
+  "p": [
+   "sau",
+   "fayon",
+   "mequinenza",
+   "mediano",
+   "lanuza",
+   "tiermas",
+   "mansilla",
+   "riano",
+   "portomarin",
+   "aceredo",
+   "argusino",
+   "granadilla"
+  ]
+ },
+ {
+  "id": "tumbas-perdidas",
+  "t": "Tumbas sin dueño",
+  "ic": "key-round",
+  "dias": "Por etapas",
+  "d": "Reyes, pintores y rebeldes que no están donde deberían, o que quizá sean otros.",
+  "p": [
+   "colon-tumba",
+   "cervantes-tumba",
+   "tumba-velazquez",
+   "blanca-navarra",
+   "red-hugh",
+   "cranio-goya",
+   "carlos-viana"
   ]
  }
 ]
