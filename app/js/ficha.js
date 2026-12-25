@@ -40,6 +40,7 @@ export function pintarFicha(raiz, id) {
   ${c.e.map((x) => `<li><a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}${ic("external-link")}</a></li>`).join("")}
   <li><a href="https://commons.wikimedia.org/w/index.php?search=${encodeURIComponent(c.w || c.t)}" target="_blank" rel="noopener">Más imágenes en Commons${ic("external-link")}</a></li></ul>
   ${c.rv ? `<p class="pie aviso-rv">${ic("triangle-alert")}Pendiente de una segunda fuente. Estas cifras del texto no aparecen en el artículo de Wikipedia enlazado: <span class="mono">${c.rv.map(esc).join(", ")}</span></p>` : ""}
+  ${c.sc ? `<p class="pie aviso-rv">${ic("triangle-alert")}Pendiente de cotejar. Esta ficha se basa en un resumen automático del expediente militar y todavía no la hemos comparado con el documento original.</p>` : ""}
   ${c.fd ? `<p class="pie aviso-rv">${ic("triangle-alert")}Fuentes por reforzar. Este relato solo lo hemos encontrado en prensa, webs de turismo u otras páginas divulgativas, no en un estudio ni en el documento original.</p>` : ""}
   <p class="pie">${PREC[c.pr]}. <span class="mono">${c.lat.toFixed(4)}, ${c.lon.toFixed(4)}</span></p></section>
   ${enRutas.length ? `<section><h2>En ruta</h2>${enRutas.map((r) => `<a class="chip" href="#/ruta/${r.id}">${ic(r.ic)}${esc(r.t)}</a>`).join("")}</section>` : ""}

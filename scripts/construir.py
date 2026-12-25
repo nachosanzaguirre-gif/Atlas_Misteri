@@ -139,6 +139,7 @@ def main():
         if c["id"] in trazos: c["z"] = trazos[c["id"]]
         if "sensible" in c["tags"]: c["s"] = 1; c["tags"].remove("sensible")
         if "fuente-debil" in c["tags"]: c["fd"] = 1; c["tags"].remove("fuente-debil")
+        if "sin-cotejar" in c["tags"]: c["sc"] = 1; c["tags"].remove("sin-cotejar")
         del c["donde"]
     def escribir(ruta, datos):
         with open(os.path.join(RAIZ, ruta), "w", encoding="utf8") as f:
