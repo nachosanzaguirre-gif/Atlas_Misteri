@@ -1,259 +1,272 @@
 {
-"cortijo-jurado": [
-"1890",
-"1920"
-],
-"reina-sofia": [
-"1965"
-],
-"canfranc": [
-"1942"
-],
-"hombre-pez": [
-"1934"
-],
-"brujas-llers": [
-"1939"
-],
-"coco": [
-"1910"
-],
-"tarasca": [
-"1780"
-],
-"trasmoz": [
-"1864"
-],
-"sudario-oviedo": [
-"1.300"
-],
-"pantaleon": [
-"1991"
-],
-"mano-teresa": [
-"2024"
-],
-"gallina": [
-"1350"
-],
-"velilla": [
-"1601"
-],
-"agreda": [
-"1650"
-],
-"arca-santa": [
-"1934"
-],
-"santiago-tumba": [
-"1884"
-],
-"escobedo": [
-"1591"
-],
-"nijar": [
-"1987"
-],
-"torredonjimeno": [
-"711"
-],
-"carambolo": [
-"120",
-"2005"
-],
-"villena-tesoro": [
-"2023"
-],
-"menga": [
-"2024"
-],
-"momias-guanches": [
-"1770"
-],
-"risco-caido": [
-"1996"
-],
-"julan": [
-"1873"
-],
-"iruna-veleia": [
-"2020"
-],
-"orce": [
-"1,4"
-],
-"azuer": [
-"4.200",
-"1300"
-],
-"cerro-santos": [
-"1873"
-],
-"colon-origen": [
-"1498"
-],
-"william-martin": [
-"1998"
-],
-"blasco-garay": [
-"260"
-],
-"baudelio": [
-"1100"
-],
-"penyiscola": [
-"1417",
-"1423"
-],
-"ponferrada": [
-"1844"
-],
-"amantes-teruel": [
-"1555",
-"1619"
-],
-"sanabria": [
-"1959",
-"144"
-],
-"laguna-negra": [
-"1.750"
-],
-"acueducto-diablo": [
-"112"
-],
-"aralar": [
-"1979"
-],
-"susona": [
-"1481"
-],
-"cid-cardena": [
-"1099",
-"1808",
-"1948"
-],
-"guadiana": [
-"2013"
-],
-"las-hurdes": [
-"1933"
-],
-"batuecas": [
-"1693",
-"1599"
-],
-"sarnago": [
-"1979"
-],
-"tiermas": [
-"1959"
-],
-"olmedilla": [
-"4.500"
-],
-"gormaz": [
-"966"
-],
-"boveda": [
-"1926",
-"1931",
-"2024"
-],
-"craneo-luna": [
-"1423"
-],
-"balma": [
-"1934"
-],
-"farena": [
-"1617"
-],
-"almodovar": [
-"1091",
-"1108"
-],
-"bardenas-ovni": [
-"1975"
-],
-"alcaniz-murales": [
-"2025"
-],
-"eximeno-luna": [
-"1296",
-"1338"
-],
-"cerro-moreno": [
-"1991"
-],
-"la-hoya": [
-"2020"
-],
-"san-juan-latinam": [
-"23,1",
-"3380"
-],
-"luz-mafasca": [
-"2009"
-],
-"maria-brava": [
-"1465"
-],
-"asdrubal": [
-"1667",
-"1767",
-"2017"
-],
-"torre-sangrienta": [
-"1312"
-],
-"lagarto-calzadilla": [
-"1994"
-],
-"buscapie": [
-"1976"
-],
-"roden": [
-"1937",
-"2017"
-],
-"castellar-meca": [
-"1200"
-],
-"tumba-velazquez": [
-"2015"
-],
-"san-lesmes": [
-"1929",
-"1975"
-],
-"malsin-ribadavia": [
-"1606"
-],
-"hornachos-sale": [
-"1627",
-"1631",
-"1668"
-],
-"alumbrados-llerena": [
-"1573",
-"1579",
-"346"
-],
-"laroya": [
-"300"
-],
-"arintero": [
-"1490"
-],
-"virgen-camino": [
-"1514",
-"1516"
-],
-"san-gines": [
-"1677"
-],
-"toro-salamanca": [
-"1554"
-]
+ "cortijo-jurado": [
+  "1890",
+  "1920"
+ ],
+ "reina-sofia": [
+  "1965"
+ ],
+ "canfranc": [
+  "1942"
+ ],
+ "hombre-pez": [
+  "1934"
+ ],
+ "brujas-llers": [
+  "1939"
+ ],
+ "coco": [
+  "1910"
+ ],
+ "tarasca": [
+  "1780"
+ ],
+ "trasmoz": [
+  "1864"
+ ],
+ "sudario-oviedo": [
+  "1.300"
+ ],
+ "pantaleon": [
+  "1991"
+ ],
+ "mano-teresa": [
+  "2024"
+ ],
+ "gallina": [
+  "1350"
+ ],
+ "velilla": [
+  "1601"
+ ],
+ "agreda": [
+  "1650"
+ ],
+ "arca-santa": [
+  "1934"
+ ],
+ "santiago-tumba": [
+  "1884"
+ ],
+ "escobedo": [
+  "1591"
+ ],
+ "nijar": [
+  "1987"
+ ],
+ "torredonjimeno": [
+  "711"
+ ],
+ "carambolo": [
+  "120",
+  "2005"
+ ],
+ "villena-tesoro": [
+  "2023"
+ ],
+ "menga": [
+  "2024"
+ ],
+ "momias-guanches": [
+  "1770"
+ ],
+ "risco-caido": [
+  "1996"
+ ],
+ "julan": [
+  "1873"
+ ],
+ "iruna-veleia": [
+  "2020"
+ ],
+ "orce": [
+  "1,4"
+ ],
+ "azuer": [
+  "4.200",
+  "1300"
+ ],
+ "cerro-santos": [
+  "1873"
+ ],
+ "colon-origen": [
+  "1498"
+ ],
+ "william-martin": [
+  "1998"
+ ],
+ "blasco-garay": [
+  "260"
+ ],
+ "baudelio": [
+  "1100"
+ ],
+ "penyiscola": [
+  "1417",
+  "1423"
+ ],
+ "ponferrada": [
+  "1844"
+ ],
+ "amantes-teruel": [
+  "1555",
+  "1619"
+ ],
+ "sanabria": [
+  "1959",
+  "144"
+ ],
+ "laguna-negra": [
+  "1.750"
+ ],
+ "acueducto-diablo": [
+  "112"
+ ],
+ "aralar": [
+  "1979"
+ ],
+ "susona": [
+  "1481"
+ ],
+ "cid-cardena": [
+  "1099",
+  "1808",
+  "1948"
+ ],
+ "guadiana": [
+  "2013"
+ ],
+ "las-hurdes": [
+  "1933"
+ ],
+ "batuecas": [
+  "1693",
+  "1599"
+ ],
+ "sarnago": [
+  "1979"
+ ],
+ "tiermas": [
+  "1959"
+ ],
+ "olmedilla": [
+  "4.500"
+ ],
+ "gormaz": [
+  "966"
+ ],
+ "boveda": [
+  "1926",
+  "1931",
+  "2024"
+ ],
+ "craneo-luna": [
+  "1423"
+ ],
+ "balma": [
+  "1934"
+ ],
+ "farena": [
+  "1617"
+ ],
+ "almodovar": [
+  "1091",
+  "1108"
+ ],
+ "bardenas-ovni": [
+  "1975"
+ ],
+ "alcaniz-murales": [
+  "2025"
+ ],
+ "eximeno-luna": [
+  "1296",
+  "1338"
+ ],
+ "cerro-moreno": [
+  "1991"
+ ],
+ "la-hoya": [
+  "2020"
+ ],
+ "san-juan-latinam": [
+  "23,1",
+  "3380"
+ ],
+ "luz-mafasca": [
+  "2009"
+ ],
+ "maria-brava": [
+  "1465"
+ ],
+ "asdrubal": [
+  "1667",
+  "1767",
+  "2017"
+ ],
+ "torre-sangrienta": [
+  "1312"
+ ],
+ "lagarto-calzadilla": [
+  "1994"
+ ],
+ "buscapie": [
+  "1976"
+ ],
+ "roden": [
+  "1937",
+  "2017"
+ ],
+ "castellar-meca": [
+  "1200"
+ ],
+ "tumba-velazquez": [
+  "2015"
+ ],
+ "san-lesmes": [
+  "1929",
+  "1975"
+ ],
+ "malsin-ribadavia": [
+  "1606"
+ ],
+ "hornachos-sale": [
+  "1627",
+  "1631",
+  "1668"
+ ],
+ "alumbrados-llerena": [
+  "1573",
+  "1579",
+  "346"
+ ],
+ "laroya": [
+  "300"
+ ],
+ "arintero": [
+  "1490"
+ ],
+ "virgen-camino": [
+  "1514",
+  "1516"
+ ],
+ "san-gines": [
+  "1677"
+ ],
+ "toro-salamanca": [
+  "1554"
+ ],
+ "casa-fuset": [
+  "1936"
+ ],
+ "calderon-restos": [
+  "1902",
+  "1936"
+ ],
+ "murillo-tumba": [
+  "1811"
+ ],
+ "chantre": [
+  "1765"
+ ]
 }

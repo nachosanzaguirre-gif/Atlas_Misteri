@@ -562,5 +562,31 @@
    "villalbeto",
    "cando"
   ]
+ },
+ {
+  "id": "huesos-perdidos",
+  "t": "Los huesos de los genios",
+  "ic": "feather",
+  "dias": "Por etapas",
+  "d": "Escritores y pintores enterrados con honores y perdidos después: tumbas destruidas, osarios revueltos y una urna que quizá siga en un muro.",
+  "p": [
+   "cervantes-tumba",
+   "calderon-restos",
+   "tumba-velazquez",
+   "quevedo-huesos",
+   "murillo-tumba"
+  ]
+ },
+ {
+  "id": "duendes-policia",
+  "t": "Duendes con expediente",
+  "ic": "ghost",
+  "dias": "Por etapas",
+  "d": "Ruidos que acabaron en manos de alcaldes, guardias y arquitectos. Un recorrido por los duendes que dejaron papeles.",
+  "p": [
+   "marcola",
+   "duende-zaragoza",
+   "duende-esparto"
+  ]
  }
 ]
