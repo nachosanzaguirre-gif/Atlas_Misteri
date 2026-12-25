@@ -26,7 +26,8 @@ def pedir(url):
 
 
 def limpio(s):
-    return re.sub(r"\s+", " ", html.unescape(re.sub("<[^>]+>", "", s or ""))).strip()
+    s = re.sub(r"(?s)<style.*?</style>|\.mw-parser-output[^{}]*\{[^{}]*\}", "", s or "")
+    return re.sub(r"\s+", " ", html.unescape(re.sub("<[^>]+>", "", s))).strip()
 
 
 def articulo(titulo):

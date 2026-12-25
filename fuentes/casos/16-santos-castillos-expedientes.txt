@@ -1,0 +1,600 @@
+# ons|La isla de Ons y el Agujero del Infierno|leyendas|ley|1900|Tradición oral|Bueu|Pontevedra|42.3810,-8.9330,m|Isla de Ons|mar,ánimas,cueva,santa compaña|
+H: En los días de temporal, los isleños oían a los condenados quejarse desde el fondo de una furna.
+C: El Buraco do Inferno es la boca del infierno. Cuando el mar golpea, se oyen los lamentos de las almas, y un toro con cuernos de oro guarda la entrada. La Santa Compaña también visita la isla: llega desde Noalla, entra por Punta Centollo, deja su aviso y se pierde en el cementerio.
+S: El Buraco es una furna, una cueva abierta en los acantilados de la isla. Los lamentos se escuchan precisamente en tiempo de tempestad, cuando el mar penetra en ella. No hemos encontrado una fecha para el origen de estas leyendas.
+P: La leyenda describe con exactitud cuándo suena la cueva. Solo cambia la explicación.
+# alboran|Alborán, la isla del corsario|historia|doc|1540|Siglo XVI|Almería|Almería|35.9394,-3.0353,m|Isla de Alborán|mar,piratas,isla|
+H: Un islote perdido entre España y Marruecos lleva el apodo de un pirata.
+C: El corsario tunecino Mustafá ben Yusuf atacaba con tanta ferocidad que lo llamaban Al-Borany, «la tempestad». La isla era su base de operaciones.
+S: Está a unos 55 km de Marruecos y a 85 km de la costa de Almería. Es posesión española desde 1540, tras la batalla de Alborán. Pertenece al municipio de Almería y da nombre a la parte occidental del Mediterráneo. La relación del nombre con el corsario es la explicación tradicional.
+P: Un pirata del que casi nadie se acuerda ha dado nombre a un mar entero.
+# oroel|Peña Oroel y el triángulo mágico|leyendas|ley|1900|Tradición oral|Jaca|Huesca|42.5203,-0.5420,m|Peña Oroel|montaña,tesoro,reyes|
+H: La montaña de Jaca guarda, según se cuenta, una coronación secreta y un tesoro sin encontrar.
+C: Trescientos caballeros coronaron aquí a Íñigo Arista. La peña forma un triángulo mágico con San Adrián de Sasabe y San Juan de la Peña. En sus entrañas hubo una mina o un tesoro.
+S: Nadie ha encontrado ese tesoro. La gran cruz de la cumbre es mucho más reciente: la hizo el herrero de Jaca Juan Compairé, se pagó con aportaciones de los vecinos de cinco céntimos como máximo y se inauguró el 2 de julio de 1902.
+P: Con tres puntos en un mapa siempre sale un triángulo. Lo que hace falta explicar es por qué se eligieron esos tres.
+# amaya|Peña Amaya, la ciudad arrasada|arqueologia|doc|714|Siglos X a. C. - VIII|Sotresgudo|Burgos|42.6425,-4.1630,m|Amaya (Burgos)|cántabros,visigodos,ruinas|
+H: La conquistaron romanos, visigodos y musulmanes. Hoy es una peña con restos dispersos.
+C: Fue uno de los principales castros de los cántabros y una de las grandes plazas del ducado de Cantabria. Cuando Táriq volvió por segunda vez, no la perdonó.
+S: Se detecta población desde el final de la Edad del Bronce. Los romanos fundaron aquí Amaya Patricia. Leovigildo la ocupó en 574. Táriq ibn Ziyad la tomó en 712 y regresó en 714 para sofocar una rebelión, que terminó con la ciudad arrasada. El dux Pedro huyó a las montañas del norte. Entre los hallazgos hay broches de cinturón visigodos y un anillo de oro con inscripción.
+P: Tres imperios se tomaron la molestia de subir hasta aquí.
+# velez-blanco|El castillo que se llevaron a Nueva York|historia|doc|1904|1515-1904|Vélez-Blanco|Almería|37.6910,-2.0984,e|Castillo de Vélez-Blanco|castillo,arte,expolio|
+H: Para ver el patio de este castillo de Almería hay que ir al Museo Metropolitano de Nueva York.
+C: Un marqués vendió su castillo por piezas. Arcos, columnas y ventanas de mármol cruzaron el mar, y unos frisos con los trabajos de Hércules desaparecieron durante décadas.
+S: Las obras acabaron en 1515. En 1904 el marqués de los Vélez vendió el patio renacentista al anticuario francés J. Goldberg. Las piezas pasaron por Marsella y París, las compró el banquero George Blumenthal y terminaron en el museo neoyorquino. Los diez frisos de madera, que se daban por perdidos, se redescubrieron en 1996 en los fondos del Museo de las Artes Decorativas de París.
+P: El castillo conserva sus murallas, y el hueco donde estuvo el patio.
+# frias|La torre de Frías que cayó tres veces|historia|doc|1830|Hasta 1830|Frías|Burgos|42.7622,-3.2953,e|Castillo de Frías|castillo,accidente|
+H: La torre cuelga sobre una roca. Su último derrumbe mató a 30 personas.
+C: Desde abajo parece un milagro que la torre del homenaje se sostenga. En realidad, no siempre lo ha hecho.
+S: Hay tres caídas documentadas. La última fue en 1830 y dejó 30 víctimas mortales. Se relaciona con la voladura de una puerta de la muralla por el ejército de Napoleón durante la guerra de la Independencia.
+P: Entre la voladura y el derrumbe pasaron años. La ruina de un edificio puede tardar en llegar.
+# gormaz|Gormaz y las piedras contra los malos espíritus|simbolos|doc|965|965-966|Gormaz|Soria|41.4937,-3.0080,e|Castillo de Gormaz|castillo,califato,amuletos|
+H: En la muralla de la mayor fortaleza de su tiempo colocaron tres piedras para espantar el mal.
+C: Veintiocho torres y más de un kilómetro de muralla no bastaban. En la cara oeste se pusieron tres estelas para ahuyentar a los malos espíritus.
+S: El general Gálib amplió el castillo en 965-966 por orden del califa al-Hakam II. Para el historiador Roger Collins fue la mayor fortaleza de Europa en su época. Mide 446 m de largo y tiene 1200 m de perímetro. Una de las tres estelas es romana y otra claramente islámica.
+P: Una lápida romana reutilizada como amuleto en un castillo califal reúne tres mundos en una pared.
+# ucero|Ucero, el castillo que quieren templario|simbolos|dis|1212|Siglos XII-XIV|Ucero|Soria|41.7192,-3.0457,e|Castillo de Ucero|castillo,templarios|
+H: Domina la entrada al cañón del río Lobos y la fama templaria del cañón le alcanza de lleno.
+C: Se dice que los templarios levantaron este castillo para vigilar su convento, escondido río arriba.
+S: Está documentado un pleito entre el Temple y la Orden de Calatrava en 1170 que cita el convento de San Juan de Otero, situado, según se estima, cerca de la ermita de San Bartolomé. En cambio, el primer señor conocido del castillo, en 1212, es Juan González de Ucero, que luchó en Las Navas de Tolosa junto a Alfonso VIII. Un autor sostiene que antes fue asentamiento templario. La torre conserva gárgolas y un modillón con figura humana.
+P: Tener templarios de vecinos no convierte una casa en templaria.
+# miravet|La Torre de la Sangre de Miravet|leyendas|ley|1308|1308|Miravet|Tarragona|41.0356,0.5936,e|Castillo de Miravet|castillo,templarios,ebro|
+H: Seis templarios se negaron a rendirse. La leyenda los mata; los documentos, no.
+C: Cuando cayó la orden, seis caballeros resistieron hasta el final y los ajusticiaron en lo alto del castillo. Desde entonces se llama Torre de la Sangre.
+S: Aquellos caballeros sí se rindieron, un par de días más tarde que sus compañeros, y solo fueron hechos prisioneros. Otra torre, la del Tesoro, guardaba el archivo y el tesoro de la orden.
+P: Una rendición con dos días de retraso no da nombre a una torre. Una matanza, sí.
+# bellver|Bellver, un castillo con vocación de cárcel|historia|doc|1817|Siglos XIV-XX|Palma|Baleares|39.5637,2.6193,e|Castillo de Bellver|castillo,cárcel|
+H: El castillo redondo de Palma encerró a un ministro ilustrado y a un científico francés, y vio fusilar a un general.
+C: Por fuera es un mirador sobre la bahía. Por dentro, sus muros han guardado presos de casi todos los bandos.
+S: Jovellanos pasó aquí de 1802 a 1808 y escribió la primera descripción del castillo. François Aragó, que medía el meridiano de París, se refugió en él cuando la población lo acusó de espía. El general Luis Lacy fue fusilado en 1817. Durante la Guerra Civil hubo hasta 800 presos republicanos, empleados en construir la carretera de acceso.
+P: Uno de esos presos, Alexandre Jaume, había conseguido como diputado que el castillo pasara a ser de la ciudad.
+# siega-verde|Siega Verde, el museo al aire libre de la Edad de Hielo|arqueologia|doc|1988|Hallazgo en 1988|Villar de la Yegua|Salamanca|40.6975,-6.6611,m|Siega Verde|paleolítico,grabados,río|
+H: Cientos de animales grabados junto a un río. Los dio a conocer la pista de un pastor.
+C: Durante milenios, caballos, uros, ciervos y cabras estuvieron a la vista en las rocas del Águeda sin que la ciencia supiera de ellos.
+S: Manuel Santonja, director del Museo de Salamanca, los identificó el 17 de octubre de 1988 gracias a la información de un pastor. Hay 96 paneles a lo largo de un kilómetro, hechos en varias fases del Paleolítico superior. La Unesco los incluyó en 2010 como extensión del conjunto portugués del valle del Côa.
+P: El arte paleolítico no estaba solo en lo profundo de las cuevas. Es posible que lo de fuera se haya perdido casi todo.
+# cogotas|Las Cogotas, la ciudad de los verracos|arqueologia|doc|-400|Edades del Bronce y del Hierro|Cardeñosa|Ávila|40.7275,-4.7011,m|Las Cogotas|vetones,castro,verracos|
+H: Un castro de los vetones con un gran recinto que durante décadas se tomó por un corral.
+C: Entre berrocales de granito vivieron los vetones, el pueblo que esculpió verracos de piedra.
+S: Lo excavó Juan Cabré en los años 1920. Interpretó el segundo recinto, de 14,5 hectáreas, como un encerradero de ganado. Las excavaciones recientes han encontrado en él viviendas y áreas industriales, y se ha propuesto que acogiera ferias. El yacimiento da nombre a dos culturas: Cogotas I, de la Edad del Bronce, y Cogotas II, de la Edad del Hierro.
+P: Un espacio vacío en un plano puede ser solo un espacio sin excavar.
+# baelo|Baelo Claudia y el maremoto|arqueologia|doc|150|Siglos II a. C. - VII|Tarifa|Cádiz|36.0899,-5.7746,e|Baelo Claudia|romanos,maremoto,garum|
+H: Una ciudad romana que vivía del atún y a la que el mar dio el golpe más duro.
+C: Junto a la playa de Bolonia se fabricaba garum, la salsa de pescado que se vendía por el Imperio. Un día tembló la tierra y después llegó la ola.
+S: El emperador Claudio le dio rango de municipio. Su decadencia empezó en la segunda mitad del siglo II. Se atribuye sobre todo a un seísmo con tsunami que arruinó los edificios, además de a las crisis e invasiones de la época. Hubo un ligero rebrote en el siglo III y quedó abandonada en el siglo VII.
+P: El maremoto que siguió al terremoto de Lisboa no fue el primero de esta costa.
+# el-argar|Los muertos en tinajas de El Argar|arqueologia|doc|-1800|III-II milenio a. C.|Antas|Almería|37.2521,-1.9175,m|El Argar|bronce,enterramientos|
+H: Vivían con sus muertos, enterrados en tinajas.
+C: En una meseta sobre el río Antas, unas quinientas personas guardaban a sus difuntos encogidos dentro de grandes vasijas de barro.
+S: El enterramiento en tinaja es típico de la segunda fase del poblado. Los hermanos Enrique y Luis Siret publicaron sus excavaciones en 1890. Algunos ajuares son muy ricos, por lo que se cree que era un lugar central de la cuenca de Vera. Se abandonó a mediados del II milenio a. C. y da nombre a la cultura argárica.
+P: Las diferencias entre unas tumbas y otras son una de las pocas pistas sobre quién mandaba.
+# cigarralejo|El santuario de los caballos|arqueologia|doc|-375|Siglos V-II a. C.|Mula|Murcia|38.0535,-1.4741,m|El Cigarralejo|íberos,santuario,exvotos|
+H: Alguien ofreció aquí más de cien caballitos de piedra a una divinidad de la que no conocemos el nombre.
+C: Los íberos subían al cerro a dejar figuras de yeguas, potros y asnos, muchas con sus arreos tallados.
+S: En el santuario se identificaron 160 exvotos de équidos, y también figuras humanas y una falcata en miniatura. En la necrópolis hay más de 500 tumbas. Emeterio Cuadrado la excavó entre 1948 y 1988. Una de las más ricas, la 277, se interpreta como principesca. El santuario se abandonó en torno al siglo II a. C.
+P: Las ofrendas dicen qué preocupaba a quien las dejaba. Aquí, los caballos.
+# cova-or|Los tubos de hueso de la Cova de l'Or|arqueologia|abi|-5550|5550 a. C.|Beniarrés|Alicante|38.8446,-0.3640,m|Cova de l'Or|neolítico,cueva,música|
+H: Entre los primeros agricultores de la zona aparecieron unos tubos de hueso de uso discutido.
+C: En una cueva de Alicante, hace más de siete mil años, alguien trabajó con cuidado unos tubos de hueso. Se ha pensado que podían sonar.
+S: La datación de los cereales da la fecha de 5550 a. C. y marca el inicio de la agricultura en este horizonte. Los tubos se hallaron en varios sectores de la cueva durante las excavaciones. El artículo enlazado no aclara para qué servían, y la lectura musical es una hipótesis.
+P: Un objeto sin uso conocido se convierte enseguida en ritual o en instrumento.
+# bolomor|El fuego más antiguo de la península|arqueologia|doc|-250000|Hace 250 000 años|Tavernes de la Valldigna|Valencia|39.0617,-0.2495,m|Cova del Bolomor|neandertales,fuego,cueva|
+H: Alguien encendió aquí un fuego hace unos 250 000 años. No era de nuestra especie.
+C: En una cueva abierta sobre el valle de la Valldigna, los neandertales se sentaban alrededor del hogar mucho antes de que llegara el ser humano moderno.
+S: El hogar está datado en unos 250 000 años y se considera el más antiguo de la península ibérica. Los niveles con presencia humana van de 350 000 a 90 000 años. Un hueso de cráneo neandertal de la cueva se expone en el Museo de Prehistoria de Valencia.
+P: Que sea el más antiguo significa que es el más antiguo encontrado hasta ahora.
+# edeta|Edeta, la ciudad que castigó Sertorio|arqueologia|doc|-76|76 a. C.|Llíria|Valencia|39.6208,-0.5978,m|Tosal de San Miguel|íberos,ruinas,cerámica|
+H: Los íberos pintaron aquí su vida en vasijas. Una guerra entre romanos acabó con ellos en el cerro.
+C: En los vasos de Llíria hay frisos con varios personajes y letreros en una lengua que sabemos leer, pero no entender.
+S: Era la capital de la Edetania. Sertorio la destruyó en el año 76 a. C. y la población se instaló en el llano, en una ciudad ya romana. En el cerro aparecieron numerosos letreros en ibero, monedas, adornos y armas.
+P: Los textos ibéricos se pueden pronunciar. Su significado sigue casi por completo a oscuras.
+# turiasaurus|El gigante de Riodeva|naturaleza|doc|2003|Hallado en 2003|Riodeva|Teruel|40.1176,-1.1471,z|Turiasaurus riodevensis|dinosaurios,fósiles|
+H: Su húmero medía 1,79 metros, más que muchas personas.
+C: Si alguien hubiera desenterrado este hueso hace siglos, no habría dudado de los cuentos de gigantes.
+S: Los primeros restos aparecieron el 23 de mayo de 2003 en el paraje de El Húmero, a un kilómetro del pueblo. Es un saurópodo de finales del Jurásico. Según sus descubridores, fue el mayor dinosaurio que habitó Europa. Los primeros cálculos le daban 36 o 38 metros de largo, y los más recientes lo dejan entre 21 y 30. El cráneo solo tenía 70 centímetros.
+P: Muchas leyendas de gigantes pudieron nacer de fósiles. En este caso no consta ninguna.
+# anillos-ribas-sil|Los nueve anillos de los obispos|tesoros|doc|2020|Siglos X-XXI|Nogueira de Ramuín|Ourense|42.4172,-7.6856,e|Monasterio de San Esteban de Ribas de Sil|reliquias,monasterio,ribeira sacra|
+H: Se daban por legendarios. En 2020 aparecieron cuatro dentro de un relicario, con una nota.
+C: Nueve obispos se retiraron a este monasterio y murieron en él. Sus anillos curaban a los enfermos, hasta que desaparecieron.
+S: Los anillos se perdieron entre los siglos XVIII y XIX y su historia llegó a tomarse por leyenda. A finales de 2020, al restaurar el altar mayor, aparecieron cuatro dentro de un relicario con restos de obispos. Una nota indicaba que eran los que quedaban de los nueve. Los poderes curativos pertenecen a la tradición.
+P: Quedan cinco sin localizar. La nota sugiere que ya faltaban cuando se escribió.
+# aguas-santas|Santa Mariña y las tres fuentes|fe|ley|1900|Leyenda sin fecha|Allariz|Ourense|42.2300,-7.7700,z|Santa Marina de Aguas Santas|santos,agua,galicia|
+H: Nació con ocho hermanas en un mismo parto y allí donde cayó su cabeza brotó agua.
+C: La esposa de un gobernador romano dio a luz a nueve niñas y, por miedo a que la acusaran de infidelidad, las hizo desaparecer. Se criaron cristianas en secreto. Años después las llevaron ante su propio padre, que no las reconoció. A Marina la decapitaron en Augas Santas y brotaron tres manantiales.
+S: Los especialistas consideran que el relato pertenece al género de las leyendas hagiográficas. El culto se extendió por Galicia y el norte de Portugal, y el lugar fue centro de peregrinación.
+P: El topónimo significa «aguas santas». La leyenda explica el nombre, o quizá el nombre pidió una leyenda.
+# peliqueiros|Los peliqueiros de Laza|simbolos|dis|1900|Carnaval, origen incierto|Laza|Ourense|42.0606,-7.4614,z|Peliqueiro|carnaval,máscaras,galicia|
+H: Llevan un látigo, y nadie está seguro de dónde salieron.
+C: Enmascarados y con cencerros, recorren el pueblo en carnaval repartiendo golpes con la zamarra.
+S: Hay varias teorías sobre su origen. Unos etnógrafos los relacionan con la Morena, una cabeza de vaca de madera que sale en el mismo carnaval, y con ritos muy antiguos. Otros, con las saturnales romanas o con Dioniso. Ninguna está demostrada.
+P: En las fiestas populares, «se pierde en la noche de los tiempos» suele querer decir que falta un documento.
+# alzahira|Medina Alzahira, la ciudad perdida de Almanzor|desapariciones|abi|1009|979-1009|Córdoba|Córdoba|37.9540,-4.6577,z|Medina Alzahira|al-ándalus,ciudad perdida|
+H: Una ciudad entera, destruida a los treinta años de construirse. Nadie ha encontrado dónde estaba.
+C: Almanzor quiso un palacio que rivalizara con Medina Azahara. Tras su muerte, el pueblo de Córdoba lo saqueó y no dejó nada que recordara a su familia.
+S: Se construyó entre 979 y 987 y fue el centro del poder del califato. La multitud la invadió el 15 de febrero de 1009 y la destruyó por completo. Se han propuesto lugares distintos, sobre todo junto al Guadalquivir, sin que se conozca la ubicación exacta. El punto del mapa es solo orientativo.
+P: Medina Azahara sí se encontró. Su rival puede estar bajo un barrio o bajo un campo de cultivo.
+# martires-cordoba|Los mártires voluntarios de Córdoba|fe|dis|850|850-859|Córdoba|Córdoba|37.8790,-4.7794,z|Mártires de Córdoba|al-ándalus,mártires,sensible|
+H: Cuarenta y ocho cristianos ejecutados en nueve años. Muchos buscaron la condena.
+C: Se presentaban ante las autoridades y desafiaban en público los dogmas del islam, sabiendo que lo pagarían con la vida.
+S: Se recogen 48 ejecuciones entre 850 y 859, de 38 hombres y 10 mujeres. La fuente principal es Eulogio de Córdoba, que simpatizaba con ellos. Un historiador lo interpreta como la reacción desesperada de grupos que perdían peso social por la rápida islamización.
+P: Casi todo lo que sabemos lo contó un defensor de la causa.
+# aizkomendi|Los huesos enormes de Aizkomendi|arqueologia|doc|1832|Hallado en 1832|San Millán|Álava|42.8632,-2.3356,e|Dolmen de Aizkomendi|dolmen,gigantes|
+H: Cuando se abrió, se habló de restos humanos de un tamaño fuera de lo normal.
+C: Bajo una losa de quince pies apareció una cámara llena de huesos. No correspondían a la talla de los vivos.
+S: El diccionario de Pascual Madoz, de 1847, recoge que se hallaron «restos humanos de tamaño irregular respecto a los vivientes», sin ninguna inscripción. Es un dolmen, una tumba colectiva prehistórica. No hemos encontrado un estudio moderno que confirme la talla de aquellos huesos.
+P: La nota de Madoz es de alguien que contaba un hallazgo reciente, no de quien midió los huesos.
+# san-prudencio|La mula que eligió la tumba de san Prudencio|fe|ley|1040|Siglos XI-XII|Clavijo|La Rioja|42.3490,-2.4260,z|San Prudencio de Armentia|reliquias,santos,sepultura|
+H: Dejaron que un animal decidiera dónde enterrarlo. Los monjes discutieron luego durante siglos.
+C: Colocaron el cuerpo del santo sobre su cabalgadura y la dejaron marchar. Se detuvo en una cueva del monte Laturce, a seis leguas de Logroño, y allí lo sepultaron.
+S: En el lugar hubo un monasterio, San Prudencio de Monte Laturce. Desde el siglo XII sus monjes disputaron las reliquias con los de Nájera. Lo más probable es que García Sánchez III las llevara a Nájera hacia 1040 y dejara en Laturce la cabeza y algún hueso menor, pero abundan los documentos falsos.
+P: Un santo repartido daba prestigio a dos monasterios. Un documento falso también.
+# equipaje-rey-jose|El equipaje del rey José|tesoros|doc|1813|21 de junio de 1813|Vitoria|Álava|42.8500,-2.7330,z|Batalla de Vitoria|napoleón,arte,botín|
+H: El rey huía con un tesoro en cuadros, oro y joyas. Los vencedores dejaron de perseguirlo para repartírselo.
+C: Tras la derrota, los carros franceses quedaron abandonados en el camino, llenos de plata, sedas y pinturas de los palacios españoles.
+S: El 21 de junio de 1813 los soldados aliados se lanzaron sobre el botín y dejaron escapar a los franceses, lo que irritó a Wellington. Incluía obras de Velázquez, Tiziano, Murillo o Rubens. Cuando Wellington ofreció devolver los cuadros, Fernando VII le dijo que se quedara una gran parte. Son 83.
+P: Parte del patrimonio español que hay fuera no se robó dos veces: la segunda se regaló.
+# san-vicente-avila|El constructor arrepentido de San Vicente|fe|ley|306|Tradición del siglo IV|Ávila|Ávila|40.6580,-4.6960,e|Basílica de San Vicente (Ávila)|mártires,románico,ávila|
+H: La tradición atribuye la primera iglesia al mismo hombre que quiso impedir el entierro de los mártires.
+C: Tres hermanos, Vicente, Sabina y Cristeta, murieron por negarse a reconocer a los dioses romanos. Sus cuerpos quedaron en el hueco de una roca. Un judío, señalado como responsable de su muerte, se arrepintió y levantó un templo para enterrarlos.
+S: La historia está tallada en un relieve del cenotafio de la basílica. El martirio se sitúa en 306, en tiempos de Diocleciano. En 1062 Fernando I mandó trasladar los restos a San Pedro de Arlanza. La roca se señala en la cripta.
+P: La Edad Media repitió mucho el relato del judío culpable y converso. Dice más de quien lo contaba que de aquel hombre.
+# cuatro-postes|«De Ávila, ni el polvo»|historia|dis|1566|Siglo XVI|Ávila|Ávila|40.6599,-4.7111,e|Cuatro Postes|santa teresa,ávila|
+H: Aquí terminó, según la tradición, la fuga de una niña que quería morir mártir.
+C: Teresa de Jesús y su hermano Rodrigo se escaparon a tierra de infieles. Su tío los alcanzó en los Cuatro Postes. También se dice que aquí Teresa se sacudió las sandalias y soltó: «De Ávila, ni el polvo».
+S: El monumento es un humilladero contratado en 1566, cuando Teresa ya había pasado de los cincuenta años, así que de niña no pudo verlo como es hoy. La tradición lo vincula también con una romería de 1157 contra la peste, durante la cual saquearon la ciudad. Las dos anécdotas de la santa son tradición.
+P: La fecha del monumento no desmiente la fuga. Solo quita el decorado.
+# farsa-avila|El día que destronaron a un muñeco|historia|doc|1465|5 de junio de 1465|Ávila|Ávila|40.6565,-4.7000,z|Farsa de Ávila|castilla,reyes,rito|
+H: Subieron al rey a un tablado, le quitaron la corona y lo tiraron al suelo a gritos. El rey era de madera.
+C: Los nobles rebeldes vistieron de luto una estatua de Enrique IV. Uno le quitó la corona, otro la espada y otro el bastón. Después la derribaron con un insulto.
+S: Ocurrió el 5 de junio de 1465 ante las murallas. El arzobispo de Toledo, Alfonso Carrillo, retiró la corona. Luego proclamaron rey al infante Alfonso, que aún no había cumplido once años. Gran parte del país siguió leal a Enrique. Alfonso murió en 1468.
+P: El rito funcionaba como un juicio: antes de derribar la figura leyeron la lista de agravios.
+# zapata-foz|El obispo que hundió una flota|fe|ley|1070|Siglo XI|Foz|Lugo|43.5617,-7.3033,e|San Martín de Mondoñedo|vikingos,santos,mar|https://www.fascinatingspain.com/articulo/history-and-legends/legend-of-the-the-bispo-santo-and-the-normans/20140421165552068593.html=Leyenda del Bispo Santo en Fascinating Spain
+H: Rezó de rodillas hasta que se hundió el último barco.
+C: Una gran flota se acercaba a la costa. El anciano obispo Gonzalo subió a un alto con los vecinos y empezó a rezar. Se levantó una tormenta que tragó las naves. En otra ocasión tiró un zapato y brotó una fuente, la de A Zapata.
+S: Es una leyenda ligada a la basílica de San Martiño, donde se guardan su sepulcro, su anillo y su báculo. Ni siquiera hay acuerdo sobre los invasores: unos los creen normandos y otros, piratas musulmanes. La Ermita do Bispo Santo recuerda el lugar.
+P: En esta costa los temporales eran frecuentes y las incursiones también. Bastaba con que coincidieran una vez.
+# maruxaina|La Maruxaina, la sirena juzgada|criaturas|ley|1900|Tradición oral, fiesta desde 1985|Cervo|Lugo|43.6960,-7.4400,z||sirena,mar,fiesta|https://www.eldebate.com/espana/galicia/lugo/20250807/asi-maruxaina-sirena-cada-ano-juzga-galicia_323813.html=Reportaje sobre la Maruxaina en El Debate;https://www.turismo.gal/recurso/-/detalle/fi-lu-000015/festa-da-maruxaina-de-san-cibrao=La fiesta en Turismo de Galicia
+H: Cada agosto, un pueblo de Lugo saca a una sirena del mar y la somete a juicio.
+C: Vive en un castillo submarino junto a las islas Os Farallóns. Para unos es una joven que atrae a los marineros al naufragio. Para otros, una anciana sabia que avisa de las tormentas.
+S: La fiesta se celebra desde 1985 el segundo sábado de agosto en San Cibrao. Unos hombres vestidos de antiguos pescadores la traen desde el agua y un tribunal decide si es culpable. El folclore la relaciona con naufragios reales, como los del Castillo Moncada en 1945 y el Carebeka VIII en 1982.
+P: Las dos versiones cuentan lo mismo, que esas rocas son peligrosas. Cambia de quién es la culpa.
+# rei-cintolo|La cueva del rey Cintolo|leyendas|ley|1900|Leyenda sin fecha|Mondoñedo|Lugo|43.4060,-7.3480,z||cueva,princesa,encantamiento|https://servicio.mapama.gob.es/en/desarrollo-rural/temas/caminos-naturales/ccnnyleyendas_paginas_tcm38-501500.pdf=Leyendas de los Caminos Naturales, Ministerio de Agricultura
+H: Hubo un castillo, dicen, donde ahora solo hay una cueva.
+C: La princesa Xila, hija del rey Cintolo, tenía dos pretendientes, un conde y el malvado Tuba de Oretón. El conde ganó el duelo. Tuba, despechado, hechizó el castillo y lo hundió en la tierra. El conde saltó entre las llamas detrás de Xila y nadie volvió a verlos.
+S: La cueva existe y está al sur de Mondoñedo. El relato lo recoge una publicación del Ministerio de Agricultura sobre los caminos naturales. No hemos encontrado una versión antigua con fecha.
+P: Un castillo hundido es una buena forma de explicar un agujero en el suelo.
+# boveda|Santa Eulalia de Bóveda, un templo sin explicación|arqueologia|abi|1926|Antigüedad tardía, publicado en 1926|Lugo|Lugo|42.9797,-7.6870,z|Santa Eulalia de Bóveda|romano,pinturas,priscilianismo|https://blog.turismo.gal/the-underground-temple-of-santalla-de-boveda/=El templo subterráneo de Santalla de Bóveda;https://revistas.ucm.es/index.php/ANHA/en/article/view/89146=Estudio de 2024 sobre el ave fénix de Bóveda
+H: Un cura cavó bajo el atrio de su iglesia y encontró una sala llena de pájaros pintados.
+C: Está bajo tierra, con un estanque en el centro. Se ha dicho que fue un templo de las ninfas, un santuario de Isis, un baño, un mausoleo y hasta un lugar de culto a Prisciliano.
+S: Lo halló el párroco José María Penado y se hizo público en 1926. Es Monumento Nacional desde 1931. La bóveda está decorada con aves y plantas, y la fachada tiene relieves. Un artículo de 2024 interpreta dos de las aves como el fénix y las relaciona con el bautismo. No hay acuerdo sobre su función original.
+P: Un edificio pudo tener varias vidas. Quizá más de una hipótesis acierte, en épocas distintas.
+# viriato|Viriato, muerto mientras dormía|historia|doc|-139|139 a. C.|Zamora|Zamora|41.4995,-5.7550,z|Viriato|romanos,lusitanos,traición|
+H: Roma no pudo vencerlo. Lo mataron tres de sus embajadores.
+C: Audax, Ditalco y Minuro volvieron de negociar con los romanos y lo apuñalaron en el cuello mientras dormía, el único sitio que la armadura dejaba libre.
+S: Según Apiano, el general Cepión les prometió riquezas y tierras. No está claro si la idea fue suya o de ellos. Ocurrió en 139 o 138 a. C. Tampoco se conoce el lugar de nacimiento de Viriato. Zamora le dedicó una estatua, obra de Eduardo Barrón, y por eso está aquí en el mapa.
+P: Casi todo lo que sabemos de él lo escribieron sus enemigos.
+# arrabalde|El tesoro de Arrabalde|tesoros|doc|1980|Hallado en 1980 y 1988|Arrabalde|Zamora|42.1078,-5.8953,z|Arrabalde|oro,castro,astures|
+H: Dentro de una vasija había diademas, torques y brazaletes de oro y plata.
+C: En lo alto del castro de las Labradas, alguien enterró su riqueza y no volvió por ella.
+S: El primer tesoro apareció en agosto de 1980 y hubo otro en 1988. Suman más de cincuenta piezas y unos 12 kilos de peso. Están en el Museo de Zamora. El castro era un poblado astur de la Edad del Hierro. En 2020 se localizaron en la zona restos de un campamento militar romano.
+P: Se suele pensar que se escondió ante la llegada de Roma. Encaja, pero nadie dejó una nota.
+# toro-enmaromado|El toro de la condesa|leyendas|ley|1650|Siglo XVII|Benavente|Zamora|42.0028,-5.6783,z|Toro enmaromado|toros,fiesta,corpus|
+H: Un toro mató a su hijo y ella condenó a todos los demás.
+C: La condesa de Benavente perdió a su hijo por una cornada. Mandó sacrificar la res y ordenó que cada año un toro atado con una maroma corriera por la villa en la víspera del Corpus.
+S: Es el origen legendario. El festejo aparece mencionado por primera vez en la segunda mitad del siglo XVII, dentro de los actos del Corpus, y se ha mantenido durante unos trescientos años.
+P: Una tradición resulta más fácil de defender si nace de una pena.
+# lagarta-remedios|La lagartija gigante de Zamora|criaturas|ley|1900|Leyenda sin fecha|Zamora|Zamora|41.5070,-5.7570,z||reptil,ermita,exvoto|https://www.educa.jcyl.es/educacyl/cm/gallery/recursos_jcyl/am/6_33iglesiaszamora/paginas/leyendas_english.htm=Leyendas de las iglesias de Zamora, Educacyl
+H: Los muros de la ermita se caían cada noche. Montaron guardia y vieron por qué.
+C: Un reptil enorme atacaba a los vecinos junto al arroyo de Valorio. En otra versión, era quien derribaba de noche las paredes de la ermita de los Remedios. Lo mataron y lo colgaron disecado en la capilla.
+S: Es una leyenda recogida en los materiales educativos de la Junta de Castilla y León. No hemos podido comprobar si queda algún resto del animal en la ermita.
+P: Hay reptiles disecados en varias iglesias españolas. Muchos llegaron como exvotos de viajeros y la leyenda vino después.
+# cabeza-diego|La cabeza de piedra de la catedral de Zamora|leyendas|ley|1900|Leyenda sin fecha|Zamora|Zamora|41.4989,-5.7544,e|Catedral de Zamora|catedral,ladrón,románico|https://www.educa.jcyl.es/educacyl/cm/gallery/recursos_jcyl/am/6_33iglesiaszamora/paginas/leyendas_english.htm=Leyendas de las iglesias de Zamora, Educacyl
+H: Quiso robar el dinero de la obra y se quedó mirando para siempre.
+C: Don Diego Alvarado entró de noche a llevarse las joyas y monedas destinadas a construir la catedral. Quedó atrapado en una ventana, cayó y murió decapitado. Su cabeza se volvió piedra en la fachada, junto a la puerta del Obispo.
+S: La cabeza está ahí y la leyenda se cuenta a su costa. Es un relato popular, sin un documento que hayamos podido localizar sobre el robo.
+P: Las portadas románicas están llenas de cabezas talladas. Muy pocas han conseguido nombre y apellido.
+# calatrava-vieja|La fortaleza que los templarios abandonaron|historia|doc|1158|1147-1158|Carrión de Calatrava|Ciudad Real|39.0743,-3.8325,e|Calatrava la Vieja|templarios,castillo,al-ándalus|
+H: El Temple la dejó. De ese abandono nació otra orden militar.
+C: Los caballeros más temidos de la cristiandad recibieron la plaza más peligrosa de la frontera. Se marcharon, y un abad se ofreció a defenderla.
+S: Alfonso VII tomó la ciudad en 1147 y la encomendó a los templarios, sin éxito. En 1158 Sancho III la entregó a Raimundo, abad de Fitero, y así nació la Orden de Calatrava. Los almohades la recuperaron en 1195 y pasó otra vez a Castilla en 1212. Dos corachas llevaban el agua del Guadiana.
+P: Los templarios tienen fama de invencibles. Aquí hicieron cuentas.
+# posadilla|El cráter de Fuentillejo|naturaleza|exp|1900|Hace millones de años|Ciudad Real|Ciudad Real|38.9382,-4.0537,m|Laguna de La Posadilla|volcán,laguna|
+H: En mitad de La Mancha hay una laguna dentro de un volcán.
+C: Es un círculo casi perfecto, hundido en el suelo, con agua en el fondo. Parece la huella de algo que cayó del cielo.
+S: Lo que ocurrió vino de abajo. La lava tocó aguas subterráneas y provocó una explosión, hace varios millones de años según el artículo enlazado. Ese tipo de cráter se llama maar. Forma parte de la región volcánica del Campo de Calatrava y es monumento natural.
+P: España tiene volcanes lejos de Canarias. Este se puede rodear a pie.
+# santo-voto|Las trece familias de Puertollano|fe|fe|1348|1348|Puertollano|Ciudad Real|38.6852,-4.1112,z|Santo Voto|peste,promesa,fiesta|
+H: La peste dejó vivas a trece familias. Su promesa se sigue cumpliendo.
+C: Los supervivientes pasaron la noche en la iglesia pidiendo ayuda a la Virgen. Al salvarse, prometieron sacrificar trece vacas y dar de comer a quien lo pidiera.
+S: La tradición sitúa el primer voto en 1348, con unas 75 personas supervivientes. La comida se reparte cada jueves de la octava de la Ascensión, y se hacía con una vaca por familia. La peste negra asoló Europa en esos años. La intervención divina es cuestión de fe.
+P: Casi siete siglos después, la promesa ha durado más que el miedo que la provocó.
+# atalaya-cr|La Atalaya, el sanatorio que nunca curó a nadie de tuberculosis|casas|ley|1996|1955-2007|Ciudad Real|Ciudad Real|39.0080,-3.9080,z||hospital,fantasmas,sensible|https://www.xataka.com/magnet/maldiciones-fantasmas-esta-triste-historia-atalaya-ciudad-real-sanatorio-franquista-pervertido=Historia de La Atalaya en Xataka
+H: Nació inútil, se llenó de leyendas y lo derribaron.
+C: Una mujer de blanco se aparece en la curva de acceso. En los pasillos se oían gritos y un ser de tres metros los recorría. También se contaba que una niña secuestrada había muerto allí, y que se grabaron psicofonías.
+S: Se proyectó como sanatorio antituberculoso, pero los antibióticos lo dejaron sin función antes de abrir. Desde 1971 fue un centro para personas con discapacidad psíquica, que cerró en 1996. Lo derribaron en 2007 y hoy el cerro es un parque. Del supuesto secuestro no hay constancia policial. En 1987 sí hubo un crimen real en la zona, sin móvil claro.
+P: La historia comprobada, la de un edificio y unos pacientes de los que casi nadie se ocupó, es más triste que la del fantasma.
+# maria-salto|María del Salto, la mujer que no se estrelló|fe|ley|1237|Relato de hacia 1237|Segovia|Segovia|40.9527,-4.1375,z||milagro,judería,segovia|https://turismodesegovia.com/en/jewish-quarter/news/miracle-maria-del-salto=El milagro de María del Salto, Turismo de Segovia
+H: La arrojaron por un precipicio ante toda la ciudad y se levantó ilesa.
+C: Una mujer judía fue acusada de adulterio por la esposa de su supuesto amante. Los jueces la condenaron a ser despeñada. Se encomendó a la Virgen y cayó sin un rasguño. Se bautizó como María, y el salto le quedó de apellido.
+S: Lo cuenta hacia 1237 el dominico fray Rodrigo de Cerrato y aparece en la cantiga 107 de Alfonso X. Hay una tumba suya en la catedral, de fecha y origen desconocidos, así que no prueba que existiera. La relación con la Virgen de la Fuencisla se fijó en época barroca.
+P: El milagro la salva y a la vez la convierte. A quien contaba la historia le interesaban las dos cosas.
+# pedraza|Los amantes de Pedraza|casas|ley|1900|Leyenda sin fecha|Pedraza|Segovia|41.1300,-3.8130,z|Pedraza (Segovia)|castillo,fantasmas,amor|https://www.escapadarural.com/blog/castillos-con-fantasmas-escapada-miedo/=Castillos con fantasmas, Escapada Rural;https://www.guiarepsol.com/es/viajar/destinos/tematicos/leyendas-populares/=Leyendas populares, Guía Repsol
+H: Dos figuras caminan por el castillo con una aureola de fuego en la cabeza.
+C: Elvira y Roberto se querían, pero ella tuvo que casarse con el señor del castillo. Él se hizo monje y el azar lo llevó allí como capellán. El conde los descubrió y los mandó matar.
+S: Es un relato popular con variantes. Una versión habla de una ejecución pública y otra de un asesinato por celos. No hemos encontrado ningún documento que identifique a los protagonistas. El castillo existe y se visita.
+P: La historia del capellán y la castellana se cuenta de muchos castillos. Lo propio de Pedraza es el fuego.
+# enebralejos|Los Enebralejos, la cueva de los muertos|arqueologia|doc|1932|Descubierta en 1932|Prádena|Segovia|41.1464,-3.6773,e|Cueva de los Enebralejos|cueva,enterramientos|
+H: Durante la prehistoria se usó como cementerio. Hoy se entra con guía y luz fría.
+C: Más de tres kilómetros y medio de galerías bajo un pueblo de Segovia. En ellas dejaban a sus difuntos.
+S: Se descubrió en 1932. Se han encontrado numerosos osarios y restos humanos, además de pinturas y grabados. La longitud conocida es de 3670 metros, de los que se visitan unos 500. La temperatura ronda los 11 a 14 grados.
+P: Llevar a los muertos tan adentro exigía luz, esfuerzo y un motivo.
+# felipe-v|El rey triste y la voz que lo levantaba|historia|doc|1746|1737-1746|Real Sitio de San Ildefonso|Segovia|40.8975,-4.0046,e|Felipe V de España|reyes,música,enfermedad|https://es.wikipedia.org/wiki/Farinelli=Farinelli en Wikipedia
+H: La reina contrató al mejor cantante de Europa para curar al rey.
+C: Felipe V se hundía en la melancolía. Farinelli, el castrato más famoso del siglo, le cantaba las mismas arias noche tras noche.
+S: El rey padecía desde la adolescencia episodios que hoy se describen como depresión, y eso le impedía gobernar con normalidad. En 1724 abdicó en su hijo Luis, que murió a los pocos meses, y tuvo que volver al trono. Farinelli llegó para unos meses y se quedó casi 25 años. El rey está enterrado en la colegiata de La Granja, y no en El Escorial.
+P: No podemos saber si la música lo curaba. Sí que la corte la usó como tratamiento.
+# tres-vacas|El tributo de las tres vacas|historia|doc|1375|Desde antes de 1375|Isaba|Navarra|42.9670,-0.7500,z|Tributo de las Tres Vacas|pirineo,frontera,rito|
+H: Cada 13 de julio, unos franceses entregan tres vacas a unos navarros y juran la paz.
+C: Los representantes ponen las manos una sobre otra encima de un mojón. El alcalde de Isaba dice tres veces «Pax avant», paz en adelante. Después se examinan las vacas.
+S: Se basa en una sentencia arbitral del 16 de octubre de 1375 entre los valles de Baretous y Roncal, firmada en Ansó, aunque la costumbre es anterior. Está considerado el tratado en vigor más antiguo de Europa. Hay quien lo remonta a una invasión del año 125, pero su origen se desconoce.
+P: Las guerras entre los dos países pasaron por encima y la cita se mantuvo.
+# brecha-rolando|La brecha que abrió una espada|leyendas|ley|778|Leyenda medieval|Torla-Ordesa|Huesca|42.6910,-0.0340,m|Brecha de Rolando|pirineo,roldán,montaña|
+H: Un hueco de cuarenta metros en una pared de roca, a 2804 metros de altitud. Lo hizo un hombre enfadado, dicen.
+C: Al final de la batalla de Roncesvalles, Roldán quiso romper su espada Durandal para que no cayera en manos enemigas. La golpeó contra la montaña y se rompió la montaña.
+S: Es un paso natural en el macizo de Monte Perdido, en la frontera, con paredes de cien metros. Las gestas de Roldán se localizaron en muchos lugares del Pirineo.
+P: Roncesvalles queda a muchos kilómetros de aquí. La leyenda no miraba el mapa.
+# roncesvalles|Roncesvalles, la derrota de Carlomagno|historia|dis|778|15 de agosto de 778|Luzaide/Valcarlos|Navarra|42.9894,-1.3339,z|Batalla de Roncesvalles|carlomagno,vascones,batalla|
+H: El mayor ejército de Europa perdió aquí su retaguardia. No se sabe con seguridad dónde ni a manos de quién.
+C: El Cantar de Roldán lo contó como una gesta contra miles de sarracenos, con traición y muerte heroica.
+S: Los atacantes fueron probablemente vascones, en represalia por la destrucción de las murallas de Pamplona. La retaguardia fue aniquilada y murió Roldán. El lugar exacto se desconoce, y se propone la zona de Valcarlos. Las cifras de combatientes también se desconocen.
+P: El poema cambió al enemigo. El original no servía para una epopeya de cruzados.
+# pena-francia|La Virgen que buscó Simón Vela|fe|fe|1434|19 de mayo de 1434|El Cabaco|Salamanca|40.5126,-6.1690,e|Santuario de Nuestra Señora de la Peña de Francia|virgen,hallazgo,montaña|
+H: Una imagen apareció en una cueva de la cumbre. Su devoción llegó hasta Filipinas.
+C: Simón Vela subió a la Peña de Francia y encontró una talla de la Virgen escondida en la roca.
+S: La fecha que se da es el 19 de mayo de 1434. Dos años después se instalaron los dominicos, con apoyo de Juan II. La capilla de la Blanca se levanta sobre la cueva del hallazgo. Una réplica de la imagen es patrona de la región de Bicolandia, en Filipinas.
+P: Los relatos de imágenes halladas en cuevas son muy parecidos en toda España. Este tiene fecha y descubridor.
+# rocaguinarda|El bandolero que conoció a don Quijote|crimen|doc|1611|1607-1611|Oristà|Barcelona|41.9347,2.0619,z|Perot Rocaguinarda|bandoleros,cervantes|
+H: Era un bandolero real. Cervantes lo metió en la segunda parte del Quijote con nombre y apellido.
+C: En la novela se llama Roque Guinart, trata con cortesía a sus víctimas y da conversación a don Quijote cerca de Barcelona.
+S: Perot Rocaguinarda nació en Oristà en 1582. En 1608 lo declararon enemigo del reino. En 1611 recibió el indulto del virrey a cambio de servir como oficial en los tercios de Nápoles. Parece que murió allí en la década de 1630. El episodio parece recordar un encuentro real de Cervantes con él, aunque no está demostrado.
+P: Pocos bandoleros han podido leer su propio retrato en una novela. No sabemos si él lo hizo.
+# vivillo|El Vivillo, de bandolero a picador|crimen|doc|1908|1890-1929|Estepa|Sevilla|37.2917,-4.8792,z|El Vivillo|bandoleros,andalucía|
+H: Salió absuelto, dictó sus memorias y se puso a picar toros.
+C: En la zona se sigue diciendo «tienes más valor que el Vivillo».
+S: Joaquín Camargo nació en Estepa en 1866 y fue contrabandista y bandolero entre 1890 y 1908. Huyó a Argentina, lo extraditaron en 1909 y quedó absuelto entre 1912 y 1913. Dictó sus memorias al periodista Miguel España y trabajó como picador en una cuadrilla. Murió en Buenos Aires en 1929.
+P: Sus memorias son una fuente valiosa y también una defensa.
+# tabarca|Tabarca, la isla de los rescatados|historia|doc|1769|1741-1770|Alicante|Alicante|38.1650,-0.4753,m|Isla de Tabarca|isla,cautivos,mar|
+H: Sus primeros vecinos venían de una isla de Túnez que se llamaba igual.
+C: Un pueblo de origen genovés pasó décadas cautivo en el norte de África hasta que un rey lo rescató y le dio una isla vacía.
+S: En 1741 el bey de Túnez tomó la isla de Tabarka y esclavizó a sus habitantes. Carlos III promovió el rescate en 1768, encargado en secreto a dos órdenes religiosas. Llegaron a Alicante hacia marzo de 1769 y se instalaron en la isla, conocida entonces como la de Santa Pola. Apellidos como Russo, Colomba o Chacopino recuerdan aquel origen.
+P: El nombre de la isla es un recuerdo de otra que perdieron.
+# cova-remigia|El pelotón de arqueros de Cova Remigia|arqueologia|abi|-5000|Hace unos 7000 años|Ares del Maestrat|Castellón|40.4187,-0.1231,e|Cova Remigia|arte levantino,arqueros|
+H: Un hombre en el suelo y una fila de arqueros. Parece una ejecución de hace siete mil años.
+C: En la roca hay cazadores siguiendo huellas de sangre, recolectores de miel y danzas. También gente que muere asaeteada.
+S: El abrigo reúne más de 700 figuras de arte levantino, Patrimonio de la Humanidad desde 1998. Predominan las escenas de caza. Algunas composiciones se interpretan como ejecuciones, con y sin pelotón de arqueros. Los pintores representaron hasta las pisadas y los rastros de sangre.
+P: Reconocemos la postura porque la hemos visto en otras épocas. Eso no garantiza que signifique lo mismo.
+# arana-miel|La recolectora de miel|arqueologia|doc|-6000|Entre 9000 y 1400 a. C.|Bicorp|Valencia|39.1099,-0.8641,m|Cueva de la Araña|arte levantino,abejas|
+H: Una figura humana trepa por unas cuerdas, rodeada de abejas. Lleva miles de años a medio camino.
+C: Alguien se jugó la vida por un poco de miel, y otro alguien pensó que merecía pintarse.
+S: Es una de las escenas de arte levantino más conocidas del mundo y muestra la recogida de miel silvestre. Las cuevas las descubrió a principios del siglo XX un maestro local, Jaime Garí i Poch. En 1924 Eduardo Hernández-Pacheco publicó un estudio que discutía la cronología de Breuil. La datación sigue siendo muy amplia.
+P: Las abejas están pintadas grandes, para que se entienda el peligro.
+# parpallo|Las casi cinco mil piedras grabadas del Parpalló|arqueologia|abi|-20000|Paleolítico superior|Gandía|Valencia|39.0042,-0.2717,m|Cueva del Parpalló|paleolítico,signos,cueva|
+H: En una sola cueva aparecieron 4983 plaquetas grabadas o pintadas. Casi todas llevan signos que no entendemos.
+C: Durante milenios, la gente volvió a la misma cueva a dibujar en trozos de piedra y a dejarlos allí.
+S: Luis Pericot la excavó a partir de 1929, en tres campañas. Los signos geométricos aparecen en 4022 caras, los animales en unas 766 y las posibles figuras humanas en ocho. El depósito tenía varios metros de espesor. El conjunto es excepcional porque se trata de arte mueble, que se puede llevar en la mano.
+P: Los animales atraen la mirada, pero el repertorio de aquella gente eran sobre todo los signos.
+# guerrero-mogente|El jinete de siete centímetros|arqueologia|doc|1931|Siglos V-IV a. C., hallado en 1931|Moixent|Valencia|38.8142,-0.8029,m|Guerrero de Mogente|íberos,bronce|
+H: Cabe en la palma de una mano y es uno de los símbolos del mundo íbero.
+C: Un guerrero a caballo, fundido en un bronce diminuto.
+S: Lo encontró el obrero Vicente Espí en 1931, en el departamento 218 de la Bastida de les Alcusses. Mide 7,3 cm. Primero se creyó que era un exvoto y después se interpretó como el remate de un bastón de mando. Está en el Museo de Prehistoria de Valencia.
+P: Pasó de regalo a los dioses a insignia de poder sin cambiar un solo detalle. Cambió la pregunta.
+# italica|Itálica, la ciudad convertida en cantera|arqueologia|doc|-206|206 a. C. - siglo XII|Santiponce|Sevilla|37.4412,-6.0445,e|Itálica|romanos,ruinas,emperadores|
+H: Fue la patria de emperadores. Sevilla volvió a usarla como cantera hasta el siglo XVIII.
+C: Los viajeros llegaban a llorar sobre sus ruinas y Rodrigo Caro le dedicó una canción famosa.
+S: Se fundó en 206 a. C. Está vinculada a Trajano y Adriano. En 1740 el Ayuntamiento de Sevilla mandó derruir muros del anfiteatro para hacer un dique en el Guadalquivir. En 1796 se volaron otras zonas para construir el camino real de Extremadura.
+P: Los poemas a las ruinas y los barrenos convivieron durante siglos.
+# craneo-luna|El secuestro del Papa Luna|crimen|doc|2000|7 de abril - 12 de septiembre de 2000|Sabiñán|Zaragoza|41.4486,-1.5609,z|Sabiñán|papa luna,reliquias,robo|https://www.escepticos.es/repositorio/elesceptico/articulos_pdf/ee_15/ee_15_las_calaveradas_del_papa_luna.pdf=Las calaveradas del Papa Luna, revista El Escéptico;https://www.xataka.com/magnet/aragon-hay-dos-pueblos-enzarzados-pelea-legal-razon-quien-debe-acoger-craneo-papa-luna=El pleito por el cráneo, en Xataka
+H: «Si queréis la cabeza del Papa Luna»: pidieron un millón de pesetas por ella, con faltas de ortografía.
+C: Un «coleccionista» escribió al alcalde de Illueca para exigir un rescate. Si aparecía la policía, el cráneo de Benedicto XIII acabaría en el río.
+S: Lo robaron del palacio de Argillo el 7 de abril de 2000. La Guardia Civil lo recuperó el 12 de septiembre y detuvo a dos hermanos del pueblo, de 19 y 22 años. El resto del cuerpo se había perdido durante la guerra de Sucesión, cuando tropas francesas profanaron la tumba de Illueca. Las pruebas posteriores respaldaron que es suyo. Desde 2021 está de nuevo en Sabiñán, e Illueca lo reclama.
+P: Murió en 1423 sin dejar de considerarse papa. Seis siglos después, dos pueblos siguen peleando por él.
+# galera-luna|La galera nocturna del Papa Luna|leyendas|ley|1423|Leyenda sobre el siglo XV|Peñíscola|Castellón|40.3587,0.4077,m|Benedicto XIII (antipapa)|papa luna,mar,demonio|https://www2.parador.es/paradoresdeturismo/ondemand/prensa/documentos/Leyendas_de_Paradores__sin_cortes_.pdf=Leyendas de Paradores
+H: Bajó por una escalera mágica, embarcó y llegó a Roma en una noche.
+C: Benedicto XIII, abandonado por todos en Peñíscola, cruzó el mar en una galera para reclamar su trono y perdió el anillo en el viaje. El día de su muerte apareció un macho cabrío en las almenas. Hay quien todavía oye su voz: «El verdadero papa soy yo».
+S: Pedro de Luna trasladó aquí su sede y murió el 23 de mayo de 1423, a los 94 años, sin renunciar. Sus cardenales eligieron un sucesor en el mismo castillo. El viaje y el macho cabrío son leyenda.
+P: El concilio de Constanza lo había condenado como hereje. El macho cabrío encaja con esa fama.
+# balma|Los endemoniados de la Balma|brujeria|doc|1930|Siglos XVIII-XX|Zorita del Maestrazgo|Castellón|40.7480,-0.1700,z|Santuario de la Virgen de la Balma|exorcismos,cueva,sensible|https://www.cuevascastellon.uji.es/articulos/levante20190322_santuariobalma.pdf=Historia del santuario, Levante-EMV
+H: Cada septiembre llegaban a la cueva familias con un «poseído» y unas curanderas las esperaban.
+C: Las caspolinas, mujeres de Caspe y su entorno, prometían sacar al demonio en la víspera de la fiesta de la Virgen.
+S: Los exorcismos no los hacían sacerdotes, sino estas curanderas, y cobraban a las familias. Los supuestos endemoniados solían padecer enfermedades mentales o neurológicas, como la epilepsia, y ya lo advertía un autor en 1934. Después de la Guerra Civil, la Guardia Civil puso fin a la práctica. El santuario está construido en la roca y es Bien de Interés Cultural.
+P: La enfermedad no tenía tratamiento y la posesión, sí. Por eso las familias hacían el viaje.
+# salto-novia|El Salto de la Novia|leyendas|ley|1900|Tradición oral|Navajas|Castellón|39.8783,-0.5075,z|Navajas (Castellón)|cascada,amor,río|https://www.valenciabonita.es/2017/02/21/leyendas-lugares-comunidad-valenciana/=Leyendas de la Comunidad Valenciana
+H: Las novias saltaban el río para saber si serían felices.
+C: Si la novia lo lograba, el matrimonio iría bien. Un día de crecida, una joven cayó a un remolino y el novio se lanzó a por ella. Murieron los dos. En las noches de luna llena se oyen sus lamentos.
+S: El paraje está en el río Palancia, junto a la cascada del Brazal, de 30 metros, que recuerda la cola de un vestido. Es una leyenda local sin fecha ni nombres.
+P: La forma de la cascada quizá fuera primero, y la novia, después.
+# roca-grossa|La Roca Grossa de Vilafamés|naturaleza|ley|1900|Tradición oral|Vilafamés|Castellón|40.1126,-0.0541,z|Vilafamés|piedra,deseos|https://www.valenciabonita.es/2017/02/21/leyendas-lugares-comunidad-valenciana/=Leyendas de la Comunidad Valenciana
+H: Una mole inclinada en plena calle, que no termina de caer.
+C: Quien la toca puede pedir tres deseos, y al menos uno se cumple. También se cuenta que los vecinos intentaron arrastrar el pueblo al llano con cuerdas, resbalaron en el barro rojizo y de ahí les viene el mote de «cul roig».
+S: Es una gran roca que forma parte del pueblo y de sus fiestas: hasta ella llega una procesión nocturna. No hemos encontrado un origen documentado para la tradición de los deseos.
+P: Con tres deseos y uno garantizado, es difícil que la piedra quede mal.
+# cueva-santa|La Virgen de yeso de la Cueva Santa|fe|fe|1503|1503|Altura|Castellón|39.8425,-0.6139,m|Cueva Santa|virgen,sima,pastores|https://www.valenciabonita.es/2017/02/21/leyendas-lugares-comunidad-valenciana/=Leyendas de la Comunidad Valenciana
+H: Los pastores guardaban el ganado en una sima. Un día encontraron dentro una Virgen.
+C: Un fraile que hacía imágenes de yeso regaló una a un pastor, que la dejó en la cueva. En 1503 otro pastor vio una luz entre las peñas y la descubrió.
+S: Es una cavidad natural de unos 20 metros de profundidad, usada antes como refugio y conocida como cueva del Latonero. El santuario está dentro, en una sala a la que se baja por una escalinata. La fecha de 1503 es la de la tradición.
+P: El templo está bajo tierra y hay que descender para llegar a lo sagrado.
+# covetes|Las cincuenta ventanas de Bocairent|arqueologia|dis|1000|Siglos X-XI|Bocairent|Valencia|38.7702,-0.6070,e|Covetes dels Moros|cuevas,al-ándalus|
+H: Hay unas cincuenta ventanas abiertas a mitad de una pared vertical. Al principio se entraba escalando.
+C: Los vecinos las atribuyen a los moros. Se ha pensado en tumbas, en refugios y en monjes.
+S: Son cámaras artificiales, pequeñas, en las que no se puede estar de pie, y tienen argollas talladas. Se disponen en tres o cuatro niveles y otras nueve ventanas quedaron sin acabar. Se fechan hacia los siglos X u XI. En 1908 dinamitaron una parte para facilitar el paso.
+P: Quien las excavó quería que fuera difícil entrar. Eso encaja mejor con guardar algo que con vivir.
+# cristo-burgos|El Cristo de las uñas y el pelo|fe|dis|1400|Siglos XIV-XV|Burgos|Burgos|42.3408,-3.7045,e|Catedral de Burgos|cristo,reliquias,catedral|https://www.esdiario.com/castilla-y-leon/250912/166927/secretos-catedral-burgos.html=Secretos de la catedral de Burgos
+H: Tiene piel, pelo y uñas. A sus pies hay tres huevos de avestruz.
+C: Se cuenta que la imagen apareció en un galeón abandonado, con una nota que pedía un templo digno para ella.
+S: Es una talla de madera de los siglos XIV-XV, cubierta de piel, con pelo y uñas naturales. Tiene los brazos y las piernas articulados, porque se movía en las ceremonias del Viernes Santo. La historia del galeón es leyenda.
+P: Quien la hizo buscaba que pareciera un cuerpo. Que se dudara era parte del trabajo.
+# cristo-claras|El Cristo de las Claras|fe|doc|1400|Baja Edad Media|Palencia|Palencia|42.0075,-4.5300,z||cristo,monasterio,semana santa|https://www.guiarepsol.com/es/fichas/monumento/monasterio-de-las-claras-21022/=Monasterio de las Claras, Guía Repsol
+H: Al bajarlo de la cruz, el Cristo sangraba delante de todos.
+C: Los fieles veían cómo una imagen se comportaba como un cadáver y echaba sangre por una herida.
+S: La sangre era vino, que se introducía por un orificio en la espalda. La talla tuvo articulaciones para poder descolgarla en Semana Santa. Hoy está yacente en el monasterio, cuya construcción empezó en el siglo XIV y que fue panteón de los almirantes de Castilla.
+P: No era un engaño oculto, sino un teatro sagrado. Falta saber cuántos conocían el truco.
+# cantamuda|La muda que habló|leyendas|ley|1100|Leyenda sobre la Edad Media|La Pernía|Palencia|42.9650,-4.4978,z|San Salvador de Cantamuda|condes,milagro,románico|https://www2.parador.es/paradoresdeturismo/ondemand/prensa/documentos/Leyendas_de_Paradores__sin_cortes_.pdf=Leyendas de Paradores
+H: Una criada muda rompió a hablar para salvar a su señora. El pueblo lleva su nombre.
+C: El conde Munio creyó infiel a su esposa Elvira y la expulsó de casa. Por el camino, la criada muda que la acompañaba habló y demostró que era inocente. El conde se arrepintió y fundó iglesias.
+S: Hasta el siglo XVI el pueblo se llamaba San Salvador de Campo de Muga. El parecido entre «Campo de Muga» y «Cantamuda» hace pensar que la leyenda nació para explicar un nombre deformado. Es una inferencia nuestra. El pueblo creció en torno a la colegiata de San Salvador.
+P: Antes de creer una etimología bonita conviene mirar cómo se escribía el nombre.
+# villaescusa|El demonio del desfiladero|criaturas|ley|1900|Leyenda sin fecha|Cervera de Pisuerga|Palencia|42.8650,-4.4980,z||diablo,montaña palentina|https://www2.parador.es/paradoresdeturismo/ondemand/prensa/documentos/Leyendas_de_Paradores__sin_cortes_.pdf=Leyendas de Paradores
+H: Se marchó por una grieta en cuanto oyó el nombre de san Antonio.
+C: Un demonio acosaba a una aldeana en el desfiladero de Villaescusa, en la montaña palentina. Ella invocó a san Antonio y el demonio desapareció dentro de la roca.
+S: Lo recoge Paradores en su recopilación de leyendas de la zona de Cervera de Pisuerga. No hemos encontrado otra fuente ni una fecha. El punto del mapa es aproximado.
+P: Una grieta, un paso estrecho y el miedo a cruzarlo sola: con eso basta para una leyenda.
+# montcortes|El lago de Montcortès|pueblos|ley|1900|Leyenda sin fecha|Baix Pallars|Lleida|42.3300,0.9950,m||lago,ciudad sumergida,pirineo|https://femturisme.cat/es/noticias/el-lago-de-montcortes-uno-de-los-lagos-mas-enigmaticos-de-cataluna=El lago de Montcortès, Femturisme
+H: Bajo el agua, dicen, hay una ciudad que negó un trozo de pan.
+C: Jesús llegó disfrazado de mendigo y nadie le dio de comer. La ciudad se hundió y el lago la cubrió. También se cuenta que un conde de Pallars cayó al romperse el hielo, prometió unas tierras a la Virgen de Gerri y quedó ciego hasta que cumplió.
+S: El lago es de origen kárstico: el suelo se disolvió y se hundió. Tiene unos 30 metros de profundidad máxima. Sus sedimentos, en capas muy finas, guardan un registro del clima y de los cultivos de la zona.
+P: En el fondo no hay una ciudad, pero sí un archivo de siglos de vida en el valle.
+# mandronius|Mandrónius, el gigante de Arán|criaturas|ley|1900|Leyenda sobre época romana|Vielha e Mijaran|Lleida|42.7002,0.8475,z|Garós|gigantes,arán,romanos|https://aralleida.cat/en/patrimoni-immaterial/val-daran/=Patrimonio inmaterial del Valle de Arán, Ara Lleida
+H: Un gigante defendió el valle frente a Roma y eligió dónde cavar su tumba.
+C: Vivía escondido en una cueva cerca de Betlan. Luchó contra los invasores romanos y pasó sus últimos días en Garòs, donde mandó a sus hombres que le cavaran la sepultura.
+S: Es una de las leyendas más conocidas del Valle de Arán y la recoge el patronato de turismo de Lleida. No hemos encontrado una prueba arqueológica de esa tumba.
+P: Un pueblo pequeño que recuerda haber plantado cara a Roma necesita un héroe de otro tamaño.
+# nou-forats|La Roca de los Nueve Agujeros|leyendas|ley|1900|Leyenda sin fecha|Valle de Arán|Lleida|42.7030,0.7950,z||diablo,san miguel,arán|https://aralleida.cat/en/patrimoni-immaterial/val-daran/=Patrimonio inmaterial del Valle de Arán, Ara Lleida
+H: El arcángel y el diablo se jugaron un valle a pedradas. Quedaron nueve a uno.
+C: San Miguel y el diablo querían el Valle de Arán. Para decidirlo, tiraron piedras contra una pared de roca. El arcángel hizo nueve agujeros y el diablo, uno.
+S: La leyenda se transmite en el valle y la recoge el patronato de turismo de Lleida. No hemos localizado con precisión la roca, así que el punto del mapa es orientativo.
+P: Pocas batallas entre el bien y el mal tienen marcador.
+# erulet|Erulet, el gnomo que nadie quiso|criaturas|ley|1900|Leyenda sin fecha|Naut Aran|Lleida|42.6990,0.8720,z||gnomo,san juan,fuego|https://www2.parador.es/paradoresdeturismo/ondemand/prensa/documentos/Leyendas_de_Paradores__sin_cortes_.pdf=Leyendas de Paradores;https://aralleida.cat/en/patrimoni-immaterial/val-daran/=La quema del taro de Arties, Ara Lleida
+H: No lo admitieron en el cielo ni en el infierno, así que se quedó en el valle.
+C: Erulet vaga por el Valle de Arán. Para mantenerlo lejos, en Arties queman un tronco de abeto la víspera de San Juan.
+S: La quema del taro en Arties existe y se celebra la noche de San Juan. La explicación del gnomo la recoge Paradores. La versión del patronato de turismo no lo menciona y presenta el fuego como un homenaje a quienes trabajaron la tierra.
+P: Una misma hoguera puede tener dos motivos, según a quién se pregunte.
+# siurana|Siurana, la reina y el prisionero|leyendas|ley|1153|Siglo XII|Cornudella de Montsant|Tarragona|41.2582,0.9326,m||castillo,al-ándalus,precipicio|https://www.diaridetarragona.com/cultura/235375/ruta-tarragona-siurana-legendaria.html=Ruta por la Siurana legendaria, Diari de Tarragona
+H: Un pueblo al borde del precipicio, una reina que no quiso rendirse y un príncipe preso que veía batallas en sueños.
+C: Abdelazia, la reina mora, desapareció con su castillo cuando entraron los cristianos. Un siglo después, el príncipe Carlos el Cojo, prisionero en la torre, soñaba con batallas mientras se veían luces.
+S: La fortaleza se rindió a mediados del siglo XII. Carlos de Anjou, llamado el Cojo, estuvo recluido aquí al menos dos años, entre 1286 y 1288, tras caer preso en el golfo de Nápoles. Las visiones y la muerte de la reina son leyenda.
+P: La reina no tiene documentos y el príncipe, sí. En Siurana se recuerda más a la reina.
+# bruixes-altafulla|Las brujas sin cabeza de Altafulla|brujeria|ley|1900|Leyenda sin fecha|Altafulla|Tarragona|41.1433,1.3769,z|Altafulla|brujas,camino,noche|https://www.diaridetarragona.com/cultura/274272/ruta-tarragona-caza-brujas.html=Ruta de la caza de brujas, Diari de Tarragona
+H: Se quitaron la cabeza y la envolvieron en un pañuelo. Los tres hombres que las seguían echaron a correr.
+C: Una noche de tormenta, tres hombres vieron salir a una mujer de su casa. Se le unieron otras dos. Al llegar al Camí de Cametes, un rayo iluminó lo que estaban haciendo.
+S: Desde entonces, según se cuenta, el lugar se conoce como el camino de las brujas. Altafulla celebra cada junio la Nit de Bruixes. No consta una fecha ni un proceso judicial ligado al relato.
+P: Los testigos acabaron en la taberna. La leyenda no aclara si también salían de ella.
+# farena|La bruja buena de Farena|brujeria|ley|1617|1617, «año del diluvio»|Montblanc|Tarragona|41.3119,1.0858,m|Farena|bruja,poza,peste|https://www.diaridetarragona.com/cultura/274272/ruta-tarragona-caza-brujas.html=Ruta de la caza de brujas, Diari de Tarragona
+H: Necesitaba una olla enorme y la hizo en la roca.
+C: Una enfermedad parecida a la peste llegó al valle. Farebona, que vivía junto al río, conocía el remedio, pero hacía falta un litro de agua pura por enfermo. Labró una olla gigante en la piedra y la llenó invocando la lluvia. Es el Toll de l'Olla.
+S: La leyenda se sitúa en 1617, recordado como el año del diluvio. La poza existe, en el río Brugent, y se llega a ella por una ruta circular de 6 km. El agua de los ríos puede abrir por sí sola pozas redondas en la roca.
+P: En casi todas partes las tormentas eran culpa de las brujas. En Farena la lluvia curó.
+# torre-mora|La princesa del río Glorieta|leyendas|ley|1900|Leyenda sin fecha|Alcover|Tarragona|41.2621,1.1711,z|Alcover|al-ándalus,río,maldición|https://www.diaridetarragona.com/cultura/234893/ruta-tarragona-leyenda-torre-mora.html=La leyenda de la Torre de la Mora, Diari de Tarragona
+H: Cada cien años el río crece y se oyen los gritos de una princesa.
+C: Un rey andalusí raptó a una pastora, Glorieta, que murió al dar a luz. La hija creció encerrada. Cuando atacaron los cristianos huyó a caballo en plena tormenta y se ahogó. El agua la llevó hasta la Torre de la Mora, en la costa. El rey quedó convertido en un león de piedra.
+S: La recoge Rosa M. Canela en «Llegendes de l'Alt Camp». La torre fue un punto de vigilancia de la costa. No hay hechos documentados detrás del relato.
+P: La leyenda une un río de montaña con una torre junto al mar. Parece un mapa contado en voz alta.
+# almodovar|La Encantada de Almodóvar|casas|ley|1091|1091|Almodóvar del Río|Córdoba|37.8074,-5.0237,e|Castillo de Almodóvar del Río|castillo,fantasmas,al-ándalus|https://www.escapadarural.com/blog/castillos-con-fantasmas-escapada-miedo/=Castillos con fantasmas, Escapada Rural;https://es.wikipedia.org/wiki/Zaida=Zaida en Wikipedia
+H: La princesa que muere de pena en la torre tuvo en la vida real otro final.
+C: Zaida vio desde la torre el espectro de su esposo, muerto en combate. Dejó de comer y murió. Durante las obras del siglo XX, los obreros vieron a una mujer de blanco que lloraba.
+S: Zaida existió y fue nuera del rey al-Mutamid de Sevilla. Tras quedarse viuda en 1091 no murió aquí: fue concubina o esposa de Alfonso VI y tuvo con él a Sancho, muerto en la batalla de Uclés en 1108. El fantasma pertenece a la leyenda.
+P: La leyenda prefirió una viuda muerta de amor a una princesa que rehízo su vida en la corte enemiga.
+# covarrubias|La emparedada de Covarrubias|casas|ley|1900|Leyenda sobre el siglo X|Covarrubias|Burgos|42.0592,-3.5200,z|Covarrubias|torre,emparedada,condes|https://www.escapadarural.com/blog/castillos-con-fantasmas-escapada-miedo/=Castillos con fantasmas, Escapada Rural
+H: Algunas noches, una cara de mujer se asoma a la torre.
+C: Doña Urraca, hija del conde, tenía que casarse con un príncipe de León, pero quería a un pastor. La encerraron en un cuarto de la torre y tapiaron la puerta.
+S: El torreón de Fernán González, del siglo X, se conoce también como «la Emparedada». Hubo una Urraca real, señora del Infantado de Covarrubias, con más poder en sus tierras que el propio conde. No hay pruebas de que la encerraran.
+P: La mujer más poderosa de la villa ha pasado a la historia como una prisionera.
+# dona-sol|Doña Sol, emparedada en Cartagena|casas|ley|1900|Leyenda sin fecha|Cartagena|Murcia|37.5990,-0.9810,m|Castillo de la Concepción|castillo,emparedada,fantasmas|https://www.escapadarural.com/blog/castillos-con-fantasmas-escapada-miedo/=Castillos con fantasmas, Escapada Rural
+H: Lo maldijo, y él mandó cerrar el muro.
+C: Un noble se obsesionó con doña Sol y mató al joven al que ella quería. Como seguía rechazándolo, la encerró en el castillo de la Concepción y acabó emparedándola. Se dice que su espíritu recorre los pasillos.
+S: El castillo existe y corona la colina de la Concepción. El relato aparece en recopilaciones de leyendas turísticas. No hemos encontrado un documento que lo sitúe en una fecha.
+P: Hay emparedadas en media España. Son un cuento sobre mujeres que dijeron que no.
+# tragantia|La Tragantía de Cazorla|criaturas|ley|1231|Leyenda sobre el siglo XIII|Cazorla|Jaén|37.9074,-3.0014,e|Castillo de la Yedra|serpiente,castillo,san juan|https://www2.parador.es/paradoresdeturismo/ondemand/prensa/documentos/Leyendas_de_Paradores__sin_cortes_.pdf=Leyendas de Paradores
+H: Su padre la escondió para salvarla. Nadie volvió a abrir el subterráneo.
+C: Cuando llegaban los cristianos, el señor del castillo ocultó a su hija bajo tierra con comida para unos días. No pudo regresar. Ella gritó hasta que su cuerpo se transformó en mitad mujer y mitad reptil. Vuelve la noche de San Juan, y una canción avisa a los niños.
+S: Se localiza en el castillo de la Yedra, sobre Cazorla. Es una leyenda muy viva en la comarca. No conocemos una versión antigua con fecha.
+P: El monstruo es una niña olvidada. Asusta más el padre que no vuelve.
+# rodrigo-jerez|El primer fumador|historia|dis|1493|1492-1500|Ayamonte|Huelva|37.2136,-7.4031,z|Rodrigo de Jerez|colón,tabaco,inquisición|
+H: Volvió de América echando humo por la boca y lo tomaron por cosa del diablo.
+C: Rodrigo de Jerez, marinero de Colón, trajo a Ayamonte la costumbre de fumar. Lo encarcelaron. Cuando salió, siete años después, fumaba todo el mundo.
+S: Viajó en la Santa María y en noviembre de 1492 vio fumar en Cuba junto a Luis de Torres. Se le atribuye ser el primer europeo que fumó. El artículo enlazado advierte que la historia de la cárcel no está acreditada.
+P: El final es demasiado redondo. Las buenas moralejas suelen llegar sin documento.
+# casa-espejos|La Casa de los Espejos de Cádiz|casas|ley|1900|Leyenda sin fecha|Cádiz|Cádiz|36.5340,-6.3010,z||fantasmas,espejos,niña|https://www2.parador.es/paradoresdeturismo/ondemand/prensa/documentos/Leyendas_de_Paradores__sin_cortes_.pdf=Leyendas de Paradores
+H: El padre traía un espejo de cada viaje. La niña acabó apareciendo en todos.
+C: Un marino llenó la casa de espejos para su hija. Su mujer, celosa, la envenenó. Al volver, él vio a la niña en los cristales, señalando a la culpable, que confesó.
+S: Es una leyenda gaditana que recoge Paradores. En unas versiones la asesina es la madre y en otras la madrastra. No hemos encontrado un caso judicial que la respalde.
+P: Pasa lo mismo que con Blancanieves: según la versión, la madre se convierte en madrastra para que el crimen se pueda contar.
+# princesa-gallina|La princesa convertida en gallina|leyendas|ley|1229|Leyenda sobre 1229|Cáceres|Cáceres|39.4740,-6.3700,z||al-ándalus,maldición,conquista|https://www2.parador.es/paradoresdeturismo/ondemand/prensa/documentos/Leyendas_de_Paradores__sin_cortes_.pdf=Leyendas de Paradores
+H: Entregó las llaves por amor y su padre la castigó con plumas.
+C: La hija del gobernador musulmán dio a un capitán cristiano las llaves de un pasadizo. Por allí entraron las tropas de Alfonso IX. Su padre la convirtió en gallina. Cada 23 de abril vaga por la ciudad vieja, cerca del palacio de Torreorgaz.
+S: La conquista de Cáceres por Alfonso IX es histórica. El pasadizo y la princesa son leyenda, y no hemos encontrado un texto de la época que los mencione.
+P: Una puerta abierta por amor explica una derrota sin admitir que el enemigo atacó mejor.
+# toxa|La ballena que se hizo isla|leyendas|ley|1900|Leyenda sin fecha|O Grove|Pontevedra|42.4894,-8.8486,m|Isla de La Toja|isla,agua curativa,animales|https://www2.parador.es/paradoresdeturismo/ondemand/prensa/documentos/Leyendas_de_Paradores__sin_cortes_.pdf=Leyendas de Paradores
+H: Una ballena salvó a unos náufragos y se quedó varada. Encima construyeron un balneario.
+C: Los supervivientes de una plaga de serpientes se echaron al mar y una ballena los llevó hasta la costa, donde quedó convertida en la isla de La Toja. Más tarde, un burro abandonado para morir volvió sano: había descubierto un manantial.
+S: La isla tiene un balneario famoso y una ermita recubierta de conchas de vieira. La historia del burro se usa para explicar el descubrimiento de las aguas. No hemos encontrado un documento que la pruebe.
+P: Muchas aguas termales tienen su animal descubridor. Es una publicidad excelente.
+# tambo|Tambo, la isla de la cuarentena|historia|doc|1589|Siglos XII-XIX|Poio|Pontevedra|42.4115,-8.7088,m|Isla de Tambo|isla,corsarios,cuarentena|
+H: La saqueó Drake y después sirvió para aislar a marineros enfermos.
+C: El corsario arrojó al mar la imagen de Santa María de Gracia. Siglos después, los barcos sospechosos dejaban aquí a su gente en cuarentena.
+S: La reina Urraca donó la isla al monasterio de Poio en el siglo XII. El saqueo de la capilla se fecha en 1589. Entre 1863 y 1879 hubo un lazareto, que se suprimió y cuyos equipos se llevaron a San Simón. En 1940 se vendió a la Armada.
+P: En la ría de Vigo, San Simón cumplió la misma función. Las islas pequeñas acaban guardando lo que tierra firme no quiere.
+# orosia|La santa repartida entre dos pueblos|fe|ley|1072|1072|Yebra de Basa|Huesca|42.4875,-0.2808,z|Santa Orosia|reliquias,pirineo,mártires|
+H: La cabeza está en Yebra de Basa. El resto del cuerpo, en Jaca.
+C: Una princesa de Bohemia vino a casarse con un conde aragonés. Un caudillo musulmán la capturó y la decapitó por negarse a renunciar a su fe. En 1072 un ángel reveló a un pastor dónde estaban sus restos.
+S: La fecha dada por la tradición es el 25 de junio de 1072. El hallazgo dio prestigio a Jaca cuando Sancho Ramírez consolidaba el reino. León XIII confirmó el culto en 1902. Cada 25 de junio hay procesión en Jaca y romería en Yebra, con el busto relicario y un antiguo baile con chiflo y salterio.
+P: Un reino joven necesitaba una santa propia. El ángel llegó en buen momento.
+# urbez|El santo que hacía llover|fe|fe|1936|Siglo VIII - 1936|Nocito|Huesca|42.3222,-0.2550,z|San Úrbez|reliquias,lluvia,pastores|
+H: Sacaban su cuerpo en procesión para pedir agua. En 1936 lo quemaron.
+C: Úrbez, pastor y ermitaño, había rescatado las reliquias de los niños Justo y Pastor. Su cuerpo incorrupto traía la lluvia al Somontano y a los Monegros.
+S: Se veneraba en un santuario cerca de Nocito y muchos pueblos subían en romería al empezar el verano. El 17 de octubre de 1936 profanaron el santuario y quemaron el cuerpo. Los pocos restos que se recogieron siguen allí. La incorrupción y la lluvia son cuestión de fe.
+P: En una comarca seca, el santo más importante es el del agua.
+# eulalia-merida|Santa Eulalia y la nieve|fe|fe|304|10 de diciembre de 304|Mérida|Badajoz|38.9205,-6.3380,m|Santa Eulalia de Mérida|mártires,romanos,mérida|
+H: La vieron exhalar una paloma. Luego nevó sobre su cuerpo.
+C: Tenía unos doce años y desafió a los jueces romanos. Al morir en las llamas, una paloma blanca salió de su boca, los verdugos huyeron y la nieve la cubrió.
+S: Lo cuenta el poeta Prudencio, que escribió unos cien años después. La fecha tradicional es el 10 de diciembre de 304. La basílica de Santa Eulalia de Mérida se asocia con el lugar de su sepultura. Es patrona de Mérida y también de Oviedo.
+P: Prudencio era poeta. La paloma puede ser un milagro o una imagen del alma.
+# justa-rufina|Las santas que sujetaron la Giralda|fe|fe|1504|Siglo III y terremoto de 1504|Sevilla|Sevilla|37.3862,-5.9926,e|Justa y Rufina|mártires,terremoto,sevilla|
+H: Por eso las pintan con la torre en brazos.
+C: Dos hermanas alfareras murieron mártires en la Sevilla romana. Durante el terremoto de 1504 abrazaron la Giralda para que no cayera.
+S: La tradición sitúa su muerte en 287. En la catedral hay una capilla dedicada a ellas, y suelen representarse con la torre, palmas y cacharros de barro. La torre resistió el terremoto. La causa, para los creyentes, fueron ellas.
+P: Quienes levantaron la torre también merecen algo de mérito.
+# virgen-cabeza|El pastor manco de Sierra Morena|fe|fe|1227|11-12 de agosto de 1227|Andújar|Jaén|38.1800,-4.0360,m|Virgen de la Cabeza|virgen,romería,sierra|
+H: Llevaba noches viendo luces en el cerro y oyendo una campana. Subió a mirar.
+C: Juan de Rivas, pastor con el brazo izquierdo paralizado, encontró a la Virgen en la cumbre. El brazo quedó curado y así lo creyeron en Andújar.
+S: La tradición da la fecha del 11 al 12 de agosto de 1227. Su romería está entre las más antiguas de España. La imagen original se perdió en la Guerra Civil, y la actual es una talla de José Navas Parejo de 1944. La aparición es cuestión de fe.
+P: El relato necesitaba una prueba para las autoridades, y el brazo la dio.
+# candelaria|La Virgen que ya estaba cuando llegaron los cristianos|fe|dis|1392|Hacia 1392-1400|Candelaria|Santa Cruz de Tenerife|28.3510,-16.3700,m|Virgen de Candelaria|guanches,virgen,canarias|
+H: Unos pastores guanches encontraron la imagen en una playa casi un siglo antes de la conquista.
+C: Hallaron una figura de mujer con un niño y una vela. La llevaron ante el mencey y la llamaron Chaxiraxi.
+S: El hallazgo se fecha hacia 1392 o 1400. Lo puso por escrito, mucho después, el dominico Alonso de Espinosa. El primer culto cristiano conocido es de 1497, en la cueva de Achbinico. Varios investigadores ven un sincretismo entre la Virgen y una divinidad guanche.
+P: No sabemos quién la dejó en la playa. Quizá misioneros, quizá un naufragio.
+# nunilo-alodia|Las hermanas que huían de su padre|fe|dis|851|851|Yesa|Navarra|42.6358,-1.1700,z|Nunilo y Alodia|mártires,al-ándalus,reliquias|
+H: Eran hijas de musulmán y cristiana. La ley solo les reconocía una religión.
+C: Ante el juez se negaron a dejar el cristianismo. Las decapitaron. Sus restos acabaron en el monasterio de Leyre.
+S: La muerte se sitúa el 21 de octubre de 851. Según la ley islámica, los hijos de matrimonios mixtos eran musulmanes desde que nacían. Hay seis fuentes documentales y no todo cuadra: una donación en Leyre que las menciona lleva fecha de 842, nueve años antes de su martirio.
+P: Un documento que recuerda a unas mártires antes de que mueran tiene mal alguna fecha.
+# guimar-piramides|Las pirámides de Güímar|arqueologia|dis|1991|Siglo XIX|Güímar|Santa Cruz de Tenerife|28.3208,-16.4136,e|Pirámides de Güímar|pirámides,canarias,solsticio|
+H: Thor Heyerdahl las vio y pensó en un puente entre Egipto y América.
+C: Seis pirámides escalonadas junto al mar señalan el solsticio. Serían la huella de un pueblo navegante y olvidado.
+S: La teoría más aceptada las fecha en el siglo XIX y las relaciona con los montones de piedra que se hacían al limpiar los campos. El complejo principal sí está alineado con los solsticios: el del verano se ve ponerse dos veces. Pero la orientación, por sí sola, no permite fecharlas.
+P: Alguien pudo orientarlas a propósito en el siglo XIX. Es menos exótico, pero sigue siendo una buena pregunta.
+# barranco-badajoz|La niña de las peras|desapariciones|ley|1900|Leyenda de los siglos XIX-XX|Güímar|Santa Cruz de Tenerife|28.3028,-16.4444,m|Barranco de Badajoz|canarias,tiempo,seres blancos|https://servicio.mapama.gob.es/en/desarrollo-rural/temas/caminos-naturales/ccnnyleyendas_paginas_tcm38-501500.pdf=Leyendas de los Caminos Naturales, Ministerio de Agricultura
+H: Fue a por fruta y volvió treinta años después, con las peras en la mano y la misma edad.
+C: Un ser vestido de blanco la invitó a entrar en una cueva del barranco, donde había otros como él. Al salir, sus padres eran ancianos.
+S: Es una leyenda contemporánea, sin nombre comprobado de la niña ni denuncia conocida. El barranco es real: tiene casi diez kilómetros, yacimientos guanches y ocho galerías excavadas para sacar agua, que abastecen a buena parte de la isla.
+P: El tiempo que corre distinto en una cueva aparece en cuentos de medio mundo. Las galerías oscuras ayudaron a situarlo aquí.
+# cambaral|El pirata Cambaral|leyendas|ley|1900|Leyenda sin fecha|Valdés|Asturias|43.5454,-6.5400,z|Luarca|piratas,amor,puente|https://www.guiarepsol.com/es/viajar/destinos/tematicos/leyendas-populares/=Leyendas populares, Guía Repsol
+H: Los decapitaron abrazados y las cabezas rodaron al mar.
+C: Capturaron herido al pirata que aterraba la costa. Una joven de Luarca lo cuidó y se enamoraron. Cuando iban a huir, el padre de ella los alcanzó. En ese lugar se levantó el puente del Beso.
+S: El barrio de Cambaral y el puente existen en Luarca. La leyenda se cuenta como origen de los dos nombres, pero no hemos encontrado un documento sobre el pirata.
+P: El nombre del barrio pudo inventar al pirata, y no al revés.
+# grito-aiguablava|El grito de Aiguablava|casas|ley|1900|Leyenda sin fecha|Begur|Girona|41.9340,3.2160,z||piratas,mar,fantasmas|https://www2.parador.es/paradoresdeturismo/ondemand/prensa/documentos/Leyendas_de_Paradores__sin_cortes_.pdf=Leyendas de Paradores
+H: Una vez al año, un grito recorre las calas.
+C: Unos piratas berberiscos asaltaron una granja y degollaron a una joven en la cala. Su grito vuelve en el aniversario de su muerte.
+S: La recoge Paradores. No consta un nombre ni una fecha. Los ataques de corsarios a esta costa sí son históricos.
+P: El miedo era real y duró siglos. La leyenda le puso una voz.
+# mengollo|Mengollo, el pueblo envenenado|pueblos|ley|1900|Leyenda sin fecha|Quirós|Asturias|43.1700,-5.9700,z||diablo,despoblado,salamandra|https://servicio.mapama.gob.es/en/desarrollo-rural/temas/caminos-naturales/ccnnyleyendas_paginas_tcm38-501500.pdf=Leyendas de los Caminos Naturales, Ministerio de Agricultura
+H: Murieron todos los que fueron a misa.
+C: Los vecinos rechazaron al diablo, que se convirtió en salamandra y se metió en la fuente. El día de Ánimas, el panadero hizo pan dulce con esa agua. Quienes lo comieron al salir de misa murieron.
+S: Lo recoge una publicación del Ministerio de Agricultura sobre los caminos naturales de la cordillera Cantábrica. No hemos encontrado un registro de esas muertes. El punto del mapa es aproximado.
+P: La creencia de que una salamandra envenena el agua es muy antigua. Una fuente en mal estado habría bastado.
+# san-javier-ovni|La luz del Cabezo|ovni|abi|1962|6, 7 y 13 de agosto de 1962|San Javier|Murcia|37.8060,-0.8370,z||expediente,aire,militares|https://www.escapadarural.com/blog/avistamientos-de-ovnis-pueblos-espana/=Avistamientos en pueblos de España, Escapada Rural;https://www.eldebate.com/sociedad/20220704/casos-ovnis-espanoles-mas-famosos.html=Casos ovni españoles, El Debate
+H: Uno de los expedientes más antiguos del Ejército del Aire, y quedó sin respuesta.
+C: Una luz potente se movía sobre un monte de Murcia, de lado y en vertical, como no lo hacía ningún avión. Volvió otras noches.
+S: Se vio el 6, el 7 y el 13 de agosto de 1962. La torre de control y el helipuerto de Cartagena no tenían vuelos en la zona. La investigación militar lo dejó como no explicado y recomendó mantenerlo confidencial. Años después se desclasificó.
+P: «No explicado» quiere decir que faltaron datos o ideas. No señala a nadie.
+# mazarron-ovni|La luz que siguió a unos soldados|ovni|abi|1978|14 de julio de 1978|Mazarrón|Murcia|37.5984,-1.3139,z||expediente,militares,luces|https://www.escapadarural.com/blog/avistamientos-de-ovnis-pueblos-espana/=Avistamientos en pueblos de España, Escapada Rural
+H: Dos horas de madrugada con una luz roja detrás.
+C: Una unidad del Ejército hacía maniobras cerca de El Garrobillo cuando una luz roja intermitente empezó a seguirla. Se quedó quieta un cuarto de hora y tiñó de rojo los muros de un embalse.
+S: Ocurrió entre las 4 y las 6 de la madrugada del 14 de julio de 1978 y figura en los archivos del Ejército del Aire. Los testigos describieron también dos luces blanquecinas verdosas. En la fuente consultada no consta una conclusión.
+P: De noche y sin referencias, es muy difícil saber si una luz se mueve o te mueves tú.
+# bardenas-ovni|La copa invertida de las Bardenas|ovni|abi|1975|2 de enero de 1975|Bardenas Reales|Navarra|42.2000,-1.4700,z|Bardenas Reales|expediente,militares,desierto|https://www.escapadarural.com/blog/avistamientos-de-ovnis-pueblos-espana/=Avistamientos en pueblos de España, Escapada Rural
+H: Los centinelas de un polígono de tiro vieron algo junto a las torres.
+C: Una luz roja se elevó del suelo, se movió entre las torres y se apagó. Un sargento la describió como una copa puesta del revés.
+S: Fue el 2 de enero de 1975, desde las 22:55. Los testigos la situaron a entre 2 y 5 km y a unos 25 a 50 metros de altura. El caso está entre los expedientes desclasificados. En la fuente consultada no consta una conclusión.
+P: Los testigos eran militares entrenados. Eso no hace más fácil calcular la distancia de una luz de noche.
+# blanes-ovni|El disco con ventanas de Blanes|ovni|abi|1982|19 de agosto de 1982|Blanes|Girona|41.6740,2.7921,z||expediente,costa,verano|https://www.escapadarural.com/blog/avistamientos-de-ovnis-pueblos-espana/=Avistamientos en pueblos de España, Escapada Rural
+H: Ocho personas, tres minutos y siete u ocho ventanas.
+C: Un vecino y otras siete personas vieron un disco cilíndrico de entre 50 y 100 metros de ancho sobre la Costa Brava. En Mataró también hubo avisos.
+S: Ocurrió el 19 de agosto de 1982 a las 22:30. Se enviaron dibujos al Ejército del Aire, que abrió expediente. En la fuente consultada no consta una conclusión.
+P: El tamaño de un objeto en el cielo solo se puede calcular si se sabe a qué distancia está.
+# constantina-ovni|El péndulo de Constantina|ovni|abi|1968|12 de noviembre de 1968|Constantina|Sevilla|37.8776,-5.6219,z||expediente,oleada de 1968|https://www.escapadarural.com/blog/avistamientos-de-ovnis-pueblos-espana/=Avistamientos en pueblos de España, Escapada Rural
+H: Un capitán de aviación vio algo brillante que se balanceaba. Comprobó si era Venus.
+C: El objeto, muy luminoso, oscilaba como un péndulo a unos veinte kilómetros de su casa. Otras cinco personas lo vieron.
+S: Fue la tarde del 12 de noviembre de 1968. El informe consideró fiables los testimonios, sin dar una explicación concreta. Aquel otoño hubo muchos avisos en España, y otro expediente de esas fechas los relaciona con globos lanzados por la agencia espacial francesa.
+P: Un gran globo a mucha altura brilla con el sol de la tarde y parece colgar. Es una posibilidad, no la conclusión del informe.
+# castellbisbal-ovni|El maestro y el círculo de luces|ovni|abi|1968|6 de noviembre de 1968|Castellbisbal|Barcelona|41.4767,1.9822,z||expediente,oleada de 1968,globos|https://www.escapadarural.com/blog/avistamientos-de-ovnis-pueblos-espana/=Avistamientos en pueblos de España, Escapada Rural
+H: Flotó durante 32 minutos. El maestro del pueblo lo escribió todo y no se atrevió a llamarlo ovni.
+C: Un círculo giratorio de luces parpadeantes quedó suspendido sobre el pueblo al anochecer.
+S: Ocurrió el 6 de noviembre de 1968 a las 19:30. El informe recuerda los lanzamientos de globos del CNES, la agencia espacial francesa, que explicaban muchos avisos de aquel año. No llega a una conclusión firme sobre este.
+P: Un testigo que admite lo que no sabe vale más que uno muy seguro.
+# venus-valencia|Los pilotos que persiguieron a Venus|ovni|exp|1973|1969 y 1973|Valencia|Valencia|39.4000,0.1000,z||expediente,pilotos,venus|https://www.eldebate.com/espana/comunidad-valenciana/20241209/siete-expedientes-ovni-comunidad-valenciana-desclasificados-ministerio-defensa_250947_amp.html=Expedientes ovni de la Comunidad Valenciana, El Debate
+H: Un caza Mirage voló en paralelo a una luz que lo acompañaba. Lo más probable es que fuera un planeta.
+C: El 25 de febrero de 1969, un avión de pasajeros vio destellos rojos y blancos frente a la costa valenciana. El 26 de septiembre de 1973, los pilotos de un Mirage vieron una luz que se acercaba y después los seguía.
+S: En el primer caso, los croquis coincidían con la posición de Venus. En el segundo, el informe concluyó «probable observación de Venus». El radar no registró nada, salvo un eco parásito.
+P: Un astro muy lejano parece acompañarte porque no cambia de sitio mientras avanzas. Les pasa también a los pilotos.
+# moron-ovni|El ovni de la Vuelta a Andalucía|ovni|exp|1995|1995|Morón de la Frontera|Sevilla|37.1222,-5.4517,z||expediente,pilotos,helicóptero|https://www.eldebate.com/sociedad/20220704/casos-ovnis-espanoles-mas-famosos.html=Casos ovni españoles, El Debate
+H: Un piloto vio un óvalo gris. Los investigadores miraron el calendario deportivo.
+C: El objeto era ovalado, de color gris claro, y estaba donde no debía haber nada.
+S: La investigación concluyó que era el reflejo de un helicóptero que cubría en ese momento la vuelta ciclista a Andalucía.
+P: Muchos misterios se resuelven preguntando quién más estaba trabajando aquella tarde.
+# cei-barcelona|Antonio Ribera y los primeros buscadores de ovnis|ovni|doc|1958|1958|Barcelona|Barcelona|41.3870,2.1700,z|Antonio Ribera|ufología,historia,ummo|
+H: España tuvo un centro de estudios interplanetarios antes de que nadie pisara la Luna.
+C: Un escritor, submarinista y traductor quiso estudiar los platillos volantes con método y reunió a un grupo en Barcelona.
+S: Antonio Ribera cofundó en 1958 el Centro de Estudios Interplanetarios. Se le considera el padre de la ufología española. En 1969 escribió «Un caso perfecto», sobre el asunto Ummo, y siguió con él en varios libros. Murió en 2001.
+P: El caso Ummo resultó ser un engaño, reconocido por su autor. Investigar mucho un asunto no lo hace verdadero.
+# benitez-expedientes|Los doce expedientes de J. J. Benítez|ovni|doc|1976|1976|Madrid|Madrid|40.4350,-3.7190,z|J. J. Benítez|ufología,expediente,prensa|
+H: Un general entregó en mano a un periodista los archivos ovni del Ejército del Aire.
+C: Doce expedientes clasificados pasaron de la mesa de un general a las páginas de un libro.
+S: Se los dio en 1976 el teniente general Felipe Galarza, jefe del Estado Mayor del Aire. La desclasificación oficial llegó más tarde y duró hasta 1999. Benítez la calificó de manipulación, mientras otros investigadores, como Ballester Olmos, colaboraron en ella. Es autor de la saga «Caballo de Troya».
+P: Los archivos contienen lo que contaron los testigos. Que sean oficiales no convierte su contenido en prueba.
+# llull|Las cinco visiones de Ramon Llull|fe|dis|1267|Hacia 1267|Algaida|Baleares|39.5250,2.9250,z|Ramon Llull|visiones,filosofía,mallorca|
+H: Escribía canciones de amor cuando se le apareció Cristo, cinco noches seguidas.
+C: Dejó a su familia, vendió sus bienes y se retiró a una cueva del monte de Randa. Bajó con un método para demostrar la verdad de la fe.
+S: Los detalles proceden de la vida que él mismo dictó en París en 1311. Tenía unos 30 años cuando tuvo las visiones. Aprendió árabe con un esclavo musulmán, viajó a Roma y a París y buscó apoyo para sus misiones, casi siempre sin éxito.
+P: Podemos afirmar que lo contó. Lo que vio solo lo supo él.
+# vilanova|El médico al que convirtieron en alquimista|historia|exp|1300|Hacia 1240-1311|Villanueva de Jiloca|Zaragoza|41.0753,-1.3925,z|Arnau de Vilanova|alquimia,medicina,anticristo|
+H: Curaba a reyes y papas, y calculó la llegada del Anticristo. La fama de mago se la pusieron otros.
+C: Durante siglos se le atribuyeron tratados de alquimia y secretos para transformar los metales.
+S: Las ediciones críticas de sus obras muestran que ningún tratado alquímico es suyo. La confusión viene en parte de otro Vilanova, Pedro Arnaldo, alquimista del siglo XIV. Sí escribió sobre la venida del Anticristo, y los teólogos de la Sorbona lo condenaron. Documentos recientes apuntan a Villanueva de Jiloca como su lugar de nacimiento, sin que haya certeza.
+P: Un nombre famoso vendía mejor un libro de alquimia que el de un desconocido.
+# abulafia|El cabalista que quiso convertir al papa|fe|doc|1280|1240-1291|Zaragoza|Zaragoza|41.6550,-0.8770,z|Abraham Abulafia|cábala,mesías,judaísmo|
+H: Fue a Roma a convertir al papa al judaísmo. El papa mandó quemarlo y murió la víspera de su llegada.
+C: Abraham Abulafia tuvo en Barcelona su primer éxtasis profético y se presentó como el Mesías que esperaban los judíos.
+S: Nació en Zaragoza en 1240 y vivió en Tudela. En 1280 viajó a ver a Nicolás III. Según el propio Abulafia, ya estaba dada la orden de quemarlo cuando el papa murió. Lo soltaron tras unas semanas de cárcel. Anunció la era mesiánica para 1290 y el rabino Salomón ben Adret se le opuso.
+P: El episodio de Roma lo conocemos por él mismo. La muerte del papa en ese momento sí está comprobada.
+# costa-muerte|Por qué se llama Costa de la Muerte|historia|dis|1904|El nombre aparece en 1904|Camariñas|A Coruña|43.1850,-9.1800,z|Costa de la Muerte|naufragios,mar,galicia|
+H: El nombre parece antiquísimo. En la prensa aparece en 1904.
+C: Se habla de una costa maldita, donde acaba el mundo y el mar se queda con los barcos.
+S: Entre Camelle y Camariñas se hundieron más de sesenta barcos en poco más de cien años, por los bajos, las nieblas y los temporales. La expresión se documenta en 1904 en el diario Noroeste y se popularizó desde entonces. Hay autores que la relacionan con una leyenda del siglo XVI sobre los mares al otro lado de Finisterre.
+P: El peligro es antiguo. La marca es del siglo XX.
+# esquilache|El motín de las capas|historia|dis|1766|Marzo de 1766|Madrid|Madrid|40.4155,-3.7074,z|Motín de Esquilache|madrid,conspiración,jesuitas|
+H: Un ministro prohibió la capa larga y el sombrero ancho. Madrid se amotinó, y un año después echaron a los jesuitas.
+C: Se dijo que el pueblo se levantó por su forma de vestir. La investigación oficial dijo otra cosa: había una conspiración.
+S: La norma pretendía evitar que la gente se ocultara la cara y escondiera armas. La Pesquisa Secreta, abierta en abril de 1766, culpó a los jesuitas y a personas afines, como Ensenada. Los historiadores tienen también en cuenta la escasez de alimentos. La culpa de los jesuitas sigue en discusión.
+P: Una revuelta por hambre pide comida. Una por conspiración pide culpables, y a esos se les puede expulsar.
+# coana|Las bañeras de Coaña|arqueologia|exp|1877|Siglo IV a. C. en adelante|Coaña|Asturias|43.5110,-6.7495,e|Castro de Coaña|castro,sauna,asturias|
+H: Creyeron que eran hornos para quemar muertos. Eran saunas.
+C: Entre las casas del castro hay unas construcciones con horno y una pila de granito de una sola pieza en forma de bañera. Se pensó en un rito funerario.
+S: Hoy se interpretan como baños de vapor. El castro se conoce por escrito desde 1818 y lo excavó José María Flórez en 1877. Cerca hay una estela en forma de disco, la Piedra de Nuestra Señora, de significado discutido.
+P: Entre un crematorio y una sauna solo cambia la hipótesis. Las piedras son las mismas.
+# santa-trega|Santa Trega, un castro sobre la desembocadura del Miño|arqueologia|doc|-100|Siglos I a. C. - I d. C.|A Guarda|Pontevedra|41.8927,-8.8698,e|Castro de Santa Trega|castro,petroglifos,galicia|
+H: Construyeron su ciudad encima de dibujos que ya tenían dos mil años.
+C: Desde el monte se vigila la desembocadura del Miño. Hay laberintos grabados en las rocas que ningún habitante del castro pudo ver nacer.
+S: Los petroglifos son unos 2000 años anteriores al poblado. Según las excavaciones de los años ochenta, el castro estuvo ocupado de forma continua entre los siglos I a. C. y I d. C., y después se fue abandonando. Es monumento desde 1931. Una carretera y las plantaciones de árboles dañaron el yacimiento.
+P: Para los castreños aquellos grabados ya eran un misterio antiguo.
+# javier|La danza de la muerte de Javier|simbolos|doc|1500|Baja Edad Media|Javier|Navarra|42.5940,-1.2158,e|Castillo de Javier|castillo,muerte,pinturas|
+H: En la capilla del castillo, unos esqueletos bailan alrededor de un Cristo.
+C: El futuro san Francisco Javier creció en un castillo donde los muertos danzaban en las paredes.
+S: En la torre del Santo Cristo hay un crucifijo tardogótico y unas pinturas murales con la danza de la muerte. El artículo enlazado las considera únicas en España. La torre del homenaje, dedicada a san Miguel, es la parte más antigua.
+P: La danza de la muerte recordaba que nadie se libra. En un castillo de señores, el mensaje iba dirigido a la familia.
+# montearagon|Montearagón, un monasterio dentro de un castillo|historia|doc|1835|Siglos XI-XIX|Quicena|Huesca|42.1536,-0.3442,e|Castillo de Montearagón|castillo,ruinas,reyes|
+H: Fue fortaleza, panteón real y monasterio. Lo vendieron por muy poco y ardió.
+C: Sus muros vacíos se ven desde gran parte de la Hoya de Huesca.
+S: En 1477 un incendio destruyó el retablo mayor y parte de las reliquias, y se salvó la imagen central de Jesús Nazareno. La desamortización de 1835 acabó con siete siglos de vida monástica y el edificio sufrió otro incendio devastador. En 1843 trasladaron a Huesca los restos del rey que guardaba. El retablo de Gil Morlanes también se salvó.
+P: Lo que mejor ha sobrevivido es lo que se llevaron a tiempo.
+# acinipo|Acinipo, la ciudad que no era Ronda|arqueologia|doc|300|Siglos I-VII|Ronda|Málaga|36.8319,-5.2400,e|Acinipo|romanos,teatro,ruinas|
+H: La llamaron Ronda la Vieja durante siglos. Era otra ciudad.
+C: En lo alto de una mesa de roca, un teatro romano mira al vacío. Los vecinos creían que allí había estado la primera Ronda.
+S: Acinipo y Arunda, la actual Ronda, existieron al mismo tiempo. Acinipo decayó en el siglo III y perdió su papel en el IV. Por los restos de cerámica, pudo quedar deshabitada no antes del siglo VII. En 1650 Fariña del Corral identificó como romano el teatro.
+P: Un nombre heredado puede ser un error con siglos de antigüedad.
+# torcal|El Torcal, un fondo de mar en la montaña|naturaleza|exp|1900|Jurásico|Antequera|Málaga|36.9636,-4.5456,m|Torcal de Antequera|geología,rocas,fósiles|
+H: Las piedras parecen platos apilados por un gigante. Se formaron bajo el agua.
+C: Torres, setas y laberintos de roca a más de mil metros de altura. Con niebla, cualquiera ve figuras.
+S: Son calizas depositadas en el fondo del mar durante el Jurásico, hace entre 201 y 145 millones de años, en un brazo de agua que iba del golfo de Cádiz a Alicante. Las fuerzas tectónicas las levantaron y la erosión hizo el resto. En la cueva del Toro vivieron grupos humanos desde el Neolítico.
+P: Las capas horizontales, que parecen puestas a mano, son el fondo de aquel mar.
