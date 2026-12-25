@@ -1,0 +1,257 @@
+# cando|La explosión de Cando|naturaleza|dis|1994|18 de enero de 1994|Outes|A Coruña|42.8430,-8.8640,m|Suceso de Cando|explosión,meteorito,gas|
+H: Una explosión lanzó pinos de más de veinte metros a unos sesenta de distancia.
+C: La mañana del 18 de enero de 1994 algo estalló en un monte cerca de la aldea de Cando. Se habló de un meteorito, y después de armas secretas y de naves caídas.
+S: No hubo víctimas. La Universidad de Santiago investigó y encontró un hueco de unos 25 metros de ancho y 1,5 de profundidad. Hoy la explicación preferida es geológica. Un corrimiento de tierras pudo liberar gas del subsuelo y una chispa lo habría encendido. El estallido de un cuerpo celeste no se descarta del todo.
+P: Un meteorito parecía la opción prudente. La más probable estaba debajo de los pies.
+
+# olivenza-meteorito|El meteorito que esquivó a cuatro hermanos|naturaleza|doc|1924|19 de junio de 1924|Olivenza|Badajoz|38.7170,-7.0670,m|Olivenza (meteorito)|meteorito,cielo|
+H: Trabajaban en el campo cuando vieron venir hacia ellos una masa ardiendo.
+C: Los hermanos Pacheco Cordero oyeron tres detonaciones, levantaron la cabeza y vieron acercarse una bola envuelta en humo blanco. Ya muy cerca hizo un giro extraño, y a eso atribuían haber salvado la vida.
+S: Cayó hacia las nueve de la mañana del día del Corpus, a unos dos kilómetros de Olivenza. Pesaba 150 kg y es la mayor caída de un meteorito observada en España. Los vecinos se llevaron fragmentos, 30 kg fueron a Portugal y una pieza de 125 gramos acabó en el Museo Británico. La mayor parte está en el Museo Nacional de Ciencias Naturales.
+P: El giro lo cuentan los testigos, que estaban aterrados. ¿Se desvió la piedra o cambió lo que veían ellos?
+
+# meteorito-zaragoza|El meteorito sin lugar de caída|naturaleza|abi|1955|Década de 1950|Zaragoza|Zaragoza|41.6500,-0.8670,z|Zaragoza (meteorito)|meteorito,procedencia|
+H: Es el más pesado hallado en España, y nadie sabe dónde apareció.
+C: Un coleccionista español que vivía en París lo compró, según se dice, en Zaragoza en los años cincuenta. Tras su muerte, la familia vendió la colección y salió a la luz una masa de hierro de 162 kg.
+S: Las coordenadas de las bases de datos caen en un parque del centro de Zaragoza, algo poco creíble. En 2006 lo compró en Múnich el comerciante Michael Farmer, que lo cortó en láminas para venderlas. El Museo Geominero de Madrid consiguió un fragmento a finales de 2013.
+P: De la piedra se conoce hasta la estructura del metal. Falta el dato más simple.
+
+# rissaga|El día que el puerto se vació|naturaleza|exp|2006|15 de junio de 2006|Ciutadella de Menorca|Baleares|39.9985,3.8290,m|Rissaga|mar,meteorología,ola|
+H: El agua del puerto baja de golpe varios metros y vuelve a subir. No hay terremoto.
+C: En Ciutadella el mar puede retirarse en minutos, dejar los barcos en el fondo y regresar con fuerza.
+S: Se llama rissaga, o meteotsunami. La causan cambios bruscos de la presión del aire que entran en resonancia con la forma del puerto. En las habituales el nivel varía entre 60 y 120 centímetros. La del 15 de junio de 2006 llegó a unos 4 metros y dañó numerosas embarcaciones. Hubo otra muy fuerte el 21 de junio de 1984.
+P: El cielo empuja el mar sin que se vea nada. No es raro que pareciera un prodigio.
+
+# laroya|Los fuegos de Laroya|naturaleza|abi|1945|Desde el 16 de junio de 1945|Laroya|Almería|37.2959,-2.3319,m|Fuegos de Laroya|fuego,expertos,posguerra|https://www.lavozdealmeria.com/almeria/263656/lluvia-fuego-pueblo-almeria.html=La Voz de Almería: lluvia de fuego en un pueblo;https://turismoalmanzora.com/en/item/monument-to-the-fires-of-laroya/=Turismo del Almanzora: monumento a los fuegos (en inglés)
+H: Ardían el trigo, la ropa y los cortijos, y nadie encontraba la cerilla.
+C: El 16 de junio de 1945 se prendió el delantal de una chica de 14 años en un cortijo de la sierra. Después ardieron cosechas, enseres y casas por toda la zona. Unos hablaron de una maldición y otros del diablo.
+S: La prensa contó más de 300 fuegos. La Guardia Civil y varios técnicos los estudiaron. El informe oficial descartó causas volcánicas, eléctricas y solares, y no propuso una definitiva. El ingeniero José Cubillo escribió un libro sobre el caso. El director del Instituto de Geofísica pensó en el fuego de San Telmo. Un relato reciente habla de restos de petróleo y de una confesión, pero no cita su fuente y no hemos podido comprobarlo.
+P: Los expertos descartaron pronto la mano humana porque había fuegos en sitios distintos a la vez. ¿Es suficiente razón?
+
+# pozo-azul|El Pozo Azul|naturaleza|doc|1979|Explorado desde los años setenta|Covanera|Burgos|42.7358,-3.7961,e|Pozo Azul|buceo,cueva,agua|
+H: Parece una poza de diez metros. Por dentro sigue más de trece kilómetros.
+C: Quien se asoma ve un ojo de agua azul al lado del río Rudrón. Nada hace pensar en lo que hay detrás.
+S: Es la salida de un río subterráneo. Primero hay un túnel inundado de 700 metros y después una galería con aire, «la Burbuja», a la que un grupo de buceadores llegó en 1979. Sigue un segundo sifón enorme donde solo un cordón guía permite orientarse. En 2015 se habían explorado 13.600 metros.
+P: Queda por saber hasta dónde llega. No es un sitio para averiguarlo por cuenta propia.
+
+# fuentona|El ojo sin fondo de La Fuentona|naturaleza|doc|2003|Explorada en varias expediciones|Muriel de la Fuente|Soria|41.7346,-2.8640,m|Monumento natural de La Fuentona|buceo,manantial,agua|
+H: Un río nace en una charca transparente. Los buceadores han bajado 115 metros y no han visto el final.
+C: El agua es tan clara que se ve el pozo hundirse en la roca hasta que la luz se acaba.
+S: La Fuentona es el nacimiento del río Abión y da paso a una red de galerías inundadas. Varias expediciones han buceado en ella y el descenso mayor que hemos encontrado es de 115 metros. En 2003 la grabó el programa «Al filo de lo imposible».
+P: «Sin fondo» suele querer decir que nadie ha llegado todavía.
+
+# santa-marta-tera|La luz de Santa Marta de Tera|simbolos|doc|1100|Dos veces al año, en los equinoccios|Camarzana de Tera|Zamora|41.9945,-5.9713,e|Santa Marta de Tera|equinoccio,luz,románico|
+H: En los equinoccios el sol entra por un ojo de buey y señala una escena de piedra.
+C: Al llegar la primavera y el otoño, un rayo atraviesa el óculo del ábside y se posa en un capitel. Muchos visitantes lo toman por un mensaje de los constructores.
+S: El fenómeno ocurre y se puede ver. El sol entra por la cabecera e ilumina el capitel historiado de la izquierda del ábside. Lo redescubrió el párroco Julián Acedo. No hemos encontrado un documento medieval que explique si se buscó a propósito.
+P: Una iglesia orientada al este recibe el sol de frente en los equinoccios. La duda está en el capitel.
+
+# ortega-luz|El rayo de San Juan de Ortega|simbolos|doc|1150|21 de marzo y 22 de septiembre|Barrios de Colina|Burgos|42.3756,-3.4367,e|Monasterio de San Juan de Ortega|equinoccio,luz,camino de santiago|
+H: A las cinco de la tarde, hora del sol, la luz encuentra a la Virgen.
+C: En los equinoccios, un rayo recorre la iglesia y se detiene en el capitel de la Anunciación. La Virgen no mira al ángel. Mira a la luz.
+S: El efecto se produce en los dos equinoccios, y en el capitel la Virgen está vuelta hacia el rayo y no hacia san Gabriel, como sería habitual. De ahí nace la idea de que el escultor contaba con el sol. No hemos encontrado un texto de la época que lo confirme.
+P: La postura de la Virgen es el mejor argumento a favor de la intención. ¿Basta con ella?
+
+# ocho-palma|El ocho de luz de la catedral de Palma|simbolos|doc|1600|2 de febrero y 11 de noviembre|Palma|Baleares|39.5675,2.6481,e|Catedral de Santa María de Palma de Mallorca|luz,rosetón,geometría|https://link.springer.com/article/10.1007/s00004-023-00690-8=Samper, Moreno y Herrera, efectos de luz en la catedral (2023, en inglés);https://www.mallorcadiario.com/centenares-de-personas-aplauden-el-peculiar-fenomeno-luminico-del-vuit-de-la-seu=Mallorcadiario: el «vuit» de la Seu
+H: Dos mañanas al año, un rosetón se dibuja debajo del otro y forman un ocho de colores.
+C: El 2 de febrero y el 11 de noviembre la gente llena la catedral para ver cómo la luz del rosetón mayor cae justo bajo el rosetón de la fachada.
+S: Tres investigadores calcularon el recorrido del sol. El ocho se forma hacia las 9:03 en febrero y las 8:33 en noviembre, y se ve mejor en noviembre. En el solsticio de invierno, desde fuera, el sol atraviesa casi alineado los dos rosetones hacia las 8:17. No hemos encontrado una prueba de que se diseñara así.
+P: Las dos fechas son fiestas, la Candelaria y San Martín. Pero hay fiestas casi todos los días del calendario.
+
+# cielo-salamanca|La fecha escondida en el Cielo de Salamanca|simbolos|dis|1480|Década de 1480|Salamanca|Salamanca|40.9610,-5.6670,e|Cielo de Salamanca|astrología,pintura,planetas|https://www.ucm.es/otri/noticias-fecha-pintura-cielo-de-salamanca-ucm=Universidad Complutense: la fecha del Cielo de Salamanca
+H: Un techo pintado con planetas podría marcar tres días concretos de 1475.
+C: La bóveda de la antigua biblioteca de la Universidad mostraba el zodiaco y los planetas. Quien supiera leerla encontraría una fecha.
+S: Hacia 1750 se perdió buena parte, y solo queda un tercio, atribuido a Fernando Gallego. Se redescubrió en 1901 y en 1952 estaba ya en su sede actual. Una investigadora de la Complutense, Azucena Hernández, comparó los planetas con los cielos de la época y propone el 13, 14 y 15 de agosto de 1475. Otros recuerdan que la pintura incluye constelaciones que no se ven desde Salamanca, así que no sería un retrato literal del cielo.
+P: Las dos ideas pueden convivir. Los planetas señalarían unos días y las constelaciones vendrían de un libro.
+
+# tapiz-creacion|El tapiz de la Creación|simbolos|dis|1100|Siglo XI|Girona|Girona|41.9875,2.8260,e|Tapiz románico de la Creación|bordado,génesis,catedral|
+H: Es una joya del románico, y todavía se discute si colgaba, cubría un altar o se pisaba.
+C: Durante un tiempo se creyó que era de Carlomagno. En el centro, Dios crea el mundo, y a su alrededor giran los vientos, los meses y las bestias.
+S: En realidad es un bordado y se fecha en el siglo XI, mucho después de Carlomagno. El historiador Josep Bracons cree que sirvió de baldaquino sobre el altar de la catedral. Manuel Castiñeiras propone que fue una alfombra ceremonial. No se conserva un documento que aclare su uso.
+P: Colgado se lee como un cuadro. En el suelo habría que caminar alrededor para leerlo.
+
+# mosen-rubi|La capilla que creyeron masónica|simbolos|exp|1516|Siglo XVI|Ávila|Ávila|40.6577,-4.6999,e|Capilla de Mosén Rubí|masonería,heráldica|https://ojs.uv.es/index.php/arslonga/article/download/11592/10937=Antonio Bonet Correa, la interpretación masónica de la capilla (Ars Longa)
+H: Mazos, escuadras y compases en una iglesia del siglo XVI. Los masones vieron allí su primer templo de España.
+C: Autores del siglo XIX, muchos de ellos masones, dijeron que la capilla de Mosén Rubí de Bracamonte escondía símbolos de la orden y que era el edificio masónico más antiguo del país.
+S: El historiador Antonio Bonet Correa desmontó la idea. Los mazos y las escuadras son piezas del escudo de los Bracamonte. El grado masónico que se invocaba no existía en el siglo XVI. Además se confundió al Mosén Rubí del siglo XIV con un descendiente del mismo nombre.
+P: Antes de buscar un secreto en una piedra conviene mirar el escudo de quien la pagó.
+
+# urkiola|La piedra de Urkiola|leyendas|ley|1929|Colocada en 1929|Abadiño|Vizcaya|43.1005,-2.6440,m|Santuario de Urkiola|piedra,amor,meteorito|https://turismo.euskadi.eus/es/patrimonio-cultural/santuario-de-urkiola/webtur00-content/es/=Turismo de Euskadi: santuario de Urkiola
+H: Se dan vueltas en un sentido para encontrar pareja, y en el contrario para librarse de ella.
+C: Frente al santuario hay una roca que cumple deseos de amor. Muchos dicen que cayó del cielo.
+S: Una descripción citada a menudo habla de un conglomerado de cantos, piedrecitas y fósiles, algo que encaja mal con un meteorito. El rector Benito de Vizcarra la encontró en un monte cercano y la mandó poner allí el 29 de noviembre de 1929. La costumbre de pedir novio es anterior. Antes se clavaban alfileres en un lienzo de la sacristía, de cabeza blanca si se quería rubio y negra si moreno.
+P: Una piedra que lleva allí desde 1929 ya parece de siempre. Las tradiciones envejecen deprisa.
+
+# arintero|La Dama de Arintero|leyendas|ley|1476|Ambientada hacia 1475|Valdelugueros|León|42.9472,-5.3623,m|Arintero|guerrera,disfraz,falsificación|https://www.diariodeleon.es/cultura/240623/1563036/fraude-documental-dama-arintero.html=Diario de León (2024): un fraude documental tras la dama
+H: Fue a la guerra vestida de hombre. El papel que lo probaba era falso.
+C: Una joven de Arintero se hizo pasar por varón y luchó en el bando de los Reyes Católicos en la guerra de sucesión castellana. Los reyes le concedieron un privilegio.
+S: El profesor Rafael Maldonado estudió el pergamino del privilegio y sostiene que es una falsificación de finales del siglo XVI. La familia García de Arintero la usó en sus pleitos de nobleza. La leyenda es anterior, porque ya asoma en unos padrones de 1490. Lo más probable, según él, es que sea la versión leonesa de un romance muy extendido, el de la doncella guerrera.
+P: Que el papel sea falso no demuestra que ella no existiera. Solo nos deja sin la prueba.
+
+# virgen-camino|El arca que voló desde tierra de moros|fe|fe|1505|2 de julio de 1505|Valverde de la Virgen|León|42.5800,-5.6415,e|Virgen del Camino|cautivo,milagro,pastor|https://www.senditur.com/es/poblacion/la-virgen-del-camino/=Senditur: La Virgen del Camino
+H: Su amo dormía encima del arca para que no escapara. Despertaron los dos en León.
+C: La Virgen se apareció a un pastor, Alvar Simón. Años después, un cautivo de Villamañán rezó encerrado en un arcón con cadenas. Por la noche, el arca, el preso y su dueño aparecieron en el santuario. El dueño se convirtió.
+S: La tradición sitúa la aparición el 2 de julio de 1505, y la primera ermita se levantó entre 1514 y 1516. El arcón y las cadenas se conservan allí, y una vidriera de la catedral de León representa el prodigio. No hemos encontrado un documento de la época sobre el cautivo.
+P: En muchos santuarios hay cadenas de cautivos. Eran una forma de dar las gracias.
+
+# casilda|Los pozos de santa Casilda|fe|fe|1050|Siglo XI|Salinillas de Bureba|Burgos|42.5549,-3.4009,e|Santuario de Santa Casilda|santa,agua,fertilidad|https://es.wikipedia.org/wiki/Casilda_de_Toledo=Wikipedia: Casilda de Toledo
+H: Si tiras una piedra y cae en el pozo Blanco, tendrás un niño. Si tiras una teja, una niña.
+C: Casilda, hija del emir de Toledo, llevaba comida a los presos cristianos. Cuando la descubrieron, la comida se había convertido en rosas. Enferma, viajó a unos manantiales de Burgos, se curó y se quedó a vivir allí.
+S: El santuario se levanta sobre la gruta donde la tradición dice que vivió, y guarda su sepulcro. Las fechas de su vida son inseguras. Las aguas tienen fama de favorecer la fertilidad y el pozo negro la de curar.
+P: El milagro de las rosas se cuenta también de otras santas. Es una historia que viaja.
+
+# librada|Santa Librada y sus ocho hermanas|fe|fe|1150|Culto documentado desde el siglo XII|Sigüenza|Guadalajara|41.0689,-2.6405,e|Librada|santa,mártir,gemelas|
+H: Nueve hermanas nacidas en un solo parto, y una confusión con una santa barbuda.
+C: Librada fue una de nueve gemelas. Su padre quiso que adorara a los ídolos y casarla a la fuerza. Se negó y la decapitaron.
+S: Las primeras noticias del culto son del siglo XII, en Sigüenza, y la catedral conserva sus reliquias y su retablo. Desde el siglo XVI se la confundió con Wilgefortis, una santa crucificada con barba nacida en los Países Bajos. Aquella figura parece venir de crucifijos con túnica larga que se tomaron por una mujer. La diócesis llegó a cambiar la fiesta de Librada para que coincidieran.
+P: Una túnica mal entendida en un crucifijo acabó cambiando el calendario de Sigüenza.
+
+# medinaceli|El Cristo que casi no pesaba|fe|fe|1682|1681-1682|Madrid|Madrid|40.4143,-3.6958,e|Cristo de Medinaceli|imagen,rescate,milagro|
+H: Pidieron su peso en oro. La balanza apenas se movió.
+C: La imagen cayó en manos del sultán Muley Ismail, que la mandó arrastrar por las calles de Mequinez. Un fraile ofreció tanto oro como pesara. Al ponerla en la balanza se volvió ligerísima.
+S: La talla estaba en La Mamora, hoy Mehdía, una plaza española de Marruecos que cayó en 1681. Los trinitarios la rescataron y llegó a Madrid en 1682. Por eso lleva su escapulario, igual que los cautivos liberados. Lo del peso es leyenda. Mide 1,73 metros y su autor se desconoce.
+P: Trataron a una escultura como a un prisionero más, con rescate y salvoconducto.
+
+# san-gines|San Ginés de la Jara, un santo por sorteo|fe|fe|1677|Elegido patrón en 1677|Cartagena|Murcia|37.6412,-0.8228,m|Monasterio de San Ginés de la Jara|santo,ermita,mar menor|https://es.wikipedia.org/wiki/Gin%C3%A9s_de_la_Jara=Wikipedia: Ginés de la Jara
+H: Cartagena no recordaba quién era su patrón, así que metió los nombres en un cántaro.
+C: Un ermitaño de noble cuna, quizá francés, se retiró junto al Mar Menor. En la epidemia de 1677 la ciudad quiso rezar a su patrón y nadie sabía cuál era. Un muchacho sacó un papel al azar y salió Ginés.
+S: El monasterio existe, cerca del Mar Menor. Los franciscanos lo levantaron en el siglo XVI y desde 2012 está en rehabilitación tras un largo abandono. Paulo III autorizó su culto en 1541. Algunos creen que es el mismo Ginés de Arlés, cuya fiesta cae también el 25 de agosto.
+P: Si los dos Gineses son uno, el ermitaño del Mar Menor nunca estuvo allí.
+
+# carvajales|Los Carvajales y el rey emplazado|leyendas|dis|1312|7 de septiembre de 1312|Martos|Jaén|37.7169,-3.9619,m|Fernando IV de Castilla|maldición,rey,ejecución|https://es.wikipedia.org/wiki/Pe%C3%B1a_de_Martos=Wikipedia: Peña de Martos
+H: Se decían inocentes y citaron al rey ante Dios en treinta días. El rey murió.
+C: Fernando IV mandó despeñar a los hermanos Carvajal desde la peña de Martos, metidos en una jaula con pinchos. Antes de morir lo emplazaron ante el tribunal divino en un plazo de treinta días.
+S: El rey murió en Jaén el 7 de septiembre de 1312, a los 26 años, sin que nadie lo viera morir. La crónica, escrita unos treinta años después, recoge el emplazamiento. Dice también que estaba muy enfermo, que comía carne cada día y que bebía vino sin cuidarse. No explica cómo murieron los hermanos. La jaula es un añadido posterior.
+P: El rey enfermó poco después, en el cerco de Alcaudete. ¿Se escribió la maldición cuando ya se sabía el final?
+
+# paso-honroso|El caballero de la argolla|historia|doc|1434|Del 10 de julio al 9 de agosto de 1434|Hospital de Órbigo|León|42.4640,-5.8785,e|Paso honroso|torneo,amor,puente|
+H: Se puso un collar de hierro por amor y retó a todo el que quisiera cruzar el puente.
+C: Suero de Quiñones llevaba una argolla al cuello cada jueves por su dama, Leonor de Tovar. Para librarse de ella prometió romper trescientas lanzas en el puente de Órbigo.
+S: El torneo se celebró, con permiso del rey, durante un mes de 1434. Las crónicas recuerdan un solo muerto, el catalán Asbert de Claramunt, herido en un ojo. Después, Suero peregrinó a Santiago y dejó allí su ofrenda. Don Quijote lo menciona entre las hazañas de caballeros reales.
+P: Para entonces estas justas ya eran un juego pasado de moda. Suero jugó muy en serio.
+
+# caballada-atienza|El rey niño disfrazado de arriero|historia|ley|1162|Primavera de 1162|Atienza|Guadalajara|41.1992,-2.8700,m|Caballada de Atienza|rey,huida,fiesta|
+H: Sacaron al rey por delante de los sitiadores, vestido de arriero.
+C: El rey de León cercaba Atienza, donde estaba el pequeño Alfonso VIII. Los arrieros lo disfrazaron, fingieron una romería a la ermita de la Estrella y lo llevaron a salvo en siete jornadas.
+S: El relato es tradición local y así lo presentan las fuentes que hemos leído. La cofradía de la Santísima Trinidad lo celebra cada año con la Caballada, en Pentecostés. La víspera se comen siete tortillas, una por cada día de huida.
+P: El siete aparece en tantos ritos que cuesta saber si contaron los días o las tortillas.
+
+# ovila|El monasterio que cruzó el océano|historia|doc|1931|Hacia 1931|Trillo|Guadalajara|40.7008,-2.5572,m|Monasterio de Óvila|expolio,hearst,piedras|
+H: Lo desmontaron piedra a piedra y acabó tirado en un parque de San Francisco.
+C: Un magnate de la prensa americana quiso un monasterio español para su mansión. Lo compró, lo embaló y luego se quedó sin ganas de montarlo.
+S: William Randolph Hearst pagó 97.000 dólares, con la comisión de su agente Arthur Byne incluida. Las piedras viajaron a California para la finca de Wyntoon, que no llegó a usarlas, y quedaron abandonadas en el parque Golden Gate. Unos monjes reconstruyeron con ellas la sala capitular en la abadía de New Clairvaux. Una portada está en la Universidad de San Francisco.
+P: En Trillo quedan las ruinas y en California las piedras. ¿Dónde está el monasterio?
+
+# duro-sevillano|El duro falso que tenía más plata|fraudes|doc|1906|Finales del siglo XIX y principios del XX|Sevilla|Sevilla|37.3891,-5.9945,z|Duro (moneda)|moneda,plata,falsificación|
+H: Era falso, y contenía tanta plata como el bueno. A veces más.
+C: «Eres más falso que un duro sevillano», se decía. Había que mirar la moneda dos veces.
+S: La plata se había abaratado tanto que el metal de un duro valía mucho menos que un duro. Bastaba con acuñarlo por cuenta propia para ganar dinero sin engañar en la aleación. Algunos se reconocían por la F más corta de Alfonso y por 22 rayas en el escudo de las lises, en vez de 21. En una comedia de Arniches de 1921, un vigilante detecta uno y dice: «Ese duro cecea».
+P: Si la moneda falsa tiene la misma plata, ¿a quién se roba? Al Estado, que se quedaba la diferencia.
+
+# coloso|El Coloso que dejó de ser de Goya y volvió|fraudes|dis|2008|2008-2021|Madrid|Madrid|40.4138,-3.6921,e|El coloso|goya,museo del prado,atribución|
+H: El Prado le quitó a Goya uno de sus cuadros más famosos. Trece años después se lo devolvió.
+C: Un gigante con los puños en alto asoma tras las montañas mientras la gente huye. Durante generaciones fue un Goya indiscutible, hasta que alguien leyó en una esquina las iniciales de otro pintor.
+S: En 2008 el museo dijo que era casi con seguridad de Asensio Juliá, y en 2009 lo dejó en «un seguidor de Goya». El especialista Nigel Glendinning respondió que las supuestas iniciales eran cifras de un número de inventario. Numerosos expertos firmaron en su defensa. En 2021 el Prado volvió a atribuirlo a Goya.
+P: El cuadro no cambió en trece años. Solo cambió el cartel.
+
+# pinturas-negras|Las Pinturas negras|historia|dis|1820|1820-1823|Madrid|Madrid|40.4140,-3.6923,e|Pinturas negras|goya,casa,pintura|
+H: Goya pintó catorce pesadillas en las paredes de su casa y no se lo explicó a nadie.
+C: Viejo, enfermo y sordo, llenó de brujas, viejos y un dios devorando a su hijo los muros de la Quinta del Sordo.
+S: No les puso título, y durante cincuenta años casi nadie supo de ellas. Desde 1874 se pasaron a lienzo y hoy están en el Prado. Una teoría reciente las atribuyó a su hijo Javier, pero Bozal, Glendinning y Foradada, tres grandes conocedores de su obra, la rechazan. El nombre de la casa tampoco se debe a la sordera de Goya, según se suele contar, sino a un dueño anterior.
+P: Los títulos que conocemos se los pusieron otros. ¿Vemos los cuadros o las etiquetas?
+
+# gioconda-prado|La otra Gioconda|historia|exp|2012|Identificada en 2012|Madrid|Madrid|40.4136,-3.6919,e|La Gioconda (taller de Leonardo da Vinci)|leonardo,copia,museo del prado|
+H: Pasaba por una copia más con fondo negro. Debajo del negro había un paisaje.
+C: Los visitantes preguntaban por ella y el Prado la enseñaba como una copia antigua. Alguno creía que la buena era la de Madrid.
+S: En 2010 se estudió para una exposición del Louvre. Bajo el repinte oscuro apareció un paisaje, y el dibujo de debajo seguía los mismos cambios que el original. Es la versión más temprana conocida, hecha en el taller de Leonardo mientras él pintaba la suya. No hay señales de que él la tocara.
+P: La de Madrid tiene cejas, muy finas, y la de París ya no. A veces la copia recuerda mejor que el original.
+
+# balmes|El disparo que abrió la guerra|crimen|dis|1936|16 de julio de 1936|Las Palmas de Gran Canaria|Las Palmas|28.1700,-15.4200,z|Amado Balmes|franco,guerra civil,sensible|
+H: El general murió probando una pistola. Dos días después, Franco ya estaba en marcha.
+C: Amado Balmes, comandante militar de Las Palmas, se apoyó en el vientre una pistola encasquillada y se disparó. Franco viajó a Gran Canaria para el entierro, que le sirvió de coartada.
+S: El historiador Ángel Viñas sostiene desde 2011 que lo asesinaron por orden de Franco, porque no quería sumarse al golpe, y en 2018 discutió la autopsia. Moisés Domínguez defiende que fue un accidente y respondió en otros dos libros, el último de 2022. No hay acuerdo.
+P: La muerte llegó en un momento muy oportuno. Eso da un motivo, pero no una prueba.
+
+# durruti|¿Quién disparó a Durruti?|crimen|abi|1936|19 y 20 de noviembre de 1936|Madrid|Madrid|40.4400,-3.7200,z|Buenaventura Durruti|anarquismo,guerra civil,sensible|
+H: Una sola bala y cinco versiones.
+C: El líder anarquista cayó herido en el pecho en la batalla de la Ciudad Universitaria. La CNT habló de una bala fascista. La radio franquista culpó a los comunistas, y otros señalaron a sus propios compañeros.
+S: Lo hirieron en la calle Isaac Peral la tarde del 19 y murió de madrugada en el Hotel Ritz, convertido en hospital. La autopsia encontró una bala de nueve milímetros largo. Su chófer dijo sesenta años después que fue un accidente, y Ramón J. Sender también habló de un disparo fortuito. El subfusil que llevaba, según esa versión, podía dispararse con una sacudida.
+P: Una bala enemiga hacía un héroe y un accidente no. ¿Pesó eso en la versión oficial?
+
+# san-telmo-antartida|El San Telmo y la Antártida|desapariciones|abi|1819|2 de septiembre de 1819|Cádiz|Cádiz|36.5290,-6.2960,z|San Telmo (1788)|barco,naufragio,antártida,sensible|https://fh.mdp.edu.ar/revistas/index.php/magallanica/article/view/3903=Arnaud Cazenave de la Roche, tras la estela del San Telmo (Magallánica, 2019)
+H: Quizá los primeros en pisar la Antártida fueron 644 españoles perdidos.
+C: El navío zarpó de Cádiz hacia Lima en mayo de 1819. Un temporal lo dañó al sur del cabo de Hornos y nadie volvió a verlo. Se dice que llegó a la deriva hasta el hielo.
+S: Llevaba 644 hombres y lo mandaba Rosendo Porlier. Se vio por última vez el 2 de septiembre y se dio por perdido en 1822. El marino británico William Smith encontró restos de un naufragio en la isla Livingston, y James Weddell escribió que podían ser de un barco español de 74 cañones. Varias misiones españolas y chilenas han buscado allí sin resultados concluyentes. El punto del mapa señala el puerto de salida.
+P: Aunque el casco llegara, falta saber si quedaba alguien vivo a bordo.
+
+# xoroi|La cueva d'en Xoroi|leyendas|ley|1900|Leyenda sin fecha|Alaior|Baleares|39.8690,4.1370,m|Cova d'en Xoroi|cueva,rapto,mar|
+H: Unas huellas en la nieve delataron el escondite del acantilado.
+C: Xoroi raptó a una joven de Alaior que iba a casarse y la encerró en una cueva sobre el mar. Años después nevó, y sus pisadas llevaron a los vecinos hasta allí. Xoroi y el hijo mayor saltaron al agua. La mujer volvió al pueblo con los otros dos.
+S: La cueva existe, en Cala en Porter, y hoy es un bar y una discoteca. No se han encontrado en ella restos prehistóricos. La leyenda se ambienta en la Menorca musulmana, pero no hemos encontrado una versión antigua con fecha.
+P: En Alaior se dice que aún viven sus descendientes. Es la parte que mejor se conserva.
+
+# yballa|La cueva de Yballa|historia|doc|1488|20 de noviembre de 1488|San Sebastián de La Gomera|Santa Cruz de Tenerife|28.0908,-17.1117,z|Rebelión de los Gomeros|gomera,conquista,rebelión|https://es.wikipedia.org/wiki/Yballa=Wikipedia: Yballa
+H: «Huye, estos vienen por ti». Él salió y lo esperaba una lanza.
+C: Hernán Peraza, señor de La Gomera, visitaba en una cueva a su amante Yballa. Ella oyó llegar a los suyos y lo avisó en su lengua.
+S: Peraza había heredado un pacto de hermandad sellado bebiendo leche del mismo recipiente. Para los gomeros, eso lo convertía en hermano de Yballa y la relación estaba prohibida. Además capturaba isleños para venderlos. Se decidió apresarlo, pero Hautacuperche lo mató el 20 de noviembre de 1488. Pedro de Vera aplastó después la rebelión con dureza.
+P: La tradición guardó la frase en la lengua aborigen. Es una de las pocas voces que quedan de aquella isla.
+
+# tanausu|Tanausú, el que se dejó morir|historia|doc|1493|Entre 1492 y 1493|El Paso|Santa Cruz de Tenerife|28.7270,-17.8700,z|Tanausú|la palma,conquista,caldera|
+H: Solo lo sacaron de su caldera con un engaño, y no llegó vivo a Castilla.
+C: Tanausú resistía en la Caldera de Taburiente, donde los castellanos no lograban entrar. Lo invitaron a hablar de paz y lo atacaron. En el barco repetía «vacaguaré», quiero morir, y dejó de comer.
+S: Alonso Fernández de Lugo mandó atacar cuando los palmeros acudían a la cita. Tanausú murió en la travesía sin comer ni beber. La palabra «vacaguaré» aparece en las crónicas como una costumbre de los enfermos de la isla. Ninguna dice expresamente que la pronunciara él.
+P: La frase más famosa de Tanausú es verdadera. Lo que no consta es que fuera suya.
+
+# tindaya|Los pies de Tindaya|arqueologia|abi|1300|Época de los majos, sin fecha precisa|La Oliva|Las Palmas|28.5964,-13.9767,m|Montaña de Tindaya|grabados,montaña sagrada,chillida|
+H: Más de trescientas siluetas de pies grabadas en la roca, y muchas miran al Teide.
+C: La montaña era un lugar sagrado para los antiguos habitantes de Fuerteventura. Hay quien lee los pies como señales que indican hacia dónde mirar.
+S: Los majos grabaron allí más de 300 podomorfos. Están orientados hacia el Teide y hacia Gran Canaria, visibles los días claros, pero su significado se desconoce. En los años noventa, Eduardo Chillida proyectó un gran cubo vacío dentro de la montaña. Arqueólogos y ecologistas se opusieron.
+P: Un artista vio en la montaña un lugar para el vacío. Los majos la habían llenado de pasos.
+
+# bentayga|El almogarén del Bentayga|arqueologia|dis|1300|Época prehispánica|Tejeda|Las Palmas|27.9914,-15.6419,m|Roque Bentayga|gran canaria,santuario,roca|
+H: Un pitón de roca a 1.414 metros de altitud, y a sus pies un lugar de culto.
+C: En el centro de la caldera de Tejeda, los antiguos canarios subían a hacer sus ritos junto al Bentayga.
+S: En la base hay un almogarén, una construcción que debió de ser un lugar de culto. Un muro rodea el roque por el sur y el este. Unos creen que separaba el espacio sagrado, otros que era una defensa. En los roques vecinos hay un centenar de cuevas. Desde 2018 es bien de interés cultural.
+P: Un muro puede servir para rezar tranquilo y para defenderse. No siempre hay que elegir.
+
+# idolo-zonzamas|El ídolo de Zonzamas|arqueologia|abi|1981|Hallado en 1981|Teguise|Las Palmas|28.9990,-13.5600,z|Ídolo de Zonzamas|lanzarote,escultura,majos|
+H: Trece centímetros de basalto, una corona y un parecido incómodo con figuras púnicas.
+C: En el poblado de un rey de Lanzarote apareció una figurita sentada sobre los talones. Hay quien ve en ella la huella de navegantes del Mediterráneo.
+S: Se excavó en 1981 en el poblado de Zonzamas. Unos investigadores creen que es una pieza importada, porque recuerda a otras del área púnica. Otros defienden que la tallaron los majos, los antiguos habitantes de la isla. Pasó años en una caja fuerte del Cabildo y desde 2018 forma parte del museo arqueológico.
+P: El basalto abunda en Lanzarote. ¿Hace falta un barco para explicar la piedra o solo para explicar el estilo?
+
+# carrio|El conjuro contra las tormentas de Carrio|brujeria|abi|750|Letra visigótica, de fecha discutida|Villayón|Asturias|43.4484,-6.7053,z|Pizarra de Carrio|conjuro,tormenta,ángeles,pizarra|
+H: Un campesino desenterró una pizarra que daba órdenes a los ángeles.
+C: «Conjuro a vosotros, todos los patriarcas Miguel, Gabriel, Ceciteil, Oriel, Rafael, Ananiel, Marmoniel, que tenéis las nubes cogidas con vuestras manos». El texto manda la tormenta a los montes, donde ni el gallo canta ni la gallina cacarea.
+S: La encontraron unos agricultores en 1926, en Carrio. Está escrita en letra visigótica y protege las tierras de un tal Auriolo. Es una rareza, porque casi todos los textos conservados de esa época son documentos legales. La fecha se discute. La guarda la Real Academia de la Historia.
+P: Mezcla ángeles conocidos con otros que no salen en la Biblia. ¿Dónde aprendió esos nombres quien lo escribió?
+
+# solana-cabanas|El guerrero de Solana|arqueologia|dis|-900|Entre 1000 y 800 a. C.|Cabañas del Castillo|Cáceres|39.4784,-5.4780,m|Estela de Solana de Cabañas|estela,bronce,guerrero|
+H: Un guerrero esquemático grabado en una losa hace unos tres mil años.
+C: Alguien lo dibujó rodeado de sus armas y de sus cosas. Parece el retrato de un muerto con lo que quería llevarse.
+S: Es una de las llamadas estelas de guerrero del suroeste y está en el Museo Arqueológico Nacional. La mayoría de especialistas la considera funeraria. También se ha propuesto que marcara un camino o un territorio.
+P: Si era una tumba, faltaría el muerto. Si era una señal, ¿qué quería decir al que pasaba?
+
+# raso|El castro del dios lobo|arqueologia|doc|-50|Del siglo III al I a. C.|Candeleda|Ávila|40.1828,-5.3580,m|Castro del Raso|vetones,lobo,vaelico|
+H: Los romanos los obligaron a bajar al llano. En el monte quedó un dios relacionado con el lobo.
+C: Al pie de Gredos vivía un pueblo vetón que adoraba a Vaelico, señor de los lobos.
+S: El poblado se ocupó desde finales del siglo III a. C. hasta mediados del I a. C. Los romanos lo destruyeron en gran parte y forzaron a sus vecinos a instalarse en el valle. Fuera de las murallas está el santuario de Postoloboso, dedicado a Vaelico. Hoy se pueden ver las casas excavadas.
+P: El nombre de Postoloboso todavía lleva un lobo dentro. Quizá sea casualidad.
+
+# toro-salamanca|El toro que le abrió los ojos a Lázaro|arqueologia|doc|1554|Escultura vetona, famosa desde 1554|Salamanca|Salamanca|40.9578,-5.6702,e|Verraco del puente|vetones,lazarillo,puente|
+H: «Llega el oído a este toro y oirás gran ruido dentro de él». Y le estampó la cabeza contra la piedra.
+C: El ciego del Lazarillo le gastó esa broma a su criado al salir de Salamanca. Le dijo que el mozo de un ciego ha de saber más que el diablo.
+S: La figura es un verraco, una escultura de los vetones que se suele fechar a finales del siglo I a. C. Estuvo en varios museos y volvió al puente romano en 1954, a los cuatrocientos años de la novela. Se cree que estas figuras protegían el ganado y los pastos. En 2016 y 2019 sufrió actos de vandalismo.
+P: Nadie sabe con certeza para qué se talló. Desde 1554 sirve para avisar a los ingenuos.
+
+# sinagoga-agua|La Sinagoga del Agua|arqueologia|dis|2010|Abierta en 2010|Úbeda|Jaén|38.0110,-3.3710,m|Sinagoga del Agua|judíos,baño ritual,hallazgo|
+H: Iban a derribar unas casas y aparecieron arcos, columnas y un baño bajo el suelo.
+C: Detrás de los tabiques esperaba una sinagoga medieval intacta, con su baño ritual y su galería para las mujeres.
+S: Los restos salieron durante una obra y se estudiaron dos años. El conjunto se abrió en 2010. Algunas investigaciones lo identifican con una sinagoga, pero no hay confirmación oficial. No hemos encontrado un documento medieval que la sitúe allí.
+P: El edificio es antiguo y el baño existe. Lo que se discute es el nombre de la puerta.
+
+# hijar|La sinagoga escondida de Híjar|historia|doc|1492|Siglo XV|Híjar|Teruel|41.1767,-0.4513,e|Sinagoga de San Antón (Híjar)|judíos,imprenta,ermita|
+H: Durante cinco siglos fue la ermita de San Antón. Antes tuvo otro nombre.
+C: Los judíos de Híjar tuvieron que convertirse o marcharse, y su sinagoga cambió de culto sin cambiar de paredes.
+S: Se construyó a comienzos del siglo XV y tras la expulsión de 1492 se dedicó a san Antonio Abad. La comunidad tenía unas 150 personas en 1481 y era conocida por sus pergaminos y encuadernaciones. Fue pionera en imprimir en hebreo. Es una de las sinagogas medievales mejor conservadas de España.
+P: Un pueblo pequeño de Teruel fue un centro del libro hebreo. La ermita guardó el edificio y casi borró su historia.

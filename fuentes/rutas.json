@@ -533,5 +533,34 @@
    "cranio-goya",
    "carlos-viana"
   ]
+ },
+ {
+  "id": "equinoccio",
+  "t": "La luz de los equinoccios",
+  "ic": "sparkles",
+  "dias": "3 días",
+  "d": "Iglesias donde el sol parece llegar con cita previa. Para ver el efecto hay que ir en la fecha exacta, que está en cada ficha.",
+  "p": [
+   "santa-marta-tera",
+   "cielo-salamanca",
+   "mosen-rubi",
+   "ortega-luz"
+  ]
+ },
+ {
+  "id": "piedras-cielo",
+  "t": "Piedras que cayeron del cielo",
+  "ic": "orbit",
+  "dias": "Por etapas",
+  "d": "Meteoritos auténticos, un cráter discutido y una explosión que quizá salió del suelo.",
+  "p": [
+   "olivenza-meteorito",
+   "meteorito-madrid",
+   "olmedilla",
+   "azuara",
+   "meteorito-zaragoza",
+   "villalbeto",
+   "cando"
+  ]
  }
 ]
