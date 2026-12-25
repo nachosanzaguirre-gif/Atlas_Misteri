@@ -1,0 +1,167 @@
+# fuga-borgia|César Borgia se descuelga de la Mota|historia|doc|1506|Octubre de 1506|Medina del Campo|Valladolid|41.3089,-4.9083,e|Castillo de la Mota|borgia,fuga,castillo|https://es.wikipedia.org/wiki/C%C3%A9sar_Borgia=César Borgia
+H: El hijo del papa colgaba de una cuerda cuando se la cortaron.
+C: César Borgia estaba preso en la torre de la Mota. Una noche de octubre se descolgó con la ayuda de un criado. Lo descubrieron, cortaron la soga y cayó. Magullado, consiguió escapar a caballo.
+S: Ya había intentado huir de Chinchilla, y según se cuenta quiso arrojar a su guardián por las almenas. La reina Juana puso precio a su cabeza, pero no lo atraparon. Por la misma prisión pasó Hernando Pizarro, que estuvo unos veinte años y se casó allí con su sobrina.
+P: Mira la altura de la torre antes de decir que tú también lo harías.
+
+# quema-medina|El día que ardió Medina del Campo|historia|doc|1520|21 de agosto de 1520|Medina del Campo|Valladolid|41.3120,-4.9140,z|Incendio de Medina del Campo|comuneros,incendio,cañones|
+H: Vinieron a por unos cañones y dejaron una ciudad en cenizas.
+C: Segovia se había rebelado y las tropas del rey fueron a Medina a por la artillería que se guardaba allí. Los vecinos no quisieron entregarla. El fuego destruyó buena parte de la villa.
+S: La quema tuvo el efecto contrario al buscado: extendió la revuelta comunera por Castilla. Medina era entonces uno de los grandes centros comerciales del reino.
+P: Si la hubieran entregado, ¿habría existido Villalar?
+
+# santa-espina|La espina de la corona de Cristo|fe|fe|1147|Fundado en 1147|Castromonte|Valladolid|41.7326,-5.0993,e|Monasterio de la Santa Espina|reliquia,monasterio,juan de austria|https://es.wikipedia.org/wiki/Juan_de_Austria=Juan de Austria
+H: Una infanta pidió un regalo al rey de Francia y levantó un monasterio para guardarlo.
+C: Sancha Raimúndez, hermana de Alfonso VII, trajo de París una espina de la corona de Cristo. La reliquia sigue en su capilla. Las demás se perdieron en un incendio.
+S: La fundación en 1147 está documentada. La autenticidad de la espina es cuestión de fe. Cerca de aquí ocurrió otra escena de novela: el 28 de septiembre de 1559, Felipe II conoció al niño que era su hermano y que se llamaría Juan de Austria.
+P: ¿Cómo se le dice a un niño que es hijo del emperador?
+
+# cadena-felipe-ii|La ventana por la que salió Felipe II|historia|exp|1527|1527|Valladolid|Valladolid|41.6568,-4.7245,m|Palacio de Pimentel|rey,bautizo,cadena|
+H: De una reja cuelga una cadena. Dicen que por ahí sacaron a un príncipe recién nacido.
+C: Felipe II nació en el palacio de Pimentel. Si salía por la puerta, le tocaba bautizarse en la parroquia de San Martín. Lo sacaron por la ventana para llevarlo a San Pablo.
+S: Hay algo de verdad. Para el bautizo se construyó un pasadizo elevado hasta la iglesia y una ventana sirvió de salida. No se sabe con certeza cuál fue. La trampa para elegir parroquia es una deformación posterior.
+P: Busca la cadena en la esquina de la plaza.
+
+# rey-hornija|La tumba del rey visigodo olvidado|historia|doc|653|Siglo VII|San Román de Hornija|Valladolid|41.4817,-5.2828,z|San Román de Hornija|visigodos,tumba,rey|
+H: Un rey de Hispania descansa en un pueblo que casi nadie visita.
+C: Chindasvinto fundó aquí un monasterio y quiso que lo enterraran en él junto a su mujer, Reciberga.
+S: La iglesia actual es barroca, pero conserva capiteles visigodos del edificio antiguo. El lugar guarda algo más: en 1972 se excavó cerca un yacimiento de la Edad del Bronce. La atribución de la tumba viene de antiguo; no hemos encontrado un análisis de los restos.
+P: Su hijo Recesvinto tiene su propio misterio en Baños de Cerrato.
+
+# pedro-velez-uruena|El conde preso por amor en Urueña|leyendas|ley|1158|Siglo XII, según el romance|Urueña|Valladolid|41.7255,-5.2030,m|Castillo de Urueña|romance,cárcel,amor|
+H: Lo encontraron con las calzas a la rodilla. Lo cuenta un romance.
+C: El conde Pedro Vélez tenía amores con una prima del rey Sancho III. Los sorprendieron en palacio y acabó encerrado en el castillo de Urueña.
+S: Es una tradición literaria. El castillo sí fue prisión: aquí estuvo Jaime de Urgel, el candidato derrotado en el Compromiso de Caspe. Sus ruinas sirvieron durante muchos años de cementerio.
+P: Urueña es la villa del libro. Un buen sitio para buscar el romance completo.
+
+# pintia|Pintia, la ciudad vaccea bajo los viñedos|arqueologia|doc|-300|Desde el siglo VI a. C.|Peñafiel|Valladolid|41.6170,-4.1690,z|Pintia|vacceos,necrópolis,fuego|
+H: Bajo unas viñas famosas hay una ciudad quemada.
+C: En Padilla de Duero vivieron los vacceos y después los romanos. La ciudad ardió. Más tarde, los visigodos enterraron a sus muertos encima de las casas.
+S: Las excavaciones han separado tres zonas: la ciudad, la necrópolis de Las Ruedas y un barrio de alfareros con hornos enormes, apartado al otro lado del Duero para evitar incendios. En enero de 2024 una zanja de riego causó daños graves en el yacimiento.
+P: Apartaron los hornos por miedo al fuego y la ciudad ardió igual.
+
+# sepulcro-teresa|El sepulcro de santa Teresa, abierto en 2024|fe|fe|1582|Muerte en 1582, apertura en 2024|Alba de Tormes|Salamanca|40.8247,-5.5161,z|Alba de Tormes|santa teresa,reliquias,incorrupta|https://elespanol.com/reportajes/20240828/cuerpo-santa-teresa-jesus-incorrupto-abrir-sepulcro-igual-hace-anos/881662247_0.html=La apertura del sepulcro de santa Teresa (El Español, 28/8/2024)
+H: Lo abrieron después de ciento diez años. Dentro, según los carmelitas, todo seguía igual.
+C: Santa Teresa murió en Alba de Tormes en 1582. Su cuerpo se considera incorrupto. El corazón y un brazo se guardan aparte, y una mano está en Ronda.
+S: En agosto de 2024 un equipo científico abrió el sepulcro para estudiar los restos. El postulador de la orden declaró que estaban en las mismas condiciones que en 1914, la vez anterior. La conservación de un cuerpo puede tener causas naturales. Para el milagro, la palabra es de la Iglesia y de la fe.
+P: Está en el atlas también con su mano, que tiene su propia historia.
+
+# muerte-unamuno|La última tarde de Unamuno|crimen|dis|1936|31 de diciembre de 1936|Salamanca|Salamanca|40.9655,-5.6680,m|Miguel de Unamuno|unamuno,guerra civil,muerte,sensible|
+H: Murió en casa, en Nochevieja, delante de una sola visita.
+C: Aquella tarde lo visitó Bartolomé Aragón, un profesor falangista. Al rato, Unamuno estaba muerto.
+S: El acta de defunción dice hemorragia bulbar. También se ha hablado de los gases de un brasero. La radio republicana difundió que lo habían envenenado y un autor reciente defiende que fue un asesinato, hipótesis que otros consideran «altamente improbable». En 2025, investigadores de dos universidades formaron un grupo para estudiarla. No hay prueba concluyente.
+P: En una carta había escrito que tenían orden de matarlo si intentaba salir de la ciudad.
+
+# deciamos-ayer|«Decíamos ayer…»|historia|dis|1577|Hacia 1577|Salamanca|Salamanca|40.9614,-5.6668,m|Fray Luis de León|universidad,inquisición,frase|
+H: Volvió a clase tras más de cuatro años de cárcel y siguió por donde lo había dejado.
+C: La Inquisición encerró a fray Luis de León por traducir el Cantar de los Cantares y defender el texto hebreo de la Biblia. Al regresar a su cátedra, empezó con dos palabras: «Decíamos ayer».
+S: La cárcel es real: de marzo de 1572 a diciembre de 1576. La frase se considera una invención posterior de Nicolaus Crusenius. Además, volvió a una cátedra nueva.
+P: Hay frases tan buenas que da pena comprobarlas.
+
+# hombres-musgo|Los hombres de musgo de Béjar|leyendas|ley|1180|Siglo XII, según la leyenda|Béjar|Salamanca|40.3847,-5.7619,z|Béjar|musgo,conquista,fiesta|https://es.wikipedia.org/wiki/Corpus_Christi_en_B%C3%A9jar=Corpus Christi en Béjar
+H: Los centinelas abrieron la puerta sin mirar los arbustos.
+C: Los cristianos se escondieron en el monte del Castañar y se cubrieron de musgo. Avanzaron poco a poco hasta la muralla. Cuando los guardias abrieron, los arbustos se levantaron y tomaron la villa.
+S: Es una leyenda, y ni siquiera hay acuerdo en el rey: unas versiones dicen Alfonso VII y otras Alfonso VIII. Los hombres de musgo sí existen: desfilan cada Corpus. La puerta por la que entraron se llama de la Traición.
+P: ¿Cuánto pesará un traje de musgo en junio?
+
+# reina-quilama|La princesa encantada de la Quilama|leyendas|ley|1900|Tradición oral|Valero|Salamanca|40.5356,-5.9425,z|Valero|encantada,tesoro,cueva,una-fuente|https://www.lluisvives.com/portales/biblioteca_joan_lluis_vives/obra-visor/la-cueva-de-la-quilama/html/=Ramón Grande del Brío, La cueva de la Quilama (Revista de Folklore 13, 1982)
+H: Guarda más oro y plata que toda España. Eso dice la copla.
+C: Una princesa mora vive hechizada en una cueva de la sierra. Quien fue a robarle el tesoro perdió la vida o la razón. La noche de San Juan se oyen lamentos, y a veces ella baja al río Quilamas por un pasadizo.
+S: Lo recogió Ramón Grande del Brío en 1982. Cuenta que hubo una cruz junto a la cueva hasta finales del siglo XIX. Otra versión convierte a Quilama en la amada del rey don Rodrigo. El punto del mapa señala Valero, no la cueva.
+P: ¿Vida o razón? ¿Cuál arriesgarías?
+
+# moza-santa-sequeros|La Moza Santa que vio lo que nadie sabía|fe|fe|1424|1424|Sequeros|Salamanca|40.5164,-6.0244,z|Sequeros|profecía,virgen,peña de francia|
+H: Murió avisando de que en la montaña había una Virgen escondida.
+C: Antes de morir, Juana Hernández anunció que se encontraría una imagen en la Peña de Francia. Diez años después, en 1434, Simón Vela la encontró allí.
+S: Los restos de los dos se guardan juntos en la iglesia del Robledo. La profecía la conocemos por la tradición, contada cuando el hallazgo ya era famoso. No hemos encontrado un documento anterior a 1434.
+P: Simón Vela también está en el atlas. Lee las dos fichas seguidas.
+
+# misterio-cervera|La gota de sangre de Cervera|fe|fe|1540|6 de febrero de 1540|Cervera|Lleida|41.6657,1.2710,m|Cervera|vera cruz,trueno,reliquia|https://ca.wikipedia.org/wiki/Sant%C3%ADssim_Misteri_de_Cervera=Santíssim Misteri de Cervera, en catalán
+H: El cuchillo no podía con la madera. Lo intentaron con las manos y cayó una gota de sangre.
+C: Cervera tenía un trozo de la cruz de Cristo y el párroco del Tarròs quería una astilla. Al partirla, salió una gota que se dividió en tres. Sonó un trueno enorme en un día sereno y la gente salió a la calle gritando «¡misterio!».
+S: Es la leyenda de la fiesta mayor de invierno, que se celebra el 5 y el 6 de febrero. En el origen hay una discusión muy humana: qué pueblo tenía la reliquia auténtica.
+P: El prodigio resolvió la discusión. Muy oportuno.
+
+# santo-panal|El pañal del Niño Jesús que se perdió en Lleida|fe|fe|1297|1297-1936|Lleida|Lleida|41.6179,0.6267,m|Seu Vella|reliquia,túnez,guerra civil|https://ca.wikipedia.org/wiki/Sant_Drap=Sant Drap, en catalán
+H: Viajó del harén de Túnez a la catedral de Lleida. Desapareció en la Guerra Civil.
+C: Elisenda y su hija fueron capturadas en 1238 y llevadas a Túnez. La hija se convirtió en la favorita del príncipe. Cuando la madre pudo volver a casa, ella le dio un trozo de tela: el pañal que envolvió a Jesús.
+S: Un mercader, Arnau Solsona, lo entregó a la catedral en 1297. La historia del harén es leyenda y la autenticidad, cuestión de fe. Se veneró durante siglos y su rastro se perdió en la guerra. Quedan unos hilos en Barcelona y en Escalona del Prado.
+P: ¿Se quemó o alguien lo guardó?
+
+# burro-solsona|El burro que subieron al campanario|leyendas|ley|1900|Tradición oral|Solsona|Lleida|41.9944,1.5178,z|Solsona|burro,carnaval,mote|https://ca.wikipedia.org/wiki/Carnaval_de_Solsona=Carnaval de Solsona, en catalán
+H: En la torre crecía hierba. La solución fue subir al burro.
+C: La escalera era estrecha, así que lo izaron con una cuerda al cuello. El animal se orinó sobre los que miraban. Desde entonces a los de Solsona los llaman «mataburros».
+S: Es una leyenda, y Solsona la ha convertido en fiesta. Desde que el carnaval renació en 1971, el burro es su emblema: cada año se cuelga de la torre de las Horas un burro de mentira.
+P: ¿Qué harías con el mote de tu pueblo?
+
+# virgen-claustro-solsona|La Virgen escondida en el pozo|fe|fe|1200|Siglo XIII, según la tradición|Solsona|Lleida|41.9942,1.5194,m|Catedral de Santa María (Solsona)|virgen,pozo,niño|https://ca.wikipedia.org/wiki/Mare_de_D%C3%A9u_del_Claustre=Mare de Déu del Claustre, en catalán
+H: Un niño cayó al pozo del claustro. Lo que encontró abajo lo salvó.
+C: Por miedo a los albigenses, habían escondido la imagen en el pozo. Un niño que jugaba se cayó, la Virgen lo sostuvo y así se descubrió la talla.
+S: La Mare de Déu del Claustre es una escultura de piedra del siglo XII, atribuida a Gilabert de Tolosa y muy valorada por los historiadores del arte. El rescate del niño es leyenda.
+P: La piedra se ha ennegrecido con los años. Mira qué hay bajo sus pies: dos monstruos.
+
+# fallas-isil|El río de fuego de Isil|leyendas|doc|1902|Noche de San Juan|Alt Àneu|Lleida|42.6800,1.0900,z|Pallars Sobirá|fuego,solsticio,san juan|https://ca.wikipedia.org/wiki/Falles_d%27Isil=Falles d’Isil, en catalán
+H: Una hilera de fuego baja por la montaña donde no hay camino.
+C: En la noche de San Juan, los fallaires cargan troncos encendidos al hombro. Bajan a oscuras, guiados por la llama del que va delante, hasta hacer una hoguera en el pueblo.
+S: Se dice que es un rito ancestral. La primera mención escrita de Isil es de 1902; lo anterior es una suposición razonable, sin documentos que lo prueben aquí. La Unesco reconoció las fiestas del fuego del Pirineo en 2015.
+P: ¿Cuándo pasa una costumbre a ser «ancestral»?
+
+# minairons|Los minairons, obreros en un canuto|criaturas|ley|1900|Tradición oral del Pallars|Sort|Lleida|42.4130,1.1300,z|Minairó|minairons,duendes,trabajo|
+H: Si abres el tubo, dales trabajo. Si no, te matan.
+C: Son diminutos y caben a centenares en un canuto. Al salir preguntan: «¿Qué haremos, qué diremos?». Hacen cualquier tarea en un momento. Un dueño los soltó sin querer en el monte y, desesperado, les mandó amontonar piedras.
+S: Explican dos cosas: por qué una casa se había hecho rica de golpe y por qué hay canchales en las montañas del Pallars. Se parecen a los familiares, los diablillos embotellados de otras zonas. El artículo que enlazamos cita pocas fuentes.
+P: ¿Qué les mandarías hacer tú?
+
+# frescos-mur|El ábside que emigró a Boston|historia|doc|1919|1919-1921|Castell de Mur|Lleida|42.0920,0.8771,m|Castillo de Mur|románico,pintura,expolio|https://ca.wikipedia.org/wiki/Santa_Maria_de_Mur=Santa Maria de Mur, en catalán
+H: Arrancaron un Cristo de la pared y lo pusieron a la venta en Nueva York.
+C: Un coleccionista compró las pinturas de Santa Maria de Mur. En 1919 tres especialistas italianos las arrancaron del ábside con la técnica del «strappo». Dos años después las adquirió el museo de Bellas Artes de Boston.
+S: La venta alarmó a los museos catalanes, que decidieron comprar y trasladar otras pinturas del Pirineo antes de que salieran del país. Por eso muchas están hoy en Barcelona y no en sus iglesias.
+P: ¿Salvarlas fue también arrancarlas?
+
+# vilars-arbeca|La fortaleza imposible de Els Vilars|arqueologia|doc|-775|775-325 a. C.|Arbeca|Lleida|41.5682,0.9546,e|Arbeca|íberos,fortaleza,foso|https://ca.wikipedia.org/wiki/Els_Vilars_(Arbeca)=Fortalesa dels Vilars, en catalán
+H: Doce torres, un muro de cinco metros y piedras clavadas. Todo para unas 175 personas.
+C: En mitad del llano, sin colina que la protegiera, alguien levantó una fortaleza ovalada con defensas exageradas. ¿De quién tenían tanto miedo?
+S: Estuvo ocupada unos cuatrocientos cincuenta años. Los arqueólogos creen que el lugar se eligió también para presumir de poder. El caballo tenía allí un trato especial y se usaba en rituales.
+P: Un castillo puede servir para defenderse o para que te vean.
+
+# craneo-gran-capitan|La calavera robada del Gran Capitán|historia|dis|1810|1810|Granada|Granada|37.1791,-3.6040,m|Gonzalo Fernández de Córdoba|tumba,calavera,napoleón|
+H: Los franceses se llevaron su cráneo. Y puede que los huesos que quedan no sean suyos.
+C: En 1810 las tropas del general Sebastiani profanaron la tumba en San Jerónimo y quemaron unas setecientas banderas. Al marcharse, el general se llevó la calavera y una espada. No han aparecido.
+S: Lo que quedó viajó a Madrid, a un panteón que fracasó, y volvió. En 2006 el Instituto Andaluz del Patrimonio Histórico concluyó que esos restos no eran del Gran Capitán. No se sabe dónde están los auténticos.
+P: Ganó en Italia y perdió la cabeza en Granada.
+
+# esperandola-cielo|«Esperándola del cielo»|casas|ley|1539|Siglo XVI|Granada|Granada|37.1790,-3.5915,e|Casa de Castril|balcón,dama,ahorcado|
+H: Un balcón tapiado y una frase encima. Nadie sabe seguro qué significa.
+C: El señor de la casa sorprendió a un paje en el cuarto de su hija y lo creyó su amante. El joven pidió justicia. El padre contestó que en la tierra no la hallaría y mandó colgarlo del balcón, «esperándola del cielo». Luego lo tapió. Se dice que una dama de blanco aparece por allí.
+S: Rafael Contreras ya contaba la leyenda en 1885 y daba también otra explicación más piadosa: los reyes ofrecieron un premio a Hernando de Zafra y él dijo que la única gracia la esperaba del cielo. La inscripción se lee sobre el balcón de la esquina. El edificio es el Museo Arqueológico.
+P: ¿Qué versión te cuadra más con un balcón tapiado?
+
+# rey-mulhacen|El rey enterrado en el Mulhacén|leyendas|ley|1485|Siglo XV, según la leyenda|Capileira|Granada|37.0533,-3.3114,e|Mulhacén|rey,montaña,tumba|
+H: Buscó un sitio donde no llegara nadie. Hoy suben miles cada verano.
+C: Muley Hacén, penúltimo rey de Granada, perdió el trono a manos de su propia familia. Se dice que lo enterraron en la cumbre más alta de la península, bajo la nieve.
+S: La montaña lleva su nombre. La tumba no se ha encontrado y no hay pruebas de que esté allí.
+P: Con 3.479 metros, es difícil imaginar un entierro ahí arriba en el siglo XV.
+
+# soportujar|Soportújar, el pueblo que fabricó sus brujas|brujeria|exp|2009|Desde 2009|Soportújar|Granada|36.9281,-3.4053,e|Soportújar|brujas,mote,turismo|
+H: Hay una bruja en el escudo, brujas en las calles y ningún proceso que las explique.
+C: A los vecinos los llaman «brujos» desde siempre. Cada agosto, la Feria del Embrujo llena el pueblo de escobas y calderos.
+S: La feria empezó en 2009 como proyecto turístico. Según el artículo que hemos leído, no hay detrás una tradición de brujería, solo el mote de los habitantes. El escudo con la bruja se aprobó en 2014. Funciona muy bien, y conviene saber lo que es.
+P: Una leyenda con fecha de fabricación también puede ser divertida.
+
+# momia-galera|El guerrero de las trenzas de Galera|arqueologia|doc|-1500|Edad del Bronce|Galera|Granada|37.7430,-2.5600,z|El Castellón Alto|momia,argárico,niño|
+H: Conserva la barba y el peinado: dos trenzas y una coleta.
+C: En una tumba sellada del Castellón Alto aparecieron un hombre de menos de treinta años y un niño de unos cuatro. El pelo, la piel y la ropa se habían momificado de forma natural.
+S: El niño murió antes. Lo sacaron de su primera tumba para enterrarlo con el adulto. Con ellos había un hacha con el mango de encina y cuatro vasijas. Llamarlo «guerrero» es una suposición por las armas.
+P: ¿Padre e hijo? La ficha del yacimiento no lo asegura.
+
+# diosa-galera|La diosa que ya era antigua|arqueologia|doc|-600|Siglo VII a. C.|Galera|Granada|37.7440,-2.5450,z|Dama de Galera|astarté,alabastro,íberos|
+H: La enterraron con alguien dos siglos después de hacerla.
+C: Es una mujer de alabastro sentada entre dos esfinges. Sostiene un cuenco y por dos agujeros del pecho le caía un líquido. Mide apenas dieciocho centímetros. Apareció en 1916 en la tumba 20 de la necrópolis ibérica de Tútugi.
+S: Muy probablemente es fenicia, del siglo VII a. C., y la tumba es del siglo V. Alguien la conservó durante generaciones. Probablemente representa a Astarté. Hoy está en el Museo Arqueológico Nacional.
+P: ¿Qué objeto tuyo merecería durar doscientos años?
+
+# murcielagos-albunol|Las sandalias más antiguas de Europa|arqueologia|doc|-7500|Hace 9.500 años|Albuñol|Granada|36.7914,-3.2033,z|Albuñol|cueva,cestos,momias,esparto|https://www.smithsonianmag.com/smart-news/archaeologists-uncover-9500-year-old-woven-baskets-and-europes-oldest-sandals-180983001/=Las cestas y sandalias de la cueva de los Murciélagos (Smithsonian, 2023)
+H: Buscaban guano y plomo. Encontraron muertos, cestas y sandalias.
+C: En 1857 unos mineros abrieron una galería de la cueva de los Murciélagos. Había cuerpos medio momificados, cestos y herramientas. Parte se quemó o se tiró, y algunas cestas acabaron en casas del pueblo.
+S: Manuel de Góngora pudo salvar lo que quedaba y lo publicó en 1868. En 2023 un estudio dató 76 objetos: algunas cestas tienen unos 9.500 años, y las sandalias de esparto, unos 6.200. Son las más antiguas que se conocen en Europa.
+P: ¿Cuánto se perdió antes de que alguien preguntara?

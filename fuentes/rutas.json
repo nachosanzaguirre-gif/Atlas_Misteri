@@ -925,5 +925,49 @@
    "milagro-fromista",
    "toros-carrion"
   ]
+ },
+ {
+  "id": "valladolid-reyes",
+  "t": "Presos y príncipes de Valladolid",
+  "ic": "castle",
+  "dias": 3,
+  "d": "Una fuga con cuerda, un conde encerrado por amor y un príncipe que salió por la ventana.",
+  "p": [
+   "cadena-felipe-ii",
+   "santa-espina",
+   "pedro-velez-uruena",
+   "rey-hornija",
+   "quema-medina",
+   "fuga-borgia"
+  ]
+ },
+ {
+  "id": "lleida-prodigios",
+  "t": "Reliquias y leyendas de Lleida",
+  "ic": "church",
+  "dias": 3,
+  "d": "Una gota de sangre, un pañal perdido y un burro en el campanario.",
+  "p": [
+   "santo-panal",
+   "vilars-arbeca",
+   "misterio-cervera",
+   "virgen-claustro-solsona",
+   "burro-solsona"
+  ]
+ },
+ {
+  "id": "granada-huesos",
+  "t": "Huesos y tesoros de Granada",
+  "ic": "gem",
+  "dias": 4,
+  "d": "De la calavera que robaron los franceses a las sandalias más antiguas de Europa.",
+  "p": [
+   "craneo-gran-capitan",
+   "esperandola-cielo",
+   "soportujar",
+   "murcielagos-albunol",
+   "momia-galera",
+   "diosa-galera"
+  ]
  }
 ]
