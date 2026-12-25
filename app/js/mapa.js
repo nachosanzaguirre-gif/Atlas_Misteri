@@ -64,7 +64,7 @@ export function trazar({ l = [], m = [] }, paradas = false) {
   m.forEach((p, n) => L.marker([p[0], p[1]], { interactive: paradas, zIndexOffset: 800, icon: L.divIcon({ className: "parada", html: paradas ? `<i>${n + 1}</i>` : `<i class="pt"></i><span>${esc(p[2])}</span>`, iconSize: [26, 26] }) })
     .on("click", () => { if (paradas) location.hash = `#/caso/${p[3]}`; }).addTo(extra));
   const pts = [...l.flatMap((x) => x.p), ...m.map((p) => [p[0], p[1]])];
-  if (pts.length) encuadrar(pts, 11);
+  if (pts.length) encuadrar(pts, 15);
 }
 export const borrarTrazo = () => extra?.clearLayers();
 let aro;
