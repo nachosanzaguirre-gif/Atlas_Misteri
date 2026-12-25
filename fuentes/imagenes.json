@@ -400,22 +400,13 @@
 ],
 "madrid-1968": [
 {
-"f": "Picture taken at aprox. 100,000 feet above Oregon by Justin Hamel and Chris Thompson.jpg",
-"w": 800,
-"h": 600,
-"a": "Justinhamel",
-"l": "Public domain",
-"p": "Fotografía tomada aproximadamente a 30 km sobre Oregón, Estados Unidos, con un globo meteorológico de 1500 gramos",
-"ctx": 1
-},
-{
-"f": "Kittinger-jump.jpg",
-"w": 1417,
-"h": 1800,
-"a": "U.S. Air Force/Volkmar Wentzel",
-"l": "Public domain",
-"p": "Joe Kittinger saltando desde la góndola del Excelsior III.",
-"ctx": 1
+"f": "Lançamento do Balão Estratosférico do Projeto Estratos no antigo Thermas de Pitangueiras. A sonda foi batizada de Estratolab 3 subiu 28 km até a estratosfera, registrando a temperatura mínima de - panoramio (1).jpg",
+"w": 4608,
+"h": 3456,
+"a": "MARCO AURÉLIO ESPARZ…",
+"l": "CC BY-SA 3.0",
+"p": "La Tierra vista desde un globo estratosférico moderno, a unos 28 km. Imagen de ejemplo.",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
 },
 {
 "f": "ATIC launch.jpg",
@@ -423,7 +414,7 @@
 "h": 981,
 "a": "NASA",
 "l": "Public domain",
-"p": "Lanzamiento del globo-experimento ATIC (Advanced Thin Ionization Calorimeter) para detectar rayos cósmicos sobre la Antártida.",
+"p": "Lanzamiento de un globo experimental, imagen de ejemplo.",
 "ctx": 1
 }
 ],
@@ -25109,6 +25100,658 @@
 "l": "CC BY-SA 3.0",
 "p": "Tejo de Bermiego.",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"villalon-1968": [
+{
+"f": "Villalon de Campos rollo y ayuntamiento lou.jpg",
+"w": 1656,
+"h": 1355,
+"a": "Lourdes Cardenal",
+"l": "CC BY-SA 3.0",
+"p": "Rollo jurisdiccional situado en la plaza principal de Villalón de Campos que es un municipio de la provincia de Valladolid, España. Obra gótica del siglo XVI. Al fondo se ve el Ayu",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Fundación Joaquín Díaz - Vista panorámica - Villalón de Campos (Valladolid).jpg",
+"w": 750,
+"h": 489,
+"a": "Fundación Joaquín Díaz / Cayetano Enríquez",
+"l": "CC BY-SA 3.0",
+"p": "Calle de Villalón",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"garrobo-1968": [
+{
+"f": "Ayuntamiento El Garrobo.jpg",
+"w": 4896,
+"h": 3672,
+"a": "Ed.Kruit",
+"l": "CC BY-SA 4.0",
+"p": "El Garrobo",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"sacedon-1969": [
+{
+"f": "Vista parcial de Sacedón.jpg",
+"w": 1361,
+"h": 906,
+"a": "Miguel Angel Villar (areaturistica) at flickr.com",
+"l": "CC BY-SA 2.0",
+"p": "Vista parcial de Sacedón, Guadalajara.",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0"
+},
+{
+"f": "20250511 SACEDON (8)-1.jpg",
+"w": 9000,
+"h": 6000,
+"a": "L. Vadillo - MaLéPhotoSpain",
+"l": "CC BY-SA 4.0",
+"p": "Fachada del ayuntamiento",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"becerrea-1969": [
+{
+"f": "Puente de Cruzul, en Becerreá (Lugo, España).jpg",
+"w": 6000,
+"h": 3379,
+"a": "Estevoaei",
+"l": "CC BY-SA 4.0",
+"p": "Ponte Cruzul, Becerreá, tramo vello da estrada N-VI",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"lanzarote-1985": [
+{
+"f": "Playa Blanca Town Promenade and Beach 01.JPG",
+"w": 1782,
+"h": 1325,
+"a": "Jahunteruk de Wikipedia en inglés",
+"l": "Public domain",
+"p": "John Hunter own photograph"
+},
+{
+"f": "Lanzarote Castillo de las Coloradas R02.jpg",
+"w": 3812,
+"h": 2720,
+"a": "Marc Ryckaert",
+"l": "CC BY 3.0",
+"p": "Torre de las Coloradas o del Águila.",
+"lu": "https://creativecommons.org/licenses/by/3.0"
+}
+],
+"sagunto-1968": [
+{
+"f": "Sobelair Caravelle Volpati-1.jpg",
+"w": 1024,
+"h": 685,
+"a": "Christian Volpati",
+"l": "GFDL 1.2",
+"p": "Un avión Caravelle, el modelo del vuelo 249. Este es de otra compañía.",
+"lu": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+}
+],
+"san-javier-1965": [
+{
+"f": "Academia General del Aire.JPG",
+"w": 3072,
+"h": 2304,
+"a": "El'murciano",
+"l": "CC BY-SA 4.0",
+"p": "Entrada de la Academia General del Aire",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "San Javier Airport, Murcia, Spain, 15 Sept. 2011.jpg",
+"w": 3906,
+"h": 2406,
+"a": "Phillip Capper from Wellington, New Zealand",
+"l": "CC BY 2.0",
+"p": "Aeropuerto de San Javier",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+}
+],
+"la-linea-1968": [
+{
+"f": "Vistas de La Línea de la Concepción.jpg",
+"w": 4432,
+"h": 2494,
+"a": "Asantos6891",
+"l": "CC BY-SA 4.0",
+"p": "Vistas de La Línea de la Concepción desde lo alto del Peñón de Gibraltar. Vistas de las dos playas, poniente y levante, y al fondo Sierra Carbonera",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Rock of Gibraltar from the Spanish side of the frontier.jpg",
+"w": 2304,
+"h": 1728,
+"a": "UKWiki de Wikipedia en inglés",
+"l": "Public domain",
+"p": "Paso fronterizo a Gibraltar"
+}
+],
+"canarias-1979": [
+{
+"f": "UGM-73 Poseidon C-3.jpg",
+"w": 584,
+"h": 816,
+"a": "DesconocidoUnknown author",
+"l": "Public domain",
+"p": "Lanzamiento de un misil Poseidón, imagen de ejemplo."
+},
+{
+"f": "Poseidon-c3.jpg",
+"w": 557,
+"h": 712,
+"a": "Autor no indicado",
+"l": "Public domain",
+"p": "Misil Poseidón."
+}
+],
+"spantax-1968": [
+{
+"f": "Spantax CV-990 at Basle - June 1976.jpg",
+"w": 1024,
+"h": 681,
+"a": "Eduard Marmet",
+"l": "CC BY-SA 3.0",
+"p": "Otro avión de Spantax. El del caso era un Fokker.",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Beech18-spantax.jpg",
+"w": 3264,
+"h": 2448,
+"a": "Mdiagom",
+"l": "Public domain",
+"p": "Avión Beechcraft 18 de Spantax perteneciente a la Fundación Infante de Orleans"
+}
+],
+"elcano-1976": [
+{
+"f": "Elcano na ría de Pontevedra.JPG",
+"w": 2592,
+"h": 1944,
+"a": "Bene Riobó",
+"l": "CC BY-SA 2.5",
+"p": "El Juan Sebastián de Elcano, buque escuela de la Armada española, en la ría de Pontevedra (Galicia)",
+"lu": "https://creativecommons.org/licenses/by-sa/2.5"
+},
+{
+"f": "StateLibQld 1 143475 Juan Sebastian de Elcano (ship).jpg",
+"w": 1000,
+"h": 605,
+"a": "DesconocidoUnknown author",
+"l": "Public domain",
+"p": "El Juan Sebastián Elcano en Queensland"
+},
+{
+"f": "Spanish tallship2.jpg",
+"w": 1024,
+"h": 768,
+"a": "Autor no indicado",
+"l": "CC BY-SA 2.0",
+"p": "Vista del Elcano desde popa en el puerto de Vigo.",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0"
+}
+],
+"radar-1980": [],
+"alicante-1981": [],
+"vinaros-1983": [
+{
+"f": "Port de Vinaròs.jpg",
+"w": 4272,
+"h": 2848,
+"a": "Paula Edo",
+"l": "CC BY-SA 3.0 es",
+"p": "Vista parcial del puerto de Vinaroz",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+},
+{
+"f": "Ajuntament de Vinaròs 01.jpg",
+"w": 3052,
+"h": 4069,
+"a": "Jordi Gili",
+"l": "CC BY-SA 4.0",
+"p": "La casa consistorial, sede del Ayuntamiento de Vinaroz",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"burgos-1970": [],
+"zubialde": [],
+"almonlligar": [
+{
+"f": "Hermanos Franco.jpg",
+"w": 1119,
+"h": 630,
+"a": "DesconocidoUnknown author",
+"l": "Public domain",
+"p": "Francisco, Pilar y Ramón Franco (El Ferrol, hacia 1906)."
+}
+],
+"falso-batallador": [
+{
+"f": "Castillo de Montearagón.jpg",
+"w": 1600,
+"h": 1067,
+"a": "Danybum",
+"l": "Public domain",
+"p": "Castillo de Montearagón"
+},
+{
+"f": "Estatua de Alfonso I de Aragón.jpg",
+"w": 1260,
+"h": 1992,
+"a": "derivative work: Escarlati (talk) Papiroflexia_Commons_021.jpg: User:Archivaldo",
+"l": "Public domain",
+"p": "Estatua de Alfonso I El Batallador en el Parque Grande José Antonio Labordeta de Zaragoza."
+},
+{
+"f": "Dinero Alfonso I el Batallador (theBattler).jpg",
+"w": 800,
+"h": 396,
+"a": "Autor no indicado",
+"l": "Public domain",
+"p": "Dinero castellano acuñado en Toledo durante el reinado de Alfonso el Batallador."
+},
+{
+"f": "Ramiro I y Sancho Ramírez (1100-1145).jpeg",
+"w": 582,
+"h": 788,
+"a": "AnónimoUnknown author",
+"l": "Public domain",
+"p": "Miniatura de la primera mitad del siglo XII que representa, barbado, a Ramiro I de Aragón e imberbe a su hijo Sancho Ramírez, fundadores de la Casa Real de Aragón."
+}
+],
+"votos-san-millan": [
+{
+"f": "Monasterio de Suso (2).jpg",
+"w": 3248,
+"h": 2434,
+"a": "aherrero",
+"l": "CC BY 2.0",
+"p": "Los orígenes del Monasterio de Suso hay que explicarlos necesariamente a partir de la vida del santo Millán. Es el santo el que da nombre al valle y al pueblo, a las devociones y a",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+},
+{
+"f": "Cenotafio.04.jpg",
+"w": 800,
+"h": 401,
+"a": "Rafael Nieto",
+"l": "Public domain",
+"p": "Cenotafio de San Millán, siglo XII"
+},
+{
+"f": "B Escorial 29.jpg",
+"w": 1664,
+"h": 1822,
+"a": "anónimo",
+"l": "Public domain",
+"p": "Manuscrito conservado en El Escorial procedente del scriptorium de Suso"
+}
+],
+"forum-filatelico": [
+{
+"f": "Forum Afinsa.jpg",
+"w": 1280,
+"h": 960,
+"a": "ADICAE",
+"l": "CC BY 2.0",
+"p": "Protestas por el fraude de Fórum Filatélico y Afinsa.",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+}
+],
+"carta-constantinopla": [
+{
+"f": "Juan Martínez Silíceo (cropped).JPG",
+"w": 449,
+"h": 656,
+"a": "Francisco Comontes",
+"l": "Public domain",
+"p": "Retrato de Juan Martínez Silíceo, arzobispo de Toledo, por Francisco de Comontes."
+}
+],
+"gnomo-girona": [
+{
+"f": "Aerea estany de banyoles.png",
+"w": 2362,
+"h": 1523,
+"a": "Autor no indicado",
+"l": "CC BY 2.5",
+"p": "El lago de Banyoles, cerca de donde se situó la historia.",
+"lu": "https://creativecommons.org/licenses/by/2.5"
+}
+],
+"claustro-palamos": [
+{
+"f": "Claustre de Palamós (04).JPG",
+"w": 3456,
+"h": 2592,
+"a": "Dani Chicano",
+"l": "CC BY-SA 3.0",
+"p": "Claustre romànic del Mas del Vent de Palamós",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Claustre de Palamós (07).JPG",
+"w": 3456,
+"h": 2592,
+"a": "Dani Chicano",
+"l": "CC BY-SA 3.0",
+"p": "El claustro en su ubicación actual, cerca una piscina de la finca privada.",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Claustre de Palamós (05).JPG",
+"w": 3456,
+"h": 2592,
+"a": "Dani Chicano",
+"l": "CC BY-SA 3.0",
+"p": "Capitel del claustro de Palamós.",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Claustre de Palamós (06).JPG",
+"w": 3456,
+"h": 2592,
+"a": "Dani Chicano",
+"l": "CC BY-SA 3.0",
+"p": "Capitel.",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"boac-777": [
+{
+"f": "G-AGBD(PH-ARB Buizerd).jpeg",
+"w": 899,
+"h": 713,
+"a": "Photographer not identified, so UK Copyright contended to have lapsed 50 years after publi",
+"l": "Public domain",
+"p": "El avión del vuelo 777 con sus colores de antes de la guerra, según la ficha de la foto."
+}
+],
+"walter-benjamin": [
+{
+"f": "Walter Benjamin vers 1928.jpg",
+"w": 750,
+"h": 907,
+"a": "Photo d'identité sans auteur, 1928",
+"l": "Public domain",
+"p": "Walter Benjamin en 1928"
+},
+{
+"f": "Walter Benjamin. Passagen (Port-Bou).jpg",
+"w": 3543,
+"h": 2362,
+"a": "Francisco Peralta Torrejón",
+"l": "CC BY-SA 4.0",
+"p": "Monumento a los pasajes de Portbou",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Letrero de Dani Karavan.jpg",
+"w": 3120,
+"h": 3120,
+"a": "ArtMediterranean",
+"l": "CC BY-SA 4.0",
+"p": "Letrero de Dani Karavan anuciando el Memorial Walter Benjamin",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"topo-mijas": [
+{
+"f": "Mijas panoramica (cropped).jpg",
+"w": 1289,
+"h": 500,
+"a": "Alessandro Vecchi",
+"l": "CC BY-SA 4.0",
+"p": "Panorama from Mijas",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Mijas 10.jpg",
+"w": 3477,
+"h": 2609,
+"a": "Olaf Tausch",
+"l": "CC BY 3.0",
+"p": "Calle Cristobal Alarcon de Mijas (Costa del Sol, provincia de Málaga, Andalucía).",
+"lu": "https://creativecommons.org/licenses/by/3.0"
+},
+{
+"f": "VISTAS DESDE \"EL MURO\".jpg",
+"w": 3813,
+"h": 2672,
+"a": "FELIPE CRESPO",
+"l": "CC0",
+"p": "C/ Muro",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+}
+],
+"topos-benaque": [
+{
+"f": "Benaque.jpg",
+"w": 2000,
+"h": 1324,
+"a": "Zangarreon",
+"l": "CC BY-SA 4.0",
+"p": "Benaque",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"submarino-b5": [
+{
+"f": "Submarinos clase B y el buque de apoyo Kanguro en la bahía de Pasajes (1922).jpg",
+"w": 1024,
+"h": 649,
+"a": "Ricardo Martín",
+"l": "CC BY 3.0",
+"p": "Submarinos de la clase B y su buque de apoyo.",
+"lu": "https://creativecommons.org/licenses/by/3.0"
+},
+{
+"f": "US Navy F-Class Plans-1 1910.jpg",
+"w": 1200,
+"h": 780,
+"a": "Autor no indicado",
+"l": "Public domain",
+"p": "Esquema submarino Holland clase F."
+}
+],
+"dc3-1980": [
+{
+"f": "Douglas DC-3, SE-CFP.jpg",
+"w": 1148,
+"h": 804,
+"a": "Towpilot",
+"l": "CC BY-SA 3.0",
+"p": "Un DC-3, el mismo modelo. No es el avión desaparecido.",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+},
+{
+"f": "DC 3 (2).JPG",
+"w": 3456,
+"h": 2304,
+"a": "No se ha podido leer automáticamente información sobre el autor; se asume que es SoAres (s",
+"l": "CC BY-SA 2.5",
+"p": "Un C-47, la versión militar del DC-3.",
+"lu": "https://creativecommons.org/licenses/by-sa/2.5"
+}
+],
+"general-chanzy": [
+{
+"f": "Touche à tout 1910 Le Général-Chanzy prenant le large.jpg",
+"w": 6648,
+"h": 4755,
+"a": "Maurice-Louis Branger",
+"l": "Public domain",
+"p": "Touche à tout 1910 1er semestre p. 288 Le Général-Chanzy prenant le large"
+},
+{
+"f": "Punta Nati Lighthouse (37377399362).jpg",
+"w": 3086,
+"h": 2318,
+"a": "Ben Salter from Wales",
+"l": "CC BY 2.0",
+"p": "Punta Nati Lighthouse",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+},
+{
+"f": "E4 Búnquers i far de la punta d'en Nati (Ciutadella).JPG",
+"w": 2592,
+"h": 1944,
+"a": "Enric",
+"l": "CC BY-SA 4.0",
+"p": "El faro situado entre dos búnqueres de la guerra civil española",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"lamoriciere": [
+{
+"f": "Photo du paquebot Lamoricière.jpg",
+"w": 773,
+"h": 497,
+"a": "Collection agence Adhémar",
+"l": "CC BY-SA 4.0",
+"p": "paquebot Lamoricière de la Compagnie Générale Transatlantique",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Carte de la mer Méditerranée Lamoricière.png",
+"w": 1150,
+"h": 550,
+"a": "User:Mélomène",
+"l": "CC BY-SA 3.0",
+"p": "Mapa con una flecha roja indicando la zona aproximada en la que el Lamoricière se hundió (en francés).",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"la-herradura-1562": [
+{
+"f": "La bahía de La Herradura desde Los Cármenes del Mar - panoramio.jpg",
+"w": 2272,
+"h": 1704,
+"a": "jlpino",
+"l": "CC BY 3.0",
+"p": "La bahía de La Herradura desde la urbanización de los Cármenes del Mar.",
+"lu": "https://creativecommons.org/licenses/by/3.0"
+},
+{
+"f": "La Herradura, en Almuñécar (Granada, España).jpg",
+"w": 4735,
+"h": 2665,
+"a": "kallerna",
+"l": "CC BY-SA 4.0",
+"p": "La Herradura",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "CASTILLO DE LA HERRADURA 2.jpg",
+"w": 1200,
+"h": 1600,
+"a": "Robertabranco",
+"l": "CC BY-SA 4.0",
+"p": "El castillo de La Herradura.",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"gneisenau": [
+{
+"f": "Kreuzerfregatte-Gneisenau.jpg",
+"w": 1653,
+"h": 1149,
+"a": "DesconocidoUnknown author",
+"l": "Public domain",
+"p": "German corvette Gneisenau (1880-1900)"
+},
+{
+"f": "Naufragio de la fragata Gneisenau en Málaga.jpg",
+"w": 709,
+"h": 428,
+"a": "MTGarcia",
+"l": "CC BY-SA 4.0",
+"p": "Anónimo. Naufragio de la fragata alemana SMS Gneisenau junto al puerto de Málaga. Gelatinobromuro. año 1900.",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Commander Kretschmann and Richard Prufer's Graves.jpg",
+"w": 4000,
+"h": 3000,
+"a": "Daniel Capilla",
+"l": "CC BY-SA 4.0",
+"p": "Tumbas del comandante Kretschmann (izquierda) y del jefe de máquinas Richard Prufer (derecha), tripulantes ambos del SMS Gneisenau, en el cementerio inglés de Málaga",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"corona-suintila": [
+{
+"f": "Corona de Suintila - Lámina cromolitografiada - 1874.jpg",
+"w": 698,
+"h": 1050,
+"a": "Francisco Aznar García",
+"l": "Public domain",
+"p": "Lámina cromolitografiada de 1874 en la que se aprecian (identificadas con el número I) la corona de Suintila (centro) y su cruz colgante (en la esquina superior izquierda)"
+},
+{
+"f": "Suithila crown.jpg",
+"w": 453,
+"h": 571,
+"a": "Anonimous",
+"l": "Public domain",
+"p": "La corona de Suintila en una fotografía anterior al robo de 1921."
+},
+{
+"f": "Registrum gregorii, san gregorio magno ispirato dalla colomba, 983 miniatura, treviri stadtbiblithek, 19,8x27 cm.jpg",
+"w": 951,
+"h": 1293,
+"a": "Meister des Registrum Gregorii.",
+"l": "Public domain",
+"p": "Representación de una corona votiva en un manuscrito medieval, colgando del centro de un arco y suspendida sobre la cabeza del papa san Gregorio Magno"
+}
+],
+"cruz-alfonso-iii": [
+{
+"f": "Cruz de Alfonso III - anverso.jpg",
+"w": 2929,
+"h": 3117,
+"a": "Hauser y Menet",
+"l": "Public domain",
+"p": "Anverso de la Cruz de Alfonso III. Fototipia de Hauser y Menet, 1906"
+},
+{
+"f": "Cruz de Alfonso III - reverso.jpg",
+"w": 2931,
+"h": 3118,
+"a": "Hauser y Menet",
+"l": "Public domain",
+"p": "Reverso de la Cruz de Alfonso III. Fototipia de Hauser y Menet, 1906"
+},
+{
+"f": "Oviedo - Catedral, Camara Santa 01.jpg",
+"w": 1170,
+"h": 1509,
+"a": "Zarateman",
+"l": "CC BY-SA 3.0 es",
+"p": "Cruz de los Ángeles de la catedral de Oviedo. Fue el modelo de la Cruz de Alfonso III.",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+},
+{
+"f": "Cruz de Alfonso III - medallón central del anverso.jpg",
+"w": 2201,
+"h": 2808,
+"a": "Hauser y Menet",
+"l": "Public domain",
+"p": "Medallón central del anverso de la Cruz de Alfonso III. Fototipia de Hauser y Menet, 1906"
+},
+{
+"f": "Cruz de Alfonso III - medallón central del reverso.jpg",
+"w": 2209,
+"h": 2814,
+"a": "Hauser y Menet",
+"l": "Public domain",
+"p": "Medallón central del reverso de la Cruz de Alfonso III. Fototipia de Hauser y Menet, 1906"
 }
 ]
 }

@@ -691,5 +691,49 @@
    "terremoto-1884",
    "maremoto-cadiz"
   ]
+ },
+ {
+  "id": "ovnis-1968",
+  "t": "1968, el año de los expedientes",
+  "ic": "orbit",
+  "dias": "6 días",
+  "d": "El Ejército del Aire abrió un expediente detrás de otro. Unos eran globos franceses y otros siguen sin datos para saberlo.",
+  "p": [
+   "globos-1968",
+   "madrid-1968",
+   "la-linea-1968",
+   "sagunto-1968",
+   "castellbisbal-ovni",
+   "constantina-ovni",
+   "puente-almuhey",
+   "villalon-1968",
+   "garrobo-1968"
+  ]
+ },
+ {
+  "id": "misiles-canarias",
+  "t": "Los misiles que parecían ovnis",
+  "ic": "rocket",
+  "dias": "3 días",
+  "d": "Tres casos de luces enormes en Canarias y una explicación que llegó años más tarde, desde un submarino.",
+  "p": [
+   "galdar",
+   "elcano-1976",
+   "canarias-1979"
+  ]
+ },
+ {
+  "id": "naufragios-sur",
+  "t": "Naufragios del sur",
+  "ic": "compass",
+  "dias": "4 días",
+  "d": "Galeras, corbetas y submarinos entre Estepona y Cabo de Palos.",
+  "p": [
+   "submarino-b5",
+   "gneisenau",
+   "submarino-c3",
+   "la-herradura-1562",
+   "sirio"
+  ]
  }
 ]
