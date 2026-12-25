@@ -1,0 +1,280 @@
+# timo-estampita|El timo de la estampita y el tocomocho|fraudes|fra|1910|Desde la década de 1910|Madrid|Madrid|40.4169,-3.7033,z|Timo de la estampita|timo,lotería,picaresca|https://es.wikipedia.org/wiki/Tocomocho=Wikipedia: Tocomocho
+H: Un «tonto» con un sobre lleno de billetes, un «listo» que propone engañarlo y un primo que cree estar del lado bueno.
+C: El tonto piensa que los billetes son estampitas. El listo convence al paseante de comprárselos entre los dos por poco dinero. Cuando el primo abre el sobre, dentro hay recortes de periódico.
+S: La invención se atribuye a un tal Julián Delgado, en la década de 1910, sin más detalles sobre él. El sobre bueno se cambia por otro idéntico mientras el listo enseña cómo guardarlo. El tocomocho usa el mismo mecanismo con un billete de lotería que parece premiado. No hemos encontrado un lugar de origen, así que la ficha se sitúa en Madrid solo como referencia.
+P: La víctima acepta porque cree que el engañado va a ser otro. ¿Lo contarías en comisaría?
+# prisionero-espanol|El timo del prisionero español|fraudes|fra|1894|Siglos XIX y XX|Barcelona|Barcelona|41.3825,2.1769,z||timo,cartas,tesoro|https://en.wikipedia.org/wiki/Spanish_Prisoner=Wikipedia (en inglés): Spanish Prisoner;https://www.que.es/2026/06/11/timo-prisionero-espanol-primer-fraude-global/=Qué.es (2026): historia del timo;https://www.xataka.com/historia-tecnologica/si-creias-que-el-timo-del-principe-nigeriano-nacio-con-internet-atento-a-sus-siglos-de-historia=Xataka: del prisionero español al príncipe nigeriano
+H: Antes del príncipe nigeriano hubo un preso español con un tesoro enterrado y mucha prisa por escribir cartas.
+C: Un caballero encerrado en una cárcel de España promete una fortuna, y a veces la mano de su hija, a quien adelante el dinero para sacarlo de allí.
+S: El preso no existe. Cada pago trae una dificultad nueva y otro pago. El francés Vidocq ya describía el engaño en sus memorias, a comienzos del siglo XIX. Según la prensa, en 1894 la policía desarticuló en Barcelona una banda que tenía preparadas 176 cartas para propietarios ingleses. Algunos autores llevan el origen hasta 1588, pero ese dato tiene poco apoyo.
+P: El mecanismo es el mismo que el de muchos correos de hoy. Solo ha cambiado el país del preso.
+# cuentas-gran-capitan|Las cuentas del Gran Capitán|leyendas|ley|1506|Finales de 1506|Montilla|Córdoba|37.5870,-4.6390,z|Cuentas del Gran Capitán|gran capitán,fernando el católico,nápoles|https://es.wikipedia.org/wiki/Gonzalo_Fernández_de_Córdoba=Wikipedia: Gonzalo Fernández de Córdoba
+H: El rey pide las facturas de la guerra. El general contesta: «En picos, palas y azadones, cien millones».
+C: Fernando el Católico exigió cuentas de la campaña de Nápoles. Gonzalo Fernández de Córdoba le presentó una lista disparatada: cien mil ducados en guantes, otra fortuna en campanas gastadas de tocar a victoria y cien millones por la paciencia de escuchar al rey.
+S: La lista que todos conocemos es una recomposición popular con añadidos de varias épocas, y Lope de Vega la llevó al teatro. Un cronista antiguo sí habla de un librillo de cuentas burlesco que hizo reír a todos. Para el historiador Rodríguez Villa, si el hecho no fue cierto, «mereció serlo». La escena ocurre en Nápoles. La situamos en Montilla, donde nació el Gran Capitán.
+P: ¿Quién sale ganando con la anécdota, el soldado o el rey que aguantó la broma?
+# garcia-riega|Los documentos del Colón gallego|historia|dis|1898|Conferencia de 1898|Pontevedra|Pontevedra|42.4310,-8.6440,z|Celso García de la Riega|colón,galicia,archivo|
+H: Un erudito de Pontevedra presenta papeles que hacen gallego a Colón. Muere, y poco después lo acusan de haberlos falsificado. Un siglo más tarde, el laboratorio le quita parte de la culpa.
+C: Celso García de la Riega encontró el apellido Colón en documentos antiguos de Pontevedra. Para él, el almirante era gallego.
+S: Expuso su teoría en Madrid en 1898. En 1914 Manuel Serrano y Sanz declaró manipulados los documentos. Eladio Oviedo Arce llegó a lo mismo en 1917, y la Real Academia de la Historia lo respaldó en 1928. En 2013 los estudió el Instituto del Patrimonio Cultural de España. Según Wikipedia, concluyó que el papel y la tinta son del siglo XV y que García de la Riega repasó las letras gastadas sin cambiar lo que decían. Que hubiera vecinos llamados Colón en Pontevedra no demuestra que el almirante naciera allí.
+P: Repasar una letra para leerla mejor le costó la fama. ¿Qué habrías hecho tú con un papel medio borrado?
+# centon-epistolario|Las cartas del médico que nunca escribió|fraudes|fra|1640|Siglo XVII|Mérida|Badajoz|38.9160,-6.3437,z|Centón epistolario|cartas,literatura,nobleza|https://es.wikipedia.org/wiki/Juan_Antonio_de_Vera_y_Figueroa=Wikipedia: Juan Antonio de Vera, conde de la Roca
+H: Cartas del siglo XV llenas de noticias de la corte, y de paso, de los antepasados de quien las publicó.
+C: El bachiller Fernán Gómez de Cibdarreal, médico de Juan II, contó en ellas los sucesos de su tiempo. El libro se leyó durante generaciones como un testimonio de primera mano.
+S: Las escribió en el siglo XVII Juan Antonio de Vera, conde de la Roca, nacido en Mérida. Nadie vio nunca el original. Hasta Feijoo y Mayans creyeron en su autenticidad y achacaron los errores a retoques del conde para lucir a su familia. El filólogo colombiano Rufino José Cuervo cerró el caso al demostrar que aquella lengua no era del siglo XV.
+P: Una palabra que aún no existía delata más que un mal argumento.
+# avellaneda|¿Quién fue Avellaneda?|fraudes|abi|1614|1614|Tarragona|Tarragona|41.1189,1.2445,z|Alonso Fernández de Avellaneda|quijote,cervantes,seudónimo|
+H: Alguien se adelantó a Cervantes y publicó la segunda parte del Quijote. Cuatro siglos después no sabemos quién.
+C: El libro decía ser obra del licenciado Alonso Fernández de Avellaneda, natural de Tordesillas, e impreso en Tarragona. El prólogo insulta a Cervantes.
+S: El nombre es un seudónimo y el pie de imprenta es falso. Se han propuesto muchos autores. Martín de Riquer señaló al soldado aragonés Jerónimo de Pasamonte, que combatió en Lepanto como Cervantes, y Alfonso Martín Jiménez ha defendido esa pista. Otros la ven improbable por el estilo y prefieren a Pedro Liñán de Riaza o a los hermanos Argensola. Cervantes respondió en su propia segunda parte, publicada al año siguiente.
+P: ¿Tendríamos la segunda parte de Cervantes tal como es sin la provocación de Avellaneda?
+# matesa|El caso Matesa|fraudes|doc|1969|23 de julio de 1969|Pamplona|Navarra|42.8125,-1.6458,z|Caso Matesa|franquismo,telares,créditos|https://es.wikipedia.org/wiki/Juan_Vilá_Reyes=Wikipedia: Juan Vilá Reyes
+H: La empresa española que vendía telares a medio mundo. Muchos no tenían comprador.
+C: Matesa fabricaba en Pamplona un telar sin lanzadera capaz de tejer desde papel hasta fibra de vidrio. Llegó a ser una de las empresas más prósperas de los años sesenta.
+S: En julio de 1969 el director general de Aduanas, Víctor Castro Sanmartín, denunció a la empresa. Enviaba telares al extranjero sin haberlos vendido para cobrar créditos a la exportación: de 1.500 mandados a Argentina, solo 120 tenían comprador. Debía unos 10.000 millones de pesetas a un banco público. Su principal accionista, Juan Vilá Reyes, fue condenado, y Franco lo indultó en parte en 1971.
+P: La patente era francesa y el telar funcionaba. ¿Cuándo pasó un buen negocio a ser un fraude?
+# falsarios-totana|El Corro y el Rosao, falsarios de Totana|fraudes|fra|1880|Desde la década de 1880|Totana|Murcia|37.7690,-1.5020,z||arqueología,íberos,falsificación|https://revistas.uned.es/index.php/ETFI/article/download/32440/25334/90621=Carlos Espí Forcén (2022), Espacio, Tiempo y Forma, UNED (PDF)
+H: Enterraban vasijas recién hechas en un yacimiento de verdad y dejaban que el cliente las «descubriera».
+C: En Totana salían cerámicas prehistóricas, exvotos íberos y esculturas nunca vistas. Museos y coleccionistas compraban encantados.
+S: Francisco Serrano, «el Corro», y Bernardo Marín, «el Rosao», trabajaron juntos unos veinte años. Escondían sus piezas en La Bastida, un poblado real de la Edad del Bronce. Tras la aparición de la Dama de Elche se atrevieron con la escultura. Luis Siret desenmascaró algunas piezas y Pierre Paris los denunció en 1909. En los años sesenta, el museo de Murcia aún compró cuatro bronces suyos.
+P: Quedan obras suyas en colecciones. ¿Deberían exponerse como lo que son?
+# canto-altabizkar|El Canto de Altabizkar|fraudes|fra|1835|1835|Roncesvalles / Orreaga|Navarra|43.0200,-1.3240,z||roldán,vascos,poema|https://dialnet.unirioja.es/descarga/articulo/25940.pdf=Justo Gárate, sobre el estudio de Camille Pitollet (PDF)
+H: El poema vasco que cantaba la derrota de Roldán desde el lado de los vencedores. Tenía mil años menos de los que decía.
+C: Los montañeses que aplastaron a la retaguardia de Carlomagno en 778 habrían dejado un canto de guerra.
+S: Lo publicó en 1835, en París, Eugène Garay de Monglave, nacido en Bayona. No sabía vasco, y el texto en esa lengua se atribuye a un traductor, Louis Duhalde. Victor Hugo y César Cantú lo dieron por bueno. Antoine d'Abbadie destapó el engaño en 1859 y otros lo confirmaron después.
+P: La batalla ocurrió de verdad. Por eso el canto resultaba tan creíble.
+# buscapie|El Buscapié, un Cervantes de mercadillo|fraudes|fra|1848|Hacia 1848|Cádiz|Cádiz|36.5298,-6.2925,z|Adolfo de Castro|cervantes,quijote,cádiz|https://analescervantinos.revistas.csic.es/index.php/analescervantinos/article/download/546/529/648=Anales Cervantinos, CSIC (PDF);https://www.gutenberg.org/ebooks/64011=El Buscapié, texto completo en Proyecto Gutenberg
+H: Un joven erudito de Cádiz encuentra en un baratillo una obra perdida de Cervantes. La había escrito él.
+C: El Buscapié comentaba la primera parte del Quijote. Adolfo de Castro contó que el manuscrito venía de la biblioteca de un duque portugués.
+S: Castro imitó la lengua del Siglo de Oro con tanta habilidad que la obra se tradujo a varios idiomas y contó con el apoyo de cervantistas como Hartzenbusch. George Ticknor, Cayetano Alberto de la Barrera y Bartolomé José Gallardo vieron que era falsa. Castro respondió a Gallardo con una sátira y terminó por reconocer la autoría. Aun así, siguió apareciendo como apéndice en ediciones del Quijote hasta 1976.
+P: El texto está gratis en internet. ¿Notas que no es de Cervantes?
+# boades|El rector de Blanes que escribió dos siglos tarde|fraudes|fra|1673|Escrito entre 1672 y 1675|Blanes|Girona|41.6740,2.7930,z||cataluña,crónica,blanes|https://raco.cat/index.php/AnnalsGironins/article/download/53699/64133/64393=José M. Pons Guri: Roig y Jalpí y el prior de Meyà (PDF);https://ca.wikipedia.org/wiki/Bernat_Boades=Viquipèdia: Joan Gaspar Roig i Jalpí
+H: Una crónica catalana fechada en 1420. La compuso un fraile en tiempos de Carlos II.
+C: Bernat Boades, rector de Blanes, habría escrito el Llibre de feyts d'armes de Catalunya, con las hazañas del país y de su villa.
+S: El autor fue fray Joan Gaspar Roig i Jalpí, natural de Blanes, que quería engrandecer su pueblo. Giménez Soler sospechó en torno a 1930, y Miquel Coll i Alentorn aportó en 1948 argumentos que se consideran decisivos. Martín de Riquer llegó a conclusiones parecidas.
+P: El falsario fue nombrado cronista real en 1673. Conocía muy bien el oficio que imitaba.
+# sarcofago-tarragona|El sarcófago egipcio de Tarragona|fraudes|fra|1850|9 de marzo de 1850|Tarragona|Tarragona|41.1090,1.2440,z||egipto,hércules,falsificación|https://archive.archaeology.org/online/features/hoaxes/tarragona.html=Archaeology Magazine: el sarcófago de Tarragona (en inglés);https://www.ub.edu/ipoa/wp-content/uploads/2026/11/262Rodriguez-Andrea.pdf=Andrea Rodríguez Valls (2026), Aula Orientalis (PDF)
+H: Hércules, un dios con cabeza de elefante y una procesión llegada de Egipto, en una tumba hallada en las obras del puerto.
+C: Unos canteros rompieron un sarcófago de mármol antes de ver que estaba grabado. El erudito Buenaventura Hernández Sanahuja reunió los trozos y vio en ellos a colonos egipcios que habían poblado Tarragona.
+S: En 1862 Emil Hübner lo rechazó como un engaño evidente. Todavía en 1916 un investigador publicó un fragmento como tablilla fenicia, y en 1921 Pierre Paris lo llamó parodia infantil del arte egipcio. No se sabe quién lo hizo. Se ha sospechado del propio Hernández Sanahuja, sin pruebas concluyentes.
+P: Tarragona tenía restos romanos de sobra. ¿Por qué hacía falta un pasado egipcio?
+# reace|El caso Reace: cuatro mil toneladas de aceite|fraudes|doc|1972|25 de marzo de 1972|Vigo|Pontevedra|42.2470,-8.7030,z|Caso Reace|franquismo,aceite,redondela,sensible|
+H: El Estado va a recoger su aceite a unos depósitos precintados en Vigo. Faltan más de cuatro millones de kilos.
+C: En el consejo de administración figuraba Nicolás Franco, hermano del dictador. Varias muertes de personas relacionadas con el caso alimentaron la sospecha de que alguien callaba bocas.
+S: Reace guardaba aceite público y lo vendía por su cuenta, confiando en que nadie lo reclamaría todo a la vez. Su presidente, Isidro Suárez, fue detenido en un tren tras arrojar por la ventanilla un paquete de dinero. El gerente que denunció el fraude apareció muerto en Sevilla con su mujer y una hija en septiembre de 1972. Dejó cartas en las que hablaba de suicidio, aunque algunos lo pusieron en duda. El juicio empezó en Pontevedra en octubre de 1974. Rodrigo Alonso Fariña, fundador de la empresa, fue condenado a doce años. Suárez ya había muerto en prisión, según la versión oficial por una fuga de gas.
+P: El fraude quedó probado. Las dudas se quedaron en las muertes.
+# lupian-zapata|El falsario que horneaba pergaminos|fraudes|fra|1642|Mediados del siglo XVII|Burgos|Burgos|42.3407,-3.7044,z|Antonio Lupián Zapata|archivo,cronicón,ibiza|
+H: ¿Hace falta un documento antiguo? Se escribe uno y se mete en el horno.
+C: Antonio Lupián Zapata descubría lo que otros buscaban en vano: crónicas del siglo IX, concordias entre abades, lápidas fundacionales. Se presentaba como cronista de Felipe IV.
+S: Ningún documento confirma ese título. Según José Godoy Alcántara, fue archivero de la catedral de Burgos y lo expulsaron. Calentaba los pergaminos para que parecieran viejos. Entre sus invenciones está el cronicón de Hauberto, y contó con el apoyo del benedictino Gregorio de Argaiz, que gozaba de crédito. Acabó en la catedral de Ibiza, donde también fabricó genealogías. Murió allí en 1667.
+P: ¿Cuántas historias locales siguen apoyándose en un papel horneado?
+# encubierto|El Encubierto, rey secreto de Xàtiva|historia|dis|1522|21 de marzo a 18 de mayo de 1522|Xàtiva|Valencia|38.9893,-0.5180,z|Germanías|germanías,impostor,profecía|https://en.wikipedia.org/wiki/L%27Encobert=Wikipedia (en inglés): L'Encobert;https://ca.wikipedia.org/wiki/L%27Encobert=Viquipèdia: L'Encobert
+H: Un desconocido sube a predicar en la plaza y dice ser nieto de los Reyes Católicos.
+C: Contó que era hijo del príncipe Juan, que lo habían quitado de en medio al nacer y que una pastora lo crio en Gibraltar. Dios lo enviaba a salvar a los agermanados.
+S: Reavivó una revuelta que ya estaba casi vencida, con Xàtiva y Alzira como bases. Obligó a bautizarse a los musulmanes de la zona. Lo mataron en Burjassot el 18 de mayo de 1522 y la Inquisición lo juzgó después de muerto. Sobre su nombre no hay acuerdo: unos lo llaman Antonio Navarro, otros Juan de Bilbao o Enrique Manrique de Ribera. Casi todo lo que sabemos lo escribieron sus enemigos.
+P: Tras su muerte salieron nuevos Encubiertos. ¿Qué necesitaba creer aquella gente?
+# globos-1968|Los globos de mayo de 1968|ovni|exp|1968|13-17 de mayo de 1968|Lleida|Lleida|41.6176,0.6200,z||ejército del aire,globo,cazas|https://www.ufoscans.com/1968-05-17-avistamiento-en-lerida/=Expediente del 17 de mayo de 1968 (Lérida);https://www.ufoscans.com/1968-05-15-avistamiento-en-madrid-barcelona/=Expediente de mayo de 1968 (Madrid-Barcelona)
+H: Cazas en el aire, radares en alerta y un objeto metálico a más de veinte mil metros.
+C: Durante varios días de mayo, pilotos de Iberia y otros testigos vieron cuerpos brillantes en forma de tetraedro sobre el centro y el nordeste de España. El día 17, dos cazas salieron a buscar uno sobre Lérida.
+S: Los expedientes del Ejército del Aire, abiertos al público en 1992 y 1993, lo explican: eran globos estratosféricos del CNES, la agencia espacial francesa. Llevaban un reflector para el radar y volaban muy por encima de los cazas.
+P: El testimonio era bueno: había un objeto, era metálico y no era un avión. Fallaba el salto siguiente.
+# asturias-1969|El trapecio transparente de Asturias|ovni|exp|1969|26 de junio de 1969|Castrillón|Asturias|43.5636,-6.0346,m||ejército del aire,globo,aeropuerto|https://www.ufoscans.com/1969-06-26-avistamiento-en-gijon/=Expediente del 26 de junio de 1969
+H: Más de una hora mirando al cielo desde el aeropuerto. El objeto era translúcido y tenía forma de trapecio.
+C: Entre las once menos cuarto y las doce de la mañana, un cuerpo extraño permaneció a la vista sobre la costa asturiana.
+S: El expediente militar concluye que era un globo meteorológico. Se hizo público en septiembre de 1993.
+P: Un globo a gran altura brilla, cambia de forma y apenas parece moverse. Es difícil reconocerlo si nunca has visto uno.
+# girona-1969|Dos luces sobre el aeropuerto de Girona|ovni|exp|1969|26 de septiembre de 1969|Vilobí d'Onyar|Girona|41.9010,2.7606,m||ejército del aire,globo,aeropuerto|https://www.ufoscans.com/1969-09-26-avistamiento-en-gerona/=Expediente del 26 de septiembre de 1969
+H: El expediente ovni más tranquilo del archivo: nadie investigó más «debido a la claridad del hecho».
+C: Cuatro trabajadores del aeropuerto de Girona-Costa Brava vieron dos objetos luminosos.
+S: El Ejército del Aire los identificó como globos sonda franceses. El expediente se abrió al público en septiembre de 1993.
+P: Muchos archivos secretos guardan esto: un susto, una explicación y un sello.
+# quintanaortuno|Los cuatro soldados de Quintanaortuño|ovni|abi|1975|1 de enero de 1975|Quintanaortuño|Burgos|42.4380,-3.7060,z||soldados,campo quemado,nochevieja|https://www.agronewscastillayleon.com/el-misterio-del-ovni-de-la-localidad-burgalesa-de-quintanaortuno-aun-sin-esclarecer=Agronews Castilla y León
+H: Amanece el día de Año Nuevo. Cuatro soldados viajan en un Mini cuando ven una luz.
+C: Sobre las seis y veinticinco vieron un tronco de cono luminoso, de unos cuatro metros. Después la luz se convirtió en cuatro. Unos periodistas contaron que en el campo quedaron más de trescientos metros cuadrados chamuscados.
+S: Los militares hicieron un informe el 15 de enero, hoy desclasificado. Un avión sobrevoló la zona y no encontró huellas, lo que choca con lo que publicó la prensa. No hay una explicación aceptada. Tampoco pruebas físicas que puedan examinarse hoy.
+P: ¿Quemó algo el campo aquella noche, o ya estaba quemado?
+# ballena-alegre|La Ballena Alegre, tertulia de marcianos|ovni|doc|1954|Desde 1954|Madrid|Madrid|40.4203,-3.6903,m||fernando sesma,ummo,café lyon|https://www.escepticos.es/repositorio/elesceptico/articulos_pdf/ee_45/ee_45_ummo-historia_de_una_obsesion.pdf=El Escéptico: Ummo, historia de una obsesión (PDF)
+H: Cada semana, en el sótano de un café de Madrid, se reunían los amigos de los visitantes del espacio.
+C: Fernando Sesma aseguraba estar en contacto con seres de otros planetas y leía sus mensajes a los asistentes.
+S: Sesma fundó en 1954 la Asociación de Amigos de los Visitantes del Espacio. Se reunían en el Café Lyon, en el salón llamado La Ballena Alegre. Allí se leyeron las cartas de Ummo, que años después resultaron ser un montaje. En febrero de 1966, uno de los asiduos dijo haber visto en Aluche una nave con el emblema de Ummo.
+P: Un grupo que espera cartas del espacio es el mejor buzón para quien quiera enviarlas.
+# agoncillo-1978|La luz silenciosa de la base de Agoncillo|ovni|abi|1978|20 de julio de 1978|Agoncillo|La Rioja|42.4530,-2.3310,m||base aérea,militares,expediente|https://www.escapadarural.com/blog/avistamientos-de-ovnis-pueblos-espana/=Escapada Rural: pueblos con expediente ovni
+H: Un centinela, un teniente y un cabo miran lo mismo desde una base aérea. No hace ruido.
+C: Los tres describieron un objeto pequeño, con luces blancas, a unos mil metros de altura.
+S: El caso figura en los expedientes del Ministerio de Defensa, que reúnen 122 sucesos ocurridos entre 1962 y 1995. Hemos leído un resumen, no el expediente completo, y ese resumen no da explicación.
+P: Tres militares en una base saben cómo suena un avión. ¿Les faltaba algún dato para reconocerlo?
+# los-villares-1996|El encuentro de Los Villares|ovni|dis|1996|1996|Los Villares|Jaén|37.6892,-3.8183,z|Los Villares|humanoides,piedra,testigo único,fuente-debil|https://inexplicata.blogspot.com/2017/05/ufos-in-andalucia-lights-vessels-and.html=Inexplicata: ovnis en Andalucía (en inglés, favorable al misterio)
+H: Un vecino sale a pasear al perro y vuelve con una piedrecita grabada. Según él, venía de una nave con tripulantes de traje plateado.
+C: Dionisio Ávila contó que se topó con una nave posada y con unos seres. Se llevó una bolita de piedra del tamaño de una nuez, con signos que parecen decir «IOI».
+S: Solo hay un testigo. No hemos encontrado ningún análisis publicado que demuestre que la piedra sea algo más que una piedra grabada. Las fuentes que conocemos son de aficionados al fenómeno.
+P: ¿Qué tendría que tener una piedra para convencerte de que viene de otro mundo?
+# penon-mata-1938|El «sombrero mexicano» del Peñón de la Mata|ovni|dis|1938|5 de febrero de 1938|Cogollos Vega|Granada|37.3000,-3.5500,z||guerra civil,soldado,fuente-debil|https://inexplicata.blogspot.com/2017/05/ufos-in-andalucia-lights-vessels-and.html=Inexplicata: ovnis en Andalucía (en inglés, favorable al misterio)
+H: Nueve años antes de que existiera la expresión «platillo volante», un soldado vio en la guerra algo parecido a un sombrero.
+C: Un combatiente de la 76.ª Brigada dijo haber visto un objeto con forma de sombrero mexicano en el frente de Granada.
+S: Solo lo hemos encontrado en textos de aficionados a los ovnis muy posteriores a la guerra. No hemos encontrado un documento de 1938 que lo recoja.
+P: ¿Habría contado lo mismo si nadie le hubiera hablado antes de platillos?
+# jumilla-prospera|Próspera Muñoz, la niña de Jumilla|ovni|dis|1947|Mayo de 1947|Jumilla|Murcia|38.4739,-1.3250,z||abducción,hipnosis,jiménez del oso|https://www.elespanol.com/porfolio/20231210/vida-octogenaria-prospera-munoz-abducida-ovni-eligieron-explicar-mundo-existencia/815418659_0.amp.html=El Español (2023): entrevista a Próspera Muñoz;https://www.escepticos.es/node/3496=ARP-SAPC: crónica de una sesión con Próspera Muñoz
+H: Dos hombres con casco de pecera piden agua en una finca. La niña que los atendió lo recordó más de treinta años después.
+C: Próspera Muñoz contó que en 1947, con unos ocho años, un aparato plateado se posó en la finca familiar. Más tarde la llevaron a una nave, la examinaron y le dieron un mensaje para el mundo.
+S: Los recuerdos empezaron a volver en 1979, tras leer un libro del ufólogo Antonio Ribera, y crecieron en sesiones de hipnosis. La hipnosis puede crear recuerdos falsos muy vívidos. El psiquiatra Fernando Jiménez del Oso divulgó el caso en televisión. No hay pruebas independientes.
+P: Se puede ser sincero y estar equivocado. ¿Cómo distinguirías un recuerdo recuperado de uno nuevo?
+# manuel-soto|La luz que se echó encima del Manuel Soto|ovni|abi|1985|23 de diciembre de 1985|Arrecife|Las Palmas|28.7500,-14.2000,z||barco,canarias,armada|https://www.vozpopuli.com/espana/canarias/expediente-851223-40-anos-del-ovni-en-canarias-que-desafio-al-ejercito-del-aire.html=Vozpópuli: el expediente 851223
+H: Tres y diez de la madrugada, cerca de Navidad. El oficial de guardia cree ver la estrella Antares, hasta que se le echa encima.
+C: La luz estuvo quieta un cuarto de hora y luego se acercó al barco en unos dos minutos. Al pasar por encima mostró un foco blanco cegador y otras dos luces, una roja y otra blanca. No se oyó ningún motor.
+S: Lo vieron cuatro tripulantes del buque, que cubría la línea Las Palmas-Arrecife, y el capitán lo anotó en el diario de navegación. El Mando Aéreo de Canarias respondió que ni sus unidades ni el radar habían detectado nada. El expediente no da una explicación. El punto del mapa, en mitad de la ruta, es orientativo.
+P: ¿Por dónde empezarías a buscar una explicación: aviones, barcos o satélites?
+# reus-1969|El punto brillante de la torre de Reus|ovni|dis|1969|13 de mayo de 1969|Reus|Tarragona|41.1474,1.1672,m||aeropuerto,controladores,ejército del aire|https://www.diaridetarragona.com/reus/1526/el-ejercito-ha-investigado-cuatro-fenomenos-ovni-en-la-provincia-20160213-0017-emdt201602130017.html=Diari de Tarragona (2016)
+H: Dos controladores, dos mecánicos y dos soldados miran un punto fijo junto a la estela de un avión.
+C: A las doce menos veinte de la mañana, un punto brillante e inmóvil apareció debajo de la estela de un Boeing 727.
+S: La inteligencia militar no llegó a una conclusión firme. Propuso un reflejo del sol, que estaba casi en la vertical, y descartó un globo francés porque las fechas no cuadraban. Dos años antes, un avión británico había comunicado otro objeto al norte de Reus, y tampoco se pudo identificar.
+P: «No concluyente» quiere decir que faltan datos. No añade nada sobre extraterrestres.
+# puente-almuhey|Los tres discos de Puente Almuhey|ovni|dis|1968|Noviembre y diciembre de 1968|Valderrueda|León|42.7630,-4.9700,z||ejército del aire,luna,venus|https://www.diariodeleon.es/monograficos/revista/230812/1088042/platillos-extraterrestres-acogio-leon.html=Diario de León (2023)
+H: Hora y media de luz blanca y amarilla sobre un pueblo de la montaña leonesa. Los militares subieron a preguntar.
+C: Varios vecinos vieron una luz potente a baja altura. Otro testigo habló de un objeto circular de unos dos metros que se partió en tres discos.
+S: Investigaron capitanes de la base aérea. El informe apunta «de una manera muy remota» a la Luna al ponerse o a Venus, pero reconoce que faltan datos para una hipótesis fiable.
+P: Una luz sin referencias puede parecer a trescientos metros y estar a millones de kilómetros.
+# venus-valencia-1969|El ovni del vuelo IB-435 era Venus|ovni|exp|1969|25 de febrero de 1969|Valencia|Valencia|39.5500,0.1000,z||iberia,pilotos,venus|https://www.eldebate.com/espana/comunidad-valenciana/20241209/siete-expedientes-ovni-comunidad-valenciana-desclasificados-ministerio-defensa_250947_amp.html=El Debate (2024): siete expedientes valencianos
+H: Dos pilotos profesionales de Iberia, un objeto luminoso sobre el mar y un planeta que estaba justo ahí.
+C: La tripulación del Palma-Madrid comunicó una luz extraña a unas veinte millas de la costa valenciana.
+S: Los estudios civiles y militares coinciden en que era Venus. Su posición aquella noche encaja con la que dieron los pilotos. En 1973, unos pilotos militares comunicaron otra luz en la misma zona, y el expediente también señala a Venus como lo más probable.
+P: Venus es lo más brillante del cielo nocturno después de la Luna. ¿Sabrías decir ahora mismo dónde está?
+# la-vecilla-1978|La noche en que cuarenta coches esperaron un ovni|ovni|dis|1978|Agosto de 1978|La Vecilla|León|42.8480,-5.4080,z||luces,boñar,multitud,fuente-debil|https://www.diariodeleon.es/monograficos/revista/230812/1088042/platillos-extraterrestres-acogio-leon.html=Diario de León (2023)
+H: Una pareja hace señales con los faros a unas luces y, según ella, las luces contestan.
+C: Volvían de Boñar cuando vieron luces rojas y blancas que cambiaban de color y se movían deprisa. A la noche siguiente fueron unas cien personas en más de cuarenta coches. Las luces volvieron, más lejanas.
+S: Lo publicó el Diario de León el 29 de agosto de 1978. No nos consta ninguna investigación ni una explicación.
+P: Cien personas esperando ver luces acaban viendo luces. ¿Eran las mismas?
+# falcon-bilbao|El ovni del vuelo de Bilbao era un cohete|ovni|exp|2022|4-5 de mayo de 2022|Loiu|Vizcaya|43.3011,-2.9106,m||spacex,pilotos,fotografía|https://www.elespanol.com/porfolio/actualidad/20230219/contado-reputado-manuel-carballal-desmonta-avistamientos-eeuu/742175966_0.amp.html=El Español (2023): entrevista a Manuel Carballal
+H: Piloto y copiloto graban algo a la izquierda del avión: cinco fotos y dos vídeos.
+C: Habían despegado de Bilbao hacia las diez y media de la noche. Unos veinticinco minutos después apareció una luz que no supieron identificar.
+S: El investigador Manuel Carballal tardó ocho meses en aclararlo. Era la segunda etapa de un cohete Falcon 9 de SpaceX soltando el combustible sobrante.
+P: Cada semana despegan cohetes. ¿Cuántos ovnis de los próximos años serán esto?
+# globo-kindelan|Los marcianos del globo de Kindelán|ovni|dis|1904|1904|Lugo|Lugo|43.0121,-7.5558,z||globo,militares,tiros,fuente-debil|https://www.elespanol.com/porfolio/actualidad/20230219/contado-reputado-manuel-carballal-desmonta-avistamientos-eeuu/742175966_0.amp.html=El Español (2023): entrevista a Manuel Carballal
+H: Dos militares bajan del cielo en un pueblo de Lugo, y los vecinos los reciben a tiros.
+C: Alfredo Kindelán y otro teniente despegaron de Valencia en globo, de noche, para batir un récord. Al intentar aterrizar, los vecinos vieron una escalerilla que bajaba del cielo y creyeron que era gente de otro mundo.
+S: La anécdota la cuenta el investigador Manuel Carballal. No hemos encontrado el parte del vuelo ni el nombre del pueblo, así que el punto del mapa solo señala la provincia.
+P: Hay que ponerse en su lugar. En 1904, ¿cuántos habían visto volar a una persona?
+# barbate-dron|El objeto de Barbate|ovni|dis|1996|Verano de 1985 o de 1996|Barbate|Cádiz|36.1850,-5.9240,z||rota,avión espía,congreso,fuente-debil|https://www.elespanol.com/porfolio/actualidad/20230219/contado-reputado-manuel-carballal-desmonta-avistamientos-eeuu/742175966_0.amp.html=El Español (2023);https://inexplicata.blogspot.com/2010/05/sleight-of-hand-spyplanes-and-ufos.html=Inexplicata (en inglés), a partir de El País de 1998
+H: Un aparato que hacía giros raros, helicópteros de los marines y un diputado con fotos.
+C: Los vecinos vieron algo extraño en el cielo. Después llegaron militares estadounidenses y despejaron la zona.
+S: Según el investigador Manuel Carballal, acabó reconociéndose que era un avión espía sin piloto de la base de Rota. Otra fuente, basada en El País, dice que el Gobierno negó tener noticia y que no se hallaron pruebas del accidente. Tampoco coinciden en el año: una da 1985 y la otra, 1996. El diputado Willy Meyer llevó el asunto al Parlamento.
+P: Aquí el secreto era militar. ¿A quién le conviene más que se hable de ovnis?
+# tesoro-delfin|El saqueo del Tesoro del Delfín|tesoros|doc|1918|1918|Madrid|Madrid|40.4138,-3.6921,e|Tesoro del Delfín|prado,robo,joyas|
+H: El peor robo de la historia del Prado lo cometió un empleado, poco a poco y con disimulo.
+C: Vasos de cristal de roca, ágata y lapislázuli que pertenecieron al Gran Delfín de Francia, padre de Felipe V. En 1918 alguien se dio cuenta de que faltaban piezas y piedras.
+S: El ladrón fue Rafael Coba, que trabajaba en el museo. Se recuperó casi todo, salvo once piezas, pero treinta y cinco volvieron muy dañadas, sin parte del oro y las piedras. El director, el pintor José Villegas, perdió el puesto. Las tropas francesas ya habían robado parte del conjunto. Hoy se expone en el ático norte.
+P: Fíjate en los huecos de las monturas: también cuentan la historia del robo.
+# perla-peregrina|La Peregrina, la perla que acabó en la boca de un caniche|tesoros|doc|1580|Siglo XVI|Madrid|Madrid|40.4180,-3.7142,z|Perla Peregrina|joyas,felipe ii,elizabeth taylor|
+H: Salió de Panamá, la lucieron las reinas de España, se la llevó un Bonaparte y terminó en el cuello de Elizabeth Taylor.
+C: Se decía que la Casa Real española conservaba la auténtica y que la de la actriz era otra.
+S: Llegó a Felipe II desde Panamá y las reinas la llevaron hasta 1808, cuando José Bonaparte se quedó con ella. La que luce María Tudor en su retrato es otra perla. En 1969 se subastó en Nueva York y Richard Burton la compró por 37.000 dólares. La Casa de Victoria Eugenia enseñó entonces otra perla como la verdadera, pero la casa de subastas y varios especialistas lo negaron. Taylor contó que un caniche la mordisqueó en un hotel de Las Vegas. En 2011 se vendió por unos nueve millones de euros.
+P: «Peregrina» quería decir rara. Lo de viajar vino después.
+# valsadornin|La olla de monedas de Valsadornín|tesoros|doc|1937|19 de agosto de 1937|Cervera de Pisuerga|Palencia|42.8800,-4.4700,z|Tesoro de Valsadornín|romanos,monedas,tormenta|
+H: Dos hermanos cruzan el monte en plena tormenta y tropiezan con una olla. Pesa cuarenta y cinco kilos.
+C: Tomás y Eusebia Roldán volvían a Gramedo cuando vieron un recipiente que asomaba del suelo, lleno de monedas pegadas por el óxido.
+S: Alguien lo escondió hacia el año 270, en una época de gran inestabilidad en el Imperio. Se calcula que hubo unas diez mil monedas. Al museo no llegaron todas: se quedaron con algunas los hermanos, vecinos de Cervera e incluso el gobernador de Valladolid. El bloque que quedó sin separar pasó décadas en Madrid, se restauró y volvió al Museo de Palencia en 2019.
+P: El dueño no volvió a por ellas. ¿Qué le pasó?
+# torque-burela|El torque de Burela|tesoros|doc|1945|1945|Burela|Lugo|43.6590,-7.3570,z|Torque de Burela|castros,oro,galicia|
+H: Un labrador encontró lo que parecía el asa de un caldero. Era el mayor torque de oro de Galicia.
+C: Apareció en el Chao de Castro. Por su tamaño y su peso, cuesta imaginar a alguien llevándolo al cuello cada día.
+S: Se fecha entre los siglos III y II a. C. Los especialistas creen que pudo ser una ofrenda o un símbolo de poder para ocasiones contadas. En 2013 los herederos del coleccionista lo retiraron del Museo de Lugo en plena disputa con la Diputación. Después pactaron su vuelta por 2,3 millones de euros, junto con el resto de la colección.
+P: ¿Lo llevó alguien alguna vez, o era para un dios?
+# diadema-mones|Los guerreros con cuernos de Moñes|tesoros|dis|1885|Hallada en el siglo XIX|Piloña|Asturias|43.3540,-5.3110,z|Diadema de Moñes|celtas,oro,otro mundo|
+H: Una cinta de oro con guerreros de tres cuernos que caminan sobre el agua, entre peces y pájaros, con calderos en las manos.
+C: Para algunos investigadores es el viaje al Más Allá, con el caldero que devuelve la vida a los guerreros, como en los relatos de Irlanda y Gales.
+S: No hay acuerdo. Otros ven un sacrificio o un culto al agua. Procede de Moñes, en Piloña, aunque durante un tiempo se llamó diadema de Ribadeo. Los siete fragmentos conservados son de dos piezas distintas. Se reparten entre el Museo Arqueológico Nacional, el Instituto Valencia de Don Juan y un museo de Saint-Germain-en-Laye, en Francia.
+P: ¿Qué escena verías tú si nadie te hubiera hablado de los celtas?
+# abengibre|La vajilla de plata de Abengibre|tesoros|doc|1934|Octubre de 1934|Abengibre|Albacete|39.2110,-1.5400,z|Tesoro de Abengibre|íberos,plata,escritura ibérica|
+H: Un campesino saca de la tierra una vajilla de plata íbera. Seis platos están escritos, y nadie sabe leerlos del todo.
+C: Los platos llevan palmetas, animales y guerreros. ¿Eran para los banquetes de un príncipe o para un templo?
+S: Los encontró Sebastián Pérez López mientras trabajaba en el Vallejo de las Viñas. Se fechan entre los siglos IV y III a. C. Se piensa que pudieron ser ofrendas reunidas en un santuario y ocultadas después. La escritura es ibérica meridional.
+P: Podemos leer algunos signos, pero no entendemos la lengua. Tal vez solo digan un nombre.
+# cruz-angeles|La cruz que hicieron los ángeles|tesoros|ley|808|Año 808|Oviedo|Asturias|43.3625,-5.8433,e|Cruz de los Ángeles|cámara santa,alfonso ii,robo|
+H: Dos orfebres desconocidos se ofrecen al rey, se encierran con su oro y desaparecen. En el taller solo queda la cruz, llena de luz.
+C: Alfonso II entregó oro y joyas a unos forasteros. Cuando fueron a buscarlos, la cruz terminada iluminaba la estancia. Eran ángeles.
+S: La inscripción del reverso da la fecha, 808, y nombra al rey que la donó. La leyenda aparece por primera vez en la Crónica Silense, mucho después. Pudo nacer para explicar un trabajo de orfebres extranjeros. Lleva camafeos romanos reaprovechados. En 1977 la robaron, y al restaurarla hubo que sustituir uno de los camafeos por otro hecho en Alemania.
+P: Es el símbolo de Oviedo y está en su escudo. Búscala por la calle.
+# cruz-victoria|La cruz de Pelayo que no era de Pelayo|tesoros|exp|908|Año 908|Oviedo|Asturias|43.3627,-5.8430,e|Cruz de la Victoria|covadonga,pelayo,carbono 14|
+H: Bajo el oro y las gemas estaría la cruz de madera que Pelayo levantó en Covadonga. El carbono 14 ha dado su opinión.
+C: Según la tradición, Alfonso III cubrió de joyas la misma cruz que guio a los asturianos en la batalla de 722.
+S: Los arqueólogos César García de Castro y Alejandro García Álvarez-Busto han fechado la madera: el árbol se taló en tiempos de Alfonso III, más de un siglo después de Pelayo. Los eruditos no recogieron la historia hasta el siglo XVI. En 1977 la robaron y quedó muy dañada. Volvió restaurada a la Cámara Santa.
+P: Sigue en la bandera de Asturias. ¿Le hace falta haber estado en Covadonga?
+# ebora|El niño que encontró el tesoro de Ébora|tesoros|doc|1958|23 de noviembre de 1958|Sanlúcar de Barrameda|Cádiz|36.8300,-6.2700,z|Ébora|tartessos,oro,diadema|
+H: Siete semanas después de El Carambolo, un niño de ocho años encuentra cuarenta y tres piezas de oro en un cortijo.
+C: Francisco Bejarano dio con ellas por casualidad. La noticia corrió y el lugar quedó revuelto por gente que buscaba más.
+S: Parte se vendió de forma ilegal, y otras veinte piezas de oro estuvieron escondidas en la finca hasta que se recuperaron. Las demás salieron en la excavación de 1959. La joya principal es una diadema decorada con rostros humanos, incompleta. El tesoro se entregó al museo de Sevilla en 1961.
+P: A la diadema le faltan trozos. ¿Siguen en el campo, o se vendieron?
+# candelabros-lebrija|Los candelabros de Lebrija|tesoros|dis|1923|Abril de 1923|Lebrija|Sevilla|36.9200,-6.0780,z|Candelabros de Lebrija|tartessos,oro,dioses|
+H: Seis piezas de oro de hace más de 2.600 años. Las llaman candelabros, y quizá sean dioses.
+C: Aparecieron en la finca Higueras del Pintado. La idea de los candelabros sagrados era la más natural a primera vista.
+S: Se fechan a finales del siglo VII a. C. Los últimos estudios los ven como representaciones de divinidades sin rostro ni figura. También se discute dónde se hicieron. Los originales están en el Museo Arqueológico Nacional y en Lebrija hay una réplica.
+P: ¿Cómo se reconoce a un dios que no tiene forma humana?
+# caldero-cabarceno|El caldero del fondo de la mina|tesoros|doc|1912|9 de diciembre de 1912|Penagos|Cantabria|43.3580,-3.8330,z|Caldero de Cabárceno|edad del bronce,mina,ritual|
+H: Los mineros abren un pozo y, a quince metros de profundidad, encuentran un caldero de bronce casi sin usar.
+C: ¿Quién mete un caldero de lujo entre dos rocas y lo deja allí? Se sospecha de una ofrenda.
+S: Lo hallaron obreros de la Sociedad Minera Cabarga en la mina Crespa. Es de entre 900 y 650 a. C. y caben en él setenta litros. Calderos así se usaban en banquetes ceremoniales en los que los poderosos se lucían ante la comunidad. Está en el Museo de Prehistoria de Santander.
+P: Está casi nuevo. ¿Se fabricó para cocinar o para regalárselo a la montaña?
+# cheste|El tesoro de Cheste|tesoros|doc|1864|1864|Cheste|Valencia|39.4950,-0.6840,z|Tesoro de Cheste|íberos,aníbal,oro|
+H: Dos vasijas llenas de oro y plata, escondidas cuando Roma y Cartago peleaban por la península.
+C: Aparecieron en la partida de La Safa. Había joyas, monedas y barritas de plata fundida.
+S: Se ocultó hacia el año 200 a. C., en plena segunda guerra púnica. La fecha la da un denario romano. Lo peor vino después del hallazgo: la mayoría de las monedas y parte de las joyas acabaron fundidas en Valencia. Lo que se salvó está en el Museo de Historia de la ciudad.
+P: Bajo tierra se conservó entero dos mil años. ¿Cuántos hallazgos habrán acabado en el crisol?
+# berzocana|El cabrero y los torques de Berzocana|tesoros|doc|1961|Abril de 1961|Berzocana|Cáceres|39.4390,-5.4620,z||oro,edad del bronce,fundido|https://revista-norbahistoria.unex.es/index.php/NRH/article/download/821/833/2389=Rodríguez Díaz, Duque y Pavón (Universidad de Extremadura), revista Norba (PDF);https://geoparquevilluercas.es/cultural-sites/10-the-treasure-of-berzocana/=Geoparque Villuercas (en inglés)
+H: Domingo tenía catorce años y vio brillar algo entre las piedras. Era oro, cerca de dos kilos.
+C: Encontró dos grandes torques de oro macizo dentro de una vasija de bronce. Se hablaba de un tercero que no llegó al juzgado.
+S: El tercero existió. Investigadores de la Universidad de Extremadura siguieron la pista: pesaba más de trescientos gramos, se vendió en Navalmoral de la Mata y se fundió. El Estado compró los otros dos en 1963 por 135.000 pesetas, y están en el Museo Arqueológico Nacional. La vasija parece llegada del Mediterráneo oriental, señal de contactos anteriores a los fenicios.
+P: Dicen que con el tercer torque se hicieron anillos y hasta dientes. ¿Quedará alguno?
+# tesoro-javea|El tesoro de Xàbia|tesoros|doc|1904|Octubre de 1904|Jávea|Alicante|38.7700,0.1400,z||íberos,diadema,oro|https://alicanteplaza.es/alicanteplaza/el-tesoro-de-xabia-el-ajuar-de-oro-y-plata-que-esconde-el-arqueologico-de-madrid=Alicante Plaza, con el arqueólogo Ximo Bolufer
+H: Una jarra enterrada a medio metro guardaba el ajuar de oro de alguna dama íbera. Un collar terminó en manos de la Virgen.
+C: Lo encontraron unos trabajadores de la familia Torres Orduña al preparar un campo. Estuvo a punto de venderse a Francia.
+S: Había una diadema, collares, una fíbula con cadena y brazaletes. La familia regaló uno de los collares a la Purísima Xiqueta de Benissa. Roc Chabás medió para que el resto no saliera de España, y lo compró el Museo Arqueológico Nacional. No se conoce un poblado íbero en el lugar, y se cree que alguien lo escondió en un momento de peligro. Lo de la dama es una suposición: no se sabe quién fue su dueño.
+P: ¿Dónde vivía quien enterró la jarra?
+# bou-ferrer|El Bou Ferrer, el barco del emperador|tesoros|doc|66|Entre los años 64 y 68|Villajoyosa|Alicante|38.4900,-0.2200,z|Yacimiento arqueológico subacuático del pecio Bou Ferrer|pecio,romanos,nerón|https://alicanteplaza.es/alicanteplaza/el-descubrimiento-de-dos-monedas-situan-la-fecha-del-naufragio-del-pecio-del-bou-ferrer-entre-el-ano-64-y-68=Alicante Plaza: dos monedas fechan el naufragio
+H: Un gigante romano de más de treinta metros duerme frente a la playa, con las salsas de pescado aún en sus ánforas.
+C: Llevaba plomo con el sello imperial. Se piensa que iba a reconstruir Roma después del gran incendio del año 64.
+S: Lo encontraron en 1999 dos buceadores, José Bou y Antoine Ferrer. Dos monedas de Nerón fechan el naufragio entre 64 y 68. Los lingotes venían de Sierra Morena y llevan marcas del emperador. Que fueran para las obras de Roma es una hipótesis razonable, no un hecho probado. Se calcula que cargaba más de tres mil ánforas.
+P: ¿Qué hacía un barco del emperador tan cerca de la costa alicantina?
+# mazarron-2|El barco fenicio de Mazarrón|tesoros|doc|-600|Hacia 600 a. C.|Mazarrón|Murcia|37.5590,-1.2690,m||fenicios,pecio,arqueología submarina|https://www.iaph.es/revistaph/index.php/revistaph/article/view/5871/6891=Revista PH, IAPH: la extracción del Mazarrón 2;https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/cultura/paginas/2025/160125-urtasun-pecio-fenicio-mazarron.aspx=Ministerio de Cultura (2025)
+H: Un barco fenicio de ocho metros, casi entero, con su ancla y su carga, a un paso de la playa.
+C: Se hundió hace unos 2.600 años con la carga dentro. Aún se conservan restos de los cabos.
+S: Lo hallaron en 1994 en la playa de la Isla, mientras excavaban otro pecio vecino. Llevaba litargirio, un óxido de plomo que se forma al separar la plata del plomo. En 2024 lo sacaron por partes porque los cambios del entorno lo ponían en peligro, y ahora se trata en el museo ARQVA de Cartagena.
+P: No llevaba oro. ¿Qué es aquí el tesoro, la carga o la madera?
+# quimbaya|El tesoro de los quimbayas|tesoros|dis|1893|Entregado el 4 de mayo de 1893|Madrid|Madrid|40.4378,-3.7222,e|Tesoro de los Quimbayas|colombia,oro,museo de américa|https://www.eldebate.com/cultura/20260616/colombia-recula-paraliza-reclamacion-tesoro-quimbaya-coleccion-debe-seguir-espana_429327.html=El Debate (junio de 2026), artículo de opinión;https://theobjective.com/cultura/2024-05-16/colombia-espana-devolucion-tesoro-quimbayas/=The Objective (2024)
+H: El oro de dos tumbas colombianas está en Madrid. Fue un regalo de un presidente, y su país lo ha reclamado.
+C: Unos buscadores de tumbas lo hallaron en 1890 en Filandia, Colombia. Gran parte de lo que salió de allí se vendió o se fundió.
+S: El presidente Carlos Holguín lo regaló a la regente María Cristina en agradecimiento por su arbitraje en un conflicto de fronteras con Venezuela. Colombia pidió su devolución en 2024. En junio de 2026, una viceministra colombiana dijo que la petición estaba paralizada. España sostiene que fue un regalo válido.
+P: ¿Puede un gobierno regalar para siempre lo que salió de una tumba?
+# medusa-titulcia|La Medusa de Titulcia|tesoros|doc|2009|Verano de 2009|Titulcia|Madrid|40.1340,-3.5690,z|Pátera de Titulcia|carpetanos,plata,serpientes|
+H: La llaman Medusa por las serpientes. Pero la cara no es de mujer, sino de felino.
+C: En el centro de un plato de plata y oro, una fiera mira de frente rodeada de dos serpientes.
+S: Es una pátera, un plato para derramar líquidos en honor a los dioses. La hicieron los carpetanos entre los siglos IV y III a. C. Salió en una excavación en el poblado antiguo de Titulcia. Se expone en el Museo Arqueológico Regional, en Alcalá de Henares.
+P: ¿Protegía al que bebía o asustaba al que miraba?
+# patera-otanes|La pátera de Otañes|tesoros|doc|1800|Hallada entre 1798 y 1800|Castro-Urdiales|Cantabria|43.3400,-3.2500,z|Pátera de Otañes|romanos,agua,diosa|
+H: Un plato de plata romano con la historia de una fuente milagrosa. Pasó buena parte de su vida moderna en la caja fuerte de un banco.
+C: En seis escenas se ve a una diosa del agua y a gente que recoge el agua y se la lleva.
+S: Está dedicada a la Salus Umeritana, la diosa de unas aguas curativas. La encontró Antonio María de Otañes junto a las ruinas del pico del Castillo, y siempre ha sido de su familia. Se expuso por primera vez en 1999. En 2025 la cedieron al museo de prehistoria de Cantabria.
+P: ¿Dónde estaría aquella fuente? ¿Seguirá manando?
+# gazteluberri|El cencerro lleno de monedas|tesoros|doc|1960|1960|Parzonería de Gipuzkoa|Guipúzcoa|42.9400,-2.3200,z|Tesoro de Gazteluberri|monedas,contrabando,pastores|
+H: Cincuenta y dos monedas escondidas en un cencerro, en mitad del monte. ¿De un ganadero o de un contrabandista?
+C: Lo enterró alguien que pensaba volver y sabía dónde buscar.
+S: Lo encontraron en 1960 Juan Berasategui y Eugenio Martín Zazo. Hay monedas de oro y plata de Juana I, Carlos V y Felipe II, y se ocultó a finales del siglo XVI o principios del XVII. Por el lugar se piensa en un ganadero o un contrabandista, pero no hay pruebas. Está en el Museo Arqueológico Nacional. El punto del mapa es aproximado.
+P: ¿Qué mejor hucha en el monte que un cencerro?
+# bronce-lascuta|El bronce de Lascuta|arqueologia|doc|-189|Hacia 190 a. C.|Alcalá de los Gazules|Cádiz|36.4620,-5.7240,z|Bronce de Lascuta|romanos,latín,louvre|
+H: El texto en latín más antiguo hallado en España libera a unos siervos. Está en París.
+C: Un gobernador romano decide que los siervos de los hastenses que vivían en la Torre de Lascuta sean libres y conserven sus tierras.
+S: Lo firma Lucio Emilio Paulo, que gobernó la Hispania Ulterior entre 191 y 189 a. C. Lo dio a conocer en París el ingeniero polaco Ladislas Lazeski, y hoy es del Louvre. Se suele decir que apareció en la Mesa del Esparragal hacia 1866. Un historiador local propone otro lugar y otra fecha, las obras de la parroquia de San Jorge en 1863.
+P: Más que por generosidad, quizá Roma quiso debilitar a los de Hasta. ¿Qué pensarían los liberados?
+# efebo-antequera|El efebo que vivía en la escalera|arqueologia|doc|1955|29 de junio de 1955|Antequera|Málaga|37.0190,-4.5600,z|Efebo de Antequera|romanos,bronce,museo|
+H: Uno de los mejores bronces romanos de España pasó años en el rellano de una casa particular.
+C: Salió en el cortijo de las Piletas. La dueña de la casa, Enriqueta Cuadra, recibió ofertas de compradores y llamó al alcalde.
+S: El Ayuntamiento lo compró en 1958 por 300.000 pesetas con ayuda de la caja de ahorros local. El Museo Arqueológico Nacional lo reclamó, salvo que la ciudad abriera un museo propio, y Antequera lo abrió. Es del siglo I y representa a un muchacho según el modelo griego.
+P: Una ciudad entera consiguió un museo por no soltar a un joven de bronce.
+# idolo-tara|El ídolo de Tara, que quizá no es de Tara|arqueologia|dis|1887|Expuesto al menos desde 1887|Las Palmas de Gran Canaria|Las Palmas|28.1006,-15.4149,e|Ídolo de Tara|aborígenes canarios,fertilidad,barro|
+H: El icono de los antiguos canarios lleva el nombre de un lugar del que nadie puede probar que saliera.
+C: Una mujer sentada, de brazos y muslos enormes. Se la relaciona con la fertilidad y con el engorde de las jóvenes antes de la boda.
+S: Los escritos del doctor Chil solo dicen que procede de Gran Canaria. El nombre de Tara se le pegó hacia 1960, por su parecido con un fragmento hallado en ese poblado de Telde en 1957. El arqueólogo Celso Martín de Guzmán defendió que venía de Gáldar. Está en El Museo Canario.
+P: Si te lo hubieran presentado como «figura sin procedencia», ¿sería igual de famoso?
+# bronces-osuna|Los bronces de Osuna, la ley de una colonia|arqueologia|doc|1870|Hallados entre 1870 y 1875|Osuna|Sevilla|37.2370,-5.1030,z|Lex Ursonensis|romanos,ley,julio césar|
+H: Las normas de una ciudad fundada por Julio César, grabadas en bronce para que nadie dijera que no las conocía.
+C: El asesinato de César dejó la ley a medio hacer, y Marco Antonio la sacó adelante.
+S: Las tablas salieron en Osuna, la antigua Urso, y otros once fragmentos en El Rubio. Son una copia de finales del siglo I de una ley promulgada en 44 a. C., con párrafos añadidos después. Nadie sabe quién metió esos añadidos ni cuándo. Están en el Museo Arqueológico Nacional.
+P: Un texto legal con retoques anónimos. ¿Te suena?

@@ -446,5 +446,54 @@
    "doncellas-simancas",
    "caballero-olmedo"
   ]
+ },
+ {
+  "id": "falsarios",
+  "t": "Gran tour de los falsarios",
+  "ic": "drama",
+  "dias": 9,
+  "d": "Un cervantes de mercadillo, vasijas prehistóricas recién hechas y un sarcófago egipcio con Hércules dentro. Nueve paradas para aprender a desconfiar.",
+  "p": [
+   "buscapie",
+   "flores-alcazaba",
+   "falsarios-totana",
+   "cronicones",
+   "lupian-zapata",
+   "canto-altabizkar",
+   "sarcofago-tarragona",
+   "boades",
+   "torres-campalans"
+  ]
+ },
+ {
+  "id": "tesoros-azar",
+  "t": "Tesoros encontrados sin querer",
+  "ic": "gem",
+  "dias": 8,
+  "d": "Un cabrero, un niño, unos hermanos bajo la tormenta y dos buceadores. Nadie buscaba nada, y mira lo que apareció.",
+  "p": [
+   "ebora",
+   "efebo-antequera",
+   "berzocana",
+   "torque-burela",
+   "caldero-cabarceno",
+   "valsadornin",
+   "abengibre",
+   "bou-ferrer"
+  ]
+ },
+ {
+  "id": "ovnis-resueltos",
+  "t": "Ovnis con explicación",
+  "ic": "rocket",
+  "dias": 5,
+  "d": "Globos franceses, el planeta Venus y un cohete soltando combustible. Casos en los que alguien se tomó la molestia de averiguarlo.",
+  "p": [
+   "asturias-1969",
+   "falcon-bilbao",
+   "globos-1968",
+   "girona-1969",
+   "venus-valencia-1969"
+  ]
  }
 ]
