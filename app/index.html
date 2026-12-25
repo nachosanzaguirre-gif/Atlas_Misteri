@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Atlas del misterio en España</title>
 <meta name="description" content="Casos, leyendas, crímenes y enigmas de España sobre el mapa. Qué se cuenta, qué se sabe y qué sigue abierto.">
-<meta name="theme-color" content="#020617">
+<meta name="theme-color" content="#ffffff">
+<script>try { if (JSON.parse(localStorage.getItem("atlas-misterio")).tema === "oscuro") { document.documentElement.dataset.tema = "oscuro"; document.querySelector("meta[name=theme-color]").content = "#020617"; } } catch { /* primera visita: claro */ }</script>
 <meta property="og:title" content="Atlas del misterio en España">
 <meta property="og:description" content="Qué se cuenta, qué se sabe y qué sigue abierto.">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -37,7 +38,7 @@
 <div id="flotantes">
   <button type="button" id="b-azar" title="Sorpréndeme" aria-label="Sorpréndeme con un caso"><svg class="ic"><use href="/icons/sprite.svg#shuffle"/></svg></button>
   <button type="button" id="b-cerca" title="Cerca de mí" aria-label="Casos cerca de mí"><svg class="ic"><use href="/icons/sprite.svg#locate-fixed"/></svg></button>
-  <button type="button" id="b-capas" title="Mapa de fondo" aria-label="Cambiar el mapa de fondo" aria-expanded="false"><svg class="ic"><use href="/icons/sprite.svg#layers"/></svg></button>
+  <button type="button" id="b-capas" title="Mapa y aspecto" aria-label="Cambiar el mapa de fondo o el modo oscuro" aria-expanded="false"><svg class="ic"><use href="/icons/sprite.svg#layers"/></svg></button>
   <div id="capas" hidden></div>
   <button type="button" class="isla" data-z="peninsula" title="Península">PEN</button>
   <button type="button" class="isla" data-z="canarias" title="Canarias">CAN</button>

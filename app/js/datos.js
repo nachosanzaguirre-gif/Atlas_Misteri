@@ -51,7 +51,7 @@ export function limpiarFiltros() {
 
 /* ---- Cuaderno (solo en este dispositivo) ---- */
 const CLAVE = "atlas-misterio";
-const VACIO = { fav: {}, leido: {}, visto: {}, nota: {}, voto: {}, puntos: {}, capa: "noche" };
+const VACIO = { fav: {}, leido: {}, visto: {}, nota: {}, voto: {}, puntos: {}, fondo: "auto", tema: "claro" };
 const validar = (d) => {
   const r = structuredClone(VACIO);
   for (const k in r) if (d && typeof d[k] === typeof r[k] && d[k] !== null) r[k] = d[k];
@@ -60,10 +60,15 @@ const validar = (d) => {
 export let cuaderno = validar(null);
 try { cuaderno = validar(JSON.parse(localStorage.getItem(CLAVE))); } catch { /* sin almacenamiento: se usa en memoria */ }
 export function guardar() { try { localStorage.setItem(CLAVE, JSON.stringify(cuaderno)); } catch { /* sin espacio o bloqueado */ } }
+/** Aplica el modo claro u oscuro. index.html hace lo mismo antes de pintar, para que no parpadee. */
+export function ponerTema() {
+  document.documentElement.dataset.tema = cuaderno.tema;
+  document.querySelector("meta[name=theme-color]").content = cuaderno.tema === "oscuro" ? "#020617" : "#ffffff";
+}
 export function importar(texto) {
   const d = JSON.parse(texto);
   if (!d || typeof d !== "object" || !d.fav || !d.leido) throw new Error("formato");
-  cuaderno = validar(d); guardar();
+  cuaderno = validar(d); guardar(); ponerTema();
 }
 
 /* ---- Utilidades ---- */

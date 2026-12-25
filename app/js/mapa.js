@@ -1,12 +1,12 @@
 // Mapa Leaflet: fondo propio sin conexión, capas del IGN y OSM, marcadores por categoría y trazos.
 /* global L */
-import { CATS, VERS, cuaderno, guardar, esc, ic, porId, aviso } from "./datos.js";
+import { CATS, VERS, cuaderno, guardar, esc, ic, porId, aviso, ponerTema } from "./datos.js";
 export let mapa;
 let grupo, capa, provincias, extra, yo, marcas = new Map(), elegido;
 const wmts = (s, c) => `https://www.ign.es/wmts/${s}?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=${c}&STYLE=default&TILEMATRIXSET=GoogleMapsCompatible&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}&FORMAT=image/jpeg`;
 const IGN = '© <a href="https://www.ign.es">Instituto Geográfico Nacional</a> (CC BY 4.0)';
 const CAPAS = {
-  noche: ["Noche", wmts("ign-base", "IGNBaseTodo"), IGN, "oscura"],
+  auto: ["Mapa del atlas", wmts("ign-base", "IGNBaseTodo"), IGN, "suave"],
   ign: ["Mapa del IGN", wmts("ign-base", "IGNBaseTodo"), IGN, ""],
   foto: ["Foto aérea (PNOA)", wmts("pnoa-ma", "OI.OrthoimageCoverage"), "Ortofoto PNOA " + IGN, ""],
   osm: ["OpenStreetMap", "https://tile.openstreetmap.org/{z}/{x}/{y}.png", '© <a href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</a>', ""],
@@ -27,7 +27,7 @@ export async function iniciarMapa(alElegir) {
   L.control.scale({ imperial: false, position: "bottomright" }).addTo(mapa);
   mapa.fitBounds(ZONAS.peninsula, margen());
   mapa.createPane("fondo").style.zIndex = 150;
-  ponerCapa(cuaderno.capa);
+  ponerCapa(cuaderno.fondo);
   extra = L.layerGroup().addTo(mapa);
   grupo = L.markerClusterGroup({
     showCoverageOnHover: false, maxClusterRadius: 44, spiderfyOnMaxZoom: true, disableClusteringAtZoom: 14,
@@ -39,15 +39,19 @@ export async function iniciarMapa(alElegir) {
     if (matchMedia("(hover: hover)").matches) m.bindTooltip(`<b>${esc(c.t)}</b><br>${esc(c.f)}`, { direction: "top", offset: [0, -16], className: "globo" });
     marcas.set(c.id, m);
   }
-  document.getElementById("capas").innerHTML = Object.entries(CAPAS).map(([k, c]) => `<label><input type="radio" name="capa" value="${k}"${k === cuaderno.capa ? " checked" : ""}> ${c[0]}</label>`).join("");
-  document.getElementById("capas").onchange = (e) => { cuaderno.capa = e.target.value; guardar(); ponerCapa(e.target.value); };
+  document.getElementById("capas").innerHTML = Object.entries(CAPAS).map(([k, c]) => `<label><input type="radio" name="capa" value="${k}"${k === cuaderno.fondo ? " checked" : ""}> ${c[0]}</label>`).join("")
+    + `<label class="tog aspecto"><input type="checkbox" name="tema"${cuaderno.tema === "oscuro" ? " checked" : ""}><i></i>Modo oscuro</label>`;
+  document.getElementById("capas").onchange = (e) => {
+    if (e.target.name === "tema") { cuaderno.tema = e.target.checked ? "oscuro" : "claro"; ponerTema(); } else { cuaderno.fondo = e.target.value; ponerCapa(e.target.value); }
+    guardar();
+  };
   // Fondo vectorial propio: siempre está, aunque no haya conexión con los servidores de mapas
   fetch("/data/provincias.json").then((r) => r.json()).then((g) => {
-    provincias = L.geoJSON(g, { pane: "fondo", interactive: false, style: { color: "#334155", weight: 1, fillColor: "#0f1b30", fillOpacity: 1 } }).addTo(mapa);
+    provincias = L.geoJSON(g, { pane: "fondo", interactive: false, style: { className: "prov", weight: 1, fillOpacity: 1 } }).addTo(mapa);
   }).catch(() => {});
 }
 function ponerCapa(k) {
-  const c = CAPAS[k] || CAPAS.noche;
+  const c = CAPAS[k] || CAPAS.auto;
   if (capa) mapa.removeLayer(capa);
   capa = L.tileLayer(c[1], { attribution: c[2], className: c[3], minZoom: c[3] ? 8 : 4, maxZoom: 18 }).addTo(mapa);
 }
@@ -59,8 +63,7 @@ export function pintar(lista) {
 /** Dibuja líneas y puntos con nombre: recorridos de un caso o paradas de una ruta. */
 export function trazar({ l = [], m = [] }, paradas = false) {
   extra.clearLayers();
-  const col = { cian: "#22d3ee", ambar: "#fbbf24", rojo: "#f87171" };
-  for (const x of l) L.polyline(x.p, { color: col[x.c] || col.cian, weight: 3, dashArray: "2 9", lineCap: "round" }).bindTooltip(esc(x.n)).addTo(extra);
+  for (const x of l) L.polyline(x.p, { className: `traza ${x.c || "cian"}`, weight: 3, dashArray: "2 9", lineCap: "round" }).bindTooltip(esc(x.n)).addTo(extra);
   m.forEach((p, n) => L.marker([p[0], p[1]], { interactive: paradas, zIndexOffset: 800, icon: L.divIcon({ className: "parada", html: paradas ? `<i>${n + 1}</i>` : `<i class="pt"></i><span>${esc(p[2])}</span>`, iconSize: [26, 26] }) })
     .on("click", () => { if (paradas) location.hash = `#/caso/${p[3]}`; }).addTo(extra));
   const pts = [...l.flatMap((x) => x.p), ...m.map((p) => [p[0], p[1]])];

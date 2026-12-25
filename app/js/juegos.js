@@ -67,8 +67,8 @@ function donde(r) {
     r.innerHTML = `<div class="marcador mono"><a href="#/jugar">${ic("x")}Salir</a><span>${n + 1}/${l.length}</span><span>${p} puntos</span></div><p class="gancho">${esc(tapa(c))}</p><p class="pie">${esMovil() ? "Toca" : "Pulsa"} en el mapa donde creas que ocurrió.</p>`;
     pedirPunto((q) => {
       pedirPunto((_) => {}); const d = km(q, c), g = Math.max(0, Math.round(20 * (1 - d / 350))); p += g;
-      L.polyline([[q.lat, q.lon], [c.lat, c.lon]], { color: "#fbbf24", dashArray: "3 8" }).addTo(capaJuego);
-      L.circleMarker([q.lat, q.lon], { radius: 7, color: "#fbbf24", fillOpacity: 1 }).addTo(capaJuego); L.circleMarker([c.lat, c.lon], { radius: 9, color: "#22d3ee", fillOpacity: 1 }).bindTooltip(esc(c.m), { permanent: true, direction: "top", className: "globo" }).addTo(capaJuego);
+      L.polyline([[q.lat, q.lon], [c.lat, c.lon]], { className: "traza ambar", dashArray: "3 8" }).addTo(capaJuego);
+      L.circleMarker([q.lat, q.lon], { radius: 7, className: "traza lleno ambar", fillOpacity: 1 }).addTo(capaJuego); L.circleMarker([c.lat, c.lon], { radius: 9, className: "traza lleno cian", fillOpacity: 1 }).bindTooltip(esc(c.m), { permanent: true, direction: "top", className: "globo" }).addTo(capaJuego);
       r.innerHTML = `<div class="marcador mono"><span>${n + 1}/${l.length}</span><span>${p} puntos</span></div><h1>${esc(c.m)}, ${esc(c.p)}</h1><p><b class="mono">${num(d)} km</b> de diferencia: <b class="mono">+${g}</b> puntos</p><button type="button" class="btn ancho">${n < l.length - 1 ? "Siguiente" : "Ver resultado"}</button><p>${esc(c.t)} ${ver(c.v)}</p>`;
       r.querySelector("button").onclick = () => { n++; pon(); };
     });
