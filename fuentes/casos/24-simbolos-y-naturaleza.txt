@@ -40,19 +40,19 @@ C: Se suele leer como un símbolo solar o lunar de los antiguos cántabros.
 S: Es un disco de piedra fechado en el siglo III a. C. Según la fuente, mide 1,66 o 1,75 metros de diámetro. Apareció junto a la ermita de la Virgen de la Rueda, en Barros. De los muros de la ermita salió en 1977 otra todavía mayor, y las dos se ven en el parque de las Estelas. Su dibujo de brazos curvos se ha relacionado con un culto a la luna. Inspiró el escudo de la comunidad y el lábaro, una bandera moderna.
 P: Quienes la tallaron no dejaron escrito qué significaba.
 
-# bruja-girona|La bruja de la catedral de Girona|simbolos|ley|1900|Sin fecha|Girona|Girona|41.9875,2.8262,e|Catedral de Gerona|gárgola,bruja,piedra|https://www.cataloniatoday.cat/article/1619037-legends-written-in-stone.html=Leyendas en piedra de Girona, en Catalonia Today (en inglés)
+# bruja-girona|La bruja de la catedral de Girona|simbolos|ley|1900|Sin fecha|Girona|Girona|41.9875,2.8262,e|Catedral de Gerona|gárgola,bruja,piedra,fuente-debil|https://www.cataloniatoday.cat/article/1619037-legends-written-in-stone.html=Leyendas en piedra de Girona, en Catalonia Today (en inglés)
 H: Mira al suelo desde hace siglos por haber tirado piedras.
 C: Una mujer con fama de bruja apedreaba las procesiones. El obispo la convirtió en piedra y la puso en la catedral, condenada a mirar siempre hacia abajo y a escupir agua de lluvia.
 S: Es una gárgola con figura de mujer y, según la prensa local, la única humana de la catedral. No hemos encontrado ningún documento sobre una mujer real detrás de la leyenda.
 P: Primero estuvo la gárgola. ¿Cuánto tardó alguien en preguntarse qué había hecho para acabar ahí?
 
-# leona-girona|El beso a la leona|simbolos|ley|1900|Sin fecha|Girona|Girona|41.9880,2.8245,m||leona,beso,tradición|https://www.cataloniatoday.cat/article/1619037-legends-written-in-stone.html=Leyendas en piedra de Girona, en Catalonia Today (en inglés)
+# leona-girona|El beso a la leona|simbolos|ley|1900|Sin fecha|Girona|Girona|41.9880,2.8245,m||leona,beso,tradición,fuente-debil|https://www.cataloniatoday.cat/article/1619037-legends-written-in-stone.html=Leyendas en piedra de Girona, en Catalonia Today (en inglés)
 H: Para volver a Girona hay que besarle el trasero a una leona.
 C: Quien besa el trasero de la leona de piedra regresará algún día a la ciudad.
 S: La figura está junto a la plaza de Sant Feliu, encaramada a una columna. Los visitantes cumplen con la costumbre. No hemos encontrado una fuente que diga cuándo empezó.
 P: Muchas ciudades tienen un gesto para volver: una moneda, un beso, un trago. ¿Has hecho alguno y has vuelto?
 
-# moscas-narcis|Las moscas de san Narciso|leyendas|ley|1285|1285|Girona|Girona|41.9880,2.8250,e||moscas,asedio,santo|https://www.cataloniatoday.cat/article/1619037-legends-written-in-stone.html=Leyendas en piedra de Girona, en Catalonia Today (en inglés)
+# moscas-narcis|Las moscas de san Narciso|leyendas|ley|1285|1285|Girona|Girona|41.9880,2.8250,e||moscas,asedio,santo,fuente-debil|https://www.cataloniatoday.cat/article/1619037-legends-written-in-stone.html=Leyendas en piedra de Girona, en Catalonia Today (en inglés)
 H: Los franceses profanaron una tumba y de ella salió un enjambre.
 C: En 1285, las tropas de Felipe el Atrevido saquearon la iglesia de Sant Feliu. Del cuerpo de san Narciso salieron unas moscas enormes que contagiaron enfermedades mortales a los soldados y a sus caballos.
 S: Las moscas son hoy un símbolo de la ciudad. El relato cuenta que Girona ya se había rendido cuando saquearon la iglesia. No hemos encontrado una fuente de la época que respalde la historia de las moscas.
