@@ -798,5 +798,53 @@
    "jancana",
    "campana-mestas"
   ]
+ },
+ {
+  "id": "tesoros-jaen",
+  "t": "Los tesoros de moros de Jaén",
+  "ic": "gem",
+  "dias": 3,
+  "d": "Inscripciones con trampa, testamentos y polvo negro que era oro. Ocho búsquedas entre Sierra Mágina y las ruinas de Cástulo.",
+  "p": [
+   "gallarin",
+   "frente-toro",
+   "encanta-belmez",
+   "collaillo",
+   "cabra-santo-cristo",
+   "eufemia-castulo",
+   "herrenuelo",
+   "llejuela"
+  ]
+ },
+ {
+  "id": "albarracin",
+  "t": "Dragones y moras de Albarracín",
+  "ic": "castle",
+  "dias": 2,
+  "d": "Un dragón goloso, un ser atado a una reja y una mora que aún espera. La sierra de Albarracín, contada por sus leyendas.",
+  "p": [
+   "dona-blanca",
+   "moricacho",
+   "ren-ren",
+   "dragon-bronchales",
+   "toro-oro-griegos",
+   "gruta-mora-guadalaviar",
+   "tio-candelas",
+   "toro-terriente"
+  ]
+ },
+ {
+  "id": "montiel-sombras",
+  "t": "Sombras del Campo de Montiel",
+  "ic": "ghost",
+  "dias": 2,
+  "d": "Un duende que delata a los morosos, un lobo que avisa y una perra de verdad que hizo catorce viajes. La Mancha menos conocida.",
+  "p": [
+   "encanta-alcubillas",
+   "pantasmas-cuaresma",
+   "currita",
+   "lobo-almedina",
+   "dama-montes"
+  ]
  }
 ]
