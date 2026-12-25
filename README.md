@@ -25,6 +25,7 @@ Importa el repositorio en <https://vercel.com/new> y deja las opciones como est�
    - Dictamen: `doc`, `exp`, `ley`, `fe`, `dis`, `abi`, `fra`. Precisión: `e` exacta, `m` municipio, `z` zona. Años antes de Cristo, en negativo.
    - La etiqueta `sensible` marca casos con víctimas reales y los saca de los juegos y de la noche de historias.
    - La etiqueta `sin-cotejar` avisa de que la ficha sale de un resumen y falta compararla con el documento original.
+   - La etiqueta `una-fuente` avisa de que solo se ha encontrado un estudio que recoja el relato.
    - La etiqueta `fuente-debil` muestra en la ficha el aviso «Fuentes por reforzar»: relatos que solo aparecen en prensa, turismo o páginas divulgativas.
 2. `python scripts/imagenes.py` busca fotos con licencia libre y avisa de las cifras que no salen en el artículo enlazado. Revisa el resultado a ojo.
 3. `python scripts/miniaturas.py` guarda las miniaturas.

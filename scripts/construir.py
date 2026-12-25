@@ -139,6 +139,7 @@ def main():
         if c["id"] in trazos: c["z"] = trazos[c["id"]]
         if "sensible" in c["tags"]: c["s"] = 1; c["tags"].remove("sensible")
         if "fuente-debil" in c["tags"]: c["fd"] = 1; c["tags"].remove("fuente-debil")
+        if "una-fuente" in c["tags"]: c["uf"] = 1; c["tags"].remove("una-fuente")
         if "sin-cotejar" in c["tags"]: c["sc"] = 1; c["tags"].remove("sin-cotejar")
         del c["donde"]
     def escribir(ruta, datos):
@@ -147,10 +148,10 @@ def main():
     # casos.json lleva lo que piden el mapa, el listado y el buscador; detalle.json, el resto de cada ficha
     detalle = {}
     for c in casos:
-        detalle[c["id"]] = {k: c[k] for k in ("S", "P", "e", "r", "i", "rv", "z") if k in c}
+        detalle[c["id"]] = {k: c[k] for k in ("S", "P", "e", "r", "i", "rv", "z", "uf") if k in c}
     escribir("data/detalle.json", detalle)
     escribir("data/casos.json", [
-        {**{k: v for k, v in c.items() if k not in ("S", "P", "e", "r", "rv", "z")},
+        {**{k: v for k, v in c.items() if k not in ("S", "P", "e", "r", "rv", "z", "uf")},
          "i": [{k: i[k] for k in ("f", "u", "w", "ctx") if k in i} for i in c["i"][:1]]} for c in casos])
     escribir("data/rutas.json", rutas)
     carpeta = os.path.join(RAIZ, "app", "caso")

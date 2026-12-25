@@ -1,0 +1,53 @@
+# tio-gordo|El bandido que talló una cruz|crimen|ley|1900|Fecha desconocida|Noguera de Albarracín|Teruel|40.4600,-1.5970,z|Noguera de Albarracín|bandolero,arrepentimiento,cruz,una-fuente|https://dialnet.unirioja.es/descarga/articulo/2767156.pdf=Francisco Lázaro Polo, Una sierra de leyenda (Rehalda 8, 2008)
+H: Mató a su mujer, se echó al monte y volvió con una cruz a cuestas.
+C: El tío Gordo de Noguera era un labrador tranquilo. Nadie supo por qué lo hizo. Robó en los pinares de Bronchales hasta que un ermitaño le habló. Talló una cruz con eslabones de madera, la llevó a la tumba con la palabra «arrepentimiento» y desapareció.
+S: Es una leyenda publicada por Francisco Lázaro Polo en 2008. No da fecha ni documentos, y no hemos encontrado noticia de un crimen real con ese nombre.
+P: De ella la leyenda no cuenta ni el nombre.
+
+# fraile-monja-bronchales|El Fraile y la Monja|leyendas|ley|1900|Tradición oral|Bronchales|Teruel|40.5050,-1.6000,z|Bronchales|rocas,amor,rayo,una-fuente|https://dialnet.unirioja.es/descarga/articulo/2767156.pdf=Francisco Lázaro Polo, Una sierra de leyenda (Rehalda 8, 2008)
+H: Dos piedras de pie en el pinar. Antes huían juntos.
+C: A una novicia la obligaron a entrar en un convento cerca de Albarracín. Se enamoró de un fraile y escaparon hacia Castilla. Los sorprendió una tormenta, se refugiaron bajo un pino y cayó un rayo. Quedaron convertidos en roca.
+S: Las dos piedras existen en el término de Bronchales y el pueblo les cantaba una canción. Hay rocas llamadas el Fraile y la Monja en otros lugares de España, casi siempre con una historia parecida.
+P: Lo del pino sí es un buen consejo: con tormenta, bajo los árboles no.
+
+# huerto-almas|El jinete de fuego que cobraba deudas|leyendas|ley|1900|Una noche de septiembre|Tramacastilla|Teruel|40.4308,-1.5741,z|Tramacastilla|ánimas,deuda,fuego,una-fuente|https://dialnet.unirioja.es/descarga/articulo/2767156.pdf=Francisco Lázaro Polo, Una sierra de leyenda (Rehalda 8, 2008)
+H: Dejó de pagar lo que debía a los muertos. Vinieron a caballo.
+C: Un huerto de Tramacastilla tenía una carga para pagar sufragios por las almas. Un dueño avaro dejó de pagarla. Una noche vio salir de la peña del Castillo a un jinete en llamas. Al amanecer había herraduras quemadas en la hierba, y volvió a pagar.
+S: Las cargas sobre fincas para misas de difuntos fueron muy corrientes, y este huerto se llama de las Almas. El jinete lo pone la leyenda, que recogió Francisco Lázaro Polo.
+P: ¿A quién le interesaba más que se contara esta historia?
+
+# fuente-mentirosa|La princesa que no puede beber|leyendas|ley|1900|Tradición oral|Frías de Albarracín|Teruel|40.3400,-1.6100,z|Frías de Albarracín|sed,fuente,encantada,una-fuente|https://dialnet.unirioja.es/descarga/articulo/2767156.pdf=Francisco Lázaro Polo, Una sierra de leyenda (Rehalda 8, 2008)
+H: Se acerca al agua y el agua se aparta.
+C: Una princesa musulmana huyó para que no la casaran. Su padre pidió ayuda a una hechicera: la joven no moriría ni enfermaría, pero tendría sed para siempre. Vaga por los bosques de Frías.
+S: La fuente de la Mentirosa es intermitente: mana y se corta. La leyenda convierte ese comportamiento en un castigo. Según Francisco Lázaro Polo, la mencionó el poeta Marcial; no hemos comprobado el verso.
+P: Recuerda a Tántalo, el rey griego que tampoco alcanzaba el agua.
+
+# cruz-lanuza|La cruz que se inclinó ante el obispo|fe|fe|1624|Diciembre de 1624|Albarracín|Teruel|40.4100,-1.4400,z|Albarracín|cruz,obispo,entierro,una-fuente|https://dialnet.unirioja.es/descarga/articulo/2767156.pdf=Francisco Lázaro Polo, Una sierra de leyenda (Rehalda 8, 2008)
+H: Pasaba el féretro y la cruz se dobló. Después volvió a su sitio.
+C: Ocurrió en el campo de San Juan, durante el entierro del obispo Juan Bautista de Lanuza. La cruz se había puesto allí al decretarse la expulsión de los judíos y tenía fama de milagrosa.
+S: Según Francisco Lázaro Polo, el obispo murió el 15 de diciembre de 1624. No hemos encontrado el testimonio original del prodigio ni quién lo vio.
+P: ¿Viento, un mal anclaje o un gesto de respeto?
+
+# caros-ajos|«¡Caros ajos!»|historia|ley|1250|Siglo XIII, según la leyenda|Gea de Albarracín|Teruel|40.4110,-1.3470,z|Gea de Albarracín|jaime i,ajos,remedio,una-fuente|https://dialnet.unirioja.es/descarga/articulo/2767156.pdf=Francisco Lázaro Polo, Una sierra de leyenda (Rehalda 8, 2008)
+H: Cinco muertos por una sopa.
+C: Jaime I enfermó mientras cazaba cerca de Gea. Le recomendaron sopa de ajos, pero los ajos solo crecían en tierra musulmana. Fueron seis jóvenes a por ellos y volvió uno. El rey sanó y, al saber lo que había costado, exclamó: «¡Caros ajos!».
+S: Es una leyenda sobre el origen de las sopas de ajo. No se sostiene: el ajo ya se cultivaba en Europa en época romana, mucho antes de Jaime I.
+P: ¿Qué plato de tu tierra merecería una historia así?
+
+# alba-azagra|Doña Alba y el señor de Albarracín|leyendas|ley|1170|Siglo XII, según la leyenda|Albarracín|Teruel|40.4060,-1.4420,z|Pedro Ruiz de Azagra|rey lobo,amor,señorío,una-fuente|https://dialnet.unirioja.es/descarga/articulo/2767156.pdf=Francisco Lázaro Polo, Una sierra de leyenda (Rehalda 8, 2008)
+H: El rey Lobo le confió la ciudad y a su mujer. Perdió a una de las dos.
+C: Pedro Ruiz de Azagra y Alba se enamoraron sin decirlo. Cuando el rey volvió a buscarla, ella murió de pena. Él dejó a Pedro como señor de Albarracín para siempre.
+S: Pedro Ruiz de Azagra existió, igual que el rey Lobo, Ibn Mardanish. Azagra se declaró vasallo de Santa María para no depender de ningún rey. El amor con Alba es leyenda: los motivos por los que recibió Albarracín fueron políticos.
+P: Una historia triste resulta más fácil de recordar que un acuerdo.
+
+# clot-tresor|El sacristán que ganó con el tesoro|tesoros|ley|1900|Tradición oral|Cervera del Maestrat|Castellón|40.4550,0.2770,m|Cervera del Maestre|adivina,castillo,estafa,una-fuente|https://www.cerveradelmaestre.es/en/legends-and-traditions/=Leyendas y tradiciones, Ayuntamiento de Cervera del Maestre
+H: Una adivina en Francia y otra en Barcelona dijeron lo mismo: hay oro bajo el castillo.
+C: Dos vecinos de Cervera recibieron la misma profecía y contrataron gente para cavar día y noche. No salió nada. El sacristán les aconsejó dejarlo, vendió su parte a otro vecino con engaños y desapareció.
+S: El lugar se llama el clot del Tresor, el hoyo del Tesoro. Lo cuenta el ayuntamiento en su página de leyendas, sin fecha. Pagar por excavar tesoros anunciados por adivinos fue un engaño frecuente.
+P: En la búsqueda del tesoro hubo un ganador, y no llevaba pala.
+
+# huellas-cervera|El salto de Santiago en Cervera|leyendas|ley|1233|Conquista cristiana, según la leyenda|Cervera del Maestrat|Castellón|40.4552,0.2775,m|Cervera del Maestre|santiago,huellas,castillo,una-fuente|https://www.cerveradelmaestre.es/en/legends-and-traditions/=Leyendas y tradiciones, Ayuntamiento de Cervera del Maestre
+H: Dos agujeros en la roca. Uno del caballo y otro de la mulita.
+C: Los cristianos no lograban entrar en el castillo. Santiago saltó a caballo desde el monte Colomer hasta la fortaleza y les abrió paso. Las pisadas quedaron marcadas junto al muro norte.
+S: Son dos huecos pequeños en la piedra. Las huellas de Santiago, de Roldán o del Diablo se señalan en rocas de toda España. El ayuntamiento de Cervera lo presenta como leyenda.
+P: Mira el monte de enfrente y calcula el salto.

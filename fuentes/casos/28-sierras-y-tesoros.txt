@@ -1,175 +1,175 @@
-# fuente-salada|Las lágrimas de la Fuente Salada|leyendas|ley|1900|Tradición oral|Segovia|Segovia|40.8977,-4.1713,z|Madrona (Segovia)|fuente,reina mora,sima|https://funjdiaz.net/folklore/07ficha.php?ID=1224=Ignacio Sanz, Leyendas segovianas (Revista de Folklore 122, 1991)
+# fuente-salada|Las lágrimas de la Fuente Salada|leyendas|ley|1900|Tradición oral|Segovia|Segovia|40.8977,-4.1713,z|Madrona (Segovia)|fuente,reina mora,sima,una-fuente|https://funjdiaz.net/folklore/07ficha.php?ID=1224=Ignacio Sanz, Leyendas segovianas (Revista de Folklore 122, 1991)
 H: Iba a casarse y el suelo se la tragó con carruaje y todo.
 C: Una reina mora cayó en unas arenas movedizas camino de su boda con un noble cristiano. Él lloró tanto que nació la fuente. Quien se acerque a la sima un 7 de junio con luna llena verá una mano entre las ramas y oirá relinchos.
 S: La contó un vecino de 27 años y la publicó Ignacio Sanz en 1991. Del agua dicen que huele fuerte y que cura las quemaduras. No hemos encontrado un análisis que lo respalde.
 P: El 7 de junio cae en luna llena muy pocas veces. Consulta el calendario.
 
-# moclin-segovia|Moclín, la ciudad que se quedó debajo|pueblos|ley|1900|Tradición oral|Pinarnegrillo|Segovia|41.1903,-4.2069,z|Pinarnegrillo|ciudad enterrada,cofre,maldición|https://funjdiaz.net/folklore/07ficha.php?ID=1224=Ignacio Sanz, Leyendas segovianas (Revista de Folklore 122, 1991)
+# moclin-segovia|Moclín, la ciudad que se quedó debajo|pueblos|ley|1900|Tradición oral|Pinarnegrillo|Segovia|41.1903,-4.2069,z|Pinarnegrillo|ciudad enterrada,cofre,maldición,una-fuente|https://funjdiaz.net/folklore/07ficha.php?ID=1224=Ignacio Sanz, Leyendas segovianas (Revista de Folklore 122, 1991)
 H: Hay un cofre de oro bajo tierra, pero caduca.
 C: Dos familias poderosas se enfrentaron hasta destruir la ciudad de Moclín. Una hija y un cofre quedaron enterrados en el paraje del Temeroso. Solo puede hallarlos una persona elegida, y si tarda, el oro se volverá plata, luego cobre y al final plomo.
 S: Es una leyenda recogida de una vecina en Pinarnegrillo. No hemos encontrado una excavación que confirme que hubiera allí una gran ciudad.
 P: ¿En qué metal calculas que estará ya?
 
-# higueras-santas|Las santas que se quejaron de los borrachos|leyendas|ley|1900|Tradición oral|Espirdo|Segovia|41.0163,-4.0810,z|La Higuera (Segovia)|viñas,santas,nombre|https://funjdiaz.net/folklore/07ficha.php?ID=1224=Ignacio Sanz, Leyendas segovianas (Revista de Folklore 122, 1991)
+# higueras-santas|Las santas que se quejaron de los borrachos|leyendas|ley|1900|Tradición oral|Espirdo|Segovia|41.0163,-4.0810,z|La Higuera (Segovia)|viñas,santas,nombre,una-fuente|https://funjdiaz.net/folklore/07ficha.php?ID=1224=Ignacio Sanz, Leyendas segovianas (Revista de Folklore 122, 1991)
 H: Dos hermanas casadas con dos borrachos maldijeron sus propias viñas.
 C: Santa Hita y santa Quiteria no aguantaban los malos tratos de sus maridos. Dios les preguntó qué querían en lugar de uvas. Una pidió higos y la otra brevas, así que plantó higueras, que dan las dos cosas.
 S: Es un cuento para explicar el nombre de La Higuera. Se publicó en la Revista de Folklore, sin indicar quién lo contaba.
 P: Como solución a dos deseos distintos, no está mal.
 
-# culebra-encinillas|La culebra que robaba la leche|criaturas|ley|1900|Tradición oral|Encinillas|Segovia|41.0178,-4.1581,z|Encinillas|culebra,bebé,ceniza|https://funjdiaz.net/folklore/07ficha.php?ID=1224=Ignacio Sanz, Leyendas segovianas (Revista de Folklore 122, 1991)
+# culebra-encinillas|La culebra que robaba la leche|criaturas|ley|1900|Tradición oral|Encinillas|Segovia|41.0178,-4.1581,z|Encinillas|culebra,bebé,ceniza,una-fuente|https://funjdiaz.net/folklore/07ficha.php?ID=1224=Ignacio Sanz, Leyendas segovianas (Revista de Folklore 122, 1991)
 H: El niño mamaba cada noche y cada día pesaba menos.
 C: Los vecinos esparcieron ceniza y encontraron el rastro de un reptil que llegaba hasta la madre. A la noche siguiente mataron a la culebra. Metía la cola en la boca del niño para que no llorara mientras ella bebía.
 S: Es una creencia muy extendida en España. Las culebras no pueden mamar, porque su boca no está hecha para succionar, y no se alimentan de leche. El relato lo contó un vecino de 31 años.
 P: ¿Qué enfermedades se habrán explicado así?
 
-# pediguena|Ocho días de lluvia por una astilla|fe|ley|1900|Tradición oral|Lastras de Cuéllar|Segovia|41.2972,-4.1075,z|Lastras de Cuéllar|lluvia,imagen,sequía|https://funjdiaz.net/folklore/07ficha.php?ID=1224=Ignacio Sanz, Leyendas segovianas (Revista de Folklore 122, 1991)
+# pediguena|Ocho días de lluvia por una astilla|fe|ley|1900|Tradición oral|Lastras de Cuéllar|Segovia|41.2972,-4.1075,z|Lastras de Cuéllar|lluvia,imagen,sequía,una-fuente|https://funjdiaz.net/folklore/07ficha.php?ID=1224=Ignacio Sanz, Leyendas segovianas (Revista de Folklore 122, 1991)
 H: Pidieron agua a la santa y se les fue la mano.
 C: En Lastras de Cuéllar metían la imagen de santa Elena en una fuente para que lloviera. Un año no paró en ocho días. Dos hombres encontraron en el agua un trozo de madera de la imagen, lo sacaron y dejó de llover.
 S: Mojar imágenes para pedir lluvia fue una costumbre real en muchos pueblos. A esta la llamaban la Pedigüeña. No sabemos de qué año habla el relato.
 P: Con una imagen de madera, tarde o temprano se suelta una astilla.
 
-# lumbreras-pozo|El niño que cayó al pozo de la noria|fe|fe|1900|Fecha desconocida|Lastras del Pozo|Segovia|40.8792,-4.3458,z|Lastras del Pozo|cristo,pozo,pintura|https://funjdiaz.net/folklore/07ficha.php?ID=1224=Ignacio Sanz, Leyendas segovianas (Revista de Folklore 122, 1991)
+# lumbreras-pozo|El niño que cayó al pozo de la noria|fe|fe|1900|Fecha desconocida|Lastras del Pozo|Segovia|40.8792,-4.3458,z|Lastras del Pozo|cristo,pozo,pintura,una-fuente|https://funjdiaz.net/folklore/07ficha.php?ID=1224=Ignacio Sanz, Leyendas segovianas (Revista de Folklore 122, 1991)
 H: Su abuela lo vio caer y llamó al Cristo.
 C: El hijo de un molinero cayó al pozo de una noria en Castellana. La abuela se lo encomendó al Cristo de Lumbreras, que apareció en la cruz y lo salvó.
 S: Una pintura de la iglesia representa la escena, según contó una vecina de 89 años. Demuestra que el pueblo creyó en el milagro y quiso recordarlo. No hemos encontrado el nombre del niño ni la fecha.
 P: Muchos accidentes de aldea solo se conservan en pinturas como esta.
 
-# san-antonio-hontoria|El santo que prefería las vacas flacas|fe|fe|1900|Tradición oral|Segovia|Segovia|40.9078,-4.1238,z|Hontoria (Segovia)|santo,bueyes,rivalidad|https://funjdiaz.net/folklore/07ficha.php?ID=1224=Ignacio Sanz, Leyendas segovianas (Revista de Folklore 122, 1991)
+# san-antonio-hontoria|El santo que prefería las vacas flacas|fe|fe|1900|Tradición oral|Segovia|Segovia|40.9078,-4.1238,z|Hontoria (Segovia)|santo,bueyes,rivalidad,una-fuente|https://funjdiaz.net/folklore/07ficha.php?ID=1224=Ignacio Sanz, Leyendas segovianas (Revista de Folklore 122, 1991)
 H: Los bueyes de La Granja no pudieron con él. Dos vacas flacas, sí.
 C: Unos vecinos de La Granja quisieron llevarse la imagen de san Antonio. Se volvió tan pesada que el carro no se movió. Los de Hontoria la recuperaron con unas vacas flacas y volvió a su ermita.
 S: En Valverde del Majano, también en Segovia, cuentan algo parecido de la Virgen de la Aparecida. Son relatos que dejan claro a qué pueblo pertenece una imagen.
 P: ¿Qué contarán en La Granja?
 
-# soterrana|La piedra que solo soltaba el obispo|fe|fe|1400|Tradición medieval|Santa María la Real de Nieva|Segovia|41.0705,-4.4064,m|Santa María la Real de Nieva|virgen,pastor,pizarra|https://funjdiaz.net/folklore/07ficha.php?ID=1224=Ignacio Sanz, Leyendas segovianas (Revista de Folklore 122, 1991)
+# soterrana|La piedra que solo soltaba el obispo|fe|fe|1400|Tradición medieval|Santa María la Real de Nieva|Segovia|41.0705,-4.4064,m|Santa María la Real de Nieva|virgen,pastor,pizarra|https://funjdiaz.net/folklore/07ficha.php?ID=1224=Ignacio Sanz, Leyendas segovianas (Revista de Folklore 122, 1991);https://www.unav.edu/web/catedra-patrimonio/aula-abierta/pieza-del-mes/2017/febrero=La Virgen de la Soterraña de Nieva en un lienzo de 1733, Universidad de Navarra
 H: Nadie creía al pastor hasta que intentaron quitarle una piedra de la mano.
 C: La Virgen se apareció a Pedro Amador y le pidió que avisara al obispo de Segovia. Como prueba, le puso en la mano una pizarra que solo el obispo pudo coger. Cavaron y encontraron una imagen enterrada.
-S: La historia explica el origen del santuario de la Soterraña, que significa «la que está bajo tierra». Las imágenes que esconden los cristianos y encuentra un pastor se repiten por toda España.
+S: La historia explica el origen del santuario de la Soterraña, que significa «la que está bajo tierra». Un lienzo de 1733 que se conserva en Pamplona ya representa la escena de la pizarra, aunque da otro nombre al pastor. También se invocaba a esta Virgen contra los rayos. Las imágenes que esconden los cristianos y encuentra un pastor se repiten por toda España.
 P: Un pastor necesitaba una prueba imposible para que un obispo lo recibiera.
 
-# gallarin|El testamento de Almanzor|tesoros|ley|1900|Tradición oral|Noalejo|Jaén|37.5294,-3.6536,z|Noalejo|moros,testamento,castillo|https://funjdiaz.net/folklore/07ficha.php?ID=572=Manuel Amezcua, Leyendas del tesoro de Sierra Mágina (Revista de Folklore 57, 1985)
+# gallarin|El testamento de Almanzor|tesoros|ley|1900|Tradición oral|Noalejo|Jaén|37.5294,-3.6536,z|Noalejo|moros,testamento,castillo,una-fuente|https://funjdiaz.net/folklore/07ficha.php?ID=572=Manuel Amezcua, Leyendas del tesoro de Sierra Mágina (Revista de Folklore 57, 1985)
 H: Había un papel que decía dónde cavar. Solo faltaba encontrar el sitio.
 C: Gallarín escondió las riquezas de Almanzor en un subterráneo del cortijo de la Torre. El caudillo mandó matarlo. Siglos después, una mujer de cerca de Cambil tenía una copia del testamento y una criada se lo aprendió de memoria.
 S: Lo buscaron primero en el castillo de Arenas y luego en el cortijo, sin hallar nada de valor. El investigador Manuel Amezcua, que publicó el relato en 1985, lo compara con una leyenda de los «Cuentos de la Alhambra», de Washington Irving.
 P: ¿Sacó Irving el cuento de la sierra o llegó a la sierra desde un libro?
 
-# frente-toro|Frente al toro está el tesoro|tesoros|ley|1900|Tradición oral|Huelma|Jaén|37.6481,-3.4560,z|Huelma|toro,inscripción,acertijo|https://funjdiaz.net/folklore/07ficha.php?ID=572=Manuel Amezcua, Leyendas del tesoro de Sierra Mágina (Revista de Folklore 57, 1985)
+# frente-toro|Frente al toro está el tesoro|tesoros|ley|1900|Tradición oral|Huelma|Jaén|37.6481,-3.4560,z|Huelma|toro,inscripción,acertijo,una-fuente|https://funjdiaz.net/folklore/07ficha.php?ID=572=Manuel Amezcua, Leyendas del tesoro de Sierra Mágina (Revista de Folklore 57, 1985)
 H: Lo ponía en la roca, bien claro. Todos cavaron donde no era.
 C: Un cacique moro talló una cabeza de toro con la frase «Frente al toro está el tesoro». Se buscó en castillos y cerros. Un cortijero harto destrozó la talla con el azadón y desapareció. El oro estaba dentro de la frente.
 S: Es un juego de palabras con «frente», y existe en otros lugares de España. Manuel Amezcua lo recogió en la zona de Huelma. La roca no se conserva, según el propio relato.
 P: Ahora lee otra vez la frase. ¿Lo habrías visto?
 
-# gualijar|¡Gualijar, mucho oro!|tesoros|ley|1920|Guerra de África|Bélmez de la Moraleda|Jaén|37.7100,-3.4000,z|Bélmez de la Moraleda|soldado,tetuán,torre|https://funjdiaz.net/folklore/07ficha.php?ID=572=Manuel Amezcua, Leyendas del tesoro de Sierra Mágina (Revista de Folklore 57, 1985)
+# gualijar|¡Gualijar, mucho oro!|tesoros|ley|1920|Guerra de África|Bélmez de la Moraleda|Jaén|37.7100,-3.4000,z|Bélmez de la Moraleda|soldado,tetuán,torre,una-fuente|https://funjdiaz.net/folklore/07ficha.php?ID=572=Manuel Amezcua, Leyendas del tesoro de Sierra Mágina (Revista de Folklore 57, 1985)
 H: En Tetuán, un anciano ciego repetía el nombre de una torre de Jaén.
 C: El soldado Domingo el Pincel, de Bélmez, lo oyó gritar «¡Gualijar, mucho oro!» . Cuando quisieron volver a hablar con el anciano, ya no estaba. El tesoro nunca apareció.
 S: Gualijar es un torreón de la zona. Manuel Amezcua señala que la historia se parece a la del castillo de Cabra del Santo Cristo, también con un moro anciano que recuerda su tesoro. No hay más prueba que el relato.
 P: Un soldado lejos de casa oye el nombre de su tierra. Quizá el oro fuera eso.
 
-# collaillo|El polvo negro que amaneció dorado|tesoros|ley|1900|Tradición oral|Bélmez de la Moraleda|Jaén|37.7300,-3.3800,z|Bélmez de la Moraleda|sueño,cántaro,tumbas|https://funjdiaz.net/folklore/07ficha.php?ID=572=Manuel Amezcua, Leyendas del tesoro de Sierra Mágina (Revista de Folklore 57, 1985)
+# collaillo|El polvo negro que amaneció dorado|tesoros|ley|1900|Tradición oral|Bélmez de la Moraleda|Jaén|37.7300,-3.3800,z|Bélmez de la Moraleda|sueño,cántaro,tumbas,una-fuente|https://funjdiaz.net/folklore/07ficha.php?ID=572=Manuel Amezcua, Leyendas del tesoro de Sierra Mágina (Revista de Folklore 57, 1985)
 H: Soñó dónde estaba, cavó y lo tiró contra las piedras.
 C: Francisco soñó con tres sepulturas moras en forma de aspa. Las encontró en Los Collaíllos, sacó un cántaro y solo vio polvo oscuro. Lo rompió de rabia. Al salir el sol, la ladera brillaba: era oro.
 S: En muchas leyendas el tesoro cambia de aspecto ante quien se impacienta. Manuel Amezcua opina que los hallazgos arqueológicos reales de la zona ayudan a mantener vivos estos cuentos.
 P: ¿Tú habrías esperado hasta la mañana?
 
-# encanta-belmez|La Encantá que arruinó a la sabia|tesoros|ley|1900|Tradición oral|Bélmez de la Moraleda|Jaén|37.7231,-3.3829,z|Bélmez de la Moraleda|castillo,encantada,mazmorra|https://funjdiaz.net/folklore/07ficha.php?ID=572=Manuel Amezcua, Leyendas del tesoro de Sierra Mágina (Revista de Folklore 57, 1985)
+# encanta-belmez|La Encantá que arruinó a la sabia|tesoros|ley|1900|Tradición oral|Bélmez de la Moraleda|Jaén|37.7231,-3.3829,z|Bélmez de la Moraleda|castillo,encantada,mazmorra,una-fuente|https://funjdiaz.net/folklore/07ficha.php?ID=572=Manuel Amezcua, Leyendas del tesoro de Sierra Mágina (Revista de Folklore 57, 1985)
 H: Antes de las caras, en Bélmez ya había algo que brillaba de noche.
 C: Los moros dejaron su oro en las mazmorras del castillo y una Encantá para guardarlo. De noche se ve su resplandor. Una mujer con fama de bruja gastó cuanto tenía en cavar y se quedó sin nada.
 S: Es una de las seis leyendas de tesoros de Sierra Mágina que publicó Manuel Amezcua en 1985. No tiene relación conocida con las caras de Bélmez, que aparecieron en 1971.
 P: El único dinero que salió del castillo fue el de los que pagaron por cavar.
 
-# cabra-santo-cristo|El cerro que cavaron de noche|tesoros|ley|1900|Tradición oral|Cabra del Santo Cristo|Jaén|37.7035,-3.2871,z|Cabra del Santo Cristo|castillo,llave,granada|https://funjdiaz.net/folklore/07ficha.php?ID=572=Manuel Amezcua, Leyendas del tesoro de Sierra Mágina (Revista de Folklore 57, 1985)
+# cabra-santo-cristo|El cerro que cavaron de noche|tesoros|ley|1900|Tradición oral|Cabra del Santo Cristo|Jaén|37.7035,-3.2871,z|Cabra del Santo Cristo|castillo,llave,granada,una-fuente|https://funjdiaz.net/folklore/07ficha.php?ID=572=Manuel Amezcua, Leyendas del tesoro de Sierra Mágina (Revista de Folklore 57, 1985)
 H: En Granada, un moro anciano enseñó una llave a un hombre de Cabra.
 C: Le contó que había dejado un tesoro en un cántaro, bajo el castillo. Pronto se vieron luces en el cerro y se oyó cavar por las noches.
 S: Según el relato, los vecinos excavaron durante años y lo dejaron sin encontrar nada. Manuel Amezcua advierte de que la historia es casi idéntica a otra que publicó el escritor Juan Eslava Galán.
 P: Las luces del cerro tienen explicación: eran los propios vecinos.
 
-# eufemia-castulo|La receta para encontrar a una santa|tesoros|dis|1644|1644|Linares|Jaén|38.0360,-3.6240,z|Cástulo|santa,receta,ruinas|https://funjdiaz.net/folklore/pdf/rf417.pdf=Andrés Padilla Cerón, Leyendas de tesoros en Linares (Revista de Folklore 417, 2016)
+# eufemia-castulo|La receta para encontrar a una santa|tesoros|dis|1644|1644|Linares|Jaén|38.0360,-3.6240,z|Cástulo|santa,receta,ruinas,una-fuente|https://funjdiaz.net/folklore/pdf/rf417.pdf=Andrés Padilla Cerón, Leyendas de tesoros en Linares (Revista de Folklore 417, 2016)
 H: Un prior tenía instrucciones para llegar a la tumba. Buscó junto a la higuera equivocada.
 C: Un escrito, la «Recepta», indicaba dónde estaban el cuerpo de santa Eufemia y otras cosas valiosas, en las ruinas de Cástulo.
-S: En 1644 el prior de Linares, Andrés Bonilla, cavó y no halló nada. El investigador Andrés Padilla duda de que existiera esa santa de Cástulo: cree que la confundieron con la de Calcedonia, porque a Cástulo la llamaban Cazlona. Aun así, piensa que el papel podía describir una tumba antigua real.
+S: En 1644, con permiso del cardenal Moscoso, el prior de Linares cavó y no halló nada. El investigador Andrés Padilla duda de que existiera esa santa de Cástulo: cree que la confundieron con la de Calcedonia, porque a Cástulo la llamaban Cazlona. Aun así, piensa que el papel podía describir una tumba antigua real.
 P: Una tumba ibera con ajuar y un nombre equivocado: ¿quién sabe si alguien ya la abrió?
 
-# herrenuelo|El tesoro de Herrenuelo|tesoros|dis|1677|Crónica de 1677|Linares|Jaén|38.1000,-3.6333,z|Linares (Jaén)|castillo,monedas,visigodos|https://funjdiaz.net/folklore/pdf/rf417.pdf=Andrés Padilla Cerón, Leyendas de tesoros en Linares (Revista de Folklore 417, 2016)
+# herrenuelo|El tesoro de Herrenuelo|tesoros|dis|1677|Crónica de 1677|Linares|Jaén|38.1000,-3.6333,z|Linares (Jaén)|castillo,monedas,visigodos,una-fuente|https://funjdiaz.net/folklore/pdf/rf417.pdf=Andrés Padilla Cerón, Leyendas de tesoros en Linares (Revista de Folklore 417, 2016)
 H: Un vecino encontró oro en la torre del castillo. Lo contó un cura poco fiable.
 C: Según el padre Torres, Herrenuelo era un hombre de poco caudal. Dio con un tesoro en el castillo de la Magdalena de Castro y gastó 15.000 ducados en unas herrerías junto al río Guarrizas.
 S: Andrés Padilla, que ha estudiado las leyendas de la zona, considera a Torres un falso historiador. Aun así, ve posible un hallazgo de monedas, porque los visigodos acuñaron en Cástulo. También pudieron ser los ahorros que escondió un morisco.
 P: ¿Qué parte creerías de un testigo que suele inventar?
 
-# moro-huido|El cofre que sonaba a joyas|tesoros|ley|1890|Finales del siglo XIX|Linares|Jaén|38.0950,-3.6360,z|Linares (Jaén)|cofre,moriscos,humor|https://funjdiaz.net/folklore/pdf/rf417.pdf=Andrés Padilla Cerón, Leyendas de tesoros en Linares (Revista de Folklore 417, 2016)
+# moro-huido|El cofre que sonaba a joyas|tesoros|ley|1890|Finales del siglo XIX|Linares|Jaén|38.0950,-3.6360,z|Linares (Jaén)|cofre,moriscos,humor,una-fuente|https://funjdiaz.net/folklore/pdf/rf417.pdf=Andrés Padilla Cerón, Leyendas de tesoros en Linares (Revista de Folklore 417, 2016)
 H: Lo agitaban y tintineaba. Tenía que ser un tesoro.
 C: Apareció un cofre de un morisco huido y todos imaginaron las joyas que llevaba dentro. Al abrirlo encontraron una botella rota.
 S: El relato procede de una carta que un militar retirado envió a Federico Ramírez, pariente lejano suyo. Andrés Padilla lo lee como un cuento humorístico sobre la fiebre de los tesoros de moros. En un cajón secreto había además una crónica muy dudosa.
 P: ¿Cuánto tardarías tú en agitar el cofre?
 
-# aben-cotba|El oro maldito de Cástulo|tesoros|dis|1603|Textos del siglo XVII|Linares|Jaén|38.0400,-3.6200,z|Cástulo|maldición,rey,falsificación|https://funjdiaz.net/folklore/pdf/rf417.pdf=Andrés Padilla Cerón, Leyendas de tesoros en Linares (Revista de Folklore 417, 2016)
+# aben-cotba|El oro maldito de Cástulo|tesoros|dis|1603|Textos del siglo XVII|Linares|Jaén|38.0400,-3.6200,z|Cástulo|maldición,rey,falsificación,una-fuente|https://funjdiaz.net/folklore/pdf/rf417.pdf=Andrés Padilla Cerón, Leyendas de tesoros en Linares (Revista de Folklore 417, 2016)
 H: El rey encontró el oro y después empezaron a morir.
 C: Aben-Cotba, señor de Baeza, halló un tesoro con un ídolo en las ruinas de Cástulo. Murió después de una cadena de muertes violentas.
 S: Lo nombran textos del siglo XVII, y el primero, publicado por Miguel de Luna en 1603, resultó ser una falsificación. Andrés Padilla duda de que el rey existiera. Cree que pudo haber un hallazgo más modesto, de monedas y alguna figurilla ibera.
 P: La maldición la puso quien lo escribió. ¿Con qué intención?
 
-# llejuela|La mina de oro que se tapó en el 711|tesoros|dis|1677|Crónica de 1677|Baños de la Encina|Jaén|38.1667,-3.7667,z|Baños de la Encina|mina,rumblar,embalse|https://funjdiaz.net/folklore/pdf/rf417.pdf=Andrés Padilla Cerón, Leyendas de tesoros en Linares (Revista de Folklore 417, 2016)
+# llejuela|La mina de oro que se tapó en el 711|tesoros|dis|1677|Crónica de 1677|Baños de la Encina|Jaén|38.1667,-3.7667,z|Baños de la Encina|mina,rumblar,embalse,una-fuente|https://funjdiaz.net/folklore/pdf/rf417.pdf=Andrés Padilla Cerón, Leyendas de tesoros en Linares (Revista de Folklore 417, 2016)
 H: La descripción encaja con el terreno. El oro, no.
 C: El padre Torres escribió que junto al río Rumblar había una mina de oro, cegada cuando llegaron los musulmanes.
 S: En la zona lo que abunda es la galena con plata, y no se conocen yacimientos de oro. Andrés Padilla comprobó que las canteras y el camino descritos existen, y propone un poblado de la Edad del Bronce como el lugar más probable. Puede estar bajo el embalse, hecho en los años cuarenta.
 P: Un embalse es una buena tapa para una mina que nadie ha visto.
 
-# dragon-bronchales|El dragón goloso de Bronchales|criaturas|ley|1900|Tradición oral|Bronchales|Teruel|40.5090,-1.5885,z|Bronchales|dragón,cueva,fuego|https://dialnet.unirioja.es/descarga/articulo/2445959.pdf=Rubén Sáez Abad, Mitos y leyendas de la Sierra de Albarracín (Rehalda 2, 2005)
+# dragon-bronchales|El dragón goloso de Bronchales|criaturas|ley|1900|Tradición oral|Bronchales|Teruel|40.5090,-1.5885,z|Bronchales|dragón,cueva,fuego|https://dialnet.unirioja.es/descarga/articulo/2445959.pdf=Rubén Sáez Abad, Mitos y leyendas de la Sierra de Albarracín (Rehalda 2, 2005);https://dialnet.unirioja.es/descarga/articulo/2767156.pdf=Francisco Lázaro Polo, Una sierra de leyenda (Rehalda 8, 2008)
 H: No quería doncellas. Quería la merienda.
 C: Robaba la comida a los pastores y la leche a las mujeres con niños pequeños, pero no atacaba a nadie. Los vecinos encontraron su cueva, la rodearon de leña y le prendieron fuego.
-S: Rubén Sáez, que estudió las leyendas de la sierra, destaca que aquí no hay caballero ni sacrificios: al dragón lo mata el pueblo entero.
+S: Rubén Sáez, que estudió las leyendas de la sierra, destaca que aquí no hay caballero ni sacrificios: al dragón lo mata el pueblo entero. Francisco Lázaro Polo sitúa la cueva junto a la Fuente del Hierro y añade que nunca apareció ningún resto.
 P: Un dragón que nunca hizo daño a una persona. ¿Quién es el malo?
 
-# ren-ren|El Ren-Ren de Tramacastilla|criaturas|ley|1900|Fecha desconocida|Tramacastilla|Teruel|40.4308,-1.5741,z|Tramacastilla|hombre lobo,ayuntamiento,desaparecido|https://dialnet.unirioja.es/descarga/articulo/2445959.pdf=Rubén Sáez Abad, Mitos y leyendas de la Sierra de Albarracín (Rehalda 2, 2005)
+# ren-ren|El Ren-Ren de Tramacastilla|criaturas|ley|1900|Fecha desconocida|Tramacastilla|Teruel|40.4308,-1.5741,z|Tramacastilla|hombre lobo,ayuntamiento,desaparecido,una-fuente|https://dialnet.unirioja.es/descarga/articulo/2445959.pdf=Rubén Sáez Abad, Mitos y leyendas de la Sierra de Albarracín (Rehalda 2, 2005)
 H: Lo ataron a la reja del ayuntamiento y fueron a Madrid a preguntar qué era.
 C: Unos vecinos cazaron vivo a un ser mitad lobo y mitad hombre. Mandaron una delegación a Teruel y otra a Madrid. Cuando volvieron, había muerto y el cuerpo no estaba.
 S: Rubén Sáez cree que pudo haber un suceso real detrás, en una sierra donde los lobos atacaban los rebaños. No hay acuerdo ni sobre el siglo: propone desde el final de la Edad Media hasta el XIX. No cita ningún documento.
 P: Si aquellas delegaciones existieron, algún papel debería quedar en un archivo.
 
-# toro-terriente|El toro que murió en lugar de un hijo|leyendas|ley|1900|Tradición oral|Terriente|Teruel|40.2972,-1.5042,z|Terriente|toro,sorteo,sacrificio|https://dialnet.unirioja.es/descarga/articulo/2445959.pdf=Rubén Sáez Abad, Mitos y leyendas de la Sierra de Albarracín (Rehalda 2, 2005)
+# toro-terriente|El toro que murió en lugar de un hijo|leyendas|ley|1900|Tradición oral|Terriente|Teruel|40.2972,-1.5042,z|Terriente|toro,sorteo,sacrificio,una-fuente|https://dialnet.unirioja.es/descarga/articulo/2445959.pdf=Rubén Sáez Abad, Mitos y leyendas de la Sierra de Albarracín (Rehalda 2, 2005)
 H: Cada año sorteaban a qué muchacho le tocaba morir.
 C: Un año salió el hijo de la mujer más rica del pueblo. Ella pagó un toro para que ocupara su sitio, y desde entonces mueren toros.
 S: No sabemos cuándo empezó a contarse. Rubén Sáez la relaciona con antiguos ritos sobre el toro. No hay pruebas de que en Terriente se sacrificara a personas.
 P: Durante años nadie protestó, hasta que le tocó a la familia rica.
 
-# toro-oro-griegos|El toro de oro de Griegos|tesoros|ley|1900|Tradición oral|Griegos|Teruel|40.4294,-1.7119,z|Griegos (Teruel)|toro,oro,escondite|https://dialnet.unirioja.es/descarga/articulo/2445959.pdf=Rubén Sáez Abad, Mitos y leyendas de la Sierra de Albarracín (Rehalda 2, 2005)
+# toro-oro-griegos|El toro de oro de Griegos|tesoros|ley|1900|Tradición oral|Griegos|Teruel|40.4294,-1.7119,z|Griegos (Teruel)|toro,oro,escondite|https://dialnet.unirioja.es/descarga/articulo/2445959.pdf=Rubén Sáez Abad, Mitos y leyendas de la Sierra de Albarracín (Rehalda 2, 2005);https://dialnet.unirioja.es/descarga/articulo/2767156.pdf=Francisco Lázaro Polo, Una sierra de leyenda (Rehalda 8, 2008)
 H: Lo escondieron al llegar los musulmanes y aún no ha salido.
-C: En algún lugar de Griegos hay enterrado un toro de oro. Todavía hay quien lo busca.
+C: En la Muela de San Juan, en Griegos, hay enterrado un toro de oro. Todavía hay quien lo busca.
 S: No se ha encontrado. Rubén Sáez piensa que los restos arqueológicos de la zona alimentan la leyenda y que podría venir de viejas creencias sobre el toro, como la de Terriente.
 P: Buscarlo con detector sin permiso es ilegal. Imaginarlo, no.
 
-# tio-candelas|Las brujas que entraban a por vino|brujeria|ley|1900|Tradición oral|Frías de Albarracín|Teruel|40.3378,-1.6153,z|Frías de Albarracín|vino,horcas,marca|https://dialnet.unirioja.es/descarga/articulo/2445959.pdf=Rubén Sáez Abad, Mitos y leyendas de la Sierra de Albarracín (Rehalda 2, 2005)
+# tio-candelas|Las brujas que entraban a por vino|brujeria|ley|1900|Tradición oral|Frías de Albarracín|Teruel|40.3378,-1.6153,z|Frías de Albarracín|vino,horcas,marca,una-fuente|https://dialnet.unirioja.es/descarga/articulo/2445959.pdf=Rubén Sáez Abad, Mitos y leyendas de la Sierra de Albarracín (Rehalda 2, 2005)
 H: Puso su marca de ovejas en unas horcas y al día siguiente la llevaban varias vecinas.
 C: Unas brujas de Jabaloyas robaban vino en la bodega del tío Candelas. Él las esperó y, al abrir la puerta, se convirtieron en horcas de labranza. Las marcó como a su ganado.
 S: Que una herida o una señal descubra a la bruja al día siguiente es un recurso muy repetido. Jabaloyas arrastra fama de pueblo de brujas en toda la sierra, como cuenta el estudio de Rubén Sáez.
 P: ¿Quién te parece más peligroso, las del vino o el del hierro?
 
-# molino-pisadas|Las huellas que dejó el Diablo|leyendas|ley|1900|Tradición oral|Frías de Albarracín|Teruel|40.3300,-1.6200,z|Frías de Albarracín|diablo,río,huellas|https://dialnet.unirioja.es/descarga/articulo/2445959.pdf=Rubén Sáez Abad, Mitos y leyendas de la Sierra de Albarracín (Rehalda 2, 2005)
+# molino-pisadas|Las huellas que dejó el Diablo|leyendas|ley|1900|Tradición oral|Frías de Albarracín|Teruel|40.3300,-1.6200,z|Frías de Albarracín|diablo,río,huellas|https://dialnet.unirioja.es/descarga/articulo/2445959.pdf=Rubén Sáez Abad, Mitos y leyendas de la Sierra de Albarracín (Rehalda 2, 2005);https://dialnet.unirioja.es/descarga/articulo/2767156.pdf=Francisco Lázaro Polo, Una sierra de leyenda (Rehalda 8, 2008)
 H: Perseguía a un pastor y frenó en seco al llegar al río.
 C: El pastor había entrado en el Bosque Oscuro detrás de una oveja. El Diablo corrió tras él, pero no podía cruzar el agua, que era territorio sagrado. Sus pisadas siguen junto al molino.
-S: El nombre del lugar, el Molino de las Pisadas, va unido a la leyenda. Muchas marcas naturales en la roca se han explicado con pies de santos, caballos o diablos. No hemos encontrado un estudio de estas.
+S: El nombre del lugar, el Molino de las Pisadas, va unido a la leyenda. Muchas marcas naturales en la roca se han explicado con pies de santos, caballos o diablos. Francisco Lázaro Polo también las menciona, en las piedras del río. No hemos encontrado un estudio geológico de estas.
 P: ¿La marca inspiró el cuento o alguien la buscó después?
 
-# palacio-gea|La puerta que nadie volvió a encontrar|tesoros|ley|1900|Tradición oral|Bezas|Teruel|40.3308,-1.3245,z|Bezas|subterráneo,santos de oro,puerta|https://dialnet.unirioja.es/descarga/articulo/2445959.pdf=Rubén Sáez Abad, Mitos y leyendas de la Sierra de Albarracín (Rehalda 2, 2005)
+# palacio-gea|La puerta que nadie volvió a encontrar|tesoros|ley|1900|Tradición oral|Bezas|Teruel|40.3308,-1.3245,z|Bezas|subterráneo,santos de oro,puerta|https://dialnet.unirioja.es/descarga/articulo/2445959.pdf=Rubén Sáez Abad, Mitos y leyendas de la Sierra de Albarracín (Rehalda 2, 2005);https://dialnet.unirioja.es/descarga/articulo/2767156.pdf=Francisco Lázaro Polo, Una sierra de leyenda (Rehalda 8, 2008)
 H: Entraron por casualidad. Cuando volvieron, no había entrada.
-C: En Bezas hablan de una iglesia bajo tierra con santos de oro. En Gea de Albarracín, de un palacio subterráneo. Los dos se vieron una sola vez.
+C: En Bezas hablan de una iglesia bajo tierra con santos de oro. Una pastora entró buscando una oveja, bebió de un cáliz, se durmió y despertó en un desfiladero. En Gea de Albarracín hablan de un palacio subterráneo que también se vio una sola vez.
 S: Son dos leyendas gemelas de la misma sierra, reunidas por Rubén Sáez entre las de tesoros ocultos. No hay restos conocidos de ninguno de los dos edificios.
 P: Hazle una foto a la puerta antes de ir a avisar.
 
-# gruta-mora-guadalaviar|La mora que esperó hasta morir|leyendas|ley|1900|Tradición oral|Guadalaviar|Teruel|40.3892,-1.7175,z|Guadalaviar (Teruel)|cueva,peine,fantasma|https://dialnet.unirioja.es/descarga/articulo/2445959.pdf=Rubén Sáez Abad, Mitos y leyendas de la Sierra de Albarracín (Rehalda 2, 2005)
+# gruta-mora-guadalaviar|La mora que esperó hasta morir|leyendas|ley|1900|Tradición oral|Guadalaviar|Teruel|40.3892,-1.7175,z|Guadalaviar (Teruel)|cueva,peine,fantasma|https://dialnet.unirioja.es/descarga/articulo/2445959.pdf=Rubén Sáez Abad, Mitos y leyendas de la Sierra de Albarracín (Rehalda 2, 2005);https://dialnet.unirioja.es/descarga/articulo/2767156.pdf=Francisco Lázaro Polo, Una sierra de leyenda (Rehalda 8, 2008)
 H: Prometió no salir de la cueva hasta que él regresara.
 C: Un guerrero musulmán escondió a su esposa y murió en combate. Ella esperó hasta morir. Cada año vuelve al río a peinarse con un peine de oro.
-S: El peine de oro y el agua son rasgos de las encantadas de media España. Aquí tienen una historia de amor detrás. Rubén Sáez la agrupa con doña Blanca, el fantasma de Albarracín.
+S: El peine de oro y el agua son rasgos de las encantadas de media España. Aquí tienen una historia de amor detrás. Otra versión, de Francisco Lázaro Polo, la llama Cueva de la Mora y dice que la joven sale cada San Juan a peinarse junto a la fuente de los Mozos.
 P: La mayoría de las encantadas guardan un tesoro. Esta guarda una promesa.
 
-# dona-blanca|Doña Blanca baja a bañarse|leyendas|ley|1900|Tradición oral|Albarracín|Teruel|40.4053,-1.4440,z|Albarracín|torre,luna llena,fantasma|https://dialnet.unirioja.es/descarga/articulo/2445959.pdf=Rubén Sáez Abad, Mitos y leyendas de la Sierra de Albarracín (Rehalda 2, 2005)
+# dona-blanca|Doña Blanca baja a bañarse|leyendas|ley|1900|Tradición oral|Albarracín|Teruel|40.4053,-1.4440,z|Albarracín|torre,luna llena,fantasma|https://dialnet.unirioja.es/descarga/articulo/2445959.pdf=Rubén Sáez Abad, Mitos y leyendas de la Sierra de Albarracín (Rehalda 2, 2005);https://dialnet.unirioja.es/descarga/articulo/2767156.pdf=Francisco Lázaro Polo, Una sierra de leyenda (Rehalda 8, 2008)
 H: En las noches de luna llena baja de su torre al río.
 C: Doña Blanca murió de melancolía en Albarracín. Su sombra desciende hasta el agua y se zambulle.
-S: Una de las torres de Albarracín lleva su nombre. El estudio que hemos leído la incluye entre los fantasmas femeninos de la sierra y no identifica a la mujer real, si la hubo.
+S: Una de las torres de Albarracín lleva su nombre. Francisco Lázaro Polo cuenta que era una infanta aragonesa que huía de su cuñada y que un día desapareció. En otra versión, una joven judía se hizo pasar por ella para salvar a los suyos de la expulsión. No hemos encontrado pruebas de ninguna de las dos.
 P: Un fantasma que no asusta ni pide nada. Solo quiere nadar.
 
-# moricacho|Los novios que sí se escaparon|leyendas|ley|1900|Tradición oral|Calomarde|Teruel|40.3733,-1.5753,z|Calomarde|amor,hoz,fuga|https://dialnet.unirioja.es/descarga/articulo/2445959.pdf=Rubén Sáez Abad, Mitos y leyendas de la Sierra de Albarracín (Rehalda 2, 2005)
+# moricacho|Los novios que sí se escaparon|leyendas|ley|1900|Tradición oral|Calomarde|Teruel|40.3733,-1.5753,z|Calomarde|amor,hoz,fuga|https://dialnet.unirioja.es/descarga/articulo/2445959.pdf=Rubén Sáez Abad, Mitos y leyendas de la Sierra de Albarracín (Rehalda 2, 2005);https://dialnet.unirioja.es/descarga/articulo/2767156.pdf=Francisco Lázaro Polo, Una sierra de leyenda (Rehalda 8, 2008)
 H: Él era musulmán y ella cristiana. Esta vez no muere nadie.
-C: Los dos se enamoraron y huyeron juntos de la villa. En la hoz de Calomarde lo recuerdan como el Moricacho.
-S: Rubén Sáez la cita entre las historias de amor de la sierra que acaban bien. No da nombres ni fecha.
+C: Los dos se enamoraron y huyeron juntos de la villa. A él lo habían encerrado en una cueva y ella lo liberó la víspera de que la enviaran lejos.
+S: Rubén Sáez la cita entre las historias de amor de la sierra que acaban bien. El detalle de la cueva lo aporta Francisco Lázaro Polo, que la llama Cueva del Moro. Ninguno de los dos da nombres ni fecha.
 P: Compárala con los amantes de Teruel, a menos de cincuenta kilómetros.
 
 # currita|Currita, siete cachorros y catorce viajes|historia|doc|1933|Septiembre de 1933|Torre de Juan Abad|Ciudad Real|38.5847,-3.0603,m|Torre de Juan Abad|perra,cachorros,valdepeñas|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
@@ -178,95 +178,95 @@ C: Currita acompañaba un carro de trigo a Valdepeñas y tuvo allí siete crías
 S: Hizo catorce trayectos en unas sesenta horas, según reconstruyó Carlos Villar Esparza. Serían más de 500 kilómetros, una cifra enorme para una perra recién parida: conviene tomarla como la recuerda el pueblo. Murió pocos meses después, al comer un cebo envenenado.
 P: ¿Cómo supo volver? Los perros se orientan por el olor y también memorizan recorridos.
 
-# perro-sacrilego|El perro que bebió agua bendita|leyendas|ley|1900|Víspera de difuntos|Torre de Juan Abad|Ciudad Real|38.5830,-3.0580,z|Torre de Juan Abad|perro negro,iglesia,castigo|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
+# perro-sacrilego|El perro que bebió agua bendita|leyendas|ley|1900|Víspera de difuntos|Torre de Juan Abad|Ciudad Real|38.5830,-3.0580,z|Torre de Juan Abad|perro negro,iglesia,castigo,una-fuente|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
 H: Entró en plena misa, bebió de la pila y nadie se atrevió a echarlo.
 C: Era un mastín negro, enorme, con ojos como lumbres. El cura llamó cobardes a los fieles. Desde aquella noche, todo gran proyecto del pueblo acaba mal.
 S: El relato se sitúa en la iglesia de Nuestra Señora de los Olmos, en la víspera de difuntos, sin año. Lo publicó Carlos Villar Esparza. Sirve de explicación, con cierto humor, para las obras que no salen adelante.
 P: Todos los ayuntamientos querrían tener un perro así al que culpar.
 
-# lobo-almedina|«No abráis, que no soy yo»|criaturas|ley|1900|Tradición oral|Almedina|Ciudad Real|38.6239,-2.9545,z|Almedina|hombre lobo,familia,noche|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
+# lobo-almedina|«No abráis, que no soy yo»|criaturas|ley|1900|Tradición oral|Almedina|Ciudad Real|38.6239,-2.9545,z|Almedina|hombre lobo,familia,noche,una-fuente|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
 H: Antes de salir avisaba a los suyos de que no le abrieran la puerta.
 C: En Almedina, un hombre se transformaba algunas noches. Rogaba por la Virgen de los Remedios que lo dejaran fuera por mucho que aporrease. La familia obedecía.
 S: Es el Lobo Hechaízo del Campo de Montiel. Lo llamativo es que los vecinos sabían quién era y convivían con él sin problemas. En Villamanrique añaden que rascaba las puertas y dejaba pelos en los umbrales.
 P: Es un monstruo que cuida de los demás. ¿Conoces otro?
 
-# gorro-colorao|El duende que delataba a los morosos|criaturas|ley|1900|Tradición oral|Almedina|Ciudad Real|38.6250,-2.9560,z|Almedina|duende,deudas,rojo|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
+# gorro-colorao|El duende que delataba a los morosos|criaturas|ley|1900|Tradición oral|Almedina|Ciudad Real|38.6250,-2.9560,z|Almedina|duende,deudas,rojo,una-fuente|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
 H: Todo el pueblo lo veía detrás de ti. Tú, no.
 C: El Gorro Colorao era un hombrecillo vestido de rojo que seguía a quien no pagaba sus deudas. Así, los tratantes sabían con quién no debían cerrar un trato.
 S: Lo contó un vecino de Almedina a Carlos Villar Esparza. En un pueblo pequeño, la fama de mal pagador corría igual sin necesidad de duende.
 P: Un registro de morosos con gorro.
 
-# dama-montes|La mujer que abrigó a un niño perdido|leyendas|ley|1900|Tradición oral|Ruidera|Ciudad Real|38.9800,-2.8931,z|Ruidera|niño,monte,noche|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
+# dama-montes|La mujer que abrigó a un niño perdido|leyendas|ley|1900|Tradición oral|Ruidera|Ciudad Real|38.9800,-2.8931,z|Ruidera|niño,monte,noche,una-fuente|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
 H: Lo encontraron por la mañana y dijo que no había pasado frío.
 C: Un chico de trece años se perdió en los montes de Ruidera. Apareció al día siguiente junto a unas rocas de la Peña del Babián. Contó que una mujer lo había tenido arropado toda la noche.
 S: En la comarca la llaman la Dama de los Montes. Carlos Villar Esparza recogió un caso parecido en Villanueva de los Infantes. El frío intenso puede causar confusión y una falsa sensación de calor, pero es solo una posible explicación: no hay datos médicos ni fecha.
 P: ¿Por qué cuesta más creer en una vecina que no dio su nombre?
 
-# culebra-ruidera|La serpiente del oro de Ruidera|tesoros|ley|1900|Tradición oral|Ruidera|Ciudad Real|38.9750,-2.8850,z|Ruidera|serpiente,cueva,encantada|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
+# culebra-ruidera|La serpiente del oro de Ruidera|tesoros|ley|1900|Tradición oral|Ruidera|Ciudad Real|38.9750,-2.8850,z|Ruidera|serpiente,cueva,encantada,una-fuente|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
 H: Para llegar al oro había que matar a la culebra.
 C: En una cueva de Ruidera, una serpiente enorme guarda un tesoro. No muy lejos, en los riscos de la Cubeta, algunas mañanas se ve a una vieja encantada de pelo larguísimo.
 S: Las dos creencias las reunió Carlos Villar Esparza a partir de testimonios de la comarca. Las serpientes guardianas aparecen en cuentos de toda Europa. No se indica qué cueva es.
 P: En las lagunas ya está Montesinos encantado. Hay sitio para todos.
 
-# encanta-alcubillas|La encantada que solo pedía agua|leyendas|ley|1900|Tradición oral|Alcubillas|Ciudad Real|38.7519,-3.1347,z|Alcubillas|encantada,sed,cerro|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
+# encanta-alcubillas|La encantada que solo pedía agua|leyendas|ley|1900|Tradición oral|Alcubillas|Ciudad Real|38.7519,-3.1347,z|Alcubillas|encantada,sed,cerro,una-fuente|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
 H: Pedía de beber y desaparecía justo cuando alguien le llevaba el agua.
 C: Se aparecía a los caminantes en el cerro de San Isidro. Un labrador se conmovió y se acercó a dársela, pero ya no estaba.
 S: Está recogida de la tradición oral del Campo de Montiel. En esa versión no hay tesoro ni castigo, y tampoco se explica quién la encantó.
 P: Quizá el encanto se rompía con llegar a tiempo.
 
-# marauna|La Maraúña de los pozos|criaturas|ley|1900|Tradición oral|Castellar de Santiago|Ciudad Real|38.5353,-3.2833,z|Castellar de Santiago|pozo,niños,uñas|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
+# marauna|La Maraúña de los pozos|criaturas|ley|1900|Tradición oral|Castellar de Santiago|Ciudad Real|38.5353,-3.2833,z|Castellar de Santiago|pozo,niños,uñas,una-fuente|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
 H: No te asomes, que tiene las uñas muy largas.
 C: Vivía en el fondo de los pozos de Castellar de Santiago y arrastraba a los niños que se acercaban al borde.
 S: Era un miedo útil: los pozos de los corrales eran un peligro real. En Torre de Juan Abad hacía ese trabajo la Mano Negra, y en La Puebla del Príncipe, la Garduña. Las reunió Carlos Villar Esparza.
 P: Con una tapa habría bastado, pero un monstruo sale más barato.
 
-# dios-reolid|El pastor que se hacía llamar Jesús|fe|dis|1900|Hacia 1900|Salobre|Albacete|38.6211,-2.5689,z|Reolid|curandero,profeta,visiones|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
+# dios-reolid|El pastor que se hacía llamar Jesús|fe|dis|1900|Hacia 1900|Salobre|Albacete|38.6211,-2.5689,z|Reolid|curandero,profeta,visiones,una-fuente|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
 H: Unos pueblos lo recibían como a un elegido. De otros salió corriendo.
 C: El Dios de Reolid multiplicaba la comida, tenía visiones y hablaba con los muertos. Así lo aseguraban sus seguidores, que lo alojaban en sus casas.
 S: Fue un personaje real, un pastor nacido en Reolid. Recorrió el Campo de Montiel entre finales del siglo XIX y principios del XX. Sus críticos lo tachaban de farsante, y huyó de varios pueblos cuando lo pillaron en mentiras. No hemos encontrado cómo terminó.
 P: Con la misma historia, unos vieron a un santo y otros a un aprovechado.
 
-# bou-negre|El toro que sale cada cien años|tesoros|ley|1900|Tradición oral|Argelita|Castellón|40.0541,-0.3500,z|Argelita|toro,tesoro,cueva|https://www.cuevascastellon.uji.es/articulos/paisatgeiconflictesocial_covescomarquescs.pdf=Alexandre Bataller, Llegendes i contalles a l’escola: les coves castellonenques (2019)
+# bou-negre|El toro que sale cada cien años|tesoros|ley|1900|Tradición oral|Argelita|Castellón|40.0541,-0.3500,z|Argelita|toro,tesoro,cueva,una-fuente|https://www.cuevascastellon.uji.es/articulos/paisatgeiconflictesocial_covescomarquescs.pdf=Alexandre Bataller, Llegendes i contalles a l’escola: les coves castellonenques (2019)
 H: Asoma a mediodía, brama y no vuelve en un siglo.
 C: Un toro negro guarda un tesoro de los moros en la Ventanica del Bou Negre. Quien lo espere y lo toque rompe el encanto.
 S: Lo recogió el folclorista Viciano, citado en un estudio de Alexandre Bataller sobre las cuevas de Castellón. En Benassal, el toro encantado del castillo de Corbó se convierte en dinero si le tocas un cuerno. En Xodos, otro toro guarda un tesoro.
 P: Nadie dice cuándo salió por última vez, y ese es un dato importante.
 
-# aguela-massa|La boca de l'Agüela Massa|brujeria|ley|1900|Tradición oral|Rossell|Castellón|40.6183,0.2214,z|Rosell|brujas,niños,caramelos|https://www.cuevascastellon.uji.es/articulos/paisatgeiconflictesocial_covescomarquescs.pdf=Alexandre Bataller, Llegendes i contalles a l’escola: les coves castellonenques (2019)
+# aguela-massa|La boca de l'Agüela Massa|brujeria|ley|1900|Tradición oral|Rossell|Castellón|40.6183,0.2214,z|Rosell|brujas,niños,caramelos,una-fuente|https://www.cuevascastellon.uji.es/articulos/paisatgeiconflictesocial_covescomarquescs.pdf=Alexandre Bataller, Llegendes i contalles a l’escola: les coves castellonenques (2019)
 H: De esos agujeros salían brujas. También caramelos.
 C: En Rossell contaban que de los Forats de l'Agüela Massa salían brujas que se comían a los niños. A los más pequeños les decían, en cambio, que de allí venían los dulces.
 S: El dato figura en un estudio de Alexandre Bataller sobre leyendas de cuevas, que cita una recopilación de 1995. El mismo pueblo tiene una Cova de les Bruixes.
 P: Un mismo agujero para el premio y para el castigo.
 
-# penyagolosa-avenc|El Diablo de Penyagolosa|leyendas|ley|1900|Noche de San Juan|Vistabella del Maestrat|Castellón|40.2258,-0.3492,z|Peñagolosa|sima,san juan,diablo|https://www.cuevascastellon.uji.es/articulos/paisatgeiconflictesocial_covescomarquescs.pdf=Alexandre Bataller, Llegendes i contalles a l’escola: les coves castellonenques (2019)
+# penyagolosa-avenc|El Diablo de Penyagolosa|leyendas|ley|1900|Noche de San Juan|Vistabella del Maestrat|Castellón|40.2258,-0.3492,z|Peñagolosa|sima,san juan,diablo,una-fuente|https://www.cuevascastellon.uji.es/articulos/paisatgeiconflictesocial_covescomarquescs.pdf=Alexandre Bataller, Llegendes i contalles a l’escola: les coves castellonenques (2019)
 H: La noche de San Juan, la sima echa humo y se oyen gallos.
 C: En la sima de Penyagolosa se oyen bramidos, burros y gallos. Es el Diablo. Hay historias de alguien que baja con una cuerda y de una voz que pide que tiren fuerte.
 S: Lo recogen varias recopilaciones que cita Alexandre Bataller. Las simas pueden echar vaho cuando el aire de dentro está más húmedo y más caliente que el de fuera, aunque en junio sería raro. Es una idea nuestra, sin medidas.
 P: Si una voz desconocida te pide que tires de la cuerda, ¿tiras?
 
-# cagots-morella|La cueva de la campana|historia|dis|1500|Fecha desconocida|Morella|Castellón|40.6192,-0.1006,z|Morella|lepra,campana,refugio|https://www.cuevascastellon.uji.es/articulos/paisatgeiconflictesocial_covescomarquescs.pdf=Alexandre Bataller, Llegendes i contalles a l’escola: les coves castellonenques (2019)
+# cagots-morella|La cueva de la campana|historia|dis|1500|Fecha desconocida|Morella|Castellón|40.6192,-0.1006,z|Morella|lepra,campana,refugio,una-fuente|https://www.cuevascastellon.uji.es/articulos/paisatgeiconflictesocial_covescomarquescs.pdf=Alexandre Bataller, Llegendes i contalles a l’escola: les coves castellonenques (2019)
 H: Los enfermos vivían en la cueva y avisaban de su paso con una campana.
 C: La Cova dels Cagots de Morella sirvió de refugio a los leprosos.
 S: Lo escribió González Martí en 1945, según cita un estudio posterior. Obligar a los leprosos a anunciarse con un sonido fue una práctica conocida en la Europa medieval. No hemos encontrado un documento que confirme el uso de esta cueva. «Cagots» era también el nombre de una minoría marginada del Pirineo.
 P: El miedo al contagio dejó un nombre en el mapa.
 
-# salomon-cabanes|La plata del rey Salomón|tesoros|ley|1900|Tradición oral|Cabanes|Castellón|40.1547,0.0453,z|Cabanes (Castellón)|salomón,mina,plata|https://www.cuevascastellon.uji.es/articulos/paisatgeiconflictesocial_covescomarquescs.pdf=Alexandre Bataller, Llegendes i contalles a l’escola: les coves castellonenques (2019)
+# salomon-cabanes|La plata del rey Salomón|tesoros|ley|1900|Tradición oral|Cabanes|Castellón|40.1547,0.0453,z|Cabanes (Castellón)|salomón,mina,plata,una-fuente|https://www.cuevascastellon.uji.es/articulos/paisatgeiconflictesocial_covescomarquescs.pdf=Alexandre Bataller, Llegendes i contalles a l’escola: les coves castellonenques (2019)
 H: Los barcos del rey más sabio de la Biblia cargaban en Cabanes.
 C: La plata salía de la Cova de la Mena, y «mena» es el mineral del que se saca el metal.
 S: Es una leyenda local que recoge Alexandre Bataller. La Biblia habla de naves que traían metales de Tarsis, y muchos lugares de la península han querido verse en ese nombre. No hay pruebas de que Salomón se abasteciera aquí.
 P: ¿Qué ganaba un pueblo al meterse en la Biblia?
 
-# lladre-todolella|El ladrón que se esfumó en Todolella|leyendas|ley|1900|Fecha desconocida|Todolella|Castellón|40.6470,-0.2468,z|Todolella|ladrón,fuga,inquisición|https://www.cuevascastellon.uji.es/articulos/paisatgeiconflictesocial_covescomarquescs.pdf=Alexandre Bataller, Llegendes i contalles a l’escola: les coves castellonenques (2019)
+# lladre-todolella|El ladrón que se esfumó en Todolella|leyendas|ley|1900|Fecha desconocida|Todolella|Castellón|40.6470,-0.2468,z|Todolella|ladrón,fuga,inquisición,una-fuente|https://www.cuevascastellon.uji.es/articulos/paisatgeiconflictesocial_covescomarquescs.pdf=Alexandre Bataller, Llegendes i contalles a l’escola: les coves castellonenques (2019)
 H: Lo tenían cogido y se les escapó. El agujero lleva su apodo.
 C: El Forat del Lladre recuerda a un ladrón que huyó de quienes lo habían apresado. En la Pobla de Benifassà, un perseguido por la Inquisición escapó por una galería estrecha de la Cova del Drac.
 S: Son dos relatos breves recogidos en un estudio sobre cuevas de Castellón, sin nombres ni fechas. Las cuevas de estas sierras fueron refugio habitual de gente que huía.
 P: Del ladrón no quedó el nombre, solo la hazaña.
 
-# faram-cervera|El dragón de la Cova de la Faram|criaturas|ley|1900|Tradición oral|Cervera del Maestrat|Castellón|40.4546,0.2765,z|Cervera del Maestre|dragón,serpiente,cueva|https://www.cuevascastellon.uji.es/articulos/paisatgeiconflictesocial_covescomarquescs.pdf=Alexandre Bataller, Llegendes i contalles a l’escola: les coves castellonenques (2019)
-H: Vive en la cueva y tiene asustado al pueblo.
-C: En la Cova de la Faram habita un dragón. En la sima de mon Rossí, en Torreblanca, lo que hay es una serpiente de siete cabezas.
-S: Las dos figuran en el estudio de Alexandre Bataller sobre leyendas de cuevas. Son menciones muy cortas: no sabemos cómo se cuenta la historia completa ni si alguien venció al dragón.
-P: Si eres de Cervera y conoces el final, falta en el atlas.
+# faram-cervera|El dragón de la Cova de la Faram|criaturas|ley|1900|Tradición oral|Cervera del Maestrat|Castellón|40.4546,0.2765,z|Cervera del Maestre|dragón,serpiente,cueva|https://www.cuevascastellon.uji.es/articulos/paisatgeiconflictesocial_covescomarquescs.pdf=Alexandre Bataller, Llegendes i contalles a l’escola: les coves castellonenques (2019);https://www.cerveradelmaestre.es/en/legends-and-traditions/=Leyendas y tradiciones, Ayuntamiento de Cervera del Maestre
+H: Era inmortal, pero no podía comer una flor.
+C: El dragón de la Cova de la Faram robaba rebaños, quemaba cosechas y secaba pozos. Solo podía matarlo una flor que crecía junto a su cueva. Una pastora se ganó su confianza y le dio una oveja que la había comido. En la sima de mon Rossí, en Torreblanca, lo que hay es una serpiente de siete cabezas.
+S: El final del dragón lo cuenta el ayuntamiento de Cervera, que recoge además una lectura simbólica: sería el señor feudal que ahogaba al pueblo a impuestos. Los lamentos que se oyen en invierno se atribuyen al viento en las grietas del castillo.
+P: Ganó una pastora con una flor, sin caballero ni espada.
 
 # pantasmas-cuaresma|Las pantasmas de Cuaresma|leyendas|doc|1900|Viernes de Cuaresma|Torre de Juan Abad|Ciudad Real|38.5860,-3.0620,z|Torre de Juan Abad|ánimas,promesa,disfraz|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
 H: Los viernes de Cuaresma salían a la calle unas figuras enormes. Debajo había un vecino.
@@ -274,7 +274,7 @@ C: Las ánimas exigían que se cumpliera la promesa entera. A quien la dejaba a 
 S: Las pantasmas eran hombres que pagaban así una promesa. Iban de negro y cargaban un armazón de listones y varillas para parecer más altos, cubierto de sábanas con una cruz pintada. Carlos Villar Esparza lo interpreta como un rito de expiación. No sabemos cuándo se dejó de hacer.
 P: ¿Cuántas historias de fantasmas habrán nacido de una costumbre como esta?
 
-# oro-pellejos|El oro que los carlistas no vieron|tesoros|dis|1873|13 de octubre de 1873|Torre de Juan Abad|Ciudad Real|38.5847,-3.0603,z|Torre de Juan Abad|carlistas,robo,cueva|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
+# oro-pellejos|El oro que los carlistas no vieron|tesoros|dis|1873|13 de octubre de 1873|Torre de Juan Abad|Ciudad Real|38.5847,-3.0603,z|Torre de Juan Abad|carlistas,robo,cueva,una-fuente|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
 H: Lo torturaron hasta que habló. Se calló lo que colgaba del techo.
 C: Una partida carlista tomó el pueblo y asaltó la casa de don Juan, un terrateniente. Se llevaron casi todo lo que guardaba en la cueva. No miraron unos pellejos de chivo colgados, llenos de monedas de oro.
 S: Carlos Villar Esparza recoge el asalto con su fecha exacta. El detalle de los pellejos y la frase de don Juan, que se alegró de seguir siendo rico, vienen de la memoria del pueblo. No lo hemos contrastado con documentos de la época.

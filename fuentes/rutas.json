@@ -821,16 +821,17 @@
   "t": "Dragones y moras de Albarracín",
   "ic": "castle",
   "dias": 2,
-  "d": "Un dragón goloso, un ser atado a una reja y una mora que aún espera. La sierra de Albarracín, contada por sus leyendas.",
+  "d": "Un dragón goloso, un jinete de fuego y una mora que aún espera. La sierra de Albarracín, contada por sus leyendas.",
   "p": [
    "dona-blanca",
    "moricacho",
-   "ren-ren",
+   "huerto-almas",
+   "tio-gordo",
    "dragon-bronchales",
+   "fraile-monja-bronchales",
    "toro-oro-griegos",
    "gruta-mora-guadalaviar",
-   "tio-candelas",
-   "toro-terriente"
+   "fuente-mentirosa"
   ]
  },
  {
