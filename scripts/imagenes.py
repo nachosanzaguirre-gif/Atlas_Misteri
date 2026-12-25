@@ -53,6 +53,7 @@ def licencias(ficheros):
 def main():
     casos, errores = leer_casos()
     if errores: sys.exit("\n".join(errores))
+    contrastadas = leer("fuentes/contrastadas.json")  # cifras comprobadas a mano en otra fuente enlazada en la ficha
     imagenes, revision = leer("fuentes/imagenes.json"), leer("fuentes/revision.json")
     for c in casos:
         if (c["id"] not in sys.argv[1:]) if sys.argv[1:] else (c["id"] in imagenes): continue
@@ -70,6 +71,7 @@ def main():
         plano = re.sub(r"[.\s\xa0]", "", texto)
         cifras = [x for x in re.findall(r"\d[\d.,]*\d", " ".join(c[k] for k in "HCSP")) if len(x.replace(".", "")) >= 3 and x.replace(".", "") not in plano and x.replace(",", ".") not in texto]
         revision.pop(c["id"], None)
+        cifras = [x for x in cifras if x not in contrastadas.get(c["id"], [])]
         if cifras: revision[c["id"]] = sorted(set(cifras))
         print(c["id"], len(imagenes[c["id"]]), "imágenes;", "cifras por contrastar:", cifras or "ninguna")
     for n, d in (("imagenes", imagenes), ("revision", revision)):

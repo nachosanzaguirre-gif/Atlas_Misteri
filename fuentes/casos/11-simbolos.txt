@@ -23,11 +23,11 @@ H: Doce lados, un edificio dentro de otro y dos cuartos a los que solo se entra 
 C: En la cámara central, los caballeros velaban las armas toda la noche ante un trozo de la cruz. Un cadáver velado aquí sufrió el ataque de los grajos, y por eso una maldición los mantiene lejos del tejado.
 S: Una inscripción fecha la consagración en 1208. La historia tradicional la da a los templarios. Los estudios modernos creen que perteneció a la Orden del Santo Sepulcro, y hoy es de la Orden de Malta. El uso de los dos cuartos altos se desconoce.
 P: ¿Escondites, archivos o celdas de penitencia?
-# baudelio|San Baudelio de Berlanga|simbolos|doc|1100|Finales del siglo XI|Caltojar|Soria|41.4183,-2.7903,e|Ermita de San Baudelio de Berlanga|soria,pinturas,camello,expolio|
+# baudelio|San Baudelio de Berlanga|simbolos|doc|1100|Finales del siglo XI|Caltojar|Soria|41.4183,-2.7903,e|Ermita de San Baudelio de Berlanga|soria,pinturas,camello,expolio|https://www.metmuseum.org/art/collection/search/471906=Museo Metropolitano: el camello, en inglés
 H: Por fuera es un cubo. Dentro, una palmera de piedra sostiene el techo y había un camello pintado.
 C: Un ermitaño vivió en la cueva a la que se entra desde la propia iglesia. La columna es el árbol de la vida.
 S: El centro del edificio es un pilar del que salen ocho arcos. Dentro del pilar, arriba, hay una cámara diminuta de uso desconocido. En 1922 un comerciante compró las pinturas a los vecinos. Los tribunales le dieron la razón y se arrancaron. Están en museos de Estados Unidos, y seis volvieron al Prado como depósito a cambio de un ábside.
-P: ¿Qué hacía un elefante y un dromedario en un pueblo de Soria hacia 1100?
+P: ¿Qué hacían un elefante y un dromedario en un pueblo de Soria en el siglo XII?
 # plomos|Los plomos del Sacromonte|simbolos|fra|1595|1588-1682|Granada|Granada|37.1830,-3.5760,e|Libros plúmbeos|granada,moriscos,falsificación|
 H: Un quinto evangelio en árabe, dictado por la Virgen, sale de una cueva de Granada.
 C: Los libros, escritos por discípulos de Santiago, contaban que los primeros cristianos de Granada eran árabes. Aparecieron junto con cenizas de mártires.
@@ -48,12 +48,12 @@ H: ¿Qué está pintando Velázquez? Llevamos casi cuatro siglos dentro de la ha
 C: Las cabezas forman la constelación de la Corona Boreal, cuya estrella principal se llama Margarita. La cruz roja la pintó el propio Felipe IV cuando el artista ya había muerto.
 S: El espejo refleja a los reyes, o al lienzo que Velázquez tiene delante. La cruz de Santiago se añadió después de 1659. Lo de las estrellas lo propuso el ingeniero Ángel del Campo en los años setenta, y es una idea ingeniosa sin apoyo en documentos. En el taller aparece un aposentador, José Nieto, que podría entrar o salir.
 P: Hay un personaje, el guardadamas, del que Palomino no recordó el nombre.
-# penyiscola|El papa que no se rindió|simbolos|doc|1411|1411-1423|Peníscola|Castellón|40.3585,0.4080,e|Castillo Palacio de Peñíscola|papa luna,templarios,cisma|
+# penyiscola|El papa que no se rindió|simbolos|doc|1411|1411-1423|Peníscola|Castellón|40.3585,0.4080,e|Castillo Palacio de Peñíscola|papa luna,templarios,cisma|https://en.wikipedia.org/wiki/Antipope_Benedict_XIII=Wikipedia en inglés: Benedicto XIII
 H: Se encerró en un castillo con sus libros y siguió siendo papa contra el mundo entero. De ahí viene «seguir en sus trece».
 C: Construyó en una noche una escalera hasta el mar. Lo envenenaron con dulces, y se salvó con una receta que todavía se vende como «tisana del Papa Luna». Escondió el tesoro de los papas de Aviñón.
 S: Pedro de Luna, Benedicto XIII, fue depuesto en 1417 y vivió aquí hasta 1423, con más de noventa años. El intento de envenenamiento con arsénico consta en su época. El castillo lo habían levantado los templarios entre 1294 y 1307. Su cráneo, robado del palacio de Sabiñán en el año 2000, fue recuperado.
 P: ¿Dónde está su biblioteca? Se dispersó, y una parte acabó en París.
-# ponferrada|El castillo de Ponferrada|simbolos|dis|1178|Desde 1178|Ponferrada|León|42.5440,-6.5940,e|Castillo de Ponferrada|templarios,bierzo,camino|
+# ponferrada|El castillo de Ponferrada|simbolos|dis|1178|Desde 1178|Ponferrada|León|42.5440,-6.5940,e|Castillo de Ponferrada|templarios,bierzo,camino|https://es.wikipedia.org/wiki/El_señor_de_Bembibre=Wikipedia: El señor de Bembibre
 H: Doce torres para doce constelaciones, un arca perdida y una Virgen dentro de una encina.
 C: Los templarios guardaron aquí el Arca de la Alianza y el Grial. Las torres dibujan el mapa del cielo. Cuando los detuvieron, enterraron el tesoro.
 S: El Temple tuvo Ponferrada desde 1178 hasta principios del siglo XIV. Gran parte de lo que se ve es posterior, obra de los condes de Lemos y de los Reyes Católicos. La interpretación astronómica es del siglo XX. Enrique Gil y Carrasco, con «El señor de Bembibre» (1844), creó buena parte del ambiente.

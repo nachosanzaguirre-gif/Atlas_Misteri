@@ -18,7 +18,7 @@ H: Cuando murió, el rey mandó dos carretas a por sus libros y un obispo los qu
 C: Se contaba que pidió a sus criados que lo trocearan y lo metieran en una redoma para renacer. Que se hacía invisible, que sangraba el sol con una piedra y que sabía todo lo que enseña el Diablo.
 S: Fue un noble culto, traductor de la Eneida y de Dante, autor de un tratado de cortar la carne y de otro sobre el mal de ojo. Juan II encargó el examen de su biblioteca a fray Lope de Barrientos, que quemó parte y, según se cree, guardó otra.
 P: ¿Qué libros ardieron? La lista se ha perdido.
-# trasmoz|Trasmoz, el pueblo excomulgado|brujeria|dis|1511|Siglos XIII-XVI|Trasmoz|Zaragoza|41.8264,-1.7236,m|Trasmoz|bécquer,castillo,moncayo,maldición|
+# trasmoz|Trasmoz, el pueblo excomulgado|brujeria|dis|1511|Siglos XIII-XVI|Trasmoz|Zaragoza|41.8264,-1.7236,m|Trasmoz|bécquer,castillo,moncayo,maldición|https://es.wikipedia.org/wiki/Cartas_desde_mi_celda=Wikipedia: Cartas desde mi celda
 H: Se dice que es el único pueblo de España excomulgado y maldito, y que nadie ha levantado la condena.
 C: Su castillo lo levantó un mago en una noche. Allí se reunían las brujas del Moncayo, y la última, la tía Casca, fue despeñada por sus vecinos en el siglo XIX. El abad de Veruela excomulgó al pueblo y en 1511 lo maldijo.
 S: Bécquer recogió las historias de las brujas en sus «Cartas desde mi celda» (1864). Detrás hay un pleito real con el monasterio de Veruela por la leña, el agua y los impuestos. También hay noticias de moneda falsa acuñada en el castillo, un buen motivo para querer que nadie se acercara de noche.

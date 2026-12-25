@@ -3,10 +3,10 @@ H: Si ves una fila de luces y huele a cera, no cojas la vela que te ofrecen.
 C: Una procesión de muertos con túnica recorre de noche los caminos y las parroquias para avisar de una muerte. La encabeza un vivo que lleva una cruz y un caldero, y por la mañana no recuerda nada. Solo se libra si le pasa la cruz a otro. Hay defensas: trazar un círculo en el suelo, tumbarse boca abajo o subir a un cruceiro.
 S: Es un mito con parientes en Asturias (la Güestia), León, Zamora y Extremadura, y en toda Europa en forma de cacería salvaje. El folclorista Elisardo Becoña y otros han recogido decenas de versiones. Se han propuesto como refuerzo los fuegos fatuos, las procesiones reales de madrugada y el contrabando.
 P: En algunas aldeas quedan personas que aseguran haberla visto. Los etnógrafos recogen esos testimonios como lo que son: una forma de hablar de la muerte.
-# hombre-pez|El hombre pez de Liérganes|criaturas|ley|1674|1674-1679|Liérganes|Cantabria|43.3450,-3.7430,m|Hombre pez de Liérganes|cantabria,mar,feijoo|
+# hombre-pez|El hombre pez de Liérganes|criaturas|ley|1674|1674-1679|Liérganes|Cantabria|43.3450,-3.7430,m|Hombre pez de Liérganes|cantabria,mar,feijoo|https://en.wikipedia.org/wiki/Fish-man=Wikipedia en inglés: la tesis de Marañón (1934);https://www.amusingplanet.com/2023/03/the-fishman-of-lierganes.html=Amusing Planet (2023): cretinismo e ictiosis, en inglés
 H: Se tiró al río en Bilbao. Cinco años después lo pescaron en la bahía de Cádiz, con escamas en la piel.
 C: Francisco de la Vega desapareció nadando en la ría de Bilbao la víspera de San Juan de 1674. En 1679, unos pescadores atraparon en Cádiz a un joven que solo decía «Liérganes». Un fraile lo llevó a su pueblo y su madre lo reconoció. Vivió allí nueve años, casi sin hablar, hasta que volvió al mar.
-S: El padre Feijoo publicó la historia en el siglo XVIII a partir de cartas de personas que consideró fiables. Gregorio Marañón propuso en 1934 que Francisco pudo sufrir cretinismo e ictiosis, una enfermedad que da a la piel aspecto de escamas. La travesía a nado no tiene explicación posible.
+S: El padre Feijoo publicó la historia en el siglo XVIII a partir de cartas de personas que consideró fiables. Gregorio Marañón sostuvo en 1934 que los síntomas encajan con el cretinismo, frecuente entonces en la montaña. Las escamas podrían deberse a la ictiosis, una enfermedad de la piel. La travesía a nado no tiene explicación posible.
 P: Se han encontrado partidas de la familia en los archivos parroquiales. El joven quizá existió; el viaje es otra cosa.
 # romasanta|Romasanta, el hombre lobo de Allariz|criaturas|doc|1852|1852-1853|Allariz|Ourense|42.1910,-7.8010,m|Manuel Blanco Romasanta|licantropía,juicio,galicia,sensible|
 H: Confesó trece asesinatos y se defendió ante el juez diciendo que se convertía en lobo.
@@ -88,17 +88,17 @@ H: El «primer vampiro de Europa» era catalán. Y salió de una novela de 1991.
 C: Guifred Estruch, héroe de guerra, murió envenenado en el castillo de Llers hacia 1173. Volvió de la tumba rejuvenecido, bebía la sangre de los vecinos y dejaba embarazadas a las mujeres. Lo destruyó una monja, o un ermitaño judío, según quién lo cuente.
 S: El personaje procede de «Estruch», novela del cineasta y escritor Salvador Sáinz publicada en 1991. Desde entonces se repite en internet y en libros como si fuera una leyenda medieval. Llers sí tenía fama antigua de pueblo de brujas.
 P: ¿Usó Sáinz alguna tradición previa? Nadie ha presentado un texto anterior a la novela.
-# brujas-llers|Llers, pueblo de brujas|brujeria|ley|1924|Tradición recogida en 1924|Llers|Girona|42.2972,2.9133,m|Llers|dalí,poesía,cataluña|
+# brujas-llers|Llers, pueblo de brujas|brujeria|ley|1924|Tradición recogida en 1924|Llers|Girona|42.2972,2.9133,m|Llers|dalí,poesía,cataluña|https://www.enciclopedia.cat/gran-enciclopedia-catalana/llers=Gran Enciclopèdia Catalana: Llers, en catalán;https://es.ara.cat/cultura/memoria-historica/vivieron-vecinos-llers-voladura-pueblo_1_5494952.html=Ara: la voladura de 1939
 H: Un poeta reunió a las brujas del pueblo y un desconocido Salvador Dalí las dibujó.
 C: En el Ampurdán se decía que las brujas de Llers volaban con la tramontana, malograban las cosechas y se convertían en gatos. Cada casa vieja del pueblo tenía la suya.
-S: En 1924, Carles Fages de Climent publicó «Les bruixes de Llers», ilustrado por un Dalí de veinte años. En 1939, el ejército republicano en retirada voló el polvorín instalado en el castillo y destruyó casi todo el casco antiguo.
+S: En 1924, Carles Fages de Climent publicó «Les bruixes de Llers», ilustrado por un Dalí de veinte años. En 1939, el ejército republicano en retirada voló la iglesia, convertida en polvorín, y destruyó el casco antiguo.
 P: Se perdieron las casas de las brujas, así que hoy la leyenda vive sobre todo en el libro.
 # lagarto-jaen|El lagarto de la Malena|criaturas|ley|1600|Documentada desde el siglo XVII|Jaén|Jaén|37.7720,-3.7960,e|Lagarto de la Malena|dragón,jaén,agua|
 H: Lo mataron haciéndole tragar un cordero relleno de yesca. Todavía se dice «así revientes».
 C: Un lagarto monstruoso vivía en el manantial de la Magdalena y devoraba a quien iba a por agua. Un preso ofreció matarlo a cambio de su libertad: lo atrajo con panes y le dio a comer una piel llena de pólvora. Otras versiones hablan de un pastor o de un caballero vestido de espejos.
 S: Comparte estructura con muchos mitos en los que un dragón guarda el agua de una ciudad. El raudal de la Magdalena abasteció Jaén desde la Antigüedad. En 2009 se incluyó en una lista de tesoros del patrimonio inmaterial de España promovida por una organización cultural.
 P: ¿Fue el lagarto una forma de contar las crecidas y el peligro del manantial?
-# coco|El Coco y el Sacamantecas|criaturas|ley|1500|Desde el siglo XV en textos|Toledo|Toledo|39.8570,-4.0240,z|Coco (folclore)|infancia,miedo,nana|
+# coco|El Coco y el Sacamantecas|criaturas|ley|1500|Desde el siglo XV en textos|Toledo|Toledo|39.8570,-4.0240,z|Coco (folclore)|infancia,miedo,nana|https://es.wikipedia.org/wiki/Crimen_de_Gádor=Wikipedia: Crimen de Gádor
 H: No tiene forma. Por eso da tanto miedo.
 C: Se lleva a los niños que duermen poco. Goya lo pintó en «Que viene el Coco» como un bulto con capucha. Con él trabajan otros asustaniños: el hombre del saco, el sacamantecas, la mano negra, el tío Camuñas.
 S: Aparece en textos españoles y portugueses desde finales de la Edad Media, y Cervantes lo cita. Los marineros portugueses llamaron coco al fruto por su «cara» de tres agujeros. García Lorca le dedicó parte de una conferencia sobre las nanas.
@@ -158,7 +158,7 @@ H: Antes de traer regalos, bajaba por la chimenea con una hoz.
 C: Un carbonero gordo y borrachín baja del monte en Nochebuena para anunciar la Navidad. En versiones viejas es el último de los gentiles, los gigantes paganos, que vio una luz en el cielo y entendió que su mundo se acababa.
 S: La palabra se documenta en el siglo XVI como nombre de la propia época navideña. La costumbre se conservó en la comarca de Bidasoa, con Lesaka como uno de sus focos, y desde mediados del siglo XX se extendió como personaje que reparte juguetes.
 P: ¿Cuánto queda del gigante pagano en el carbonero bonachón que reparte juguetes?
-# tarasca|La Tarasca de Granada|criaturas|ley|1500|Corpus Christi|Granada|Granada|37.1760,-3.5990,m|Tarasca (criatura mitológica)|dragón,corpus,fiesta|
+# tarasca|La Tarasca de Granada|criaturas|ley|1500|Corpus Christi|Granada|Granada|37.1760,-3.5990,m|Tarasca (criatura mitológica)|dragón,corpus,fiesta|https://www.calatayud.es/admin/resources/estaticas/files/56/Gigantes_y_Cabezudos.pdf=Ayuntamiento de Calatayud: la real cédula de 1780, PDF
 H: Un dragón pasea por la ciudad con un maniquí encima que dicta la moda del verano.
 C: Santa Marta amansó con agua bendita a un monstruo que aterrorizaba Tarascón, en Provenza. En España, su figura salió en las procesiones del Corpus para representar el pecado derrotado, entre gigantes y cabezudos.
 S: Fue habitual en Sevilla, Madrid, Toledo y otras ciudades hasta que Carlos III prohibió danzas y gigantones en el Corpus en 1780. Granada la mantiene viva y su salida es uno de los momentos esperados de la feria.

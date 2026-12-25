@@ -1,4 +1,4 @@
-# amantes-teruel|Los amantes de Teruel|leyendas|dis|1217|1217 / momias halladas en 1555|Teruel|Teruel|40.3436,-1.1065,e|Los amantes de Teruel|amor,momia,boccaccio|
+# amantes-teruel|Los amantes de Teruel|leyendas|dis|1217|1217 / momias halladas en 1555|Teruel|Teruel|40.3436,-1.1065,e|Los amantes de Teruel|amor,momia,boccaccio|https://es.wikipedia.org/wiki/Iglesia_de_San_Pedro_(Teruel)=Wikipedia: Iglesia de San Pedro (Teruel);https://ddd.uab.cat/pub/tfg/2022/264022/SotoTorresAinhoa_TFG2022.pdf=Universidad Autónoma de Barcelona (2022): 1555 y 1619, PDF
 H: «Bésame, que me muero». Ella se negó. Al día siguiente había dos entierros.
 C: Diego de Marcilla tenía cinco años para hacerse rico. Volvió cuando Isabel acababa de casarse con otro. Le pidió un beso, ella dijo que no y él cayó muerto. Isabel se lo dio en el funeral y murió sobre el cuerpo.
 S: En 1555 se encontraron dos momias en la iglesia de San Pedro, y en 1619 un notario copió un «papel de letra antigua» con la historia. El carbono 14 de 2004 fechó los restos en el siglo XIV, un siglo más tarde de lo que se cuenta. Boccaccio tiene un cuento casi igual, el de Girolamo y Salvestra.
@@ -28,7 +28,7 @@ H: Quien se siente tres veces muere. En el museo lo colgaron en alto y le pusier
 C: Andrés de Proaza, estudiante de Medicina, descuartizó vivo a un niño en su sótano. Confesó que un sillón regalado por un nigromante le daba conocimientos. Un bedel de la universidad se sentó en él y murió; el siguiente, también.
 S: En Valladolid se abrió hacia 1550 la primera cátedra de anatomía de España, con Alonso Rodríguez de Guevara, y las disecciones daban miedo a la gente. El sillón se conserva en el Museo de Valladolid. El mueble es un sillón frailero de brazos que parece de una época algo posterior.
 P: No se ha localizado el proceso contra Proaza. Saturnino Rivera Manescau escribió la historia en 1948.
-# sanabria|La ciudad bajo el lago de Sanabria|leyendas|ley|1109|Leyenda medieval|Galende|Zamora|42.1220,-6.7180,e|Leyenda del lago de Sanabria|lago,campana,unamuno|
+# sanabria|La ciudad bajo el lago de Sanabria|leyendas|ley|1109|Leyenda medieval|Galende|Zamora|42.1220,-6.7180,e|Leyenda del lago de Sanabria|lago,campana,unamuno|https://es.wikipedia.org/wiki/Catástrofe_de_Ribadelago=Wikipedia: Catástrofe de Ribadelago
 H: En la noche de San Juan, quien está en gracia de Dios oye las campanas de una ciudad hundida.
 C: Un mendigo pidió pan en Valverde de Lucerna y nadie le abrió, salvo unas mujeres que cocían en un horno. Era Cristo. Clavó el bastón en el suelo: «Aquí clavo mi bordón, aquí salga un gargallón». El agua lo cubrió todo menos el horno, que es la isla.
 S: Es el mayor lago de origen glaciar de la península, con unos 50 metros de profundidad. La leyenda se parece a la de Lucerna del Códice Calixtino, situada en el Bierzo, y pudo llegar con los monjes. Unamuno la usó en «San Manuel Bueno, mártir».
@@ -36,12 +36,12 @@ P: En 1959 la presa de Vega de Tera se rompió y el agua mató a 144 vecinos de 
 # laguna-negra|La Laguna Negra|leyendas|ley|1912|Romance de 1912|Vinuesa|Soria|41.9992,-2.8473,e|Laguna Negra de Urbión|machado,soria,laguna|
 H: «Agua transparente y muda que mira a los que miran». Y sin fondo, dicen.
 C: No tiene fondo y se comunica con el mar. En ella vive algo que devora lo que cae. Los hijos de Alvargonzález mataron a su padre por la herencia, lo tiraron con una piedra atada y acabaron ellos también dentro.
-S: Tiene fondo, a unos diez metros. Es una laguna glaciar a 1.750 metros de altura. Antonio Machado publicó el romance en 1912, inspirado en su viaje por la zona y en relatos de crímenes rurales. También Baroja escribió sobre el lugar.
+S: Tiene fondo, a unos diez metros. Es una laguna glaciar a 1.753 metros de altura. Antonio Machado publicó el romance en 1912, inspirado en su viaje por la zona y en relatos de crímenes rurales. También Baroja escribió sobre el lugar.
 P: Una travesía a nado se celebra cada verano. Vuelven todos.
-# acueducto-diablo|El Diablo y el acueducto|leyendas|exp|112|Principios del siglo II|Segovia|Segovia|40.9480,-4.1178,e|Acueducto de Segovia|diablo,segovia,romanos|
+# acueducto-diablo|El Diablo y el acueducto|leyendas|exp|112|Principios del siglo II|Segovia|Segovia|40.9480,-4.1178,e|Acueducto de Segovia|diablo,segovia,romanos|https://archaeology.org/news/2016/11/02/161102-segovia-aqueduct-coin/=Archaeology (2016): la moneda y la fecha, en inglés
 H: Le faltó una piedra. Por una piedra perdió un alma.
 C: Una criada harta de subir cántaros prometió su alma si el agua llegaba a su puerta antes del canto del gallo. El Diablo trabajó toda la noche. Salió el sol cuando iba a poner la última piedra. Los agujeros de los sillares son las marcas de sus dedos.
-S: Son las señales de las tenazas con las que se izaban. Se construyó sin argamasa, tiene 167 arcos y durante siglos no se supo la fecha. En 2016, unas monedas y cerámicas halladas en los cimientos la retrasaron al año 112 o después, ya con Trajano o Adriano.
+S: Son las señales de las tenazas con las que se izaban. Se construyó sin argamasa, tiene 167 arcos y durante siglos no se supo la fecha. En 2016, al revisar una moneda y unas cerámicas excavadas en 1998 junto a los pilares, se retrasó al año 112 o después, ya con Trajano o Adriano.
 P: En 2019 la ciudad estrenó una estatua de un diablo haciéndose un selfi. Hubo una denuncia.
 # puente-martorell|El puente del Diablo|leyendas|ley|1283|Romano y medieval|Martorell|Barcelona|41.4750,1.9378,e|Puente del Diablo (Martorell)|diablo,puente,gato|
 H: El Diablo exigió el alma del primero que cruzara. La anciana soltó un gato.
@@ -68,12 +68,12 @@ H: Un gobernante murió de pena y se le quedó la cara grabada en la montaña.
 C: Zahara amaba a un cristiano. Su padre prometió perdonarlo si amanecía nevado, y amaneció todo blanco de flor de almendro. Lo ahorcó igualmente. Ella se mató, él se despeñó, y su perfil quedó en el Benacantil.
 S: El perfil lo forman la erosión y la mirada. A ver caras donde no las hay se le llama pareidolia, y nuestro cerebro la trae de serie. La silueta figura en el escudo de la ciudad y es su imagen más conocida.
 P: El mejor sitio para verla es la playa del Postiguet.
-# aralar|Teodosio de Goñi y el dragón de Aralar|leyendas|ley|707|Hacia 707 (leyenda)|Uharte Arakil|Navarra|42.9470,-1.9660,e|Teodosio de Goñi|dragón,parricidio,cadenas|
+# aralar|Teodosio de Goñi y el dragón de Aralar|leyendas|ley|707|Hacia 707 (leyenda)|Uharte Arakil|Navarra|42.9470,-1.9660,e|Teodosio de Goñi|dragón,parricidio,cadenas|https://es.wikipedia.org/wiki/Erik_el_Belga=Wikipedia: Erik el Belga
 H: Mató a sus padres creyendo que eran su mujer y un amante. Lo soltó un arcángel.
 C: El Diablo le susurró que su esposa le engañaba. Condenado a llevar cadenas hasta que se rompieran solas, vagó por Aralar, donde un dragón, Herensuge, fue a devorarlo. Invocó a san Miguel, el monstruo cayó y las cadenas también.
 S: El santuario de San Miguel de Aralar existe al menos desde el siglo XI y guarda un frontal de esmaltes de primera categoría, robado por Erik el Belga en 1979 y recuperado casi por completo. Las cadenas que enseñan son un exvoto. El mismo parricidio por error se cuenta de san Julián el Hospitalario.
 P: Se puede meter la cabeza en un agujero que hay en la capilla. Dicen que cura los dolores.
-# susona|La calavera de la Susona|leyendas|dis|1481|1480-1481|Sevilla|Sevilla|37.3850,-5.9880,e|Susona|judería,inquisición,sevilla|
+# susona|La calavera de la Susona|leyendas|dis|1481|1480-1481|Sevilla|Sevilla|37.3850,-5.9880,e|Susona|judería,inquisición,sevilla|https://www.executedtoday.com/?p=17725=Executed Today: el auto del 6 de febrero de 1481, en inglés
 H: Pidió que colgaran su cabeza en la puerta de casa como castigo. Un azulejo recuerda el sitio.
 C: «La fermosa fembra» amaba a un caballero cristiano y le contó que su padre preparaba una revuelta. Todos los conjurados acabaron en la hoguera. Arrepentida, ordenó que al morir pusieran su calavera en la calle.
 S: Diego Susón, rico converso, fue ejecutado en 1481, en los primeros autos de la Inquisición de Sevilla. Que hubiera una conspiración armada se discute, porque los textos que la cuentan son posteriores y hostiles. La calle se llamó «de la Muerte» y hoy es calle Susona.
@@ -88,11 +88,11 @@ H: Quien lea la inscripción entera al galope verá la torre convertirse en oro.
 C: Un noble mató a su mujer por celos. Era inocente. El rey lo condenó a construir la torre en su memoria, la de la «mal muerta».
 S: Se levantó entre 1404 y 1408 con dinero de multas del juego, según la tradición. El crimen de los comendadores ocurrió en 1448, cuarenta años más tarde: Fernando Alfonso de Córdoba mató a su esposa, a dos comendadores y a varios criados. El rey Juan II lo perdonó. Lope lo llevó al teatro.
 P: El nombre no puede venir de aquel crimen, así que falta saber quién fue la primera malmuerta.
-# cid-cardena|El Cid, muerto y sentado|leyendas|ley|1099|1099-1272|Castrillo del Val|Burgos|42.3040,-3.6080,e|Leyenda de Cardeña|cid,monasterio,burgos|
+# cid-cardena|El Cid, muerto y sentado|leyendas|ley|1099|1099-1272|Castrillo del Val|Burgos|42.3040,-3.6080,e|Leyenda de Cardeña|cid,monasterio,burgos|https://es.wikipedia.org/wiki/Rodrigo_Díaz_de_Vivar=Wikipedia: Rodrigo Díaz de Vivar;https://www.eldebate.com/historia/20250625/craneo-cid-reliquia-camilo-jose-cela-devolvio-espana_310531.html=El Debate (2025): la tumba saqueada en 1808;https://caminodelcid.org/en/places/monastery-of-san-pedro-de-cardena-565122=Camino del Cid: la excavación de 1949, en inglés
 H: Ganó una batalla después de muerto. Y pasó diez años sentado junto al altar, vestido y con la espada.
 C: Embalsamado con bálsamo y mirra, lo ataron a Babieca y los moros huyeron de Valencia. En Cardeña, un judío quiso tocarle la barba y el cadáver sacó un palmo la espada.
 S: Rodrigo Díaz murió en su cama en 1099. Jimena sacó el cuerpo de Valencia en 1102 y lo enterró en San Pedro de Cardeña. Los monjes compusieron la leyenda en el siglo XIII, cuando el monasterio pasaba apuros. Los franceses abrieron la tumba en 1808, y hoy está en la catedral de Burgos, con huesos repartidos por media Europa.
-P: Un monolito recuerda la tumba de Babieca. En 1948 excavaron y no encontraron ningún caballo.
+P: Un monolito recuerda la tumba de Babieca. En 1949 excavaron y no encontraron ningún caballo.
 # infantes-lara|Los siete infantes de Lara|leyendas|ley|974|Siglo X (leyenda)|Salas de los Infantes|Burgos|42.0210,-3.2890,m|Los siete infantes de Lara|venganza,cabezas,castilla|
 H: Le presentan a un padre ocho cabezas y le piden que diga si conoce a alguien.
 C: Todo empezó en una boda, con un insulto y un pepino lleno de sangre. Doña Lambra pidió venganza. Su marido entregó a sus siete sobrinos a los moros. Años después, Mudarra, hermano bastardo, los vengó.
@@ -108,10 +108,10 @@ H: Don Quijote pasó dentro tres días. Sancho, que sujetaba la cuerda, contó u
 C: En un palacio de cristal, el mago Merlín tiene encantados a Montesinos, Durandarte y Belerma. El escudero Guadiana y la dueña Ruidera con sus hijas quedaron convertidos en río y lagunas.
 S: La cueva existe, junto a las lagunas de Ruidera, y se puede visitar. Se han encontrado materiales antiguos, y se ha apuntado a un uso como refugio o como mina romana. El propio Cervantes hace decir al narrador que este capítulo lo tiene por apócrifo.
 P: ¿Mintió don Quijote, lo soñó o respiró algo ahí abajo? Él mismo se lo pregunta después a un mono adivino.
-# guadiana|El río que se esconde|leyendas|exp|77|Desde Plinio|Villarrubia de los Ojos|Ciudad Real|39.1200,-3.5900,z|Ojos del Guadiana|río,plinio,acuífero|
+# guadiana|El río que se esconde|leyendas|exp|77|Desde Plinio|Villarrubia de los Ojos|Ciudad Real|39.1200,-3.5900,z|Ojos del Guadiana|río,plinio,acuífero|https://info.igme.es/media/boletin/2017/128_4/BGM_128-4_Art-2.pdf=Boletín Geológico y Minero (2017), PDF
 H: Plinio escribió que el Guadiana disfruta naciendo muchas veces.
 C: El río desaparece bajo tierra y corre treinta kilómetros por un canal secreto hasta salir por los «ojos». Se presumía de tener el puente más ancho del mundo, donde pastaban las ovejas.
-S: El Guadiana Alto se filtra en el terreno y alimenta un gran acuífero. Los Ojos eran los puntos donde ese acuífero rebosaba, con agua de muchas procedencias. Se secaron en los años ochenta por la extracción para el riego. El suelo de turba llegó a arder solo bajo tierra. En los años lluviosos de 2010 a 2013 volvió a brotar algo de agua.
+S: El Guadiana Alto se filtra en el terreno y alimenta un gran acuífero. Los Ojos eran los puntos donde ese acuífero rebosaba, con agua de muchas procedencias. Se secaron en los años ochenta por la extracción para el riego. El suelo de turba llegó a arder solo bajo tierra. En enero de 2012, tras varios años lluviosos, volvió a brotar agua.
 P: Resuelto el misterio, queda el problema: hoy no se esconde, se bebe antes.
 # fuentes-tamaricas|Las fuentes Tamáricas|leyendas|abi|50|Descritas por Plinio, siglo I|Velilla del Río Carrión|Palencia|42.8233,-4.8458,e|Fuentes Tamáricas|agua,plinio,presagio|
 H: Un pilón romano se llena y se vacía sin horario. Si lo ves seco siete días seguidos, estás muerto.

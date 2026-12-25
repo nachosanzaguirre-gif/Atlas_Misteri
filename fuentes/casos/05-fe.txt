@@ -33,7 +33,7 @@ H: Una taza de piedra del tamaño de una naranja: el candidato al Grial con mejo
 C: San Pedro la llevó a Roma y san Lorenzo la envió a Huesca antes de morir en el año 258. Pasó por cuevas y monasterios del Pirineo hasta llegar a San Juan de la Peña, y de ahí a los reyes de Aragón.
 S: La copa superior es de ágata y el arqueólogo Antonio Beltrán la fechó en 1960 entre los siglos II a. C. y I d. C., en un taller oriental. El pie y las asas son medievales. El primer documento seguro es de 1399, cuando los monjes de San Juan de la Peña se la entregaron a Martín I.
 P: Que la copa pueda ser de la época no demuestra quién bebió en ella. Entre san Lorenzo y 1399 hay más de mil años sin pruebas.
-# sudario-oviedo|El sudario de Oviedo|fe|dis|1075|Documentado desde el siglo XI|Oviedo|Asturias|43.3625,-5.8431,e|Santo Sudario de Oviedo|reliquia,sangre,carbono 14|
+# sudario-oviedo|El sudario de Oviedo|fe|dis|1075|Documentado desde el siglo XI|Oviedo|Asturias|43.3625,-5.8431,e|Santo Sudario de Oviedo|reliquia,sangre,carbono 14|https://www.gronze.com/articulos/revelaciones-sobre-santo-sudario-oviedo-13354=Gronze: la fecha del radiocarbono
 H: Un paño manchado de sangre que, según sus defensores, encaja con la Sábana Santa de Turín.
 C: Cubrió la cabeza de Jesús tras la crucifixión. Salió de Jerusalén en el siglo VII huyendo de los persas y cruzó África hasta Toledo y Asturias, dentro del Arca Santa.
 S: Tiene manchas compatibles con sangre y fluidos de una persona muerta en posición vertical, según el Centro Español de Sindonología. El carbono 14 lo ha fechado varias veces hacia los siglos VII-VIII. Sus defensores alegan contaminación. El arca se abrió ante Alfonso VI, según un documento de 1075 cuya autenticidad se discute.
@@ -53,12 +53,12 @@ H: El obispo tenía encerrado a un diablo en una botella y viajó sobre él hast
 C: San Eufrasio atrapó a unos demonios en una redoma. Uno, a cambio de las sobras de su cena, lo llevó volando a Roma para salvar al papa, que le regaló la reliquia en agradecimiento.
 S: La catedral se diseñó como un gran relicario, con balcones para mostrar el rostro a los campos y a la multitud. Se trata probablemente de una pintura de tipo bizantino, quizá de taller sienés del siglo XIV. En 1936 se lo llevaron, y en 1940 apareció en un garaje cerca de París.
 P: Se puede ver los viernes en la catedral.
-# pantaleon|La sangre de san Pantaleón|fe|fe|1616|Cada 27 de julio|Madrid|Madrid|40.4200,-3.7117,e|Real Monasterio de la Encarnación (Madrid)|reliquia,licuefacción,madrid|
+# pantaleon|La sangre de san Pantaleón|fe|fe|1616|Cada 27 de julio|Madrid|Madrid|40.4200,-3.7117,e|Real Monasterio de la Encarnación (Madrid)|reliquia,licuefacción,madrid|https://www.cicap.org/articolo/articolo.php?id=100063=CICAP: el artículo de «Nature» (1991), en inglés
 H: Una ampolla se vuelve líquida una vez al año. Si no lo hace, malo.
 C: La sangre del médico mártir, sólida todo el año, se licúa la víspera de su fiesta. Se cuenta que no cambió, o que se mantuvo líquida, en los años de las guerras mundiales y de la guerra civil.
 S: La reliquia está en la Encarnación desde principios del siglo XVII. Nadie ha analizado el contenido. En 1991, unos químicos italianos fabricaron un gel tixotrópico que se licúa al agitarlo y que podía hacerse con materiales medievales, como posible explicación del caso parecido de Nápoles.
 P: Una muestra minúscula resolvería la duda. El monasterio no la ha autorizado.
-# mano-teresa|La mano incorrupta de santa Teresa|fe|doc|1582|1582-hoy|Ronda|Málaga|36.7440,-5.1680,m|Mano incorrupta de Santa Teresa de Jesús|reliquia,franco,ronda|
+# mano-teresa|La mano incorrupta de santa Teresa|fe|doc|1582|1582-hoy|Ronda|Málaga|36.7440,-5.1680,m|Mano incorrupta de Santa Teresa de Jesús|reliquia,franco,ronda|https://es.wikipedia.org/wiki/Teresa_de_Jesús=Wikipedia: Teresa de Jesús
 H: Franco la tuvo en su dormitorio cuarenta años. Hoy está en un convento de Ronda, junto a unos dulces de monjas.
 C: Al exhumar a Teresa de Jesús, su cuerpo estaba entero y olía bien. Lo fueron repartiendo: un pie a Roma, un brazo y el corazón en Alba de Tormes, un dedo que llevaba el padre Gracián.
 S: La mano estuvo en Portugal antes de llegar a España, y en la guerra civil las tropas franquistas la recuperaron en Málaga en 1937. A la muerte del dictador volvió a las carmelitas de Ronda. En 2024 se abrió el sepulcro de Alba de Tormes, y los investigadores comunicaron que el cuerpo seguía en buen estado.
@@ -73,27 +73,27 @@ H: Un cura sin fe se burla de un campesino que ha subido a misa con la nevada. L
 C: Un vecino de Barxamaior llegó empapado para oír misa. El sacerdote pensó que era tonto por venir para ver un poco de pan y vino. En ese momento, el pan se convirtió en carne y el vino en sangre.
 S: El cáliz románico y la patena se conservan en la iglesia. Los Reyes Católicos pasaron por aquí en 1486 y regalaron el relicario. El cáliz figura en el escudo de Galicia, según una tradición extendida. Algunos autores del XIX quisieron ver aquí el origen de la historia de Parsifal.
 P: Las tumbas que enseñan como las del cura y el campesino están junto al altar.
-# gallina|La gallina que cantó después de asada|fe|ley|1400|Documentada desde el siglo XIV|Santo Domingo de la Calzada|La Rioja|42.4419,-2.9525,e|Santo Domingo de la Calzada|camino,catedral,gallo|
+# gallina|La gallina que cantó después de asada|fe|ley|1400|Documentada desde el siglo XIV|Santo Domingo de la Calzada|La Rioja|42.4419,-2.9525,e|Santo Domingo de la Calzada|camino,catedral,gallo|https://es.wikipedia.org/wiki/Catedral_de_Santo_Domingo_de_la_Calzada=Wikipedia: Catedral de Santo Domingo de la Calzada
 H: En esta catedral viven un gallo y una gallina, y cacarean durante la misa.
 C: Una moza despechada escondió una copa de plata en la bolsa de un peregrino. Lo ahorcaron, pero siguió vivo porque el santo lo sostenía. El corregidor dijo: «Está tan vivo como este gallo que me voy a comer». El gallo se levantó del plato y cantó.
 S: El mismo milagro se contaba en Toulouse y en Barcelos. En 1350 ya se concedían indulgencias a quien mirase el gallo y la gallina de la catedral. Las aves son blancas y las relevan a menudo.
 P: Antes los peregrinos se llevaban una pluma en el sombrero. Ahora está prohibido.
-# velilla|La campana de Velilla|fe|ley|1601|Siglos XV-XVII|Velilla de Ebro|Zaragoza|41.3750,-0.4340,m|Campana de Velilla|campana,presagio,ebro|
+# velilla|La campana de Velilla|fe|ley|1601|Siglos XV-XVII|Velilla de Ebro|Zaragoza|41.3750,-0.4340,m|Campana de Velilla|campana,presagio,ebro|https://revistas.unileon.es/index.php/LectSigno/article/download/930/816/3297=Lectura y Signo, Universidad de León: relatos sobre la campana, PDF
 H: Tocaba sola antes de las desgracias. Fueron notarios a dar fe.
 C: Llegó flotando por el Mediterráneo y contra la corriente del Ebro. En su bronce llevaba una de las treinta monedas de Judas. Avisó de la muerte de reyes, de la expulsión de los moriscos y de la derrota de Alcácer Quibir.
-S: Hay actas notariales de sus toques, sobre todo los de junio de 1601. Quevedo se burló de ella y Feijoo negó el prodigio. La campana se rompió, se fundió y perdió la habilidad. El viento, un temblor o una cuerda oportuna bastan para mover un badajo.
+S: Algunos toques los recogieron notarios. El de 1601, según Covarrubias, lo vieron más de cuatro mil personas. Quevedo se burló de ella y Feijoo negó el prodigio. La campana se rompió, se fundió y perdió la habilidad. El viento, un temblor o una cuerda oportuna bastan para mover un badajo.
 P: El escudo del pueblo sigue llevando una campana de plata.
 # agreda|La dama azul|fe|fe|1623|1620-1631|Ágreda|Soria|41.8560,-1.9220,m|María de Jesús de Ágreda|bilocación,nuevo méxico,felipe iv|
 H: Una monja que nunca salió de su pueblo de Soria evangelizó, dicen, a los indios de Nuevo México.
 C: Los jumanos pidieron el bautismo a los franciscanos y explicaron que una joven vestida de azul les había enseñado la fe. Fray Alonso de Benavides viajó a Ágreda y ella confirmó que había estado allí en espíritu más de quinientas veces.
-S: El Memorial de Benavides, impreso en 1630, difundió el caso. La Inquisición la interrogó en 1650 y ella matizó mucho lo que se le atribuía. Se carteó durante 22 años con Felipe IV, que le pedía consejo. Su libro «Mística ciudad de Dios» fue prohibido en Roma un tiempo.
+S: El Memorial de Benavides, impreso en 1630, difundió el caso. La Inquisición le abrió un proceso en 1649-1650, que terminó a su favor. Se carteó durante 22 años con Felipe IV, que le pedía consejo. Su libro «Mística ciudad de Dios» fue prohibido en Roma un tiempo.
 P: Benavides necesitaba dinero y misioneros. ¿Preguntó, o puso las respuestas en boca de los demás?
-# arca-santa|El Arca Santa|fe|fe|1075|Siglo XI|Oviedo|Asturias|43.3626,-5.8428,e|Arca Santa|reliquia,oviedo,camino|
+# arca-santa|El Arca Santa|fe|fe|1075|Siglo XI|Oviedo|Asturias|43.3626,-5.8428,e|Arca Santa|reliquia,oviedo,camino|https://es.wikipedia.org/wiki/Cámara_Santa_de_Oviedo=Wikipedia: Cámara Santa de Oviedo
 H: Quien la abrió antes de tiempo quedó ciego por la luz que salía.
 C: Los discípulos de los apóstoles la hicieron en cedro y la llenaron de reliquias en Jerusalén: leche de la Virgen, espinas de la corona, el sudario. Un obispo, Ponce, intentó mirar dentro y perdió la vista.
-S: La forra una plancha de plata con figuras y una inscripción en árabe decorativo. Se atribuye a la época de Alfonso VI, hacia 1075, aunque hay quien la retrasa hasta 1120. En la revolución de 1934 volaron la Cámara Santa con dinamita, y el arca se restauró después.
+S: La forra una plancha de plata con figuras y una inscripción en árabe decorativo. Se atribuye a la época de Alfonso VI, hacia 1075, aunque hay quien la retrasa hasta 1120. En la revolución de 1934 volaron la Cámara Santa, y el arca se restauró después.
 P: El inventario grabado en la tapa sirvió para atraer a los peregrinos: «Quien va a Santiago y no al Salvador, visita al criado y olvida al Señor».
-# santiago-tumba|¿Quién está enterrado en Compostela?|fe|dis|830|Hacia 820-830|Santiago de Compostela|A Coruña|42.8806,-8.5446,e|Prisciliano|santiago,prisciliano,tumba,camino|
+# santiago-tumba|¿Quién está enterrado en Compostela?|fe|dis|830|Hacia 820-830|Santiago de Compostela|A Coruña|42.8806,-8.5446,e|Prisciliano|santiago,prisciliano,tumba,camino|https://es.wikipedia.org/wiki/Santiago_el_Mayor=Wikipedia: Santiago el Mayor
 H: Un ermitaño ve luces en un bosque y aparece la tumba de un apóstol que murió en Jerusalén.
 C: El cuerpo de Santiago llegó a Galicia en una barca de piedra sin timón. Ocho siglos después, unas estrellas señalaron el lugar. Hay otra versión: el enterrado sería Prisciliano, el obispo ejecutado en Tréveris en 385, cuyos discípulos trajeron su cuerpo.
 S: Bajo la catedral hay una necrópolis romana y un mausoleo del siglo I. No existe ningún texto anterior al siglo VII que sitúe a Santiago predicando en Hispania. La hipótesis de Prisciliano la lanzó Louis Duchesne en 1900 y la recogieron Unamuno y Sánchez-Albornoz, y tampoco tiene pruebas directas.

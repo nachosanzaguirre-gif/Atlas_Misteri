@@ -3,12 +3,12 @@ H: En 1986, una grabadora recogió aviones y bombas en unas calles vacías.
 C: El equipo de la radio que visitó las ruinas, con el periodista Carlos Bogdanich, oyó en la cinta ruidos de combate, voces y gritos. Desde entonces es la capital española de la psicofonía.
 S: La batalla dejó miles de muertos en dos semanas. Los restos se conservaron como propaganda del régimen, y al lado se construyó un pueblo nuevo que se inauguró en 1954. Las ruinas se visitan con guía. Las psicofonías no se han reproducido en condiciones controladas; el ruido de fondo y la sugestión producen voces con facilidad.
 P: Con lo que pasó aquí en 1937 no hace falta añadir nada. Se debe visitar con respeto.
-# las-hurdes|Las Hurdes, tierra sin pan|pueblos|fra|1932|1922-1933|Las Hurdes|Cáceres|40.3850,-6.2830,z|Las Hurdes|buñuel,documental,leyenda negra|
+# las-hurdes|Las Hurdes, tierra sin pan|pueblos|fra|1932|1922-1933|Las Hurdes|Cáceres|40.3850,-6.2830,z|Las Hurdes|buñuel,documental,leyenda negra|https://es.wikipedia.org/wiki/Las_Hurdes,_tierra_sin_pan=Wikipedia: Las Hurdes, tierra sin pan
 H: Buñuel filmó cómo se despeñaba una cabra. Le habían disparado: se ve el humo.
 C: Era el lugar más atrasado de Europa, habitado por salvajes que no conocían el pan. Descendían de godos, de moriscos o de fugitivos. En 1983, en la zona se habló de un ovni que perseguía a los vecinos.
 S: La pobreza y las enfermedades eran reales: Alfonso XIII visitó la comarca en 1922 con Gregorio Marañón. «Las Hurdes, tierra sin pan» (1933) recreó o exageró varias escenas, como se ha demostrado estudiando el material. Lope de Vega ya había puesto en escena, en el XVII, a un pueblo perdido en las Batuecas.
 P: ¿Puede un documental falso decir la verdad? Es una pregunta para salir discutiendo del cine.
-# batuecas|El valle perdido de Las Batuecas|pueblos|fra|1597|Siglos XVI-XVIII|La Alberca|Salamanca|40.4759,-6.1585,e|Las Batuecas|valle,demonios,godos|
+# batuecas|El valle perdido de Las Batuecas|pueblos|fra|1597|Siglos XVI-XVIII|La Alberca|Salamanca|40.4759,-6.1585,e|Las Batuecas|valle,demonios,godos|https://revistas.ucm.es/index.php/CHMO/article/download/77469/4564456560320/4564456641754=Cuadernos de Historia Moderna, UCM: el mito de Las Batuecas, PDF
 H: Dos enamorados huyen al monte y encuentran un pueblo que no sabe que existe el resto del mundo.
 C: Los descubridores hallaron a unos salvajes que adoraban al demonio y hablaban un idioma extraño. «Estar en las Batuecas» es estar en otra parte.
 S: Lope de Vega escribió una comedia con la historia, y Montesquieu la citó para burlarse de los españoles. El bachiller de La Alberca, Tomás González de Manuel, la desmintió en 1693. Los carmelitas descalzos fundaron allí un convento en 1599, que sigue activo. Hay pinturas rupestres en los barrancos.
@@ -23,17 +23,17 @@ H: Una villa amurallada en lo alto de una mesa de roca, con iglesia, calles y na
 C: El Cid cobró aquí tributo. El «Cantar de mio Cid» nombra tres castillos que le pagaron parias, y este es uno de ellos.
 S: El cerro ya estuvo habitado en época celtíbera. En el siglo XIX vivían allí 266 personas. No tenía agua, y solo se llegaba a pie. Se fue vaciando desde los años sesenta. Quedan la muralla, la iglesia y las calles sobre la mesa de roca.
 P: Las ruinas son inestables. Se admiran desde fuera de las casas.
-# sarnago|Sarnago y las móndidas|pueblos|doc|1979|Despoblado en 1979|San Pedro Manrique|Soria|42.0059,-2.1898,m|Sarnago|soria,fiesta,resurrección|
+# sarnago|Sarnago y las móndidas|pueblos|doc|1979|Despoblado en 1979|San Pedro Manrique|Soria|42.0059,-2.1898,m|Sarnago|soria,fiesta,resurrección|https://www.eldiario.es/cultura/lucha-surrealista-pueblo-lluvia-amarilla-recuperar-iglesia_1_9617897.html=elDiario.es: el último habitante
 H: No queda ningún vecino en invierno. Aun así, cada agosto tres mujeres vestidas de blanco llevan cestos con ramas en la cabeza.
 C: Las móndidas serían sacerdotisas celtíberas, o recuerdan a las cien doncellas que se pagaban a los moros.
-S: Es una fiesta documentada en las Tierras Altas de Soria, cuyo ejemplo más famoso es San Pedro Manrique, con el paso del fuego de San Juan. El último vecino de Sarnago se fue en 1979. Una asociación ha reconstruido casas, abierto un museo y repuesto la escuela. Julio Llamazares ha escrito sobre el pueblo.
+S: Es una fiesta documentada en las Tierras Altas de Soria, cuyo ejemplo más famoso es San Pedro Manrique, con el paso del fuego de San Juan. El último vecino de Sarnago murió en abril de 1979. Una asociación ha reconstruido casas, abierto un museo y repuesto la escuela. Julio Llamazares ha escrito sobre el pueblo.
 P: El origen prerromano es una hipótesis antigua y sugerente. Los documentos llegan hasta donde llegan.
 # turruncun|Turruncún|pueblos|doc|1975|Despoblado hacia 1975|Arnedo|La Rioja|42.1544,-2.1103,m|Turruncún|la rioja,terremoto,ruina|https://www.escapadarural.com/blog/turruncun-el-pueblo-bautizado-por-una-piedra/=EscapadaRural: historia de Turruncún
 H: Un terremoto agrietó las casas en 1929. El abandono hizo el resto.
 C: Los primeros pobladores no se ponían de acuerdo en el nombre. Tiraron una piedra ladera abajo y escucharon: turrún, turrún... cun, cun.
 S: Superó los trescientos habitantes a principios del siglo XX. Un terremoto con epicentro aquí dañó los edificios en 1929 y se sintió hasta en Bilbao y Zaragoza. No tenía agua corriente ni luz. El último vecino se marchó a finales de 1974 y al año siguiente dejó de ser municipio.
 P: La iglesia de Santa María se mantiene en pie a duras penas. No es seguro entrar.
-# tiermas|Tiermas, el balneario bajo el agua|pueblos|doc|1959|Inundado desde 1959|Sigüés|Zaragoza|42.6150,-1.1164,m|Tiermas|embalse,termas,yesa|
+# tiermas|Tiermas, el balneario bajo el agua|pueblos|doc|1959|Inundado desde 1959|Sigüés|Zaragoza|42.6150,-1.1164,m|Tiermas|embalse,termas,yesa|https://es.wikipedia.org/wiki/Embalse_de_Yesa=Wikipedia: Embalse de Yesa
 H: Cuando baja el pantano, sale humo del barro y la gente se baña.
 C: El agua se tragó un balneario famoso, y el agua lo devuelve cada año durante unas semanas.
 S: Los romanos ya usaron las aguas, que brotan a casi 40 grados. El embalse de Yesa inundó en 1959 el balneario y las tierras, y obligó a dejar Tiermas, Escó y Ruesta. A final del verano, si el nivel baja, reaparecen los muros y las pozas calientes.
@@ -68,7 +68,7 @@ H: Un asteroide de más de un kilómetro habría caído en Zaragoza. Los geólog
 C: Toda la comarca sería un gigantesco agujero de impacto de 35 kilómetros, gemelo de otro en Rubielos de la Cérida.
 S: Lo propuso en los años ochenta el equipo alemán de Kord Ernstson, que presentó cuarzos deformados y brechas como prueba. Geólogos de la Universidad de Zaragoza y otros especialistas lo niegan, y explican las mismas rocas por la tectónica normal de la cordillera Ibérica. La base internacional de cráteres no lo incluye entre los confirmados.
 P: Un ejemplo de cómo discute la ciencia: con las mismas piedras en la mano y conclusiones opuestas.
-# olmedilla|El meteorito de Olmedilla|naturaleza|doc|1929|26 de febrero de 1929|Olmedilla de Alarcón|Cuenca|39.5667,-2.1000,m|Olmedilla de Alarcón (meteorito)|meteorito,cuenca,fragmentos|
+# olmedilla|El meteorito de Olmedilla|naturaleza|doc|1929|26 de febrero de 1929|Olmedilla de Alarcón|Cuenca|39.5667,-2.1000,m|Olmedilla de Alarcón (meteorito)|meteorito,cuenca,fragmentos|https://es.wikipedia.org/wiki/Condrita=Wikipedia: Condrita
 H: Un estruendo, varias piedras negras calientes y un pueblo que no sabe si rezar o recoger.
 C: Dos explosiones en pleno día se oyeron hasta en Cuenca, a cincuenta kilómetros. Luego llovieron piedras sobre los campos.
 S: Es una condrita con unos 40 kilos de fragmentos recuperados en una franja de unos siete kilómetros. Los hoyos no superaban los cuarenta centímetros, aunque era tierra de labor. Hay piezas en el Museo Nacional de Ciencias Naturales. Las condritas son material de la formación del Sistema Solar, con más de 4.500 millones de años.

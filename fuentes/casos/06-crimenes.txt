@@ -58,7 +58,7 @@ H: «Mentidero de Madrid, decidnos, ¿quién mató al conde?».
 C: Un hombre salió de un portal de la calle Mayor y le clavó una ballesta o un cuchillo en el coche. Se rumoreó que el poeta cortejaba a la reina: habría salido a la plaza con un traje cubierto de monedas de reales y el lema «Son mis amores».
 S: Juan de Tassis escribía sátiras feroces contra ministros y nobles. El crimen no se castigó. Narciso Alonso Cortés encontró documentos que lo relacionaban, después de muerto, con un proceso por sodomía. Hay unos versos atribuidos a Góngora que apuntan a un «impulso soberano».
 P: ¿Celos del rey, orden de Olivares, el proceso secreto o la venganza de un ofendido?
-# escobedo|El asesinato de Escobedo|crimen|dis|1578|31 de marzo de 1578|Madrid|Madrid|40.4152,-3.7120,e|Juan de Escobedo|felipe ii,éboli,antonio pérez|
+# escobedo|El asesinato de Escobedo|crimen|dis|1578|31 de marzo de 1578|Madrid|Madrid|40.4152,-3.7120,e|Juan de Escobedo|felipe ii,éboli,antonio pérez|https://es.wikipedia.org/wiki/Alteraciones_de_Aragón=Wikipedia: Alteraciones de Aragón
 H: Intentaron envenenarlo tres veces. A la cuarta usaron una espada.
 C: Escobedo descubrió los amores de Antonio Pérez con la princesa de Éboli y amenazó con contarlo. El secretario del rey se adelantó.
 S: Pérez había convencido a Felipe II de que Escobedo empujaba a Juan de Austria a conspirar. El rey consintió el crimen, y después vio que lo habían engañado. Pérez confesó bajo tortura, huyó a Aragón y provocó allí una crisis política en 1591. Acabó en Francia, escribiendo contra el rey.
@@ -93,7 +93,7 @@ H: Traidor en los romances y héroe para muchos zamoranos. En 2010 le cambiaron 
 C: Con Zamora sitiada, Vellido salió fingiendo que desertaba. Convenció a Sancho II para enseñarle una entrada secreta y lo atravesó con una lanza mientras el rey hacía sus necesidades. El Cid lo persiguió, pero se había dejado las espuelas.
 S: Sancho murió durante el cerco de Zamora, y su hermano Alfonso VI heredó. Una crónica casi contemporánea habla de engaño, sin dar el nombre del asesino. Vellido y su familia pertenecen a los cantares. El «Portillo de la Traición» se llama hoy oficialmente «de la Lealtad».
 P: ¿Lo sabían Urraca y Alfonso? La jura de Santa Gadea, en la que el Cid se lo pregunta, también es leyenda.
-# nijar|El crimen que inspiró «Bodas de sangre»|crimen|doc|1928|22 de julio de 1928|Níjar|Almería|36.8657,-2.0750,e|Cortijo del Fraile|lorca,cortijo,boda|
+# nijar|El crimen que inspiró «Bodas de sangre»|crimen|doc|1928|22 de julio de 1928|Níjar|Almería|36.8657,-2.0750,e|Cortijo del Fraile|lorca,cortijo,boda|https://www.elespanol.com/reportajes/20181103/paca-curro-casimiro-bodas-sangre-lorca-no/350216032_0.html=El Español (2018): la vida de Francisca Cañadas
 H: La novia se fugó con su primo unas horas antes de la boda. A los ocho kilómetros había un hombre muerto.
 C: Francisca Cañadas, «Paquita la Coja», se iba a casar con Casimiro. En la madrugada huyó en mula con Francisco Montes, su verdadero amor. Alguien los esperaba en el camino.
 S: A Francisco lo mató a tiros José Pérez Pino, hermano del novio. Fue condenado y cumplió poco tiempo. Francisca sobrevivió a un intento de estrangularla y vivió recluida hasta 1987. Federico García Lorca leyó la noticia en el periódico, y Carmen de Burgos escribió antes «Puñal de claveles».

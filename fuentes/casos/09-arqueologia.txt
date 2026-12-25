@@ -23,27 +23,27 @@ H: Un monumento de siete mil años que solo se deja ver cuando falta agua.
 C: Una piedra con una línea ondulada sería el mapa más antiguo del Tajo. Un menhir con una serpiente guardaría la entrada.
 S: Lo excavó Hugo Obermaier en los años veinte. En 1963 lo cubrió el embalse de Valdecañas. La sequía de 2019 lo dejó al aire y se hizo famoso en todo el mundo. Es una tumba colectiva de corredor. Lo del mapa del río es una sugerencia sin pruebas.
 P: ¿Se debe mover o dejar bajo el agua? El granito sufre con cada ciclo de mojado y secado.
-# menga|El dolmen de Menga|arqueologia|doc|-3700|Hacia 3800-3600 a. C.|Antequera|Málaga|37.0246,-4.5484,e|Dolmen de Menga|dolmen,ingeniería,antequera|
+# menga|El dolmen de Menga|arqueologia|doc|-3700|Hacia 3800-3600 a. C.|Antequera|Málaga|37.0246,-4.5484,e|Dolmen de Menga|dolmen,ingeniería,antequera|https://csic.es/sites/default/files/23agosto2024_IngenieriaMengaAntequera_.pdf=CSIC (2024): la ingeniería de Menga, PDF;https://phys.org/news/2024-08-theory-menga-dolmen-built.pdf=Phys.org (2024), en inglés, PDF
 H: Una losa de unas 150 toneladas, colocada hace casi seis mil años, sin ruedas ni metal.
 C: La leyenda cuenta que Menga era una leprosa, o una joven encantada, que vivía dentro. Una mitra, un gigante y tesoros moros completan la historia.
-S: Casi todos los dólmenes miran al sol. Este mira a la Peña de los Enamorados, un monte con perfil de cara humana. Un estudio de 2024 describe una ingeniería muy avanzada: cimientos profundos, losas encajadas en ángulo y rozamiento controlado. Dentro hay un pozo de casi veinte metros, y se discute cuándo se excavó.
+S: Casi todos los dólmenes miran al sol. Este mira a la Peña de los Enamorados, un monte con perfil de cara humana. Un estudio de 2024 describe una ingeniería muy avanzada: cimientos profundos, losas encajadas entre sí e inclinadas con precisión. Dentro hay un pozo de casi veinte metros, y se discute cuándo se excavó.
 P: ¿Qué había en la peña para que un monumento entero apuntara hacia ella? A sus pies se ha hallado un abrigo con arte rupestre.
 # guimar|Las pirámides de Güímar|arqueologia|exp|1860|Siglo XIX|Güímar|Santa Cruz de Tenerife|28.3207,-16.4137,e|Pirámides de Güímar|canarias,heyerdahl,masonería|
 H: Heyerdahl vio aquí el eslabón entre Egipto y México. Los arqueólogos encontraron cerámica del siglo XIX.
 C: Las seis pirámides escalonadas demostrarían que navegantes antiguos cruzaron el Atlántico siguiendo el sol, con parada en Tenerife.
 S: Las excavaciones de la Universidad de La Laguna en 1991 hallaron bajo las piedras materiales del siglo XIX. Son majanos, montones ordenados de piedras retiradas de los campos. Astrónomos del Instituto de Astrofísica de Canarias comprobaron una orientación al solsticio de verano, y se ha propuesto que el dueño, masón, lo hiciera a propósito.
 P: Alineadas al solsticio y del siglo XIX: las dos cosas pueden ser ciertas a la vez.
-# momias-guanches|Las momias guanches|arqueologia|doc|1400|Hasta el siglo XV|San Cristóbal de La Laguna|Santa Cruz de Tenerife|28.4670,-16.2500,z|Momias guanches|canarias,momia,cueva|
-H: En 1770 se abrió una cueva con cientos de momias. Hoy nadie sabe dónde está.
-C: Antonio Porlier y Viera y Clavijo hablaron de una gran cueva en el barranco de Herques llena de cuerpos. Muchas acabaron en gabinetes de media Europa, o molidas como medicina.
-S: Los guanches de Tenerife desecaban a algunos muertos con arena, piedra pómez, grasa y sol. Las tomografías de la momia del Museo Arqueológico Nacional muestran que conservaba los órganos, a diferencia de las egipcias. Los estudios genéticos relacionan a los guanches con poblaciones bereberes del norte de África.
+# momias-guanches|Las momias guanches|arqueologia|doc|1400|Hasta el siglo XV|San Cristóbal de La Laguna|Santa Cruz de Tenerife|28.4670,-16.2500,z|Momias guanches|canarias,momia,cueva|https://diariodeavisos.elespanol.com/canariasenred/la-cueva-de-tenerife-que-se-abrio-hace-260-anos-se-vacio-y-nadie-ha-vuelto-a-encontrar/=Diario de Avisos: la cueva abierta en 1764;https://museosdetenerife.org/muna-museo-de-naturaleza-y-arqueologia/wp-content/uploads/sites/2/2022/04/10_081-100.pdf=Museos de Tenerife: estudio de las fuentes, PDF
+H: En 1764 se abrió en Tenerife una cueva con momias. Hoy nadie sabe con seguridad dónde está.
+C: Viera y Clavijo habló de una gran cueva en el barranco de Herques con «no menos de mil» cuerpos. Muchas momias acabaron en gabinetes de media Europa, o molidas como medicina.
+S: La cifra de mil se considera hoy una exageración, y algún estudio adelanta el hallazgo a 1763. Los guanches de Tenerife desecaban a algunos muertos con arena, piedra pómez, grasa y sol. Las tomografías de la momia del Museo Arqueológico Nacional muestran que conservaba los órganos, a diferencia de las egipcias. Los estudios genéticos relacionan a los guanches con poblaciones bereberes del norte de África.
 P: Se ha buscado la «cueva de las mil momias» muchas veces, y no se ha localizado con seguridad.
-# risco-caido|Risco Caído, la cueva del sol|arqueologia|dis|1000|Época prehispánica|Artenara|Las Palmas|28.0440,-15.6570,z|Paisaje cultural del Risco Caído y montañas sagradas de Gran Canaria|canarias,sol,unesco|
+# risco-caido|Risco Caído, la cueva del sol|arqueologia|dis|1000|Época prehispánica|Artenara|Las Palmas|28.0440,-15.6570,z|Paisaje cultural del Risco Caído y montañas sagradas de Gran Canaria|canarias,sol,unesco|https://www.guiarepsol.com/es/fichas/lugar-emblematico/risco-caido-59282/=Guía Repsol: Risco Caído
 H: Un rayo de sol entra por un hueco y recorre triángulos grabados en la pared, de marzo a septiembre.
 C: Los antiguos canarios habrían excavado un calendario de luz: el rayo cambia de forma y va «fecundando» los triángulos púbicos. En invierno entra la luna llena.
 S: Se dio a conocer en 1996 y el conjunto es Patrimonio Mundial desde 2019. El efecto de luz se ha grabado y es espectacular. Algunos arqueólogos reclaman estudios técnicos publicados que prueben la intención astronómica, porque la cueva se reutilizó y pudo modificarse.
 P: ¿Observatorio o cueva pintada con un agujero afortunado? El efecto es real; la intención se discute.
-# julan|Los letreros de El Julan|arqueologia|abi|500|Época prehispánica|El Pinar de El Hierro|Santa Cruz de Tenerife|27.7136,-18.0565,e|El Julan|canarias,escritura,bereber|
+# julan|Los letreros de El Julan|arqueologia|abi|500|Época prehispánica|El Pinar de El Hierro|Santa Cruz de Tenerife|27.7136,-18.0565,e|El Julan|canarias,escritura,bereber|https://accedacris.ulpgc.es/bitstream/10553/142842/1/11-HI07-jimenez-diaz.pdf=Universidad de Las Palmas: el hallazgo de 1873, PDF
 H: Un cura leyó en las rocas de El Hierro un mensaje que todavía no entendemos.
 C: Se han visto en ellos símbolos atlantes, vikingos, fenicios y hasta señales para naves espaciales.
 S: Los descubrió Aquilino Padrón en 1873, sobre coladas de lava. Hay figuras geométricas y signos líbico-bereberes, emparentados con el alfabeto que usan todavía los tuareg. Se reconocen las letras, pero los textos son cortos y no se han traducido con seguridad.
@@ -68,10 +68,10 @@ H: El texto celta más largo de la península. Se entiende la mitad.
 C: Durante años se pensó que era una ley sagrada sobre un bosque que nadie podía tocar.
 S: El primer bronce salió a la luz en 1970. El segundo, en latín y del año 87 a. C., recoge un pleito por una conducción de agua entre tres pueblos, y es una de las sentencias escritas más antiguas de España. El tercero es una lista con cientos de nombres. El primero podría tratar también de un litigio.
 P: Los especialistas ofrecen traducciones muy distintas de las mismas líneas.
-# iruna-veleia|Los grafitos de Iruña-Veleia|arqueologia|fra|2006|2005-2020|Iruña de Oca|Álava|42.8405,-2.7872,e|Iruña-Veleia|falsificación,euskera,calvario|
+# iruna-veleia|Los grafitos de Iruña-Veleia|arqueologia|fra|2006|2005-2020|Iruña de Oca|Álava|42.8405,-2.7872,e|Iruña-Veleia|falsificación,euskera,calvario|https://orain.eus/es/cultura/2020/06/10/condena-dos-anos-tres-meses-eliseo-gil-estafa-iruna-veleia/=Orain (2020): la sentencia
 H: Un trozo de cerámica con un Calvario y las letras «RIP» encima de Cristo.
 C: En 2006 se anunciaron cientos de grafitos: jeroglíficos egipcios, los textos en euskera más antiguos y la crucifixión más temprana del mundo. Se habló de una nueva Pompeya.
-S: Una comisión de la Universidad del País Vasco concluyó en 2008 que eran falsos. Había comas, nombres como «Descartes» según se leyó, y palabras de euskera moderno. En 2020 el director de la excavación, Eliseo Gil, fue condenado a dos años y tres meses por manipular piezas. Él mantiene su inocencia y tiene defensores.
+S: Una comisión de la Universidad del País Vasco concluyó en 2008 que eran falsos. Había comas, nombres como «Descartes» según se leyó, y palabras de euskera moderno. En 2020 el director de la excavación, Eliseo Gil, fue condenado a dos años y tres meses de cárcel por estafa y falsedad documental. Él mantiene su inocencia y tiene defensores.
 P: ¿Quién lo hizo todo y con qué propósito? El juicio no lo aclaró del todo.
 # altamira|Altamira, la cueva que nadie creyó|arqueologia|exp|1879|Descubierta en 1868-1879|Santillana del Mar|Cantabria|43.3770,-4.1190,e|Cueva de Altamira|prehistoria,pintura,error científico|
 H: «¡Mira, papá, bueyes!». Los sabios de Europa dijeron que era un engaño.
@@ -93,7 +93,7 @@ H: Veintiocho cuerpos en el fondo de un pozo y una sola herramienta, un hacha ro
 C: Sería el primer funeral de la historia. Al hacha la llamaron Excalibur.
 S: Los restos, de antepasados de los neandertales, suman miles de huesos de todas las edades, sobre todo jóvenes. Un cráneo tiene dos golpes mortales, el asesinato más antiguo que se conoce. El ADN se ha podido leer, un récord para esa edad en un clima templado. Unos ven acumulación intencionada y otros, caídas, carnívoros o arrastres.
 P: ¿Los llevaron allí? Si lo hicieron, alguien pensó en la muerte hace 430.000 años.
-# orce|El hombre de Orce|arqueologia|dis|1982|1982-2006|Orce|Granada|37.7230,-2.4790,m|Hombre de Orce|fósil,burro,polémica|
+# orce|El hombre de Orce|arqueologia|dis|1982|1982-2006|Orce|Granada|37.7230,-2.4790,m|Hombre de Orce|fósil,burro,polémica|https://es.wikipedia.org/wiki/Barranco_León=Wikipedia: Barranco León
 H: ¿Primer europeo o burro? Un trozo de cráneo del tamaño de una galleta rompió amistades.
 C: En 1983 se anunció el fósil humano más antiguo de Europa. Unos meses después, unos expertos franceses vieron una cresta en el interior y hablaron de un asno. La prensa hizo leña.
 S: Josep Gibert lo defendió hasta su muerte, en 2007, con estudios de proteínas y con cráneos humanos que tenían la misma cresta. La mayoría considera el fragmento dudoso. Las herramientas de Barranco León y Fuente Nueva 3, muy cerca, sí demuestran presencia humana de cerca de 1,3 o 1,4 millones de años.
@@ -118,11 +118,11 @@ H: Un hombrecillo con un arco sobre la cabeza que en Mojácar pintaban para espa
 C: Sostendría el arcoíris como pacto con los dioses. En Mojácar lo llamaban «muñequillo» y lo ponían en las fachadas tras un terremoto o contra las tormentas.
 S: Está pintado en abrigos de Vélez-Blanco, un entorno declarado Patrimonio Mundial. Lo difundieron Luis Siret y, después de la guerra, un grupo de artistas de Mojácar, los Indalianos, que le pusieron el nombre. Parece representar a un arquero.
 P: ¿Hubo una tradición continua en Mojácar o se aprendió de los libros de arqueología?
-# azuer|La motilla del Azuer|arqueologia|doc|-2000|2200-1300 a. C.|Daimiel|Ciudad Real|39.0440,-3.4970,e|Motilla del Azuer|fortaleza,pozo,la mancha|
+# azuer|La motilla del Azuer|arqueologia|doc|-2000|2200-1500 a. C.|Daimiel|Ciudad Real|39.0440,-3.4970,e|Motilla del Azuer|fortaleza,pozo,la mancha|https://cultura.castillalamancha.es/sites/default/files/2020-07/FICHA%20MOTILLA%20DEL%20AZUER%20.pdf=Junta de Castilla-La Mancha: ficha de la motilla, PDF;https://bgm.revistas.csic.es/index.php/bgm/article/view/141=Boletín Geológico y Minero: las motillas y el clima
 H: Una fortaleza circular en mitad de La Mancha que guarda el pozo más antiguo de la península.
 C: Los campesinos creían que estos montículos eran tumbas de moros con tesoros dentro.
-S: Tiene muros concéntricos que forman un laberinto y un pozo de unos veinte metros que llega al acuífero. Las motillas aparecieron cuando el clima se volvió muy seco, hace unos 4.200 años. En lugar de oro protegían agua y grano. Hay visitas guiadas en temporada.
-P: Se abandonaron todas hacia 1300 a. C. ¿Volvió la lluvia?
+S: Tiene muros concéntricos que forman un laberinto y un pozo de al menos 16 metros que llegaba al acuífero. Las motillas aparecieron cuando el clima se volvió muy seco, hace unos 4.200 años. En lugar de oro protegían agua y grano. Hay visitas guiadas en temporada.
+P: Las motillas se abandonaron hacia 1500 a. C. ¿Volvió la lluvia?
 # ulaca|El altar de Ulaca|arqueologia|doc|-200|Siglos III-I a. C.|Solosancho|Ávila|40.5297,-4.8855,e|Castro de Ulaca|vetones,sacrificio,altar|
 H: Dos escaleras talladas en la roca, unas cubetas y un desagüe. La sangre bajaba por ahí.
 C: Los sacerdotes vetones sacrificaban animales, y quizá prisioneros, y leían el futuro en las entrañas.
@@ -138,10 +138,10 @@ H: Una diosa sentada en un trono con las cenizas de una persona dentro y las arm
 C: Se dio por hecho que un ajuar con espadas tenía que ser de un hombre.
 S: Francisco Presedo la descubrió el 20 de julio de 1971. El hueco del trono contenía huesos quemados, y su estudio indica que eran de una mujer de entre 25 y 35 años. Conserva buena parte de la policromía gracias a que se trató nada más salir. Está en el Museo Arqueológico Nacional.
 P: ¿Reina, sacerdotisa o guerrera? La tumba obliga a revisar qué sabemos de las mujeres íberas.
-# cerro-santos|Las falsificaciones del Cerro de los Santos|arqueologia|fra|1871|1870-1880|Montealegre del Castillo|Albacete|38.7440,-1.2550,z|Cerro de los Santos|falsificación,relojero,íberos|
+# cerro-santos|Las falsificaciones del Cerro de los Santos|arqueologia|fra|1871|1870-1880|Montealegre del Castillo|Albacete|38.7440,-1.2550,z|Cerro de los Santos|falsificación,relojero,íberos|https://core.ac.uk/download/32318548.pdf=Chapa y González Alcalde, Lucentum (2013): las esculturas en Viena, PDF
 H: Un relojero de Yecla mejoró el yacimiento con soles, obeliscos e inscripciones egipcias.
-C: Las estatuas demostrarían que hubo egipcios, caldeos o gnósticos en Albacete. En la Exposición Universal de Viena de 1873, los expertos se rieron.
-S: El santuario íbero es auténtico, y su Gran Dama Oferente es una obra maestra. Vicente Juan y Amat retocó piezas verdaderas y añadió otras inventadas para venderlas más caras al Museo Arqueológico Nacional. El escándalo hizo que durante años se desconfiara de todo el arte íbero.
+C: Las estatuas demostrarían que hubo egipcios, caldeos o gnósticos en Albacete. Sus copias en yeso viajaron a la Exposición Universal de Viena de 1873, y nadie las tomó por modernas.
+S: El santuario íbero es auténtico, y su Gran Dama Oferente es una obra maestra. Vicente Juan y Amat retocó piezas verdaderas y añadió otras inventadas para venderlas más caras al Museo Arqueológico Nacional. Las sospechas llegaron en 1875, cuando el epigrafista Emil Hübner dio por falsas las inscripciones. El escándalo hizo que durante años se desconfiara de todo el arte íbero.
 P: Quedan piezas dudosas en los almacenes. Separar la mano antigua de la moderna sigue dando trabajo.
 # pozo-moro|Los monstruos de Pozo Moro|arqueologia|abi|-500|Hacia 500 a. C.|Chinchilla de Montearagón|Albacete|38.8200,-1.7000,z|Sepulcro de Pozo Moro|íberos,infierno,torre|
 H: Un ser de dos cabezas se come un jabalí mientras alguien le sirve un niño en un cuenco.
