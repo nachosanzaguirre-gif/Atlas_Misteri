@@ -34,7 +34,7 @@ C: Un hombre del caserío Muruguene se casó con una mujer misteriosa. Un día d
 S: Es una de las historias de Mari, la gran figura de la mitología vasca. José Miguel de Barandiarán publicó versiones de varios pueblos en 1955 y 1957, con cambios de uno a otro. En Isasondo se contaba que el cura subía cada siete años a decir misa junto a su cueva.
 P: En una versión, uno de sus hijos se hizo sacerdote.
 
-# maldicion-txindoki|La niña que se llevaron a la cueva de Txindoki|leyendas|ley|1900|Tradición oral|Amezketa|Guipúzcoa|43.0239,-2.0869,e|Txindoki|mari,maldición,cueva|https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/236_1955_barandiaran_tradiciones-y-leyendas-pdf=J. M. de Barandiarán, Tradiciones y leyendas (1955)
+# maldicion-txindoki|La niña que se llevaron a la cueva de Txindoki|leyendas|ley|1900|Tradición oral|Amezketa|Guipúzcoa|43.0239,-2.0869,e|Txindoki|mari,maldición,cueva,una-fuente|https://www.ehu.eus/documents/d/jose-migel-barandiaran-katedra/236_1955_barandiaran_tradiciones-y-leyendas-pdf=J. M. de Barandiarán, Tradiciones y leyendas (1955)
 H: Su madre la maldijo por faltar a misa. Alguien escuchó.
 C: En la casa Iraregi de Amezketa vivía una muchacha llamada Mari que no fue a misa. La madre, enfadada, deseó que se la llevara el diablo. Se la llevó a la cueva del Txindoki. La familia intentó rescatarla con rosarios y un altar, sin conseguirlo.
 S: La versión la recogió Barandiarán. En muchos relatos vascos Mari nace así, de una maldición dicha sin pensar. La montaña es una de sus moradas más conocidas; a sus pies está la ermita de la Virgen de los Remedios.
@@ -46,7 +46,7 @@ C: En el fondo de la sima encontró a la dama montada en el animal robado. Le ec
 S: Barandiarán publicó varias historias de esta sima del monte Aloña en 1955 y 1956. Las cuevas profundas respiran: el aire entra y sale por la diferencia de temperatura con el exterior, y puede verse como niebla. Eso puede ayudar a entender la nube, aunque es una suposición nuestra. El punto del mapa es aproximado.
 P: No tires piedras a una sima. Puede haber alguien.
 
-# cristo-lezo|El Cristo que no quiso irse de Lezo|fe|fe|1450|Siglo XV, según la leyenda|Lezo|Guipúzcoa|43.3211,-1.8989,m|Lezo|cristo,tormenta,disputa|https://www.escapadarural.com/blog/cristos-imberbes-de-espana/=Los cristos imberbes de España (Escapada Rural)
+# cristo-lezo|El Cristo que no quiso irse de Lezo|fe|fe|1450|Siglo XV, según la leyenda|Lezo|Guipúzcoa|43.3211,-1.8989,m|Lezo|cristo,tormenta,disputa,fuente-debil|https://www.escapadarural.com/blog/cristos-imberbes-de-espana/=Los cristos imberbes de España (Escapada Rural)
 H: Llegó flotando en un cajón. Tres pueblos se lo disputaron.
 C: La talla apareció en la bahía de Pasaia. Lezo, Pasaia y Errenteria la querían. Mientras discutían, el Cristo desapareció del cajón y fue solo hasta Lezo. Un vecino de Pasaia se lo llevó y se levantó una tormenta que no paró hasta que volvió.
 S: Es una leyenda. La talla es famosa por representar a Cristo sin barba, algo poco habitual en España. Hay un detalle curioso: al limpiarla se descubrió que sí tenía un poco.
@@ -118,25 +118,25 @@ C: Jaime Alfonso guardaba una finca en Catral cuando mató al Zurdo de un trabuc
 S: Nació en Crevillent en 1783. Luchó contra los franceses, volvió a robar y murió ahorcado en Murcia el 5 de julio de 1824. Como otros bandoleros, pasó a las novelas mejorado.
 P: Un pastor, un soldado y un bandido en cuarenta años.
 
-# agramonte|El hotel que nunca abrió: Agramonte|casas|ley|1939|1939-1978|Tarazona|Zaragoza|41.8150,-1.8150,z|Tarazona|sanatorio,moncayo,ruina|https://zaguan.unizar.es/record/106516/files/TAZ-TFG-2018-4892.pdf=Trabajo sobre lugares de misterio de Zaragoza (Universidad de Zaragoza, 2018);https://www.enjoyzaragoza.es/sanatorio-de-agramonte/=Sanatorio de Agramonte (Enjoy Zaragoza)
+# agramonte|El hotel que nunca abrió: Agramonte|casas|ley|1939|1939-1978|Tarazona|Zaragoza|41.8150,-1.8150,z|Tarazona|sanatorio,moncayo,ruina,fuente-debil|https://zaguan.unizar.es/record/106516/files/TAZ-TFG-2018-4892.pdf=Trabajo sobre lugares de misterio de Zaragoza (Universidad de Zaragoza, 2018);https://www.enjoyzaragoza.es/sanatorio-de-agramonte/=Sanatorio de Agramonte (Enjoy Zaragoza)
 H: Iba a ser un hotel de lujo. Llegaron los tuberculosos.
 C: Quienes se acercan a las ruinas del Moncayo hablan de ruidos y presencias, en el edificio y en el cementerio de al lado.
 S: La Guerra Civil paró las obras del hotel. En 1939 abrió como sanatorio para enfermos de tuberculosis, atendido por las Hermanas de la Caridad de Santa Ana, y cerró en 1978. Los relatos de fantasmas aparecen en prensa y blogs recientes. No hemos encontrado ninguno de cuando funcionaba.
 P: Está vallado y en ruina. Se mira desde fuera.
 
-# poltergeist-gracia|Los muebles que se movían en Gràcia|casas|abi|1935|10 de febrero de 1935|Barcelona|Barcelona|41.3990,2.1575,m|Villa de Gracia|poltergeist,piso,policía|https://beteve.cat/va-passar-aqui/poltergeist-a-gracia/=El poltergeist de Gràcia (betevé), en catalán;https://www.foreverbarcelona.com/haunted-barcelona-houses-places/=Lugares encantados de Barcelona (Forever Barcelona), en inglés
+# poltergeist-gracia|Los muebles que se movían en Gràcia|casas|abi|1935|10 de febrero de 1935|Barcelona|Barcelona|41.3990,2.1575,m|Villa de Gracia|poltergeist,piso,policía,fuente-debil|https://beteve.cat/va-passar-aqui/poltergeist-a-gracia/=El poltergeist de Gràcia (betevé), en catalán;https://www.foreverbarcelona.com/haunted-barcelona-houses-places/=Lugares encantados de Barcelona (Forever Barcelona), en inglés
 H: Un tercer piso, una familia y golpes noche tras noche.
 C: Los muebles se movían y las lámparas se encendían solas en el 43 de la calle Francisco Giner. Vino la policía. Se llegó a contar que granizó dentro del patio.
 S: Hay que leerlo con cautela: las dos fuentes que hemos leído son un programa local que entrevista a una parapsicóloga y una web de rutas. Ambas apuntan al hijo adolescente de la familia. La familia se marchó y los ruidos cesaron. No hemos podido leer la prensa de 1935.
 P: Si te pasara a ti, ¿a quién llamarías primero?
 
-# emparedada-ubeda|La emparedada de la Casa de las Torres|casas|ley|1550|Siglo XVI, según la leyenda|Úbeda|Jaén|38.0105,-3.3745,m|Casa de las Torres|emparedada,palacio,novela|https://www.rutasliterariasjaen.es/?p=2844=La Casa de las Torres (Rutas literarias de Jaén);https://revistas.uned.es/index.php/ETFVII/article/download/2414/2287/5668=Arsenio Moreno, El palacio ubetense del siglo XVI (2003)
+# emparedada-ubeda|La emparedada de la Casa de las Torres|casas|ley|1550|Siglo XVI, según la leyenda|Úbeda|Jaén|38.0105,-3.3745,m|Casa de las Torres|emparedada,palacio,novela,fuente-debil|https://www.rutasliterariasjaen.es/?p=2844=La Casa de las Torres (Rutas literarias de Jaén);https://revistas.uned.es/index.php/ETFVII/article/download/2414/2287/5668=Arsenio Moreno, El palacio ubetense del siglo XVI (2003)
 H: Aparecieron unos restos en una obra. La ciudad les puso nombre.
 C: Andrés Dávalos vistió a su mujer, Ana de Orozco, con un hábito de monja. Le puso un rosario en las manos y la emparedó viva.
 S: Se cuenta que a principios del siglo XX unas obras sacaron a la luz el cadáver de una mujer. Dávalos existió y fue el promotor del palacio. Un estudio histórico detallado del edificio no menciona ni el crimen ni el hallazgo. Antonio Muñoz Molina llevó la historia a «El jinete polaco».
 P: Hoy es una escuela de arte.
 
-# villasinda|Pamela-Leonor y la trampa de clavos|casas|ley|1945|Años cuarenta|León|León|42.5990,-5.5690,m||palacio,hotel,asesina|https://www.diariodeleon.es/cultura/250530/2049614/ajetreada-historia-palacio-villasinda.html=La ajetreada historia del palacio de Villasinda (Diario de León, 2025);https://www.diariodeleon.es/articulo/cultura/la-ciudad-de-las-almas-en-pena/201712170500001732316.html=La ciudad de las almas en pena (Diario de León, 2017)
+# villasinda|Pamela-Leonor y la trampa de clavos|casas|ley|1945|Años cuarenta|León|León|42.5990,-5.5690,m||palacio,hotel,asesina,fuente-debil|https://www.diariodeleon.es/cultura/250530/2049614/ajetreada-historia-palacio-villasinda.html=La ajetreada historia del palacio de Villasinda (Diario de León, 2025);https://www.diariodeleon.es/articulo/cultura/la-ciudad-de-las-almas-en-pena/201712170500001732316.html=La ciudad de las almas en pena (Diario de León, 2017)
 H: Los clientes del hotel oían pasos. Una mujer cruzaba la habitación.
 C: Pamela-Leonor, hermanastra de un conde, atraía a los jóvenes a su cama y después los hacía caer en una trampa llena de clavos. Uno la arrastró con él al foso.
 S: El palacio de Villasinda es del siglo XVII. Un incendio lo destruyó casi entero en 1907 y solo quedaron las dos torres. En los años cuarenta era el Hotel París, y de entonces vienen los relatos, reunidos por el coleccionista Pepe Muñiz. El propio periódico que los publicó avisa de que son difíciles de comprobar.
