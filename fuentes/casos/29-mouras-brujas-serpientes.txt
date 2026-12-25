@@ -1,0 +1,215 @@
+# roca-bruixes-asco|Las tres hermanas de Ascó|brujeria|ley|1900|Tradición oral|Ascó|Tarragona|41.1808,0.5672,z|Ascó|brujas,rocas,nochevieja|https://raco.cat/index.php/ELOP/article/download/335583/426397=Sílvia Veà, El rol de les protagonistes dels relats etnopoètics de la Ribera d’Ebre, la Terra Alta i el Priorat (2017)
+H: Tenían hasta las doce de la noche de Nochevieja para subir unas rocas al castillo.
+C: Eran tres hermanas brujas y, si lo lograban, podían quedarse en el pueblo. Se cansaron por el camino y las rocas las aplastaron. Siguen debajo.
+S: La recoge un estudio de Sílvia Veà sobre los nombres de lugar de la comarca. La leyenda explica por qué unas piedras se llaman la roca de les Bruixes.
+P: ¿Quién les puso una prueba tan difícil, y por qué querían quedarse allí?
+
+# galbor-entenca|Galbor, la baronesa que resistió tres meses|historia|dis|1300|Edad Media|Móra d'Ebre|Tarragona|41.0930,0.6412,z|Mora de Ebro|asedio,castillo,templarios|https://raco.cat/index.php/ELOP/article/download/335583/426397=Sílvia Veà, El rol de les protagonistes dels relats etnopoètics de la Ribera d’Ebre, la Terra Alta i el Priorat (2017)
+H: Los hombres se habían ido a la guerra. Quedaba ella.
+C: Con Berenguer d'Entença ausente, templarios y Montcada sitiaron el castillo. Galbor organizó a mujeres, ancianos y niños, y aguantó tres meses sin que el pueblo sufriera daños.
+S: Según el vecino que lo contó, tres historiadores locales narran el episodio de otra manera a partir de documentos del archivo de Medinaceli. Él mismo cree que se mezclan verdad e invención. No hemos consultado esos documentos.
+P: ¿Qué parte crees que añadió el pueblo?
+
+# miss-amaroi|La criada que abrió la montaña|leyendas|ley|1820|Hacia 1820|Tivissa|Tarragona|41.0423,0.7331,z|Tivisa|roca,luna llena,bruja|https://raco.cat/index.php/ELOP/article/download/335583/426397=Sílvia Veà, El rol de les protagonistes dels relats etnopoètics de la Ribera d’Ebre, la Terra Alta i el Priorat (2017)
+H: Con luna llena se oye cantar dentro de la roca.
+C: Un lord inglés llegó con su hija e intentó abusar de ella. Amantdell, una criada con fama de bruja, la defendió. Abrió la montaña y las dos se escondieron dentro. El lord enloqueció al no poder entrar.
+S: El relato lleva fecha, 1820, pero no se conoce ningún documento sobre aquel viaje. Hasta los nombres bailan: otro vecino llama Amantdell a la hija y Amaroi a la criada.
+P: Aquí la bruja es quien salva. No es lo habitual.
+
+# cabreres-tivissa|El solsticio que abrió la roca|leyendas|ley|-300|Época ibérica, según la leyenda|Tivissa|Tarragona|41.0500,0.7400,z|Tivisa|iberos,sol,solsticio|https://raco.cat/index.php/ELOP/article/download/335583/426397=Sílvia Veà, El rol de les protagonistes dels relats etnopoètics de la Ribera d’Ebre, la Terra Alta i el Priorat (2017)
+H: Echaba de menos su pueblo, así que él mandó cortar la montaña.
+C: La mujer de un jefe íbero no se quedaba embarazada, y lo achacaban a la nostalgia. Él hizo excavar una roca para que entrara el sol del solsticio y ella pudiera seguir desde allí las fiestas de su tierra. En el primer solsticio quedó embarazada.
+S: En Tivissa hubo un poblado ibérico importante, y eso ayuda a imaginar la escena. La historia es tradición oral recogida en el siglo XXI. No hemos encontrado un estudio astronómico de la roca.
+P: ¿Llegó antes la leyenda o alguien se fijó en cómo entraba la luz?
+
+# carrasca-guixo|La encina que no arde|brujeria|ley|1900|Tradición oral|Tivissa|Tarragona|41.0350,0.7200,z|Tivisa|encina,curanderas,pastor|https://raco.cat/index.php/ELOP/article/download/335583/426397=Sílvia Veà, El rol de les protagonistes dels relats etnopoètics de la Ribera d’Ebre, la Terra Alta i el Priorat (2017)
+H: Colgaron a las brujas de sus ramas y desde entonces el fuego la respeta.
+C: Las mujeres se reunían en los solsticios bajo la carrasca de Guixo. Un pastor las delató y las ahorcaron en el propio árbol, que se quedó con sus poderes.
+S: La historia cambia según quién la cuente. Una vecina dice que eran curanderas y que el pastor actuó por despecho. Un vecino dice que solo avisó al alcalde. Los dos coinciden en que la encina no se quema. No hay constancia de esas ejecuciones.
+P: Dos vecinos, el mismo árbol y dos culpables distintos.
+
+# tormo-margarida|El tormo de la Margarida|leyendas|ley|1900|Tradición oral|Tivissa|Tarragona|41.0450,0.7250,z|Tivisa|amor,roca,veneno|https://raco.cat/index.php/ELOP/article/download/335583/426397=Sílvia Veà, El rol de les protagonistes dels relats etnopoètics de la Ribera d’Ebre, la Terra Alta i el Priorat (2017)
+H: La roca tiene la forma de su melena.
+C: Margarida era cristiana y Alí, árabe. Iban a casarla con otro y huyeron juntos hacia la sierra de la Llena. Los sorprendió una tormenta y se envenenaron. Los encontraron sobre la roca, junto a un pañuelo de ella.
+S: Es una leyenda para explicar la forma y el nombre de una peña. Tiene el mismo argumento que otras historias de amantes de religiones distintas. No hay datos sobre ninguno de los dos.
+P: En Calomarde, en Teruel, una pareja como esta consiguió escapar.
+
+# cap-pla-vinebre|La piedra que iba para el campanario|brujeria|ley|1900|Tradición oral|Vinebre|Tarragona|41.1838,0.5899,z|Vinebre|brujas,campana,gallo|https://raco.cat/index.php/ELOP/article/download/335583/426397=Sílvia Veà, El rol de les protagonistes dels relats etnopoètics de la Ribera d’Ebre, la Terra Alta i el Priorat (2017)
+H: Dos pueblos vecinos, una campana y unas brujas con mala puntería.
+C: En La Torre de l'Espanyol dicen que contrataron brujas para tirar el campanario de Vinebre y recuperar una campana. Amaneció antes de tiempo y la piedra cayó en un cerro. En Vinebre lo cuentan de otra forma: las brujas iban a por el cura y se pusieron a discutir sobre la forma de la piedra hasta que cantó el gallo.
+S: Hay una tercera versión con una pelea por una sábana de hilo y un Diablo al que despiertan. Las tres explican por qué hay allí una gran piedra. Las reunió Sílvia Veà en un estudio de 2017.
+P: ¿A cuál de los dos pueblos creerías?
+
+# cova-moro-arnes|La cueva del Moro de Arnes|leyendas|ley|1900|Tradición oral|Arnes|Tarragona|40.9107,0.2610,z|Arnés (Tarragona)|cueva,rapto,hermanos|https://raco.cat/index.php/ELOP/article/download/335583/426397=Sílvia Veà, El rol de les protagonistes dels relats etnopoètics de la Ribera d’Ebre, la Terra Alta i el Priorat (2017)
+H: La entrada está a unos veinticinco metros del suelo. De allí no podía escapar sola.
+C: Un musulmán raptó a una mujer de Beseit y la hizo vivir en la cueva, donde tuvieron hijos. Sus hermanos no dejaron de buscarla y, años después, la liberaron.
+S: Se publicó en una recopilación de 2005. No aporta nombres ni fecha. Los relatos de raptos se contaron mucho en las tierras que fueron frontera.
+P: La leyenda no dice qué pasó con los hijos.
+
+# donzella-bot|El agujero de la Donzella|naturaleza|ley|1900|Tradición oral|Bot|Tarragona|41.0108,0.3858,z|Bot (España)|manantial,doncella,agua|https://raco.cat/index.php/ELOP/article/download/335583/426397=Sílvia Veà, El rol de les protagonistes dels relats etnopoètics de la Ribera d’Ebre, la Terra Alta i el Priorat (2017)
+H: A veces mana y a veces no. Dicen que dentro se escondió una muchacha.
+C: Una doncella huía de los moros y se refugió en el Forat de la Donzella, en Bot.
+S: El agua sale de forma intermitente, algo que pasa en terrenos calizos cuando se llenan y vacían huecos interiores. La autora del estudio observa que el agujero es demasiado pequeño para esconderse en él, y cree que el nombre podría venir de su forma.
+P: Hay leyendas que nacen de un nombre que daba vergüenza explicar.
+
+# serena-pandols|La Serena de Pàndols|criaturas|ley|1900|Tradición oral|Gandesa|Tarragona|41.0521,0.4389,z|Gandesa|mujer pájaro,sierra,rescate|https://raco.cat/index.php/ELOP/article/download/335583/426397=Sílvia Veà, El rol de les protagonistes dels relats etnopoètics de la Ribera d’Ebre, la Terra Alta i el Priorat (2017)
+H: Medio mujer y medio pájaro. Casi se extingue por falta de quien la contara.
+C: Atacaba a los hombres en las sierras de Pàndols y Cavalls. A los niños les servía de aviso.
+S: Dejó de contarse hacia los años setenta del siglo XX. Un grupo cultural la recuperó hacia 2005 con una escultura de hierro, un concurso de dibujo y un cuento. Las sirenas con cuerpo de ave son más antiguas que las que tienen cola de pez.
+P: En estas mismas sierras se combatió en 1938, en la batalla del Ebro.
+
+# miloquera|El cerro de la piedra embrujada|brujeria|ley|1900|Noche de San Juan|Marçà|Tarragona|41.1267,0.8008,z|Marsá|san juan,hierbas,nombre|https://raco.cat/index.php/ELOP/article/download/335583/426397=Sílvia Veà, El rol de les protagonistes dels relats etnopoètics de la Ribera d’Ebre, la Terra Alta i el Priorat (2017)
+H: Las brujas bailaban arriba la noche de San Juan. El nombre lo confirmaría.
+C: En Marçà dicen que Miloquera significa «piedra embrujada». Allí las brujas danzaban alrededor del fuego y cogían hierbas para sus pócimas.
+S: El lingüista Joan Coromines da otra explicación: el nombre vendría de un ave rapaz. El de «piedra embrujada» es un ejemplo de etimología popular, cuando la gente busca sentido a una palabra que ya no entiende.
+P: Prueba a preguntar en tu pueblo de dónde viene el nombre de un monte.
+
+# salt-flare|El salto del Flare|leyendas|ley|1900|Tradición oral|Rasquera|Tarragona|41.0015,0.5975,z|Rasquera|convento,acantilado,monjas|https://raco.cat/index.php/ELOP/article/download/335583/426397=Sílvia Veà, El rol de les protagonistes dels relats etnopoètics de la Ribera d’Ebre, la Terra Alta i el Priorat (2017)
+H: Los padres fueron a visitar a su hija al convento. No estaba.
+C: Unos frailes de Cardó abusaban de las monjas y arrojaban por el precipicio a las que quedaban embarazadas.
+S: Es una acusación muy grave y solo la sostiene la tradición oral. Quien la cuenta habla de huesos pequeños al pie de la peña, pero no hemos encontrado ningún análisis. Existe otra versión sin crímenes, con unos ermitaños que tocaban las horas.
+P: ¿Por qué se recuerda más la versión terrible?
+
+# lagoa-serpe-cardeita|La serpiente del cascabel en la boca|criaturas|ley|1900|Tradición oral|Sandiás|Ourense|42.1111,-7.7567,z|Sandianes|serpiente,fuente,encanto|https://galiciaencantada.com/archivos/docs/Contos,%20lendas%20e%20mitos%20da%20auga%20na%20Limia%20e%20pequenas%20achegas.%20(2).pdf=Rafael J. Adalid, Contos, lendas e mitos da auga na Limia
+H: Era una persona bajo un maleficio, pero tenía el tamaño de una serpiente enorme.
+C: Salía de la fuente de la Cruz de Cardeita con un cascabel en la boca. En Laioso explican cómo romper el encanto: hay que quitárselo antes de la medianoche sin que te muerda. Entonces se convierte en una joven.
+S: Lo reúne Rafael Adalid en un trabajo sobre las leyendas del agua en A Limia. La versión de Laioso se la contó un vecino en 2019.
+P: Hay que ser muy valiente o estar muy enamorado.
+
+# castineira-pineira|La dama de las serpientes|criaturas|ley|1900|Noche de San Juan|Sandiás|Ourense|42.1200,-7.7500,z|Sandianes|san juan,encantada,fuente|https://galiciaencantada.com/archivos/docs/Contos,%20lendas%20e%20mitos%20da%20auga%20na%20Limia%20e%20pequenas%20achegas.%20(2).pdf=Rafael J. Adalid, Contos, lendas e mitos da auga na Limia
+H: La noche de San Juan sale de la fuente muy bien acompañada.
+C: En la Fonte da Castiñeira, en Piñeira de Arcos, aparece una mujer bellísima rodeada de serpientes.
+S: Lo contó una vecina en enero de 2019. En A Limia se desecó en el siglo XX la laguna de Antela, y una parte de estas historias habla de un paisaje de agua que ya no existe.
+P: Cuando desaparece el agua, ¿adónde van las encantadas?
+
+# mariquina|El paño que no se podía abrir|leyendas|ley|1900|Tradición oral|Vilar de Santos|Ourense|42.0856,-7.7967,z|Villar de Santos|moura,oro,niña|https://galiciaencantada.com/archivos/docs/Contos,%20lendas%20e%20mitos%20da%20auga%20na%20Limia%20e%20pequenas%20achegas.%20(2).pdf=Rafael J. Adalid, Contos, lendas e mitos da auga na Limia
+H: La moura le daba monedas de oro con una sola condición: callar.
+C: Mariquiña era una niña pastora. Recibía un paño y no podía mirarlo hasta llegar a casa. Un día se lo contó a su madre. A la mañana siguiente no volvió del monte.
+S: La leyenda pertenece a la comarca de A Limia. El pacto roto y el castigo aparecen en muchas historias gallegas de mouras. El trabajo que la recoge no da fecha ni informante.
+P: ¿Qué habrías hecho tú si tu hija llega con oro todos los días?
+
+# caballo-veiga|El caballo que se deshizo en el arroyo|criaturas|ley|1900|Tradición oral|Vilar de Santos|Ourense|42.0900,-7.8000,z|Villar de Santos|caballo,mozos,arroyo|https://galiciaencantada.com/archivos/docs/Contos,%20lendas%20e%20mitos%20da%20auga%20na%20Limia%20e%20pequenas%20achegas.%20(2).pdf=Rafael J. Adalid, Contos, lendas e mitos da auga na Limia
+H: Encontraron un caballo suelto y les vino bien para cruzar.
+C: Unos mozos volvían de ver a unas chicas. Montaron para pasar el arroyo y, justo en medio, el caballo desapareció. Acabaron en el agua.
+S: Lo contó un vecino de Castelaos en 2016. Se parece a las bromas del trasno y de otros duendes gallegos, que toman forma de animal.
+P: Llegaron a casa empapados y con una excusa difícil de creer.
+
+# pedra-moura-nocelo|La mujer que carga una piedra cada noche|leyendas|ley|1900|Tradición oral|Sarreaus|Ourense|42.0617,-7.5767,z|Nocelo da Pena|castigo,piedra,mendigo|https://galiciaencantada.com/archivos/docs/Contos,%20lendas%20e%20mitos%20da%20auga%20na%20Limia%20e%20pequenas%20achegas.%20(2).pdf=Rafael J. Adalid, Contos, lendas e mitos da auga na Limia
+H: Le negó pan y vino a un mendigo. Era Cristo.
+C: Desde entonces aparece una piedra en su puerta y cada noche tiene que llevarla en la cabeza hasta su sitio. Si deja de hacerlo, morirá.
+S: Es la leyenda de la Pedra da Moura de Nocelo da Pena, contada en Ourense en 2018. La misma falta, no dar limosna, hunde la ciudad de Antela en otra leyenda de la zona.
+P: Un castigo eterno por una comida. ¿Te parece proporcionado?
+
+# oro-lumbre-nocelo|Una piedra de oro y otra de fuego|tesoros|ley|1900|Tradición oral|Sarreaus|Ourense|42.0630,-7.5780,z|Nocelo da Pena|oro,fuego,moura|https://galiciaencantada.com/archivos/docs/Contos,%20lendas%20e%20mitos%20da%20auga%20na%20Limia%20e%20pequenas%20achegas.%20(2).pdf=Rafael J. Adalid, Contos, lendas e mitos da auga na Limia
+H: Una te hace rico. La otra lo quema todo. No sabes cuál es cuál.
+C: Una moura dejó dos piedras en Nocelo da Pena, una de oro y otra de lumbre. Nadie se atreve a tocarlas.
+S: Lo contó una vecina de Lamas en 2019. En el castillo de Villanueva de Jamuz, en León, dicen lo mismo de dos cubas dentro de un pozo. Es una manera eficaz de proteger un sitio.
+P: ¿Levantarías una de las dos?
+
+# moura-lamas|¿En el cribo o en la peneira?|criaturas|ley|1900|Tradición oral|Xinzo de Limia|Ourense|42.0636,-7.7239,z|Ginzo de Limia|moura,río,pregunta|https://galiciaencantada.com/archivos/docs/Contos,%20lendas%20e%20mitos%20da%20auga%20na%20Limia%20e%20pequenas%20achegas.%20(2).pdf=Rafael J. Adalid, Contos, lendas e mitos da auga na Limia
+H: La moura del río hace una pregunta. Ninguna respuesta es buena.
+C: Vive en los pozos del Limia y pregunta a los jóvenes dónde quieren ir. En el cribo te lleva al fondo del río. En la peneira tienes que buscar en el fondo del pozo. Solo te salvas si alcanzas un cruce de caminos.
+S: La contó una vecina de Lamas en 2019. Los cruces de caminos aparecen en muchas creencias gallegas. La historia tiene además un uso práctico: los pozos de un río son traicioneros.
+P: Cribo y peneira son dos clases de cedazo. ¿Ves alguna diferencia que te salve?
+
+# rio-olvido|El río que borraba la memoria|historia|dis|-137|Siglo II a. C.|Xinzo de Limia|Ourense|42.0600,-7.7300,z|Ginzo de Limia|romanos,lethes,limia|https://galiciaencantada.com/archivos/docs/Contos,%20lendas%20e%20mitos%20da%20auga%20na%20Limia%20e%20pequenas%20achegas.%20(2).pdf=Rafael J. Adalid, Contos, lendas e mitos da auga na Limia
+H: Los soldados se negaron a cruzar: temían olvidar quiénes eran.
+C: Creían que el Limia era el Lethes, el río del olvido. Décimo Junio Bruto lo cruzó el primero y desde la otra orilla llamó a sus hombres por su nombre.
+S: La campaña de Bruto en el noroeste es histórica. El detalle de los nombres es una tradición famosa que A Limia ha hecho suya. El río sigue hasta Portugal, y allí también sitúan la escena, en Ponte de Lima.
+P: Demostrar que uno no ha olvidado es más difícil de lo que parece.
+
+# tres-xuncas|La fuente que no se deja encontrar|leyendas|ley|1900|Tradición oral|Calvos de Randín|Ourense|41.9047,-7.8756,z|Calvos de Randín|fuente,suerte,juncos|https://galiciaencantada.com/archivos/docs/Contos,%20lendas%20e%20mitos%20da%20auga%20na%20Limia%20e%20pequenas%20achegas.%20(2).pdf=Rafael J. Adalid, Contos, lendas e mitos da auga na Limia
+H: Si la buscas, no la ves. Si la ves, elige bien de dónde bebes.
+C: El agua de la Fonte das Tres Xuncas sale por tres juncos. Según del que bebas, tu vida seguirá igual, serás rico o serás desgraciado para siempre.
+S: Procede de un libro de Reigosa y Miranda de 2006 que cita Rafael Adalid. No hemos leído ese libro, solo el resumen. Tampoco se dice en qué lugar del municipio estaría la fuente.
+P: Un tercio de posibilidades de cada cosa. ¿Beberías?
+
+# castro-negros|La serpiente de Negros|criaturas|ley|1900|Tradición oral|Redondela|Pontevedra|42.2700,-8.6200,z|Redondela|castro,serpiente,prueba|https://funjdiaz.net/folklore/pdf/rf449.pdf=Marina Gurruchaga, La serpiente y el pastor (Revista de Folklore 449, 2019)
+H: Tenías que dejar que la serpiente te tocara. Si te apartabas, caías al vacío.
+C: En el castro de Negros vivía una sierpe. Los jóvenes que no soportaban su contacto se despeñaban por la Caideira da Moura.
+S: La historiadora Marina Gurruchaga cree que puede conservar el recuerdo de un rito de paso, una prueba para hacerse adulto. Es una hipótesis: la leyenda no dice de cuándo viene.
+P: ¿Qué premio esperaba al que aguantaba?
+
+# pedra-castineiras|La piedra que no se puede romper|leyendas|ley|1900|Tradición oral|Redondela|Pontevedra|42.2830,-8.6000,z|Redondela|mouros,veneno,profecía|https://anuariobrigantino.betanzos.net/Ab2002PDF/2002%20039_062%20Marcial.pdf=Marcial Tenreiro, Os mouros: notas sobre a permanencia do mito no folclore (Anuario Brigantino, 2002)
+H: Tiene unas marcas para poner veneno, y una amenaza para quien la parta.
+C: En Castiñeiras dicen que el día que rompan la piedra habrá muchas muertes en la parroquia. Las marcas las hicieron los mouros.
+S: Lo cita un estudio de Marcial Tenreiro sobre los mouros. Una amenaza así protege la piedra mejor que un cartel. El texto no aclara si las marcas son grabados antiguos o desgaste natural.
+P: Los canteros del lugar tuvieron que pensárselo.
+
+# mora-moana|El peine de la mora de Moaña|criaturas|ley|1900|Tradición oral|Moaña|Pontevedra|42.3072,-8.7375,z|Moaña|sirena,pozo,peine|https://anuariobrigantino.betanzos.net/Ab2002PDF/2002%20039_062%20Marcial.pdf=Marcial Tenreiro, Os mouros: notas sobre a permanencia do mito no folclore (Anuario Brigantino, 2002)
+H: Le robó el peine. Lo pagaron todos los demás.
+C: En un pozo de Moaña vivía una mora con cuerpo de sirena. Un hombre le quitó el peine y ella, en venganza, mataba a los hombres que encontraba.
+S: La recoge Marcial Tenreiro en su trabajo sobre los mouros. En las leyendas gallegas, el peine de la moura suele ser de oro o de plata y nunca trae nada bueno a quien se lo lleva.
+P: ¿Le devolvió alguien el peine? La historia no lo dice.
+
+# pozo-cubas|El pozo de las dos cubas|tesoros|ley|1900|Tradición oral|Villanueva de Jamuz|León|42.2350,-5.8560,z|Villanueva de Jamuz|castillo,oro,fuego|https://funjdiaz.net/folklore/pdf/rf480.pdf=José Luis de las Heras Alija, Leyendas y creencias de las comarcas bañezanas (Revista de Folklore 480, 2022)
+H: Una tiene oro. La otra, fuego. Mejor no te asomes.
+C: Las dos cubas están en el pozo del castillo de Villanueva de Jamuz. Si te equivocas, te quemas.
+S: José Luis de las Heras señala que el motivo se repite en otros castillos, a veces con veneno en lugar de fuego. En Nocelo da Pena, en Ourense, son dos piedras. La advertencia servía para alejar a los niños del pozo.
+P: Nadie cuenta quién llenó las cubas.
+
+# tabarilla|El pueblo que destruyó un huevo de gallo|pueblos|ley|1900|Fecha desconocida|Castrocalbón|León|42.1929,-6.0300,z|Felechares de la Valdería|despoblado,basilisco,ermita|https://funjdiaz.net/folklore/pdf/rf480.pdf=José Luis de las Heras Alija, Leyendas y creencias de las comarcas bañezanas (Revista de Folklore 480, 2022)
+H: Un gallo puso un huevo en la torre. Del pueblo no quedó nada.
+C: Del huevo nació un bicho, el brugo, que acabó con Tabarilla. Otros dicen que los vecinos se marcharon a Andorra porque querían ser independientes.
+S: Es un despoblado de la Valdería. No hemos encontrado la causa real del abandono. En otra versión, el animal es un basilisco, que según la creencia nace del huevo de un gallo viejo. Su ermita se la disputaron dos pueblos, y Felechares la ganó por dos pies de distancia.
+P: ¿Cuál de las dos explicaciones te parece más rara?
+
+# san-jorge-mortajas|El santo que se enfadó por un robo|fe|fe|1900|Tradición oral|San Esteban de Nogales|León|42.1622,-5.9306,z|San Esteban de Nogales|exvotos,lluvia,mortajas|https://funjdiaz.net/folklore/pdf/rf480.pdf=José Luis de las Heras Alija, Leyendas y creencias de las comarcas bañezanas (Revista de Folklore 480, 2022)
+H: Desaparecieron las mortajas de la ermita y ese día llovió sobre la procesión.
+C: Los frailes se habían llevado a san Jorge al convento, pero la imagen volvía a aparecer entre las jaras. Tuvieron que hacerle allí la ermita. Cuando robaron las mortajas y los brazos de cera, el santo mandó la lluvia.
+S: Las mortajas y los brazos de cera eran exvotos, regalos de quienes creían haberse curado. La romería reunía a varios pueblos y se rompió por una pelea entre mozos por el orden de los pendones, a finales del siglo XIX o principios del XX.
+P: ¿Para qué quiere un ladrón una mortaja usada?
+
+# san-marcos-coomonte|El santo que bajó por el río|fe|fe|1900|Tradición oral|Coomonte|Zamora|42.1155,-5.8132,z|Coomonte|río,imagen,ermita|https://funjdiaz.net/folklore/pdf/rf480.pdf=José Luis de las Heras Alija, Leyendas y creencias de las comarcas bañezanas (Revista de Folklore 480, 2022)
+H: Llegó flotando por el Órbigo y se quedó enganchado entre las ramas.
+C: Los vecinos de Coomonte sacaron del agua la imagen de san Marcos y levantaron la ermita en ese lugar.
+S: Las crecidas arrastraban de todo, y una imagen de madera flota. Nada demuestra que ocurriera, pero no exige un milagro. El autor que recogió la historia en 2021 avisa de que la ermita corre riesgo de arruinarse.
+P: ¿De qué pueblo de río arriba faltaría un santo?
+
+# piedras-rayo|Las piedras que traía el rayo|naturaleza|exp|1900|Creencia popular|Quintana del Marco|León|42.2061,-5.8511,z|Quintana del Marco|rayo,amuleto,hachas|https://funjdiaz.net/folklore/pdf/rf480.pdf=José Luis de las Heras Alija, Leyendas y creencias de las comarcas bañezanas (Revista de Folklore 480, 2022)
+H: Las guardaban en casa porque un rayo no cae dos veces en el mismo sitio.
+C: Con cada rayo caía una piedra oscura o verdosa, alargada y con punta. Quien la tenía estaba a salvo de las tormentas.
+S: Por toda Europa se llamó piedras de rayo a hachas prehistóricas pulidas que aparecían al arar. La descripción de Quintana del Marco encaja, aunque no hemos visto ninguna analizada. Lo de que el rayo no repite es falso: puede caer muchas veces en el mismo punto.
+P: Mira en el cajón de tus abuelos. Quizá haya un hacha de hace miles de años.
+
+# cura-nublado|El cura que desvió la tormenta|leyendas|ley|1900|Tradición oral|Quintana del Marco|León|42.2070,-5.8520,z|Quintana del Marco|tormenta,conjuro,granizo|https://funjdiaz.net/folklore/pdf/rf480.pdf=José Luis de las Heras Alija, Leyendas y creencias de las comarcas bañezanas (Revista de Folklore 480, 2022)
+H: Vio una nube mala, dio media vuelta y volvió corriendo.
+C: El cura de Quintana del Marco conjuró el nublado. Granizó alrededor y sobre el pueblo no cayó nada. En una versión, manda a los vecinos comprobar que hay un árbol derribado, y lo hay.
+S: Los conjuros contra tormentas formaron parte del trabajo de los curas en muchos pueblos. Pretendían enviarlas a despoblados o al mar. El granizo suele caer en franjas estrechas, así que es normal que un pueblo se libre y el de al lado no.
+P: El año que granizaba, ¿de quién era la culpa?
+
+# tejo-valdueza|El pan envenenado de san Fructuoso|criaturas|ley|650|Siglo VII, según la leyenda|Ponferrada|León|42.4464,-6.5740,z|Montes de Valdueza|serpiente,tejo,santo|https://funjdiaz.net/folklore/pdf/rf449.pdf=Marina Gurruchaga, La serpiente y el pastor (Revista de Folklore 449, 2019)
+H: No usó espada ni oración. Le dio de comer.
+C: Una serpiente aterrorizaba el valle de Valdueza. San Fructuoso metió extracto de tejo en una hogaza y se la ofreció.
+S: San Fructuoso existió y fundó monasterios en el Bierzo en el siglo VII. El tejo es muy venenoso, así que la leyenda acierta con la planta. Marina Gurruchaga la compara con otras historias de serpientes alimentadas por personas.
+P: Un santo envenenador: pocas estampas lo muestran así.
+
+# culebra-pliego|La culebra que criaron los carboneros|criaturas|ley|1900|Tradición oral|Pliego|Murcia|37.9900,-1.5061,z|Pliego|culebra,carboneros,regreso|https://funjdiaz.net/folklore/pdf/rf449.pdf=Marina Gurruchaga, La serpiente y el pastor (Revista de Folklore 449, 2019)
+H: La criaron de pequeña. A los cuatro años no los reconoció.
+C: Unos carboneros de Pliego volvieron al monte y su culebra quiso comerse a uno. La mataron con una navaja.
+S: En San Vicente del Monte, en Cantabria, el que vuelve es un muchacho que regresa de la mili. Silba, la serpiente se le enrosca en la pierna y lo mata. Marina Gurruchaga ha estudiado estas versiones y cree que derivan de un mismo relato antiguo. En España no hay culebras capaces de comerse a una persona.
+P: ¿Es un cuento sobre serpientes o sobre volver a casa demasiado tarde?
+
+# libelo-hervas|La calumnia de la hostia de Hervás|fraudes|fra|1506|1506|Hervás|Cáceres|40.2739,-5.8658,z|Hervás|antijudaísmo,conversos,inquisición,sensible|https://funjdiaz.net/folklore/pdf/rf449.pdf=José María Domínguez Moreno, Milagros eucarísticos cacereños (Revista de Folklore 449, 2019)
+H: Una acusación falsa que creció con cada copia.
+C: Juan Sastre robó una hostia en Aldeanueva del Camino y se la vendió a unos conversos, que quisieron destruirla en agua hirviendo. Un Cristo pintado empezó a sudar en Hervás y los descubrió.
+S: Los judíos habían sido expulsados en 1492, y los conversos vivían bajo sospecha. José María Domínguez ha comparado los documentos: las fechas no cuadran y el argumento copia el de otras leyendas. El detalle de unas hostias escondidas en un muladar se añadió después. Otro investigador, Marciano de Hervás, atribuye la difusión de la calumnia al clero.
+P: Historias iguales a esta se contaron en media Europa, siempre contra las mismas personas.
+
+# copon-plasencia|Los bueyes que encontraron el copón|fe|dis|1813|5 de mayo de 1813|Plasencia|Cáceres|40.0275,-6.0908,z|Plasencia|robo,bueyes,guerra|https://funjdiaz.net/folklore/pdf/rf449.pdf=José María Domínguez Moreno, Milagros eucarísticos cacereños (Revista de Folklore 449, 2019)
+H: El labrador araba y la yunta se negó a dar un paso más.
+C: Vicente Sambade escarbó y halló el copón de oro robado la noche anterior en San Esteban, todavía con las hostias. Se culpó a dos soldados británicos.
+S: El robo se sitúa el 5 de mayo de 1813, en plena guerra de la Independencia. José María Domínguez llama bulo a la acusación contra los soldados. El copón se conserva en el museo de la catedral. En el lugar hubo una cruz, que desapareció a mediados del siglo XX.
+P: Unos bueyes se paran ante la tierra recién removida. ¿Milagro o buen olfato?
+
+# prebenda-portillo|Doscientas pesetas por la deshonra|historia|dis|1900|Fecha desconocida|Portillo|Valladolid|41.4788,-4.5888,z|Portillo (Valladolid)|conde,abuso,dinero|https://funjdiaz.net/folklore/pdf/rf500.pdf=Revista de Folklore n.º 500, Fundación Joaquín Díaz
+H: Para cobrar había que presentar el certificado de matrimonio y el nacimiento del primer hijo.
+C: El conde Pimentel abusaba de las muchachas de Portillo. A su muerte dejó una compensación de doscientas pesetas para cada una.
+S: Lo contó un vecino y lo publicó Arturo Martín Criado. Los trámites que describe son muy precisos: el niño debía nacer pasados nueve meses de la boda. No hemos visto el documento de esa fundación. Una dote para casar a doncellas pobres era una obra benéfica corriente, y de ahí pudo nacer el rumor.
+P: Habría que buscar el testamento. Los papeles de una herencia suelen conservarse.
+
+# cabeza-rubia|«¡Cuánta cabeza rubia!»|leyendas|ley|1300|Tras la Reconquista, según la leyenda|Cabezarrubias del Puerto|Ciudad Real|38.6150,-4.1842,z|Cabezarrubias del Puerto|nombre,repobladores,pueblo|https://funjdiaz.net/folklore/pdf/rf500.pdf=Revista de Folklore n.º 500, Fundación Joaquín Díaz
+H: Vieron llegar a los nuevos vecinos y el pueblo ya tuvo nombre.
+C: Eran repobladores de Francia y Alemania, todos rubios. Lo de «del Puerto» se añadió después para atraer gente, aunque no haya mar.
+S: Lo recoge José Luis Rodríguez Plasencia en un artículo sobre pueblos con nombre de color. En los nombres de lugar, «cabeza» suele significar cerro, así que «cabezas rubias» podrían ser unos cerros de tierra rojiza. Es una posibilidad que planteamos nosotros. Un puerto también es un paso de montaña.
+P: Dos palabras corrientes y dos malentendidos.

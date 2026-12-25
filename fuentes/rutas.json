@@ -846,5 +846,38 @@
    "lobo-almedina",
    "dama-montes"
   ]
+ },
+ {
+  "id": "bruixes-ebre",
+  "t": "Brujas y rocas del Ebro",
+  "ic": "flame",
+  "dias": 3,
+  "d": "Tres hermanas aplastadas, una encina que no arde y dos pueblos peleados por una campana. Leyendas de Tarragona que se pueden visitar piedra a piedra.",
+  "p": [
+   "miloquera",
+   "carrasca-guixo",
+   "miss-amaroi",
+   "roca-bruixes-asco",
+   "cap-pla-vinebre",
+   "serena-pandols",
+   "donzella-bot",
+   "cova-moro-arnes"
+  ]
+ },
+ {
+  "id": "mouras-limia",
+  "t": "Las encantadas de A Limia",
+  "ic": "moon-star",
+  "dias": 2,
+  "d": "Aquí hubo una laguna enorme. Quedan sus historias: serpientes con cascabel, una ciudad hundida y una moura que hace preguntas.",
+  "p": [
+   "antela",
+   "moura-lamas",
+   "lagoa-serpe-cardeita",
+   "castineira-pineira",
+   "mariquina",
+   "caballo-veiga",
+   "pedra-moura-nocelo"
+  ]
  }
 ]
