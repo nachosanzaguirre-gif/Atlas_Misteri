@@ -5,7 +5,7 @@ S: En 1555 se encontraron dos momias en la iglesia de San Pedro, y en 1619 un no
 P: ¿Copió Teruel a Boccaccio, o Boccaccio a Teruel? El mausoleo es de Juan de Ávalos, y las manos no llegan a tocarse.
 # pozo-amargo|El pozo amargo|leyendas|ley|1162|Edad Media|Toledo|Toledo|39.8540,-4.0250,e|El pozo amargo (leyenda)|amor,judería,toledo|
 H: Tanto lloró sobre el brocal que el agua se volvió amarga.
-C: Raquel, judía, y Fernando, cristiano, se veían de noche en el jardín. El padre de ella mandó matarlo. Raquel siguió yendo cada noche hasta que creyó ver el rostro de Fernando en el fondo y se tiró.
+C: Raquel, judía, y Fernando, cristiano, se veían de noche en el jardín. El padre de ella lo descubrió y lo apuñaló junto al pozo. Raquel siguió yendo cada noche hasta que creyó ver el rostro de Fernando en el fondo y se tiró.
 S: El pozo está en la calle del mismo nombre. Muchas aguas de Toledo son salobres por el terreno, y es fácil que el nombre fuera antes que el cuento. Es el esquema clásico del amor imposible entre religiones, muy del gusto romántico.
 P: Casi todas las leyendas toledanas se escribieron en el XIX. ¿Cuánto oyeron sus autores y cuánto pusieron?
 # monte-animas|El Monte de las Ánimas|leyendas|ley|1861|Publicada en 1861|Soria|Soria|41.7710,-2.4480,e|El monte de las ánimas|bécquer,templarios,difuntos|
@@ -26,7 +26,7 @@ P: El cuento termina con una criada que dice que ya no es el mismo órgano. ¿Lo
 # sillon-diablo|El sillón del Diablo|leyendas|ley|1550|1550 (leyenda)|Valladolid|Valladolid|41.6570,-4.7240,e|El sillón del Diablo|anatomía,museo,maldición|
 H: Quien se siente tres veces muere. En el museo lo colgaron en alto y le pusieron un cordón.
 C: Andrés de Proaza, estudiante de Medicina, descuartizó vivo a un niño en su sótano. Confesó que un sillón regalado por un nigromante le daba conocimientos. Un bedel de la universidad se sentó en él y murió; el siguiente, también.
-S: En Valladolid se abrió hacia 1550 la primera cátedra de anatomía de España, con Alonso Rodríguez de Guevara, y las disecciones daban miedo a la gente. El sillón se conserva en el Museo de Valladolid. El mueble es un sillón frailero de brazos que parece de una época algo posterior.
+S: En Valladolid se abrió hacia 1550 la primera cátedra de anatomía de España, con Alonso Rodríguez de Guevara, y las disecciones daban miedo a la gente. El sillón se conserva en el Museo de Valladolid. La historiadora Eloísa García de Wattenberg fechó el mueble en la segunda mitad del siglo XIV, casi dos siglos antes de la leyenda.
 P: No se ha localizado el proceso contra Proaza. Saturnino Rivera Manescau escribió la historia en 1948.
 # sanabria|La ciudad bajo el lago de Sanabria|leyendas|ley|1109|Leyenda medieval|Galende|Zamora|42.1220,-6.7180,e|Leyenda del lago de Sanabria|lago,campana,unamuno|https://es.wikipedia.org/wiki/Catástrofe_de_Ribadelago=Wikipedia: Catástrofe de Ribadelago
 H: En la noche de San Juan, quien está en gracia de Dios oye las campanas de una ciudad hundida.
@@ -78,7 +78,7 @@ H: Pidió que colgaran su cabeza en la puerta de casa como castigo. Un azulejo r
 C: «La fermosa fembra» amaba a un caballero cristiano y le contó que su padre preparaba una revuelta. Todos los conjurados acabaron en la hoguera. Arrepentida, ordenó que al morir pusieran su calavera en la calle.
 S: Diego Susón, rico converso, fue ejecutado en 1481, en los primeros autos de la Inquisición de Sevilla. Que hubiera una conspiración armada se discute, porque los textos que la cuentan son posteriores y hostiles. La calle se llamó «de la Muerte» y hoy es calle Susona.
 P: ¿Existió la delatora, o se inventó para que la historia tuviera culpable y moraleja?
-# cabeza-pedro|La cabeza del rey don Pedro|leyendas|ley|1354|Siglo XIV|Sevilla|Sevilla|37.3910,-5.9890,e|Calle Cabeza del Rey Don Pedro|pedro i,sevilla,duelo|
+# cabeza-pedro|La cabeza del rey don Pedro|leyendas|ley|1354|Siglo XIV|Sevilla|Sevilla|37.3910,-5.9890,e|Calle Cabeza del Rey Don Pedro|pedro i,sevilla,duelo|https://www.upo.es/patio-colorado/?p=7991=Universidad Pablo de Olavide: Pedro I y la ciudad de Sevilla
 H: El rey ordenó exponer la cabeza del asesino. El asesino era él.
 C: Una noche, Pedro I mató a un hombre en un duelo. Una vieja con un candil lo reconoció por el ruido de sus rodillas al andar. El rey prometió justicia y mandó poner en la esquina una caja cerrada. Dentro estaba su propio busto.
 S: La calle existe, y en ella hay una hornacina con un busto, del siglo XVII. Enfrente está la calle Candilejo. Para unos, Pedro fue el Cruel, y para otros, el Justiciero: los partidarios de su hermanastro, que lo mató, escribieron buena parte de su historia.
@@ -101,12 +101,12 @@ P: ¿De quién son los cráneos de Salas?
 # silla-felipe|La Silla de Felipe II|leyendas|dis|1563|Siglo XVI o época prerromana|San Lorenzo de El Escorial|Madrid|40.5684,-4.1526,e|Silla de Felipe II|escorial,vetones,altar|
 H: Desde aquí vigilaba el rey las obras. O aquí degollaban animales los vetones mil quinientos años antes.
 C: Felipe II subía a sentarse en unos asientos tallados en el granito para ver crecer su monasterio.
-S: La arqueóloga Alicia Cantó propuso en 1999 que es un altar prerromano parecido al de Ulaca. No hay textos de la época que hablen del rey sentado ahí, y desde el lugar el edificio se ve de lado y lejos. Otros investigadores creen que las tallas son del siglo XIX.
+S: La arqueóloga Alicia Cantó propuso en 1999 que es un altar prerromano parecido al de Ulaca. No hay textos de la época que hablen del rey sentado ahí, y desde el lugar el edificio se ve de lado y lejos. En 2015 se hallaron cerca otros altares más pequeños. Otra hipótesis dice que las tallas son del siglo XIX.
 P: Tres fechas para una misma roca. Los asientos siguen siendo comodísimos.
 # montesinos|La cueva de Montesinos|leyendas|ley|1615|Quijote, 1615|Ossa de Montiel|Albacete|38.9402,-2.8083,e|Cueva de Montesinos|quijote,encantamiento,la mancha|
 H: Don Quijote pasó dentro tres días. Sancho, que sujetaba la cuerda, contó una hora.
 C: En un palacio de cristal, el mago Merlín tiene encantados a Montesinos, Durandarte y Belerma. El escudero Guadiana y la dueña Ruidera con sus hijas quedaron convertidos en río y lagunas.
-S: La cueva existe, junto a las lagunas de Ruidera, y se puede visitar. Se han encontrado materiales antiguos, y se ha apuntado a un uso como refugio o como mina romana. El propio Cervantes hace decir al narrador que este capítulo lo tiene por apócrifo.
+S: La cueva existe, junto a las lagunas de Ruidera, y se puede visitar. Hay noticias de su ocupación desde la Edad del Bronce y de asentamientos íberos y romanos cercanos. El propio Cervantes hace decir al narrador que este capítulo lo tiene por apócrifo.
 P: ¿Mintió don Quijote, lo soñó o respiró algo ahí abajo? Él mismo se lo pregunta después a un mono adivino.
 # guadiana|El río que se esconde|leyendas|exp|77|Desde Plinio|Villarrubia de los Ojos|Ciudad Real|39.1200,-3.5900,z|Ojos del Guadiana|río,plinio,acuífero|https://info.igme.es/media/boletin/2017/128_4/BGM_128-4_Art-2.pdf=Boletín Geológico y Minero (2017), PDF
 H: Plinio escribió que el Guadiana disfruta naciendo muchas veces.
@@ -123,19 +123,19 @@ H: Los soldados romanos vieron hundirse el sol en el mar y oyeron cómo se apaga
 C: Aquí estuvo el Ara Solis, un altar al sol. En una cama de piedra dormían las parejas que no podían tener hijos. Bajo las aguas hay una ciudad, Dugium, castigada por no convertirse.
 S: Que la expedición de Décimo Junio Bruto se asustara ante el océano lo cuenta el historiador Floro. El Ara Solis no se ha encontrado. El padre Sarmiento describió la piedra de la ermita de San Guillermo en el siglo XVIII, y se decía que un obispo la mandó romper. El punto más occidental de la península es el cabo da Roca, en Portugal.
 P: Los peregrinos quemaban aquí la ropa. Ahora está prohibido.
-# es-vedra|Es Vedrà|leyendas|ley|1970|Leyendas antiguas y modernas|Sant Josep de sa Talaia|Baleares|38.8669,1.1994,e|Isla de Es Vedrá|ibiza,sirena,imán,ovni|
-H: «El tercer punto más magnético de la Tierra», dicen los folletos. Las brújulas opinan otra cosa.
+# es-vedra|Es Vedrà|leyendas|ley|1970|Leyendas antiguas y modernas|Sant Josep de sa Talaia|Baleares|38.8669,1.1994,e|Isla de Es Vedrá|ibiza,sirena,imán,ovni|https://www.ibizaisla.es/blog/leyendas-de-es-vedra=IbizaIsla: leyendas de Es Vedrà;https://es.wikipedia.org/wiki/Francisco_Palau_y_Quer=Wikipedia: Francisco Palau y Quer
+H: «El tercer punto más magnético de la Tierra», dicen los folletos. Nadie enseña la medición.
 C: Aquí cantaron las sirenas a Ulises y vivía un gigante al que dos hermanos vencieron dándole erizos de mar. Es un trozo de la Atlántida y una base submarina de ovnis. El beato Francisco Palau tuvo visiones en su cueva.
-S: Francisco Palau, fraile carmelita, se retiró de verdad al islote en el siglo XIX y escribió sobre ello. El magnetismo no tiene ninguna medición que lo apoye: la roca es caliza y no hay ningún «ranking» de puntos magnéticos. El desembarco está prohibido porque es una reserva natural.
+S: Francisco Palau, fraile carmelita, se retiró de verdad al islote en el siglo XIX y escribió sobre ello. No hemos encontrado ninguna medición que apoye lo del magnetismo. El desembarco está prohibido porque es una reserva natural.
 P: Verla al atardecer desde Cala d'Hort explica por qué hace falta inventar algo.
 # antela|La ciudad hundida de Antela|leyendas|ley|1000|Leyenda medieval|Xinzo de Limia|Ourense|42.1100,-7.7000,z|Laguna de Antela|laguna,rey arturo,mosquito|
 H: Los mosquitos de esta laguna son los caballeros del rey Arturo.
 C: Antioquía de Galicia adoraba a un gallo y Dios la inundó. En Nochebuena se oía cantar al gallo bajo el agua. Los soldados romanos se negaron a cruzar el río porque creían que era el Lete, el del olvido.
 S: Lo del río lo cuentan los historiadores romanos: en 137 a. C., Décimo Junio Bruto lo cruzó y llamó a sus hombres por su nombre, uno a uno, para demostrarles que no había olvidado. Era el Limia. La laguna, de las mayores de la península, se desecó en 1958. Bajo el agua no había ciudad.
 P: Hoy son campos de patatas y areneros. La laguna se ha convertido ella misma en lugar perdido.
-# pedraforca|El Pedraforca y el aquelarre de San Silvestre|leyendas|ley|1700|Tradición oral|Saldes|Barcelona|42.2400,1.7030,e|Pedraforca|cataluña,brujas,montaña|
-H: En una Nochevieja, las brujas discutieron por subir a la punta y rompieron la montaña en dos.
-C: Tenía una sola cima. Los demonios y las brujas se peleaban por danzar en lo más alto en la noche de San Silvestre. Una noche la golpearon tanto que se partió.
+# pedraforca|El Pedraforca y el aquelarre de San Silvestre|leyendas|ley|1700|Tradición oral|Saldes|Barcelona|42.2400,1.7030,e|Pedraforca|cataluña,brujas,montaña|https://femturisme.cat/es/noticias/la-leyenda-de-las-brujas-del-pedraforca=Femturisme: la leyenda de las brujas del Pedraforca
+H: Una batalla de Nochevieja partió la montaña en dos. Las brujas vuelven cada año a recordarlo.
+C: En lo alto apareció un castillo encantado desde el que seres oscuros atacaban a los cristianos. La noche del 31 de diciembre bajó san Miguel con sus ángeles, destruyó el castillo y la cima quedó partida. Desde entonces, las brujas se reúnen allí cada San Silvestre.
 S: Sus dos cimas, los pollegons, están separadas por un collado, la Enforcadura, tallado por la erosión en materiales más blandos. Geológicamente es un caso curioso: rocas más antiguas encima de otras más jóvenes, empujadas al formarse los Pirineos.
 P: La montaña está del revés de verdad. La leyenda se quedó corta.
 # cruz-diablo|La Cruz del Diablo|leyendas|ley|1860|Publicada en 1860|Bellver de Cerdanya|Lleida|42.3720,1.7780,z|La cruz del diablo|bécquer,armadura,cerdaña|
@@ -143,8 +143,8 @@ H: La armadura de un señor malvado se levanta y anda. Dentro no hay nadie.
 C: El señor del Segre pactó con el Diablo. Muerto, su armadura siguió matando. La fundieron para hacer una cruz, y el metal chillaba en el fuego. No se debe rezar ante ella.
 S: Es de las primeras leyendas de Bécquer, de octubre y noviembre de 1860, y la sitúa en un viaje por Bellver. No se conoce una cruz con esa historia anterior al texto. Hay muchas cruces de término y de camino con nombres parecidos.
 P: ¿La oyó a un guía, como dice, o quería que lo creyéramos?
-# mussara|La Mussara y la piedra de la «vila del Sis»|leyendas|ley|1959|Despoblado desde 1959|Vilaplana|Tarragona|41.2521,1.0282,e|La Musara|niebla,despoblado,desaparición|https://www.diaridetarragona.com/sucesos/247949/desaparicion-enrique-martinez-ortiz-vecino-tarragona-trago-tierra-1991.html=Diari de Tarragona: la desaparición de 1991
+# mussara|La Mussara y la piedra de la «vila del Sis»|leyendas|ley|1959|Despoblado desde 1959|Vilaplana|Tarragona|41.2521,1.0282,e|La Musara|niebla,despoblado,desaparición|https://www.diaridetarragona.com/sucesos/247949/desaparicion-enrique-martinez-ortiz-vecino-tarragona-trago-tierra-1991.html=Diari de Tarragona: la desaparición de 1991;https://www.diaridetarragona.com/cultura/183904/la-mussara-el-supuesto-pueblo-fantasma-del-baix-camp-an13781067.html=Diari de Tarragona: el supuesto pueblo fantasma
 H: Hay una piedra que, si la pisas con niebla, te cambia de mundo.
 C: Quien salta sobre ella llega a la «vila del Sis», un pueblo del que casi nadie vuelve. El 16 de octubre de 1991, un hombre que buscaba setas con tres amigos desapareció a pocos metros de ellos.
-S: Es un despoblado de las montañas de Prades, abandonado hacia 1959 por la falta de agua, la tierra pobre y la incomunicación. La niebla entra muy deprisa desde el mar. La desaparición de Enrique Martínez Ortiz es real y sigue sin resolverse: quedaron su cesta y el coche, y más de doscientas personas lo buscaron durante seis días. No hay relación conocida entre él y la leyenda.
+S: La «vila del Sis» no es una tradición antigua: según el Diari de Tarragona, deriva de Viladencís, un pueblo inventado en la novela «Estic morta, saps?», de Francesc Valls y Carles Pastrana. La Mussara es un despoblado de las montañas de Prades, abandonado hacia 1959 por la falta de agua, la tierra pobre y la incomunicación. La niebla entra muy deprisa desde el mar. La desaparición de Enrique Martínez Ortiz es real y sigue sin resolverse: quedaron su cesta y el coche, y más de doscientas personas lo buscaron durante seis días. No hay relación conocida entre él y la leyenda.
 P: Si vas, lleva mapa, abrigo y batería. La niebla no es una leyenda.

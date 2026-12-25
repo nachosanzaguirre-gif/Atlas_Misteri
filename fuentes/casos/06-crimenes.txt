@@ -68,16 +68,16 @@ H: La policía encontró el reglamento de una sociedad secreta debajo de una pie
 C: Una organización anarquista decidía muertes en tribunales nocturnos y firmaba con una mano negra. Hubo asesinatos en los campos de Jerez, con miles de detenidos.
 S: Los crímenes ocurrieron. La existencia de la sociedad como grupo organizado se discute desde entonces. Los historiadores coinciden en que el Gobierno la usó para aplastar el sindicalismo jornalero. Siete personas fueron ejecutadas en la plaza del Mercado de Jerez en junio de 1884.
 P: ¿Reglamento auténtico, texto viejo o falsificación policial?
-# nani|El caso del Nani|desapariciones|doc|1983|12 de noviembre de 1983|Madrid|Madrid|40.4169,-3.7035,e|Santiago Corella|policía,tortura,sensible,años 80|
+# nani|El caso del Nani|desapariciones|doc|1983|12 de noviembre de 1983|Madrid|Madrid|40.4169,-3.7035,e|Santiago Corella|policía,tortura,sensible,años 80|https://lahemerotecadelbuitre.com/piezas/tres-policias-condenados-a-29-anos-de-carcel-por-la-desaparicion-de-el-nani/=La Hemeroteca del Buitre: tres policías condenados
 H: Entró detenido en la Puerta del Sol y no hay quien diga dónde salió.
 C: La versión policial sostuvo que Santiago Corella escapó durante un traslado a un descampado de Vicálvaro. Alguien dijo haberlo visto después. Su familia no lo creyó.
-S: Corella era un delincuente común al que acusaron de un atraco que no había cometido. En 1988 condenaron a tres policías por torturas y detención ilegal con desaparición forzada, algo sin precedentes en la España democrática. El Supremo lo confirmó en 1990. El caso destapó una red de policías corruptos.
+S: Corella era un delincuente común al que acusaron del atraco a una joyería. Él lo negaba. En 1988 condenaron a tres policías por torturas y detención ilegal con desaparición forzada, algo sin precedentes en la España democrática. El Supremo lo confirmó en 1990. El caso destapó una red de policías corruptos.
 P: El cuerpo no ha aparecido. Se ha buscado en pozos y fincas.
-# nin|¿Dónde está Nin?|desapariciones|dis|1937|Junio de 1937|Alcalá de Henares|Madrid|40.4820,-3.3640,z|Andrés Nin|guerra civil,nkvd,poum|
+# nin|¿Dónde está Nin?|desapariciones|dis|1937|Junio de 1937|Alcalá de Henares|Madrid|40.4820,-3.3640,z|Andrés Nin|guerra civil,nkvd,poum|https://fundanin.net/2019/01/12/el-asesinato-de-andreu-nin-mas-datos-para-la-polemica-pelai-pages-2010/=Fundación Andreu Nin: Pelai Pagès, el asesinato de Andreu Nin (2010)
 H: En las paredes escribían «¿Dónde está Nin?». Y debajo: «En Salamanca o en Berlín».
 C: El dirigente del POUM fue detenido en Barcelona y llevado a un chalé en Alcalá. La versión oficial decía que un comando de la Gestapo lo había liberado, y para demostrarlo dejaron billetes alemanes.
-S: Era un montaje de la policía secreta soviética, dirigida en España por Alexander Orlov. Los archivos del KGB abiertos en los noventa confirmaron la operación y las cartas falsas que lo acusaban de espía. Lo torturaron para arrancarle una confesión y no la dio.
-P: Se cree que lo enterraron en el campo entre Alcalá y Perales de Tajuña. No se ha encontrado.
+S: Era un montaje de la policía secreta soviética, dirigida en España por Alexander Orlov. Documentos de los archivos soviéticos, divulgados por un documental de TV3 en 1992, apuntan a Orlov, aunque algunos historiadores discuten esas fuentes. Nin negó en sus declaraciones que fuera un espía. No está claro si lo torturaron ni cuánto tiempo.
+P: Una nota soviética sitúa la tumba junto a la carretera de Alcalá a Perales de Tajuña. Se buscó en 1993 y no se halló nada.
 # colza|El síndrome tóxico|crimen|dis|1981|Desde el 1 de mayo de 1981|Torrejón de Ardoz|Madrid|40.4580,-3.4790,m|Enfermedad del aceite tóxico de colza|salud pública,aceite,sensible,años 80|
 H: Una neumonía nueva mata a un niño en Torrejón. Un ministro culpa a «un bichito que si se cae de la mesa se mata».
 C: Pronto surgieron teorías alternativas: unos tomates de Almería tratados con pesticidas, un escape en la base estadounidense de Torrejón, un ensayo de armas químicas.

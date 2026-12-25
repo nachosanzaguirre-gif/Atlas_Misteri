@@ -8,17 +8,17 @@ H: Si la encuentras sin ayuda, aprobarás. Unamuno se quejaba de que la gente so
 C: La rana sobre la calavera trae suerte en los exámenes, asegura una boda en un año y avisa a los estudiantes de los peligros de los burdeles.
 S: Es un animal, quizá un sapo, sobre una calavera, en la pilastra derecha. En la simbología de la época, el sapo se asociaba con la lujuria y la calavera con la muerte. Otra lectura propone que las tres calaveras recuerdan a los hijos muertos de los Reyes Católicos, y que la rana alude al médico que no pudo salvar al príncipe Juan.
 P: No se conserva ningún documento que explique el programa de la fachada.
-# rio-lobos|La ermita templaria de Río Lobos|simbolos|dis|1200|Principios del siglo XIII|Ucero|Soria|41.7517,-3.0683,e|Ermita de San Bartolomé (Comunidad de Herrera de Soria, Nafría de Ucero y Ucero)|templarios,cañón,soria|
+# rio-lobos|La ermita templaria de Río Lobos|simbolos|dis|1200|Principios del siglo XIII|Ucero|Soria|41.7517,-3.0683,e|Ermita de San Bartolomé (Comunidad de Herrera de Soria, Nafría de Ucero y Ucero)|templarios,cañón,soria|https://www.eldebate.com/espana/castilla-y-leon/20260427/misteriosa-ermita-templarios-erigieron-justo-entre-dos-extremos-norte-espana_410793.html=El Debate (2026): las leyendas de la ermita
 H: En el fondo de un cañón, una ermita a la misma distancia de los dos extremos de España. O eso dicen.
 C: Los templarios la pusieron en un punto mágico, equidistante del cabo de Creus y del de Finisterre. El rosetón dibuja una estrella invertida, y en el solsticio la luz cae sobre una losa.
-S: Es una iglesia de transición del románico al gótico. Se ha identificado con San Juan de Otero, una posesión templaria citada en un documento, aunque la relación no es segura. El pentáculo entrelazado era un motivo cristiano corriente. La equidistancia sale bien según qué puntos exactos elijas.
+S: Es una iglesia de transición del románico al gótico. Durante mucho tiempo se identificó con San Juan de Otero, una posesión del Temple, pero ningún documento lo prueba, y hay quien sitúa aquella encomienda en otro cerro, al norte de Soria. El pentáculo entrelazado era un motivo cristiano corriente. La equidistancia sale bien según qué puntos exactos elijas.
 P: Enfrente está la Cueva Grande, con grabados prehistóricos. Alguien consideró especial el sitio mucho antes.
 # eunate|Santa María de Eunate|simbolos|dis|1170|Siglo XII|Muruzábal|Navarra|42.6720,-1.7610,e|Iglesia de Santa María de Eunate|templarios,octógono,camino|
 H: Ocho lados desiguales y un claustro que no toca la iglesia, en medio de un campo de cereal.
 C: La levantaron los templarios copiando el Santo Sepulcro. Hay que dar tres vueltas descalzo alrededor para recibir la energía de la tierra. Un maestro gigante labró una portada igual en una noche.
 S: No hay documentos que la relacionen con el Temple. Aparecieron enterramientos con conchas de peregrino y una cofradía la cuidó desde antiguo, así que pudo ser capilla funeraria. Los errores de trazado, vistos con calma, son errores.
 P: ¿Por qué construir algo tan cuidado y tan solo? El nombre se ha traducido como «cien puertas».
-# vera-cruz|La Vera Cruz de Segovia|simbolos|dis|1208|Consagrada en 1208|Segovia|Segovia|40.9556,-4.1326,e|Iglesia de la Vera Cruz (Segovia)|templarios,segovia,cámara|
+# vera-cruz|La Vera Cruz de Segovia|simbolos|dis|1208|Consagrada en 1208|Segovia|Segovia|40.9556,-4.1326,e|Iglesia de la Vera Cruz (Segovia)|templarios,segovia,cámara|https://turismodesegovia.com/en/legends-segovia=Turismo de Segovia: leyendas, en inglés
 H: Doce lados, un edificio dentro de otro y dos cuartos a los que solo se entra con una escalera de mano.
 C: En la cámara central, los caballeros velaban las armas toda la noche ante un trozo de la cruz. Un cadáver velado aquí sufrió el ataque de los grajos, y por eso una maldición los mantiene lejos del tejado.
 S: Una inscripción fecha la consagración en 1208. La historia tradicional la da a los templarios. Los estudios modernos creen que perteneció a la Orden del Santo Sepulcro, y hoy es de la Orden de Malta. El uso de los dos cuartos altos se desconoce.
@@ -36,12 +36,12 @@ P: Pocas falsificaciones tienen un motivo tan triste.
 # escorial|El Escorial y la boca del infierno|simbolos|ley|1563|1563-1584|San Lorenzo de El Escorial|Madrid|40.5890,-4.1477,e|Real Monasterio de San Lorenzo de El Escorial|felipe ii,salomón,perro negro|
 H: Felipe II puso un monasterio encima de una entrada al infierno. Para taparla.
 C: Un perro negro aullaba por las noches durante las obras y aterraba a los obreros. El edificio copia el Templo de Salomón, y en la biblioteca hay libros de magia y alquimia que solo leía el rey.
-S: El perro existió: fray José de Sigüenza cuenta que lo atraparon y lo ahorcaron en un corredor. Era de un vecino. El rey tenía un laboratorio de destilación y reunió más de siete mil reliquias. Las estatuas de David y Salomón presiden la entrada. La forma de parrilla recuerda a san Lorenzo.
+S: La historia del perro se atribuye a la crónica de fray José de Sigüenza, según la cual lo atraparon y lo ahorcaron. El rey tenía un laboratorio de destilación y reunió unas 7.500 reliquias. Las estatuas de David y Salomón presiden la entrada. La forma de parrilla recuerda a san Lorenzo.
 P: ¿Hasta dónde influyó el Templo de Salomón? Los historiadores del arte siguen escribiendo sobre ello.
 # angel-caido|El Ángel Caído a 666 metros|simbolos|exp|1885|1877-1885|Madrid|Madrid|40.4110,-3.6824,e|Fuente del Ángel Caído|madrid,retiro,diablo|
 H: Una estatua del Diablo en el parque más querido de Madrid, a 666 metros sobre el nivel del mar.
 C: Es un monumento a Lucifer, el único del mundo, colocado por masones a la altura exacta de la Bestia.
-S: Ricardo Bellver la presentó en Roma en 1877, inspirado en un verso de «El paraíso perdido» de Milton. Ganó medalla y el Estado la compró por 4.500 pesetas. La plaza está cerca de la cota 666, según cómo se mida. No es la única escultura del Diablo: hay otras en Turín, Quito y Santa Cruz de Tenerife.
+S: Ricardo Bellver la presentó en Roma en 1877, inspirado en un verso de «El paraíso perdido» de Milton. Ganó medalla y el Estado la compró por 4.500 pesetas. La plaza está cerca de la cota 666, según cómo se mida. No es la única escultura del Diablo: hay otras en Turín, cerca de Quito y en La Habana.
 P: Representa una derrota. Quien rinde culto a esa figura no ha mirado bien su cara.
 # meninas|Los secretos de Las meninas|simbolos|dis|1656|1656|Madrid|Madrid|40.4138,-3.6921,e|Las meninas|velázquez,prado,espejo|
 H: ¿Qué está pintando Velázquez? Llevamos casi cuatro siglos dentro de la habitación y no lo sabemos.
@@ -73,7 +73,7 @@ H: Un ángel con espada vigila un cementerio construido dentro de una iglesia en
 C: El pueblo abandonó el templo por una pelea en misa: los hombres del duque del Infantado reservaron los mejores bancos. Los vecinos juraron no volver y se hicieron otra iglesia.
 S: La anécdota se transmite como tradición y encaja con los pleitos señoriales. Las ruinas se usaron como camposanto, y Lluís Domènech i Montaner lo reformó a finales del siglo XIX. El ángel es de Josep Llimona.
 P: Merece la pena verlo al atardecer desde el camino de la playa.
-# sagrada-familia|El cuadrado mágico de la Sagrada Familia|simbolos|exp|1987|1987|Barcelona|Barcelona|41.4036,2.1744,e|Templo Expiatorio de la Sagrada Familia|gaudí,masonería,números|
+# sagrada-familia|El cuadrado mágico de la Sagrada Familia|simbolos|exp|1987|1987|Barcelona|Barcelona|41.4036,2.1744,e|Templo Expiatorio de la Sagrada Familia|gaudí,masonería,números|https://es.wikipedia.org/wiki/Cuadrado_mágico=Wikipedia: Cuadrado mágico
 H: Sumes como sumes, sale 33. La edad de Cristo. ¿O el grado más alto de la masonería?
 C: Gaudí sería masón y habría escondido claves en el templo. Los conspiranoicos señalan también a la tortuga, el pelícano y la forma de las torres.
 S: El cuadrado está en la fachada de la Pasión y es de Josep Maria Subirachs, que empezó a trabajar allí en 1987, sesenta años después de morir Gaudí. Repite el 14 y el 10 y omite el 12 y el 16 para que las filas sumen 33. No hay pruebas de que Gaudí fuera masón, y era un católico muy practicante.

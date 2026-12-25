@@ -36,7 +36,7 @@ P: Antes de ser un «caso paranormal» fue la muerte de una adolescente que la m
 # ochate|Ochate, el pueblo maldito|pueblos|exp|1981|Leyenda creada en los años ochenta|Condado de Treviño|Burgos|42.7495,-2.6604,e|Ochate|despoblado,psicofonía,ovni,años 80|https://www.que.es/2026/06/10/ochate-trevino-pueblo-maldito-burgos/=Que.es: la historia de Ochate
 H: Tres epidemias mataron al mismo pueblo y ninguna tocó a los vecinos. O eso contaba una revista.
 C: Viruela en 1860, tifus en 1864 y cólera en 1870. Ochate habría muerto tres veces mientras las aldeas de al lado seguían intactas. Se habla también de un párroco desaparecido, de voces grabadas en la torre y de una foto de una bola de luz.
-S: La leyenda nace de un artículo de la revista Mundo Desconocido, «Luces en la puerta secreta», firmado por Prudencio Muguruza, autor de la foto. Los libros parroquiales de la zona no muestran esas epidemias selectivas. Era una aldea minúscula que se vació como tantas otras, por emigración y pobreza.
+S: La leyenda nace de un artículo de la revista Mundo Desconocido, «Luces en la puerta secreta», firmado por Prudencio Muguruza, autor de la foto. No hemos encontrado documentos que confirmen esas epidemias selectivas. Era una aldea minúscula que se vació como tantas otras, por emigración y pobreza.
 P: Lo asombroso es la velocidad: en cuarenta años, un caserío anónimo se ha convertido en el pueblo «maldito» más visitado de España.
 # cardona|La habitación 712|casas|ley|1040|Siglo XI (leyenda)|Cardona|Barcelona|41.9150,1.6840,e|Parador de Cardona|parador,fantasma,castillo|
 H: En este parador hay una habitación que se ofrece menos que las demás.

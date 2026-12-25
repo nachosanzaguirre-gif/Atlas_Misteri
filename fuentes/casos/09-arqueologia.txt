@@ -6,20 +6,20 @@ P: ¿Por qué desapareció en el siglo VI a. C.? Se barajan la caída del comerc
 # turunuelo|El sacrificio del Turuñuelo|arqueologia|doc|-400|Finales del siglo V a. C.|Guareña|Badajoz|38.9492,-6.0647,m|El Turuñuelo|tartessos,caballos,rostros|
 H: Mataron más de cuarenta caballos, celebraron un banquete, prendieron fuego al edificio y lo enterraron entero.
 C: En 2023 se presentaron al mundo cinco rostros de piedra. Los titulares dijeron que por fin conocíamos la cara de los tartesios.
-S: El edificio conserva dos plantas, una escalera monumental y un patio lleno de esqueletos de animales colocados con cuidado. Los rostros se fechan en el siglo V a. C., y dos llevan pendientes de estilo tartésico. También se ha hallado una tablilla con guerreros y con un alfabeto del sur.
+S: El edificio conserva dos plantas, una escalera monumental y un patio lleno de esqueletos de animales colocados con cuidado. Los rostros se fechan en el siglo V a. C., y dos llevan pendientes de estilo tartésico. En 2024 se halló una tablilla de pizarra con tres guerreros y una secuencia de letras.
 P: ¿Por qué destruyeron y sellaron todos estos edificios del Guadiana casi al mismo tiempo?
 # cancho-roano|Cancho Roano|arqueologia|doc|-400|Siglos VI-V a. C.|Zalamea de la Serena|Badajoz|38.7014,-5.6842,e|Cancho Roano|tartessos,santuario,extremadura|
-H: Un edificio cuadrado rodeado por un foso, quemado a propósito y tapado con tierra.
+H: Un edificio cuadrado rodeado por un foso, incendiado y tapado con tierra.
 C: Se propuso que era un palacio, un templo con prostitución sagrada en honor a Astarté o una copia de los santuarios de Oriente.
-S: Hay tres edificios superpuestos, cada uno con un altar. El más antiguo tiene uno circular, con forma de piel extendida después. En las habitaciones perimetrales se hallaron ofrendas: joyas, marfiles, bocados de caballo. La puerta mira al amanecer. Lo destruyó un incendio ritual a finales del siglo V a. C.
+S: Hay tres edificios superpuestos, cada uno con un altar. El más antiguo tiene uno circular, con forma de piel extendida después. En las habitaciones perimetrales se hallaron ofrendas: joyas, marfiles, bocados de caballo. El edificio se orienta al este. Lo destruyó un incendio, accidental o ritual, hacia el final del siglo V a. C. o poco después.
 P: Las celdas quizá eran capillas para ofrendas. La hipótesis de la prostitución sagrada apenas tiene apoyo hoy.
 # dama-elche|La Dama de Elche|arqueologia|exp|-400|Siglos V-IV a. C.|Elche|Alicante|38.2320,-0.6980,e|Dama de Elche|íberos,escultura,falsificación|
 H: Un historiador estadounidense escribió un libro entero para demostrar que era falsa.
 C: John F. Moffitt sostuvo en 1995 que la hizo un falsificador del siglo XIX, porque era demasiado perfecta y demasiado «modernista». Otros la vieron atlante, extraterrestre o princesa cartaginesa.
-S: Apareció el 4 de agosto de 1897 en La Alcudia. Los análisis de pigmentos y de las micropartículas del hueco de la espalda, publicados desde 2005, apoyan que es antigua y que contuvo ceniza de huesos. El Louvre la compró a los pocos días, y volvió a España en 1941.
+S: Apareció el 4 de agosto de 1897 en La Alcudia. Los análisis de pigmentos y de las micropartículas del hueco de la espalda, publicados en 2005 y 2011, apoyan que es antigua y que contuvo ceniza de huesos humanos. El Louvre la compró a los pocos días, y volvió a España en 1941.
 P: ¿Es una diosa, una sacerdotisa o una mujer concreta? ¿Fue siempre un busto?
 # guadalperal|El Stonehenge extremeño|arqueologia|doc|-4000|V-III milenio a. C.|El Gordo|Cáceres|39.8357,-5.4045,e|Dolmen de Guadalperal|dolmen,embalse,sequía|
-H: Un monumento de siete mil años que solo se deja ver cuando falta agua.
+H: Un monumento de unos seis mil años que solo se deja ver cuando falta agua.
 C: Una piedra con una línea ondulada sería el mapa más antiguo del Tajo. Un menhir con una serpiente guardaría la entrada.
 S: Lo excavó Hugo Obermaier en los años veinte. En 1963 lo cubrió el embalse de Valdecañas. La sequía de 2019 lo dejó al aire y se hizo famoso en todo el mundo. Es una tumba colectiva de corredor. Lo del mapa del río es una sugerencia sin pruebas.
 P: ¿Se debe mover o dejar bajo el agua? El granito sufre con cada ciclo de mojado y secado.
@@ -28,10 +28,10 @@ H: Una losa de unas 150 toneladas, colocada hace casi seis mil años, sin ruedas
 C: La leyenda cuenta que Menga era una leprosa, o una joven encantada, que vivía dentro. Una mitra, un gigante y tesoros moros completan la historia.
 S: Casi todos los dólmenes miran al sol. Este mira a la Peña de los Enamorados, un monte con perfil de cara humana. Un estudio de 2024 describe una ingeniería muy avanzada: cimientos profundos, losas encajadas entre sí e inclinadas con precisión. Dentro hay un pozo de casi veinte metros, y se discute cuándo se excavó.
 P: ¿Qué había en la peña para que un monumento entero apuntara hacia ella? A sus pies se ha hallado un abrigo con arte rupestre.
-# guimar|Las pirámides de Güímar|arqueologia|exp|1860|Siglo XIX|Güímar|Santa Cruz de Tenerife|28.3207,-16.4137,e|Pirámides de Güímar|canarias,heyerdahl,masonería|
+# guimar|Las pirámides de Güímar|arqueologia|exp|1860|Siglo XIX|Güímar|Santa Cruz de Tenerife|28.3207,-16.4137,e|Pirámides de Güímar|canarias,heyerdahl,masonería|https://magonia.com/2006/02/24/verdad-y-mentira-las-piramides-guimar/=Magonia: verdad y mentira de las pirámides de Güímar;https://en.wikipedia.org/wiki/Pyramids_of_Güímar=Wikipedia (inglés): Pyramids of Güímar
 H: Heyerdahl vio aquí el eslabón entre Egipto y México. Los arqueólogos encontraron cerámica del siglo XIX.
 C: Las seis pirámides escalonadas demostrarían que navegantes antiguos cruzaron el Atlántico siguiendo el sol, con parada en Tenerife.
-S: Las excavaciones de la Universidad de La Laguna en 1991 hallaron bajo las piedras materiales del siglo XIX. Son majanos, montones ordenados de piedras retiradas de los campos. Astrónomos del Instituto de Astrofísica de Canarias comprobaron una orientación al solsticio de verano, y se ha propuesto que el dueño, masón, lo hiciera a propósito.
+S: Las excavaciones de la Universidad de La Laguna entre 1991 y 1998 hallaron bajo las piedras cerámica del siglo XIX. Son majanos, montones ordenados de piedras retiradas de los campos. Astrónomos del Instituto de Astrofísica de Canarias comprobaron una orientación a los solsticios, y se ha propuesto que el dueño, masón, lo hiciera a propósito.
 P: Alineadas al solsticio y del siglo XIX: las dos cosas pueden ser ciertas a la vez.
 # momias-guanches|Las momias guanches|arqueologia|doc|1400|Hasta el siglo XV|San Cristóbal de La Laguna|Santa Cruz de Tenerife|28.4670,-16.2500,z|Momias guanches|canarias,momia,cueva|https://diariodeavisos.elespanol.com/canariasenred/la-cueva-de-tenerife-que-se-abrio-hace-260-anos-se-vacio-y-nadie-ha-vuelto-a-encontrar/=Diario de Avisos: la cueva abierta en 1764;https://museosdetenerife.org/muna-museo-de-naturaleza-y-arqueologia/wp-content/uploads/sites/2/2022/04/10_081-100.pdf=Museos de Tenerife: estudio de las fuentes, PDF
 H: En 1764 se abrió en Tenerife una cueva con momias. Hoy nadie sabe con seguridad dónde está.
@@ -75,8 +75,8 @@ S: Una comisión de la Universidad del País Vasco concluyó en 2008 que eran fa
 P: ¿Quién lo hizo todo y con qué propósito? El juicio no lo aclaró del todo.
 # altamira|Altamira, la cueva que nadie creyó|arqueologia|exp|1879|Descubierta en 1868-1879|Santillana del Mar|Cantabria|43.3770,-4.1190,e|Cueva de Altamira|prehistoria,pintura,error científico|
 H: «¡Mira, papá, bueyes!». Los sabios de Europa dijeron que era un engaño.
-C: Se acusó a Marcelino Sanz de Sautuola de haber contratado a un pintor mudo que se alojaba en su casa.
-S: Su hija María, de ocho años, vio los bisontes en 1879. Los expertos franceses se negaron a aceptar que gente del Paleolítico pudiera pintar así. Sautuola murió en 1888 desacreditado. En 1902, Émile Cartailhac publicó su «Mea culpa de un escéptico». Hoy se sabe que algunas pinturas superan los 35.000 años.
+C: Se insinuó que Marcelino Sanz de Sautuola había pintado los bisontes, o que eran obra de un pintor francés alojado en casa del guía de la cueva.
+S: Su hija María, de ocho años, vio los bisontes en 1879. Los expertos franceses se negaron a aceptar que gente del Paleolítico pudiera pintar así. Sautuola murió en 1888 desacreditado. En 1902, Émile Cartailhac publicó su «Mea culpa de un escéptico». Un signo de la gran sala se ha fechado en unos 35.600 años.
 P: Un buen aviso para los escépticos: hay que serlo también con las propias certezas.
 # ardales|¿Pintaron los neandertales?|arqueologia|dis|-64000|Hace unos 65.000 años|Ardales|Málaga|36.8720,-4.8290,e|Cueva de Ardales|neandertal,pintura,cueva|
 H: Unas manchas rojas en una estalagmita, veinte mil años antes de que llegara nuestra especie.
@@ -99,9 +99,9 @@ C: En 1983 se anunció el fósil humano más antiguo de Europa. Unos meses despu
 S: Josep Gibert lo defendió hasta su muerte, en 2007, con estudios de proteínas y con cráneos humanos que tenían la misma cresta. La mayoría considera el fragmento dudoso. Las herramientas de Barranco León y Fuente Nueva 3, muy cerca, sí demuestran presencia humana de cerca de 1,3 o 1,4 millones de años.
 P: Gibert tenía razón en lo importante: aquí hubo gente antes que en casi toda Europa.
 # mogor|El laberinto de Mogor|arqueologia|abi|-2000|Prehistoria reciente|Marín|Pontevedra|42.3860,-8.7190,e|Petroglifos de Mogor|laberinto,petroglifo,galicia|
-H: El mismo laberinto de la moneda de Cnosos, grabado en una roca de la ría de Pontevedra.
+H: Un laberinto como el de las monedas de Cnosos, grabado en una roca de la ría de Pontevedra.
 C: Lo llaman la Pedra dos Mouros. Sería la prueba de que los cretenses llegaron a Galicia, un mapa de minas o el camino de las almas.
-S: Es un laberinto de tipo clásico, de siete vueltas, un dibujo que aparece en Creta, Cerdeña, Irlanda y la India. Los petroglifos no se pueden fechar de forma directa y la discusión se basa en los estilos. En Mogor hay además combinaciones circulares típicas de Galicia.
+S: Es un laberinto de tipo clásico, de siete vueltas, un dibujo que aparece en Creta, Cerdeña, Irlanda y la India. Los petroglifos no se pueden fechar de forma directa y la discusión se basa en los estilos. Es un motivo muy raro en Galicia, con solo unos pocos ejemplos, todos en Pontevedra. En Mogor hay además combinaciones circulares típicas de Galicia.
 P: ¿Una idea que viajó o un juego de trazos que se inventó varias veces? Se dibuja a partir de una cruz y cuatro puntos.
 # pena-tu|Peña Tú, la cabeza del gentil|arqueologia|doc|-2000|Edad del Bronce|Llanes|Asturias|43.3932,-4.6899,e|Ídolo de Peña Tú|ídolo,asturias,puñal|
 H: Desde lejos la roca parece una cabeza. De cerca, alguien te mira desde hace cuatro mil años.
@@ -110,13 +110,13 @@ S: El ídolo es una figura con bandas, ojos y un puñal al lado, que permite fec
 P: ¿Un jefe muerto, un antepasado o una divinidad que cuidaba las tumbas?
 # pena-molexa|Pena Molexa|arqueologia|dis|-3000|Neolítico o formación natural|Narón|A Coruña|43.5600,-8.2300,z|Pena Molexa|galicia,encanta,solsticio|
 H: Una roca en equilibrio, un amanecer de verano y una mujer encantada que ofrece una elección.
-C: En la noche de San Juan sale de la piedra una «encanta» con una tienda llena de objetos y pregunta: «¿Qué te gusta más, mi tienda o yo?». Quien elige el objeto pierde el tesoro.
+C: La mañana de San Juan aparece sobre la roca una moura muy hermosa, junto a un tesoro, peinándose con un peine de oro. Al joven que se acerca le da a elegir entre ella y las riquezas.
 S: Vecinos y asociaciones han defendido que es un monumento construido y alineado con el sol, y se han publicado propuestas de cronología neolítica. No hay acuerdo sobre cuánto hizo la gente y cuánto la erosión del granito, que en Galicia crea formas asombrosas.
 P: Hace falta una excavación completa con resultados revisados por especialistas independientes.
 # indalo|El indalo|arqueologia|doc|-2500|Neolítico final o Edad del Cobre|Vélez-Blanco|Almería|37.6930,-2.0780,e|Indalo|almería,símbolo,cueva|
 H: Un hombrecillo con un arco sobre la cabeza que en Mojácar pintaban para espantar el mal de ojo.
-C: Sostendría el arcoíris como pacto con los dioses. En Mojácar lo llamaban «muñequillo» y lo ponían en las fachadas tras un terremoto o contra las tormentas.
-S: Está pintado en abrigos de Vélez-Blanco, un entorno declarado Patrimonio Mundial. Lo difundieron Luis Siret y, después de la guerra, un grupo de artistas de Mojácar, los Indalianos, que le pusieron el nombre. Parece representar a un arquero.
+C: Sostendría el arcoíris como pacto con los dioses. En Mojácar lo llamaban «muñequillo» y lo pintaban en las casas contra las tormentas.
+S: Está pintado en abrigos de Vélez-Blanco, un entorno declarado Patrimonio Mundial. Manuel de Góngora dio a conocer la cueva hacia 1868. A mediados del siglo XX lo adoptó un grupo de artistas almerienses, los indalianos, encabezado por Jesús de Perceval, que le puso el nombre por un conocido llamado Indalecio. Parece representar a un arquero que apunta a un ave.
 P: ¿Hubo una tradición continua en Mojácar o se aprendió de los libros de arqueología?
 # azuer|La motilla del Azuer|arqueologia|doc|-2000|2200-1500 a. C.|Daimiel|Ciudad Real|39.0440,-3.4970,e|Motilla del Azuer|fortaleza,pozo,la mancha|https://cultura.castillalamancha.es/sites/default/files/2020-07/FICHA%20MOTILLA%20DEL%20AZUER%20.pdf=Junta de Castilla-La Mancha: ficha de la motilla, PDF;https://bgm.revistas.csic.es/index.php/bgm/article/view/141=Boletín Geológico y Minero: las motillas y el clima
 H: Una fortaleza circular en mitad de La Mancha que guarda el pozo más antiguo de la península.
@@ -126,7 +126,7 @@ P: Las motillas se abandonaron hacia 1500 a. C. ¿Volvió la lluvia?
 # ulaca|El altar de Ulaca|arqueologia|doc|-200|Siglos III-I a. C.|Solosancho|Ávila|40.5297,-4.8855,e|Castro de Ulaca|vetones,sacrificio,altar|
 H: Dos escaleras talladas en la roca, unas cubetas y un desagüe. La sangre bajaba por ahí.
 C: Los sacerdotes vetones sacrificaban animales, y quizá prisioneros, y leían el futuro en las entrañas.
-S: Es uno de los poblados fortificados más grandes de la Edad del Hierro en España, con más de 60 hectáreas. El altar se parece al de Panóias, en Portugal, donde unas inscripciones latinas explican el ritual con sangre y vísceras. Junto a él hay una sauna excavada en la roca y una cantera con bloques a medio sacar.
+S: Es uno de los poblados fortificados más grandes de la Edad del Hierro en España, con más de 60 hectáreas. El altar se parece al de Panóias, en Portugal, donde unas inscripciones latinas explican el ritual con sangre y vísceras. Pero esas inscripciones son del siglo III, varios siglos posteriores, y hay especialistas que rechazan la comparación. Junto a él hay una sauna excavada en la roca y una cantera con bloques a medio sacar.
 P: Los bloques quedaron cortados sin mover. ¿Qué les hizo parar de golpe?
 # guisando|Los toros de Guisando|arqueologia|abi|-200|Siglos IV-I a. C.|El Tiemblo|Ávila|40.3607,-4.4416,e|Toros de Guisando|vetones,verraco,isabel la católica|
 H: Cuatro animales de granito miran al oeste desde hace dos mil años. No sabemos para qué.
@@ -144,16 +144,16 @@ C: Las estatuas demostrarían que hubo egipcios, caldeos o gnósticos en Albacet
 S: El santuario íbero es auténtico, y su Gran Dama Oferente es una obra maestra. Vicente Juan y Amat retocó piezas verdaderas y añadió otras inventadas para venderlas más caras al Museo Arqueológico Nacional. Las sospechas llegaron en 1875, cuando el epigrafista Emil Hübner dio por falsas las inscripciones. El escándalo hizo que durante años se desconfiara de todo el arte íbero.
 P: Quedan piezas dudosas en los almacenes. Separar la mano antigua de la moderna sigue dando trabajo.
 # pozo-moro|Los monstruos de Pozo Moro|arqueologia|abi|-500|Hacia 500 a. C.|Chinchilla de Montearagón|Albacete|38.8200,-1.7000,z|Sepulcro de Pozo Moro|íberos,infierno,torre|
-H: Un ser de dos cabezas se come un jabalí mientras alguien le sirve un niño en un cuenco.
+H: Un ser de dos cabezas agarra un jabalí con una mano y con la otra se lleva a la boca un cuenco con una persona dentro.
 C: Es el infierno de los íberos, contado en piedra cinco siglos antes de Cristo.
 S: Es una torre funeraria con leones en las esquinas, hallada por Martín Almagro Gorbea en los años setenta y montada en el Museo Arqueológico Nacional. Los relieves tienen paralelos en el Próximo Oriente. Se interpretan como las hazañas de un héroe o como los poderes del rey enterrado.
 P: No hay texto que explique la escena del banquete. Es la imagen más inquietante de la península prerromana.
 # casares|La cueva de los Casares|arqueologia|dis|-15000|Paleolítico|Riba de Saelices|Guadalajara|40.9575,-2.2909,e|Cueva de los Casares|grabado,cueva,guadalajara|
 H: Seres con cabeza de rana y cuerpo humano que se lanzan al agua, grabados hace quince mil años.
 C: El guía local y varios investigadores han visto a una pareja en pleno acto sexual, a un hechicero y a un mamut. Sería la primera escena erótica de Europa.
-S: Juan Cabré y su hija Encarnación los estudiaron en 1934. Hay caballos, ciervos, un rinoceronte lanudo y figuras antropomorfas muy raras en el arte paleolítico. Están en el interior de la meseta, lejos de las grandes cuevas del Cantábrico, y también vivieron allí neandertales.
+S: Juan Cabré y su hija Encarnación los estudiaron en 1934. Hay caballos, ciervos, un glotón, un rinoceronte lanudo y figuras antropomorfas muy raras en el arte paleolítico. Están en el interior de la meseta, lejos de las grandes cuevas del Cantábrico, y también vivieron allí neandertales.
 P: Los grabados son finos y se superponen. Cada observador ve una escena distinta.
-# talayots|Talayots y taules|arqueologia|dis|-900|1000-300 a. C.|Alaior|Baleares|39.9240,4.0930,z|Talayot|menorca,taula,gigante|
+# talayots|Talayots y taules|arqueologia|dis|-900|1000-300 a. C.|Alaior|Baleares|39.9240,4.0930,z|Talayot|menorca,taula,gigante|https://es.wikipedia.org/wiki/Torre_d'en_Galmés=Wikipedia: Torre d'en Galmés;https://ca.wikipedia.org/wiki/Taula_(construcció_talaiòtica)=Viquipèdia: Taula
 H: Una mesa de piedra de varias toneladas en equilibrio sobre un solo pie. ¿Quién comía ahí?
 C: Los construyeron gigantes, que usaban las taules como mesas. Otra idea es que son altares para la constelación del Centauro, que entonces se veía en el horizonte sur.
 S: La Menorca talayótica es Patrimonio Mundial desde 2023. Los talayots son torres y las taules presiden recintos con hogueras y huesos de animales, sobre todo cabritos. Michael Hoskin midió sus orientaciones y propuso el vínculo con el Centauro, ligado a la curación. En Torre d'en Galmés apareció una figura egipcia de Imhotep, el dios médico.

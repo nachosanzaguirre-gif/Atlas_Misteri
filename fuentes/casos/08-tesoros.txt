@@ -2,22 +2,22 @@
 H: Quien la encuentre conocerá el nombre secreto de Dios. Y el mundo se acabará poco después.
 C: Tito la robó del Templo de Jerusalén, Alarico de Roma y los visigodos la trajeron a Toledo. Al llegar los musulmanes en 711 alguien la escondió. En Jaén se habla de una sociedad secreta de eruditos que sabía dónde está, y en Arjona enseñan una cripta con sus símbolos.
 S: Varias crónicas árabes cuentan que Tariq halló en España una mesa riquísima, con patas de esmeralda, y que se la disputó con Muza. Lo más probable es que fuera un atril o altar de la catedral de Toledo. Nada prueba que viniera de Jerusalén.
-P: Las crónicas dicen que se la llevaron a Damasco. Los buscadores prefieren pensar que sigue aquí.
+P: Las crónicas cuentan que la disputa acabó ante el califa, en Damasco. Los buscadores prefieren pensar que sigue aquí.
 # guarrazar|El tesoro de Guarrazar|tesoros|doc|1858|1858-1861|Guadamur|Toledo|39.8130,-4.1480,m|Tesoro de Guarrazar|visigodos,corona,robo|
 H: Una tormenta abre una tumba, y por la noche dos familias vacían el tesoro de los reyes godos a la luz de un farol.
 C: Las coronas se fundieron por kilos en las platerías de Toledo. Una paloma de oro acabó en un arroyo. Todavía hay quien busca lo que falta en la huerta.
-S: El hallazgo empezó en agosto de 1858. Parte se vendió a Francia y hoy está en el Museo de Cluny. Otra parte volvió en 1941 en un intercambio con el régimen de Vichy. La corona de Suintila fue robada del Palacio Real en 1921 y no se ha recuperado. La de Recesvinto está en el Museo Arqueológico Nacional.
+S: El hallazgo empezó en 1858. Parte se vendió a Francia y hoy está en el Museo de Cluny. Otra parte volvió de Francia en 1941. La corona de Suintila fue robada del Palacio Real en 1921 y no se ha recuperado. La de Recesvinto está en el Museo Arqueológico Nacional.
 P: ¿Quién se llevó la corona de Suintila, y sigue entera?
 # torredonjimeno|El tesoro de Torredonjimeno|tesoros|doc|1926|1926|Torredonjimeno|Jaén|37.7660,-3.9570,m|Tesoro de Torredonjimeno|visigodos,olivar,jaén|https://es.wikipedia.org/wiki/Conquista_musulmana_de_la_península_ibérica=Wikipedia: Conquista musulmana de la península ibérica
 H: Un labrador lo dio a sus hijos como juguete. Era oro de una iglesia visigoda.
 C: Francisco Arjona sacó con el arado unas chapas amarillas y unas letras. Las guardó en un cajón, y durante años los niños jugaron con ellas.
 S: Cuando un anticuario lo identificó, ya estaba roto y repartido. Son restos de coronas y cruces votivas dedicadas, probablemente, a las santas Justa y Rufina de Sevilla. Se conservan en museos de Madrid, Barcelona y Córdoba.
 P: ¿Lo enterraron unos fugitivos en 711 o un ladrón posterior? Muchos trozos parecían preparados para fundir.
-# rande|El oro de Rande|tesoros|dis|1702|23 de octubre de 1702|Redondela|Pontevedra|42.2750,-8.6750,e|Batalla de Rande|galeón,julio verne,vigo|
+# rande|El oro de Rande|tesoros|dis|1702|23 de octubre de 1702|Redondela|Pontevedra|42.2750,-8.6750,e|Batalla de Rande|galeón,julio verne,vigo|https://www.acami.es/wp-content/uploads/2023/03/Las-flotas-de-la-plata-y-el-tesoro-de-Rande-web.pdf=Las flotas de la plata y el tesoro de Rande (PDF)
 H: El capitán Nemo financiaba el Nautilus con el oro del fondo de esta ría.
 C: La Flota de Indias más rica de la historia se refugió en Vigo huyendo de ingleses y holandeses. Sus barcos se hundieron o ardieron en Rande con toneladas de plata y oro.
-S: La batalla fue un desastre para la escuadra francesa y española. Los documentos indican que la mayor parte de la plata del rey se había descargado y salió hacia Segovia en cientos de carretas. Más de cien expediciones han buscado el resto y han sacado cañones, madera y poca cosa más.
-P: Queda un galeón capturado por los ingleses, el Santo Cristo de Maracaibo, que se hundió al salir, cerca de las Cíes.
+S: La batalla fue un desastre para la escuadra francesa y española. Según los estudios, la plata del rey ya se había descargado y salió por tierra en más de mil carretas, con destino a la ceca de Segovia. Después se dieron más de sesenta licencias para bucear en busca del resto, con resultados muy pobres.
+P: Queda un galeón cargado que los ingleses capturaron y que se hundió al salir de la ría, tras chocar con un bajo.
 # carambolo|El tesoro de El Carambolo|tesoros|doc|1958|30 de septiembre de 1958|Camas|Sevilla|37.3931,-6.0372,e|Tesoro de El Carambolo|tartessos,oro,fenicios|https://core.ac.uk/download/51379873.pdf=Escacena y Amores, SPAL (2011): las excavaciones, PDF;https://en.wikipedia.org/wiki/Arganthonios=Wikipedia en inglés: los 120 años de Argantonio
 H: Unos obreros encuentran un brazalete y se reparten el tesoro pensando que es latón.
 C: Se dijo que eran las joyas de Argantonio, el rey de Tartessos que vivió 120 años. Lo que lucen las vitrinas muchas veces era una copia, porque el original estaba guardado en un banco.
@@ -33,20 +33,20 @@ H: Una empresa saca del mar medio millón de monedas y las bautiza «Cisne Negro
 C: Odyssey anunció en 2007 un tesoro de un barco desconocido en aguas internacionales. Las cajas ya volaban hacia Florida desde Gibraltar.
 S: España demostró en los tribunales que era la fragata Mercedes, que voló por los aires frente al Algarve el 5 de octubre de 1804 atacada por los ingleses. Murieron unas 250 personas. En 2012, dos aviones militares devolvieron cerca de 590.000 monedas, que hoy se ven en el museo ARQVA de Cartagena.
 P: Aquel ataque en tiempo de paz llevó a España a la guerra y a Trafalgar, un año después.
-# aliseda|El tesoro de Aliseda|tesoros|doc|1920|29 de febrero de 1920|Aliseda|Cáceres|39.4240,-6.6900,m|Tesoro de Aliseda|tartessos,joyas,jeroglíficos|
-H: Tres hermanos lo venden a un platero de Cáceres. El platero empieza a fundirlo.
+# aliseda|El tesoro de Aliseda|tesoros|doc|1920|29 de febrero de 1920|Aliseda|Cáceres|39.4240,-6.6900,m|Tesoro de Aliseda|tartessos,joyas,jeroglíficos|https://www.aliseda.es/tesoro-de-aliseda=Ayuntamiento de Aliseda: el tesoro;https://www.researchgate.net/publication/328096096_AN_ORIENTALIZING_RITUAL_BUILDING_IN_ALISEDA_CACERES_SPAIN=Estudio: un edificio ritual orientalizante en Aliseda, en inglés
+H: Dos hermanos tejeros y su sobrino cavan en busca de barro. Sacan un tesoro de hace veintisiete siglos.
 C: Una princesa tartésica fue enterrada con sus mejores joyas. Un vaso de vidrio con jeroglíficos hizo pensar en Egipto.
-S: Son cientos de piezas de oro del siglo VII a. C., con filigrana de tradición oriental, conservadas en el Museo Arqueológico Nacional. Investigaciones recientes creen que pudieron hacerse en un taller de la península. Las excavaciones modernas han revisado el lugar y ponen en duda que fuera una tumba.
-P: Los jeroglíficos del jarro están copiados de manera que apenas tienen sentido. ¿Los hizo alguien que no sabía leerlos?
+S: Son cientos de piezas de oro del siglo VII a. C., con filigrana de tradición oriental, conservadas en el Museo Arqueológico Nacional. Suele describirse como el ajuar de una tumba aristocrática, pero se encontró sin excavación arqueológica. Un estudio posterior documenta en Aliseda un edificio ritual de aquella época.
+P: ¿Tumba, santuario o escondite? Sin saber cómo estaban colocadas las piezas es difícil decidirlo.
 # cueva-hercules|La cueva de Hércules|tesoros|ley|711|Leyenda medieval sobre edificio romano|Toledo|Toledo|39.8586,-4.0244,e|Cueva de Hércules|toledo,rodrigo,candados|
 H: Cada rey ponía un candado más en la puerta. Rodrigo los rompió todos.
 C: Hércules construyó un palacio en Toledo y encerró en él las desgracias de España. El último rey godo, buscando un tesoro, encontró un arca con un lienzo pintado: jinetes con turbante y la advertencia de que quienes eran como ellos conquistarían el reino.
 S: El lugar existe, en el callejón de San Ginés. Es un depósito romano de agua relacionado con el acueducto. En 1546, el cardenal Silíceo mandó explorarla y se cuenta que los hombres salieron aterrados y que varios murieron poco después. Se puede visitar.
 P: El cuento de la casa cerrada ya está en las crónicas árabes. ¿Lo oyeron en Toledo o lo trajeron ellos?
 # leiro|El casco de Leiro|tesoros|doc|1976|7 de abril de 1976|Rianxo|A Coruña|42.6480,-8.8180,m|Casco de Leiro|oro,bronce,galicia|
-H: Un marinero aparta unas piedras en la playa y aparece un casco de oro.
+H: Un vecino aparta unas piedras en la playa y aparece un casco de oro.
 C: Hay quien lo ha visto como el gorro de un dios solar o de un sacerdote que se vestía de sol.
-S: Lo halló José Somoza dentro de un recipiente de barro. Está hecho con una sola lámina de oro batido y decorada con círculos. Se fecha al final de la Edad del Bronce, aunque la fecha se discute. Se parece a los conos de oro centroeuropeos y al cuenco de Axtroki, de Guipúzcoa. Está en el castillo de San Antón de A Coruña.
+S: Lo halló José Somoza dentro de un recipiente de barro. Está hecho con una sola lámina de oro batido y decorada con círculos. Se fecha al final de la Edad del Bronce, entre los años 1000 y 800 a. C. Se ha comparado con los cuencos de Axtroki, de Guipúzcoa, y con los del tesoro de Villena. Está en el castillo de San Antón de A Coruña.
 P: ¿Casco o cuenco? Ni siquiera eso está cerrado.
 # oro-moscu|El oro de Moscú|tesoros|doc|1936|Septiembre-noviembre de 1936|Cartagena|Murcia|37.5930,-0.9640,e|Oro de Moscú|guerra civil,banco de españa,urss|
 H: 510 toneladas de oro salen de noche desde un polvorín de Cartagena. Durante cuarenta años se dijo que Rusia lo había robado.
