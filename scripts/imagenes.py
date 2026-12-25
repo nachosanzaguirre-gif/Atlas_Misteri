@@ -42,12 +42,15 @@ def articulo(titulo):
 
 
 def licencias(ficheros):
-    if not ficheros: return {}
-    q = dict(action="query", format="json", formatversion=2, prop="imageinfo", iiprop="size|mime|extmetadata", iiextmetadatalanguage="es",
-             iiextmetadatafilter="Artist|LicenseShortName|LicenseUrl|ImageDescription", titles="|".join("File:" + f for f in ficheros))
-    r = json.loads(pedir("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(q)))["query"]
-    antes = {n["to"]: n["from"] for n in r.get("normalized", [])}
-    return {antes.get(p["title"], p["title"]).split(":", 1)[1]: p["imageinfo"][0] for p in r["pages"] if "imageinfo" in p}
+    """Autor y licencia de cada fichero, en tandas de 50 (Commons admite pocas consultas por minuto)."""
+    salida = {}
+    for n in range(0, len(ficheros), 50):
+        q = dict(action="query", format="json", formatversion=2, prop="imageinfo", iiprop="size|mime|extmetadata", iiextmetadatalanguage="es",
+                 iiextmetadatafilter="Artist|LicenseShortName|LicenseUrl|ImageDescription", titles="|".join("File:" + f for f in ficheros[n:n + 50]))
+        r = json.loads(pedir("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(q)))["query"]
+        antes = {x["to"]: x["from"] for x in r.get("normalized", [])}
+        salida.update({antes.get(p["title"], p["title"]).split(":", 1)[1]: p["imageinfo"][0] for p in r["pages"] if "imageinfo" in p})
+    return salida
 
 
 def main():
@@ -55,11 +58,13 @@ def main():
     if errores: sys.exit("\n".join(errores))
     contrastadas = leer("fuentes/contrastadas.json")  # cifras comprobadas a mano en otra fuente enlazada en la ficha
     imagenes, revision = leer("fuentes/imagenes.json"), leer("fuentes/revision.json")
-    for c in casos:
-        if (c["id"] not in sys.argv[1:]) if sys.argv[1:] else (c["id"] in imagenes): continue
+    nuevos = [c for c in casos if (c["id"] in sys.argv[1:] if sys.argv[1:] else c["id"] not in imagenes)]
+    paginas = {c["id"]: articulo(c["w"]) for c in nuevos if c["w"]}
+    info = licencias(sorted({f for fotos, _ in paginas.values() for f in fotos}))
+    for c in nuevos:
         imagenes[c["id"]] = []
         if not c["w"]: continue
-        fotos, texto = articulo(c["w"]); info = licencias(list(fotos))
+        fotos, texto = paginas[c["id"]]
         for f, pie in fotos.items():
             i = info.get(f)
             if not i or i["mime"] not in ("image/jpeg", "image/png"): continue
