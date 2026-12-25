@@ -768,5 +768,35 @@
    "entierro-donis",
    "fuente-piornedo"
   ]
+ },
+ {
+  "id": "fuentes-rioja",
+  "t": "Fuentes con historia de La Rioja",
+  "ic": "sparkles",
+  "dias": 2,
+  "d": "Agua que para sola, moras que eligen a sus víctimas y un rey con gota. Seis fuentes riojanas y lo que se cuenta de ellas.",
+  "p": [
+   "fuente-felipe-ii",
+   "fuente-muertos-clavijo",
+   "mora-jubera",
+   "fuente-santos-ocon",
+   "tres-fuentes-valganon",
+   "fuente-traicion"
+  ]
+ },
+ {
+  "id": "hurdes-noche",
+  "t": "Las Hurdes de noche",
+  "ic": "moon-star",
+  "dias": 2,
+  "d": "Gigantes de un ojo, un duende que fuma y procesiones de muertos en los valles del norte de Cáceres. Seis relatos de la tradición oral.",
+  "p": [
+   "duende-entignao",
+   "hueso-animas",
+   "jancano",
+   "chancalaera",
+   "jancana",
+   "campana-mestas"
+  ]
  }
 ]

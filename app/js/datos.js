@@ -28,8 +28,16 @@ export async function cargar() {
   for (const c of casos) {
     porId.set(c.id, c);
     c.tt = sinTildes(c.t);
-    c.bus = sinTildes([c.t, c.m, c.p, c.ca, CATS[c.c][0], VERS[c.v][0], c.tags.join(" "), c.H, c.C, c.S].join(" "));
+    c.bus = sinTildes([c.t, c.m, c.p, c.ca, CATS[c.c][0], VERS[c.v][0], c.tags.join(" "), c.H, c.C].join(" "));
   }
+}
+/** Segunda parte de las fichas (hechos, enlaces, galería). Se pide una sola vez; si falla, la siguiente llamada reintenta. */
+export const detalle = { listo: false, espera: null };
+export function cargarDetalle() {
+  return detalle.espera ||= fetch("/data/detalle.json").then((r) => { if (!r.ok) throw new Error(`detalle: ${r.status}`); return r.json(); }).then((d) => {
+    for (const c of casos) { Object.assign(c, d[c.id] || { S: "", P: "", e: [], r: [] }); c.bus += " " + sinTildes(c.S); }
+    detalle.listo = true;
+  }).catch((e) => { detalle.espera = null; throw e; });
 }
 
 /* ---- Filtros ---- */

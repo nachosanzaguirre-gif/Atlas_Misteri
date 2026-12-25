@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Genera data/casos.json, data/rutas.json y app/caso/*.html a partir de fuentes/.
+"""Genera data/casos.json, data/detalle.json, data/rutas.json y app/caso/*.html a partir de fuentes/.
 
 Uso:  python scripts/construir.py
 Comprueba el formato de las fichas, que cada punto caiga en su provincia y que las rutas citen casos existentes.
@@ -144,7 +144,14 @@ def main():
     def escribir(ruta, datos):
         with open(os.path.join(RAIZ, ruta), "w", encoding="utf8") as f:
             json.dump(datos, f, ensure_ascii=False, separators=(",", ":"))
-    escribir("data/casos.json", casos)
+    # casos.json lleva lo que piden el mapa, el listado y el buscador; detalle.json, el resto de cada ficha
+    detalle = {}
+    for c in casos:
+        detalle[c["id"]] = {k: c[k] for k in ("S", "P", "e", "r", "i", "rv", "z") if k in c}
+    escribir("data/detalle.json", detalle)
+    escribir("data/casos.json", [
+        {**{k: v for k, v in c.items() if k not in ("S", "P", "e", "r", "rv", "z")},
+         "i": [{k: i[k] for k in ("f", "u", "w", "ctx") if k in i} for i in c["i"][:1]]} for c in casos])
     escribir("data/rutas.json", rutas)
     carpeta = os.path.join(RAIZ, "app", "caso")
     os.makedirs(carpeta, exist_ok=True)

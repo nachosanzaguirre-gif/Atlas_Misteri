@@ -1,0 +1,191 @@
+# fuente-traicion|La fuente de la Traición|leyendas|ley|1900|Tradición oral|Viniegra de Arriba|La Rioja|42.0953,-2.8300,z|Viniegra de Arriba|fuente,numancia,almanzor|https://www.larioja.org/medio-ambiente/en/agua/amigos-rios/programa-voluntariado/mitos-leyendas-habladurias-verdades-fuentes-rioja.files/628131-554482_Parte_3_LibroFuentes_La_Rioja.pdf=Mitos, leyendas y verdades de las fuentes de La Rioja, Gobierno de La Rioja
+H: El agua lleva el nombre de un delator, aunque nadie recuerda bien de cuál.
+C: Unos dicen que un traidor avisó de que los vecinos iban en ayuda de Numancia, y que a los prisioneros los mutilaron. Otros, que allí hirieron a Almanzor en una emboscada, después de atacar San Millán.
+S: Entre los dos sucesos hay más de once siglos, así que las versiones no pueden ser la misma historia. Las recoge un libro del Gobierno de La Rioja sobre las fuentes. No hemos encontrado pruebas de ninguna.
+P: Lo único fijo es el nombre. ¿Vino la traición antes que la fuente o al revés?
+
+# fuente-santos-ocon|El canto que salía de la tierra|fe|fe|1900|Tradición oral|Ocón|La Rioja|42.2975,-2.2454,z|Ocón|fuente,imágenes,pastora|https://www.larioja.org/medio-ambiente/en/agua/amigos-rios/programa-voluntariado/mitos-leyendas-habladurias-verdades-fuentes-rioja.files/628131-554482_Parte_3_LibroFuentes_La_Rioja.pdf=Mitos, leyendas y verdades de las fuentes de La Rioja, Gobierno de La Rioja
+H: Una pastora oyó cantar en el arroyo y no había nadie.
+C: Los vecinos cavaron donde sonaba la música. Encontraron una cueva y, dentro, un arca de madera con las imágenes de san Cosme y san Damián.
+S: Es la leyenda de la fuente de los Santos. Se parece a otras muchas historias de imágenes escondidas que alguien humilde encuentra. No lleva fecha.
+P: ¿A cuántas pastoras del atlas has oído ya?
+
+# mora-jubera|La mora que elegía a los aguadores|leyendas|ley|1900|Tradición oral|Santa Engracia del Jubera|La Rioja|42.3050,-2.2800,z|Santa Engracia del Jubera|fuente,encantada,desaparecidos|https://www.larioja.org/medio-ambiente/en/agua/amigos-rios/programa-voluntariado/mitos-leyendas-habladurias-verdades-fuentes-rioja.files/628131-554482_Parte_3_LibroFuentes_La_Rioja.pdf=Mitos, leyendas y verdades de las fuentes de La Rioja, Gobierno de La Rioja
+H: Ibas a por agua y quizá volvías.
+C: Una mora escondida en la fuente de Jubera decidía si te dejaba marchar o te atrapaba. Al que se quedaba no lo volvían a ver.
+S: El relato está recogido en un libro sobre las fuentes riojanas, sin nombres ni fechas. El mismo libro cuenta que en otra fuente del pueblo se ahogó un niño, y que quitaron el pilón al restaurarla.
+P: Un cuento así mantiene a los niños lejos del agua mejor que una valla.
+
+# fuente-muertos-clavijo|La fuente de los Muertos|naturaleza|ley|1900|Tradición oral|Clavijo|La Rioja|42.3494,-2.4250,z|Clavijo|fuente,intermitente,agua|https://www.larioja.org/medio-ambiente/en/agua/amigos-rios/programa-voluntariado/mitos-leyendas-habladurias-verdades-fuentes-rioja.files/628131-554482_Parte_3_LibroFuentes_La_Rioja.pdf=Mitos, leyendas y verdades de las fuentes de La Rioja, Gobierno de La Rioja
+H: Dicen que mana hacia arriba y que se para sola a los dos meses.
+C: La fuente de los Muertos de Clavijo brota, dura unos dos meses y deja de manar.
+S: Hay fuentes intermitentes que dependen de la lluvia, y esta podría ser una de ellas. Es una suposición: la fuente que hemos consultado recoge lo que se dice, sin mediciones. Tampoco explica el nombre.
+P: Se podría resolver con una libreta y un año de paciencia.
+
+# fuente-felipe-ii|El rey que buscaba agua para la gota|historia|dis|1592|Reinado de Felipe II|San Asensio|La Rioja|42.5167,-2.7492,m|Santuario de Santa María de la Estrella|fuente,rey,gota|https://www.larioja.org/medio-ambiente/en/agua/amigos-rios/programa-voluntariado/mitos-leyendas-habladurias-verdades-fuentes-rioja.files/628131-554482_Parte_3_LibroFuentes_La_Rioja.pdf=Mitos, leyendas y verdades de las fuentes de La Rioja, Gobierno de La Rioja
+H: Felipe II sufría de gota y le hablaron de un agua milagrosa.
+C: Pidió la de Valvanera o la del monasterio de La Estrella y mejoró. En agradecimiento, pagó el adorno de la fuente del monasterio.
+S: Que el rey tenía gota es cosa sabida. Lo demás lo cuenta un libro sobre las fuentes riojanas, que no aporta el documento del pago. Una mejoría tras beber agua no demuestra que el agua curase.
+P: ¿Quién se habría atrevido a decirle al rey que no funcionaba?
+
+# tres-fuentes-valganon|Los mulos que no quisieron seguir|fe|fe|1900|Tradición oral|Valgañón|La Rioja|42.3175,-3.0672,z|Valgañón|virgen,mulos,romería|https://www.larioja.org/medio-ambiente/en/agua/amigos-rios/programa-voluntariado/mitos-leyendas-habladurias-verdades-fuentes-rioja.files/628131-554482_Parte_3_LibroFuentes_La_Rioja.pdf=Mitos, leyendas y verdades de las fuentes de La Rioja, Gobierno de La Rioja
+H: Se plantaron en la ermita y no hubo manera de moverlos hasta que bajaron a la Virgen.
+C: Los mulos de una procesión se pararon en Tres Fuentes. Desde entonces, los vecinos de Bañares van cada año en romería. También se dice que quien bebe sin apoyarse en el banco número trece consigue novio o novia por mediación de san Antonio.
+S: Animales que eligen el sitio de una imagen aparecen en leyendas de toda España, como la de san Prudencio, también en La Rioja. No se conoce la fecha.
+P: Trece bancos y solo uno sirve. ¿Quién lo comprobó?
+
+# brujas-cornago|La era de las brujas de Cornago|brujeria|ley|1900|Tradición oral|Cornago|La Rioja|42.0650,-2.0950,z|Cornago|aquelarre,gatos,era|https://dialnet.unirioja.es/descarga/articulo/9181213.pdf=Jorge Sáenz Herrero, Leyendas de brujas en La Rioja
+H: Había que ir a medianoche. A la que faltaba, la castigaban.
+C: Las brujas de la comarca se reunían en una era de Cornago en fechas señaladas para bailar sobre escobas. Su maldad tomaba la forma de un gato que entraba por las gateras y dañaba sobre todo a los niños.
+S: Son relatos recogidos por el investigador Jorge Sáenz Herrero. Había hasta un remedio: golpear al gato un número impar de veces. Si al día siguiente una vecina aparecía coja, se la señalaba.
+P: Piensa en la vecina que se torció un tobillo ese día.
+
+# cordero-igea|El cordero que daba la hora|brujeria|ley|1900|Tradición oral|Igea|La Rioja|42.0680,-2.0100,z|Igea|cordero,bruja,monte|https://dialnet.unirioja.es/descarga/articulo/9181213.pdf=Jorge Sáenz Herrero, Leyendas de brujas en La Rioja
+H: Le preguntaron la hora en broma. Contestó.
+C: Unos jóvenes atraparon un cordero en el monte Valtearín para comérselo. Uno le preguntó qué hora era y el animal respondió con la voz de una bruja del pueblo. Salieron corriendo.
+S: Es un cuento de tradición oral, sin fecha ni nombres. No dice quién era la bruja ni qué fue del cordero.
+P: Tal vez lo inventó el dueño del cordero.
+
+# ciega-viana|Endregoto, la ciega de Viana|brujeria|ley|1600|Fecha desconocida|Logroño|La Rioja|42.4650,-2.4500,z|Logroño|inquisición,conde,hoguera|https://dialnet.unirioja.es/descarga/articulo/9181213.pdf=Jorge Sáenz Herrero, Leyendas de brujas en La Rioja
+H: Un conde quería ser joven para siempre. La culpa cayó sobre una ciega.
+C: El conde de Aguilar buscaba la eterna juventud y oyó hablar de las curas de Endregoto, la «cieguecita de Viana». A ella la acusaron de haberlo matado y la quemaron en Logroño.
+S: Lo recoge un trabajo sobre leyendas de brujas en La Rioja. No hemos localizado el proceso, así que lo tratamos como leyenda. El tribunal de la Inquisición de Logroño sí existió y juzgó a brujas.
+P: Si no había juventud eterna, ¿de qué la acusaban exactamente?
+
+# arbol-garbayuela|El árbol que cantaba la muerte|leyendas|ley|1900|Noche de San Juan|Garbayuela|Badajoz|39.0489,-5.0000,z|Garbayuela|árbol,san juan,muerte|https://www.dip-badajoz.es/cultura/ceex/reex_digital/reex_LVIII/2002/T.%20LVIII%20n.%203%202002%20sept.-dic/RV11388.pdf=Juan Antonio Paniagua, Extremadura en la obra etnohistórica de Julio Caro Baroja
+H: Una noche al año cantaba un árbol. Quien lo oía se moría.
+C: Estaba en los terrenos comunales de Garbayuela y cantaba la noche de San Juan.
+S: La creencia figura en un artículo sobre los trabajos de Julio Caro Baroja en Extremadura. Lo describe retorcido y con la flor en forma de cuerno. No sabemos qué especie era ni si existió.
+P: Si todos los que lo oían morían, ¿quién contó que cantaba?
+
+# gallo-malpartida|La sangre del gallo negro|criaturas|ley|1900|Tradición oral|Malpartida de la Serena|Badajoz|38.6744,-5.6399,z|Malpartida de la Serena|encantado,gallo negro,camino|https://www.dip-badajoz.es/cultura/ceex/reex_digital/reex_LVIII/2002/T.%20LVIII%20n.%203%202002%20sept.-dic/RV11388.pdf=Juan Antonio Paniagua, Extremadura en la obra etnohistórica de Julio Caro Baroja
+H: Un ser deforme te para en el camino y te pide un favor muy concreto.
+C: Quiere sangre de un gallo negro. Con ella recuperaría su aspecto normal.
+S: Lo menciona un estudio sobre la obra de Caro Baroja, sin decir quién era ni qué le había pasado. No hemos encontrado un relato más completo.
+P: ¿Se la llevarías? La leyenda no aclara si alguien lo hizo.
+
+# mora-cabeza-buey|La reina mora de la fuente de Velasco|leyendas|ley|1900|Noche de San Juan|Cabeza del Buey|Badajoz|38.7211,-5.2194,z|Cabeza del Buey|encantada,san juan,fuente|https://www.dip-badajoz.es/cultura/ceex/reex_digital/reex_LVIII/2002/T.%20LVIII%20n.%203%202002%20sept.-dic/RV11388.pdf=Juan Antonio Paniagua, Extremadura en la obra etnohistórica de Julio Caro Baroja
+H: Sale una vez al año, como casi todas las encantadas.
+C: Una reina mora se aparece la noche de San Juan en la fuente de Velasco.
+S: En Extremadura la noche de San Juan reunía muchas creencias sobre el agua. En Mérida y Valdecaballeros, por ejemplo, dejaban hierbas y flores a remojo para lavarse con ellas por la mañana y curar la piel. En los baños de Alange se hablaba de otra aparición esa misma noche.
+P: En la misma noche coinciden el agua, la salud y las apariciones. No parece casualidad.
+
+# pena-ronca|Pan y queso para que llueva|fe|ley|1900|Santa Catalina|Berlanga|Badajoz|38.2828,-5.8290,z|Berlanga (Badajoz)|lluvia,procesión,reparto|https://www.dip-badajoz.es/cultura/ceex/reex_digital/reex_LVIII/2002/T.%20LVIII%20n.%203%202002%20sept.-dic/RV11388.pdf=Juan Antonio Paniagua, Extremadura en la obra etnohistórica de Julio Caro Baroja
+H: Si ese año no repartían pan y queso, no llovía.
+C: El pueblo subía en procesión a la peña Ronca por Santa Catalina y allí se repartía la comida.
+S: La costumbre se cita en un artículo sobre Caro Baroja. La relación con la lluvia es una creencia, y no sabemos si todavía se hace.
+P: Repartir comida en año de sequía tiene sentido, llueva o no.
+
+# campana-mestas|La campana que sonaba sola en Las Mestas|leyendas|ley|1900|Tradición oral|Ladrillar|Cáceres|40.4259,-6.1461,m|Las Mestas (Cáceres)|ánimas,viuda,hurdes|https://funjdiaz.net/folklore/pdf/rf292.pdf=Revista de Folklore n.º 292, Fundación Joaquín Díaz
+H: No quiso salir con la campana por su marido. La campana salió sin ella.
+C: En Las Mestas, una viuda se negó a honrar el alma del difunto porque le había dado «una vida perra». Oyó una campana que nadie tocaba y detrás vio llegar una procesión de ánimas. Acabó rezando la oración.
+S: Es una de las leyendas de Las Hurdes publicadas en la Revista de Folklore. No lleva fecha ni nombres.
+P: ¿Es una historia de miedo o un recordatorio de lo que se debía hacer?
+
+# hueso-animas|La vela que era un hueso|leyendas|ley|1900|Tradición oral|Nuñomoral|Cáceres|40.4075,-6.2461,z|Nuñomoral|ánimas,fuego,hurdes|https://funjdiaz.net/folklore/pdf/rf292.pdf=Revista de Folklore n.º 292, Fundación Joaquín Díaz
+H: Pidió fuego a los que pasaban con luces. No eran vecinos.
+C: Una jornalera de Nuñomoral recibió una vela de la procesión y la guardó en el arca. Al mirarla encontró un brazo. El ánima volvió a buscarlo, y a ella la salvaron unas sartas de piedras de protección.
+S: La misma historia se cuenta en otras regiones, con la vela convertida en hueso. Esta versión es de Las Hurdes y no tiene fecha.
+P: Regla básica: a una procesión nocturna no se le pide nada.
+
+# duende-entignao|El duende que fumaba en la sierra|criaturas|ley|1900|Tradición oral|Caminomorisco|Cáceres|40.3600,-6.2700,z|Caminomorisco|duende,tormenta,hurdes|https://funjdiaz.net/folklore/pdf/rf292.pdf=Revista de Folklore n.º 292, Fundación Joaquín Díaz
+H: Es muy alto, fuma y cuando se enfada truena.
+C: El Entignao vive en la sierra de la Gineta. Un pastor avaro le pidió oro, y él mandó una tormenta que lo arrastró con su ganado hasta el mar.
+S: La leyenda explica dos cosas que en Las Hurdes preocupaban de verdad: los truenos y los incendios por rayo. Se publicó en la Revista de Folklore.
+P: Casi todos los duendes del atlas son pequeños. ¿Por qué crees que este no?
+
+# jancano|El jáncano de la Nebrera|criaturas|ley|1900|Tradición oral|Nuñomoral|Cáceres|40.4000,-6.2300,z|Nuñomoral|gigante,cíclope,hurdes|https://funjdiaz.net/folklore/pdf/rf292.pdf=Revista de Folklore n.º 292, Fundación Joaquín Díaz
+H: Tiene un solo ojo y se come a quien pisa su monte.
+C: Un pastor astuto acabó con él. Le clavó en el ojo el mismo asador con el que el gigante asaba a sus víctimas.
+S: El parecido con Ulises y el cíclope Polifemo es evidente. No se sabe si el cuento llegó de los libros o si ya circulaba por su cuenta. Se sitúa cerca de la alquería de El Cerezal.
+P: Un pastor de Las Hurdes y un rey griego con la misma idea.
+
+# jancana|La Jáncana de Riomalo|criaturas|ley|1900|Tradición oral|Ladrillar|Cáceres|40.4576,-6.2500,z|Riomalo de Arriba|monstruo,pastor,hurdes|https://funjdiaz.net/folklore/pdf/rf292.pdf=Revista de Folklore n.º 292, Fundación Joaquín Díaz
+H: Antes de tener serpientes en la cabeza fue una mujer hermosa.
+C: Un pastor la forzó junto a un arroyo. Ella se transformó en un monstruo de lengua enorme, con serpientes en lugar de pelo.
+S: Recuerda a la Medusa griega, a la que también castigan después de una violación. La versión se recogió en Riomalo de Arriba y se publicó en la Revista de Folklore.
+P: En los dos casos el monstruo es ella. ¿Quién decidió contarlo así?
+
+# chancalaera|La Chancalaera|criaturas|ley|1900|Tradición oral|Nuñomoral|Cáceres|40.4200,-6.2800,z|Nuñomoral|gigante,niños,hurdes|https://funjdiaz.net/folklore/pdf/rf292.pdf=Revista de Folklore n.º 292, Fundación Joaquín Díaz
+H: Cruza el río de una zancada y tiene muy buen oído para los llantos.
+C: Busca a los niños llorones para meterlos en su horno. En Fragosa la frenó una abuela: le dijo que el pan llevaba una cruz bendecida.
+S: Es un asustaniños de Las Hurdes. Forma parte de la misma colección de relatos que el Jáncano y el Entignao.
+P: La abuela no pelea ni corre. Le basta con el pan.
+
+# duende-tolibia|El duende de Tolibia|criaturas|ley|1900|Tradición oral|Valdelugueros|León|42.9661,-5.4000,m|Tolibia de Abajo|duende,vino,matanza|https://funjdiaz.net/folklore/pdf/rf294.pdf=Revista de Folklore n.º 294, Fundación Joaquín Díaz
+H: Pisaba los pajares, soltaba el vino y se llevaba la matanza.
+C: Un duende traía de cabeza a los vecinos de Tolibia de Abajo. Desataba las cuerdas de los odres para vaciarlos y hacía desaparecer la matanza.
+S: Lo recoge la Revista de Folklore entre las leyendas leonesas. No consta que nadie lo viera.
+P: Hay explicaciones con cuatro patas y alguna con dos.
+
+# animas-torteros|El peaje de las ánimas|leyendas|dis|1900|Tradición oral|Burón|León|43.0233,-5.0500,z|Burón (León)|ánimas,puente,ladrones|https://funjdiaz.net/folklore/pdf/rf294.pdf=Revista de Folklore n.º 294, Fundación Joaquín Díaz
+H: En el puente de Torteros, los muertos cobraban por pasar.
+C: De noche salían ánimas envueltas en sábanas blancas. Pedían dinero o alhajas y, a cambio, dejaban seguir sin daño.
+S: El relato reconoce que tenían aspecto humano. Es fácil pensar en ladrones disfrazados, aunque es una suposición nuestra: no hemos encontrado detenciones ni denuncias.
+P: ¿Para qué quiere un ánima un collar?
+
+# alma-ponferrada|El hábito del tratante|leyendas|ley|1900|Tradición oral|Ponferrada|León|42.5461,-6.5908,z|Ponferrada|ánima,cura,hermano|https://funjdiaz.net/folklore/pdf/rf294.pdf=Revista de Folklore n.º 294, Fundación Joaquín Díaz
+H: Para que el muerto descansara había que romperle la ropa por la espalda.
+C: El alma de un tratante de ganado no encontraba paz. El cura explicó a su hermano lo que tenía que hacer. Lo hizo, y el aparecido se fue. El hermano murió poco después, y dijeron que fue por haberlo tocado.
+S: Lo contaba una vecina, la tía Jesusona, y se publicó en la Revista de Folklore. No hay nombres ni fecha para comprobarlo.
+P: El cura sabía el remedio. ¿Le avisó también del precio?
+
+# brujas-sollamas|Las catadoras de Sollamas|brujeria|ley|1900|Tradición oral|Llamas de la Ribera|León|42.6067,-5.8170,m|Quintanilla de Sollamas|vino,cerradura,brujas|https://funjdiaz.net/folklore/pdf/rf294.pdf=Revista de Folklore n.º 294, Fundación Joaquín Díaz
+H: El vino bajaba solo en la cuba. Una noche se quedó a mirar.
+C: Un hombre de Quintanilla de Sollamas oyó cantos una noche. Un corro de brujas había entrado por el ojo de la cerradura para catar el vino.
+S: Pertenece a una serie de leyendas leonesas de la Revista de Folklore. El vino de una cuba también se pierde por evaporación o por una junta mal cerrada.
+P: ¿Qué explicación preferirías dar en casa?
+
+# brujas-cansoles|La nariz de la bruja de Cansoles|brujeria|ley|1900|Tradición oral|Guardo|Palencia|42.7895,-4.8463,z|Guardo|baile,ungüento,vuelo|https://funjdiaz.net/folklore/pdf/rf294.pdf=Revista de Folklore n.º 294, Fundación Joaquín Díaz
+H: Sacó a bailar a la hija y le dio un golpe con el banco. Al día siguiente a ella le faltaba la nariz.
+C: Un pobre pidió posada en una choza y vio a las mujeres untarse y echar a volar. Se untó él también y las siguió al campo de Cansoles, donde bailaban todas las noches. Después, la muchacha dijo que se había dado contra un poste.
+S: El cuento pasa en Guardo, pero se recogió en Riaño, en la provincia de León. La herida que delata a la bruja es un recurso muy repetido en estas historias.
+P: ¿Quién sale peor parado en el cuento, la bruja o el invitado?
+
+# pastores-ledesma|Los pastores de Belén, enterrados en Ledesma|fe|ley|1900|Tradición|Ledesma|Salamanca|41.0875,-6.0000,z|Ledesma (Salamanca)|navidad,reliquias,pastores|https://dialnet.unirioja.es/descarga/articulo/9244178.pdf=Miguel Hernández Paniagua, La influencia de la trashumancia en Salamanca
+H: Estuvieron en el portal de Belén y acabaron en Salamanca. Eso dicen en Ledesma.
+C: Los pastores que adoraron al Niño están enterrados en una iglesia de la villa.
+S: Un estudio sobre la trashumancia recoge la leyenda y la interpreta como una manera de hacer sagrado un lugar de pastores. No hay prueba de que los restos sean suyos, y los Evangelios no dicen qué fue de ellos.
+P: Para un pueblo de pastores, ¿qué santos podía haber mejores?
+
+# ciervo-villar|El ciervo que guiaba a los perdidos|leyendas|ley|1900|Tradición|Villar de Ciervo|Salamanca|40.7336,-6.7333,z|Villar de Ciervo|ciervo,princesa,virgen|https://dialnet.unirioja.es/descarga/articulo/9244178.pdf=Miguel Hernández Paniagua, La influencia de la trashumancia en Salamanca
+H: Una princesa perdida, un ciervo y un pueblo que tomó su nombre.
+C: La princesa Isabel se extravió en este paraje y allí la encontraron. El ciervo era el anuncio de la Virgen.
+S: Es la leyenda con la que se explica el nombre del pueblo. El estudio que la recoge no dice qué Isabel era. Muchas leyendas de este tipo nacen al revés: primero existe el nombre y después se busca la historia.
+P: Prueba con tu pueblo. ¿Qué cuento explicaría su nombre?
+
+# sima-cabra|La boca del infierno está en Cabra|naturaleza|doc|1683|1683|Cabra|Córdoba|37.4970,-4.3800,z|Sima de Cabra|sima,cervantes,infierno|
+H: Cervantes la nombró en tres libros. Un hombre bajó con un torno para buscar a un muerto.
+C: Juan de Padilla escribió en 1521 que era una de las entradas al infierno, y que desde el borde se veía a los condenados.
+S: En 1683 bajó Fernando Muñoz Romero, colgado de unas maromas. Buscaba el cuerpo de un hombre asesinado que habían escondido dentro, y lo encontró. La sima tiene 116 metros hasta la base y una galería que llega a 131. La formó el agua al disolver la caliza.
+P: Muñoz Romero bajó sin saber si el fondo existía. ¿Lo harías tú?
+
+# fuente-obejuna|Fuenteovejuna lo hizo|crimen|doc|1476|Abril de 1476|Fuente Obejuna|Córdoba|38.2671,-5.4197,m|Fuente Obejuna|comendador,motín,lope de vega|
+H: Los jueces dieron tormento a los vecinos y todos contestaron lo mismo.
+C: Los vecinos mataron al comendador por sus abusos y nadie delató a nadie. Lope de Vega lo convirtió en teatro.
+S: La muerte de Fernán Gómez de Guzmán ocurrió en 1476. Los motivos se discuten. Un cronista de su época, Alfonso de Palencia, lo pinta como un hombre bueno y su muerte como un crimen horrible. Detrás había una pelea entre Córdoba y la orden de Calatrava por la villa. La respuesta famosa la recogió una crónica que Lope pudo leer.
+P: ¿Rebelión del pueblo o ajuste de cuentas entre poderosos? Puede que las dos cosas.
+
+# mitra-cabra|El dios que salió de una huerta|arqueologia|doc|1951|Siglo II|Cabra|Córdoba|37.4720,-4.4420,z|Mitra de Cabra|romanos,mitra,escultura|
+H: Un chico araba y encontró a un dios matando a un toro.
+C: La familia no sabía qué era aquello y lo escondió un tiempo.
+S: Apareció en 1951 a unos setenta centímetros de profundidad. Es Mitra, un dios de culto reservado a iniciados, y se considera la única escultura exenta de esta escena hallada en la Península. La familia se la regaló al secretario del ayuntamiento por haberla ayudado, y él la donó al Museo Arqueológico de Córdoba.
+P: ¿Cuántas cosas así se habrán escondido y no habrán vuelto a salir?
+
+# pompeyos|Doce urnas para los Pompeyos|arqueologia|dis|1833|1833|Baena|Córdoba|37.7545,-4.3775,e|Yacimiento arqueológico de Torreparedones|romanos,tumba,pompeyo|
+H: Se abrió una tumba y en doce urnas se leía el mismo apellido.
+C: Se pensó enseguida en la familia de Pompeyo el Grande, el rival de Julio César.
+S: El mausoleo salió a la luz por casualidad en 1833, en Torreparedones. Había catorce urnas de piedra. El nombre no prueba el parentesco: también lo llevaban las familias que recibían la ciudadanía de un Pompeyo. Los hijos del general sí combatieron contra César por estas tierras.
+P: ¿Parientes del general o vecinos agradecidos?
+
+# pastor-navas|El pastor de las Navas|historia|dis|1212|Julio de 1212|Santa Elena|Jaén|38.3430,-3.5490,z|Batalla de las Navas de Tolosa|pastor,san isidro,batalla|
+H: El ejército necesitaba cruzar la sierra, y un pastor sabía un camino.
+C: Un desconocido les enseñó el paso. Con el tiempo se dijo que era san Isidro.
+S: Las crónicas castellanas hablan de un pastor de la zona. Algunos autores lo llaman Martín Alhaja. La versión del santo dio lugar en el siglo XVIII a una discusión encendida, con libros a favor y en contra. El ejército cristiano cruzó por el puerto del Rey y ganó la batalla.
+P: Un pastor que conoce la sierra no necesita milagros. ¿Por qué hizo falta uno?
+
+# leones-ubeda|Los doce leones de Úbeda|simbolos|ley|1343|1342-1344|Úbeda|Jaén|38.0117,-3.3710,z|Úbeda|escudo,caballeros,algeciras|
+H: En el escudo de Úbeda hay doce leones. Cada uno sería un hombre.
+C: Son los doce caballeros de la ciudad que se distinguieron en el sitio de Algeciras.
+S: Úbeda participó en aquel sitio, entre 1342 y 1344. Lo de los doce caballeros es la leyenda que explica el escudo. Otra tradición local dice que la reina Isabel prometió ante la puerta de Granada no cambiarse de camisa hasta ganar la guerra. Tampoco está probada.
+P: La próxima vez que veas un escudo, cuenta los animales y pregunta.

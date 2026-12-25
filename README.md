@@ -29,6 +29,7 @@ Importa el repositorio en <https://vercel.com/new> y deja las opciones como est�
 2. `python scripts/imagenes.py` busca fotos con licencia libre y avisa de las cifras que no salen en el artículo enlazado. Revisa el resultado a ojo.
 3. `python scripts/miniaturas.py` guarda las miniaturas.
 4. `python scripts/construir.py` valida todo y genera `data/` y `app/caso/`.
+   `data/casos.json` lleva lo que necesitan el mapa, el listado y el buscador. `data/detalle.json` lleva el resto de cada ficha y se carga después.
 5. Si cambia el código de `app/`, sube el número de `VERSION` en `app/sw.js`.
 
 Las rutas están en `fuentes/rutas.json`, los recorridos sobre el mapa en `fuentes/trazos.json` y los esquemas en `app/js/esquemas.js`.

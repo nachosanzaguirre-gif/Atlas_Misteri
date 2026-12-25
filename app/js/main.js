@@ -1,5 +1,5 @@
 // Arranque, navegación por la dirección (#/…), panel deslizante y filtros.
-import { CATS, VERS, EPOCAS, cargar, casos, filtro, filtrar, nFiltros, limpiarFiltros, azar, esc, ic, aviso } from "./datos.js";
+import { CATS, VERS, EPOCAS, cargar, cargarDetalle, detalle, casos, filtro, filtrar, nFiltros, limpiarFiltros, azar, esc, ic, aviso } from "./datos.js";
 import { iniciarMapa, mapa, pintar, borrarTrazo, resaltar, encuadrar, ZONAS, esMovil } from "./mapa.js";
 import { pintarFicha, callar } from "./ficha.js";
 import * as V from "./vistas.js";
@@ -42,7 +42,10 @@ function pagina() {
   const alto = { "": "baja", caso: "media", ruta: "media", cerca: "media" }[a || ""] || "alta";
   const v = { casos: () => V.listado(cont), caso: () => pintarFicha(cont, b), rutas: () => V.listaRutas(cont), ruta: () => V.ruta(cont, b), tiempo: () => V.tiempo(cont), jugar: () => (b ? J.jugar(cont, b) : J.menu(cont)), cuaderno: () => V.cuadernoV(cont), noche: () => V.noche(cont), cerca: () => V.cerca(cont), acerca: () => V.acerca(cont) }[a] || (() => V.portada(cont));
   if (!(a === "jugar" && b === "donde")) hoja(alto);
-  v();
+  if (!detalle.listo && (a === "caso" || (a === "jugar" && b))) {
+    cont.innerHTML = `<p class="cargando">Abriendo el expediente…</p>`;
+    cargarDetalle().then(() => { if (actual === h) pagina(); }, () => { if (actual === h) cont.innerHTML = `<p class="cargando">No se ha podido abrir el expediente. Comprueba la conexión y <a href="">vuelve a cargar</a>.</p>`; });
+  } else v();
   document.querySelectorAll("#nav a").forEach((x) => { const on = x.dataset.v === ({ caso: "casos", ruta: "rutas", noche: "mapa", cerca: "mapa", acerca: "mapa" }[a] || a || "mapa"); x.classList.toggle("on", on); if (on) x.setAttribute("aria-current", "page"); else x.removeAttribute("aria-current"); });
   document.title = `${cont.querySelector("h1")?.textContent || "Inicio"} · Atlas del misterio`;
   panel.scrollTop = ["casos", "tiempo", "rutas", "cuaderno"].includes(h) ? memoria.get(h) || 0 : 0;
@@ -107,6 +110,7 @@ try {
   await cargar();
   await iniciarMapa((id) => { if (location.hash === `#/caso/${id}`) hoja("media"); else location.hash = `#/caso/${id}`; });
   hoja("baja"); pintar(casos); pagina(); addEventListener("hashchange", pagina);
+  cargarDetalle().then(() => { if (filtro.q) aplicar(false); }, () => {});
   mapa.on("click", () => { $("#capas").hidden = true; if (esMovil() && !document.body.classList.contains("apuntando")) hoja("baja"); });
   addEventListener("resize", () => mapa.invalidateSize());
 } catch (e) {
