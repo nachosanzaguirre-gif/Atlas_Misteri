@@ -1,58 +1,58 @@
-# madrid-1968|La tarde en que Madrid miró al cielo|ovni|exp|1968|5 y 6 de septiembre de 1968|Madrid|Madrid|40.4168,-3.7038,z||expediente,globo,radar,sin-cotejar|https://www.ufoscans.com/1968-09-05-06-avistamiento-en-madrid-toledo-cuenca-pamplona/=Expediente 6809VR, PDF original y resumen automático
+# madrid-1968|La tarde en que Madrid miró al cielo|ovni|exp|1968|5 y 6 de septiembre de 1968|Madrid|Madrid|40.4168,-3.7038,z||expediente,globo,radar|https://www.ufoscans.com/1968-09-05-06-avistamiento-en-madrid-toledo-cuenca-pamplona/=Expediente 6809VR, documento original escaneado
 H: Pilotos, meteorólogos y radares vieron lo mismo. Y era verdad que había algo.
 C: Un objeto brillante, en forma de tetraedro según unos y de campana según otros, pasó sobre Madrid, Toledo, Cuenca y Pamplona.
-S: El Ejército del Aire concluyó que eran globos de investigación de la agencia espacial francesa, el CNES. La Guardia Civil recuperó restos en Tudelilla y Murillo de Río Leza, en La Rioja. El expediente guarda hasta un informe sobre los franceses que entraron en España sin permiso para recoger su equipo. Se desclasificó en septiembre de 1993.
+S: El Ejército del Aire atribuyó la mayoría de los avisos a globos de investigación del CNES, la agencia espacial francesa. La Guardia Civil recuperó uno en Murillo de Río Leza, en La Rioja, con las etiquetas puestas. Unos franceses entraron por Canfranc a recoger otro y, según el expediente, no cumplieron los requisitos de aduana para su material de radio. No todo encajó: el informe descarta que fuera un globo lo que vieron dos controladores en Sevilla.
 P: Los testigos no coincidían en la forma, pero sí en que allí había algo. ¿Cuánto de lo que recordamos es forma y cuánto es sorpresa?
 
-# villalon-1968|La luz naranja de Villalón de Campos|ovni|abi|1968|7 de diciembre de 1968|Villalón de Campos|Valladolid|42.0984,-5.0347,m||expediente,luz,carretera,sin-cotejar|https://www.ufoscans.com/1968-12-07-avistamiento-en-villalon-de-campos-palencia/=Expediente 681207, PDF original y resumen automático
+# villalon-1968|La luz naranja de Villalón de Campos|ovni|abi|1968|7 de diciembre de 1968|Villalón de Campos|Valladolid|42.0984,-5.0347,m||expediente,luz,carretera|https://www.ufoscans.com/1968-12-07-avistamiento-en-villalon-de-campos-palencia/=Expediente 681207, documento original escaneado
 H: Un transportista, cuatro conductores y varios vecinos vieron subir una luz.
 C: Hacia las siete y cuarto de la tarde, una luz anaranjada se elevó hacia el cielo y desapareció a los tres minutos. Los testigos llamaron a la base aérea de Villanubla.
-S: El expediente militar tiene cuatro páginas. Nadie investigó más y no había datos para proponer una explicación. Se desclasificó en marzo de 1993. El título del documento sitúa el pueblo en Palencia, aunque está en Valladolid.
+S: El aviso llegó por télex y nadie investigó más. En 1993, el oficial que revisó el expediente escribió que no había datos para aventurar una explicación, y quedó desclasificado. El documento sitúa el pueblo en Palencia, aunque está en Valladolid.
 P: Un caso puede quedar sin resolver solo porque nadie preguntó a tiempo.
 
-# garrobo-1968|La luz que seguía las lomas de El Garrobo|ovni|abi|1968|11 de diciembre de 1968|El Garrobo|Sevilla|37.6245,-6.1711,m||expediente,luz,carretera,sin-cotejar|https://www.ufoscans.com/1968-12-11-avistamiento-en-el-garrobo-sevilla/=Expediente 681211B, PDF original y resumen automático
+# garrobo-1968|La luz que seguía las lomas de El Garrobo|ovni|abi|1968|11 de diciembre de 1968|El Garrobo|Sevilla|37.6245,-6.1711,m||expediente,luz,carretera|https://www.ufoscans.com/1968-12-11-avistamiento-en-el-garrobo-sevilla/=Expediente 681211B, documento original escaneado
 H: Un químico conducía de noche y una luz avanzaba a su lado, subiendo y bajando con el terreno.
-C: A las nueve la vio a unos cien metros del suelo como mucho. A las once volvió a aparecer, a unos tres kilómetros, y también la vieron varios vecinos.
-S: El informe militar es de 1993, un cuarto de siglo después. Descarta un rayo en bola, por lo que duró y porque se repitió, y admite que los datos no bastan para saber qué era. También avisa de que las distancias y velocidades calculadas desde un coche en marcha son poco fiables.
+C: A las nueve la vio a un kilómetro, a unos cien metros del suelo como mucho. A las once volvió a aparecer, a unos tres kilómetros. También la vio el alcalde de El Garrobo, que lo acompañó a declarar al día siguiente.
+S: No hubo investigación posterior. El informe que lo valora es de 1993, un cuarto de siglo después. Descarta un rayo en bola porque la luz reapareció a las dos horas y toma con reservas lo que se calcula desde un coche en marcha. No llega a explicarla.
 P: Una luz lejana y quieta parece moverse cuando te mueves tú. El informe no dice que fuera eso, pero hay que tenerlo en cuenta.
 
-# sacedon-1969|La esfera roja de Sacedón|ovni|exp|1969|8 de febrero de 1969|Sacedón|Guadalajara|40.5000,-2.7317,m||expediente,meteoro,embalse,sin-cotejar|https://www.ufoscans.com/1969-02-08-avistamiento-en-sacedon-guadalajara/=Expediente 690208, PDF original y resumen automático
-H: Cinco o seis segundos de bola de fuego sobre un embalse.
-C: Un ingeniero y su mujer vieron desde el coche una esfera con la parte delantera roja, el cuerpo plateado y una estela azul. Desapareció de golpe sobre el agua. En la gasolinera nadie más la había visto.
-S: Los militares buscaron en la prensa y encontraron noticias de lo mismo, el mismo día y a la misma hora, en Daimiel y Ciudad Real. La explicación más probable es un meteoro. El expediente se desclasificó en abril de 1993.
-P: Lo resolvieron con periódicos. ¿Qué habría pasado si nadie lo hubiera visto en Daimiel?
+# sacedon-1969|La esfera roja de Sacedón|ovni|exp|1969|8 de febrero de 1969|Sacedón|Guadalajara|40.5000,-2.7317,m||expediente,meteoro|https://www.ufoscans.com/1969-02-08-avistamiento-en-sacedon-guadalajara/=Expediente 690208, documento original escaneado
+H: Cinco o seis segundos de bola de fuego en una noche despejada.
+C: Un ingeniero y su mujer vieron desde el coche una esfera con la parte delantera roja, el cuerpo plateado y una estela azul. Iba más despacio que un avión, no hacía ruido y desapareció de golpe.
+S: El informador militar de 1969 no encontró explicación. El expediente recoge dos noticias de prensa de aquella noche, en Daimiel y en Ciudad Real, casi a la misma hora. Por esa coincidencia, la revisión de 1993 apunta a un posible meteoro.
+P: La pista estaba en los periódicos. ¿Qué habría pasado si nadie lo hubiera visto en Daimiel?
 
-# becerrea-1969|La bala de escamas de Becerreá|ovni|exp|1969|2 de abril de 1969|Becerreá|Lugo|42.8800,-7.2500,z||expediente,carretera,ilusión óptica,sin-cotejar|https://www.ufoscans.com/1969-04-02-avistamiento-en-becerrea-lugo/=Expediente 690402, PDF original y resumen automático
+# becerrea-1969|La bala de escamas de Becerreá|ovni|exp|1969|2 de abril de 1969|Becerreá|Lugo|42.8800,-7.2500,z||expediente,carretera,ilusión óptica|https://www.ufoscans.com/1969-04-02-avistamiento-en-becerrea-lugo/=Expediente 690402, documento original escaneado
 H: En el kilómetro 476 había una bala enorme cubierta de azulejos de colores.
 C: Un conductor que viajaba solo vio, casi pegado al suelo, un objeto de cinco o seis metros con una superficie que le recordó al gresite. Buscó dónde parar y, al bajar del coche, ya no estaba.
-S: El testigo lo contó por carta trece días después, sin dar su nombre. La sección de inteligencia lo atribuyó al reflejo del sol en una roca de granito, de las que abundan en la zona. Al cambiar de sitio, el reflejo se pierde. En el resumen que hemos leído no se dice que alguien fuera a buscar la roca.
+S: El testigo lo contó por carta trece días después. La revisión de 1993 propone una ilusión óptica: el sol, cerca del ocaso, reflejado en una roca de granito con mica, de las que abundan en la zona. También admite que el testimonio podría ser exacto. No hubo investigación sobre el terreno.
 P: ¿Te convence una roca que nadie ha señalado?
 
-# lanzarote-1985|La luz de Playa Blanca|ovni|abi|1985|12 de febrero de 1985|Yaiza|Las Palmas|28.8640,-13.8280,m||expediente,avión,policía,sin-cotejar|https://www.ufoscans.com/1985-02-12-avistamiento-en-lanzarote/=Expediente 850212, PDF original y resumen automático
+# lanzarote-1985|La luz de Playa Blanca|ovni|abi|1985|12 de febrero de 1985|Yaiza|Las Palmas|28.8640,-13.8280,m||expediente,avión,policía|https://www.ufoscans.com/1985-02-12-avistamiento-en-lanzarote/=Expediente 850212, documento original escaneado
 H: Al expediente le falta justo el informe que contaba lo que pasó.
-C: La Policía Municipal de Yaiza avisó de un objeto luminoso sobre Playa Blanca. El comandante del vuelo 279, de Arrecife a Las Palmas, dijo que los acompañó un rato.
-S: El informe del juez instructor no aparece en los archivos militares, así que el caso no se puede evaluar. Se desclasificó incompleto en septiembre de 1996.
+C: La Policía Municipal de Yaiza avisó de un objeto luminoso sobre Playa Blanca. El comandante del vuelo 279, de Arrecife a Las Palmas, dijo que los siguió entre los 3.000 y los 10.000 pies y luego desapareció.
+S: El radar no lo captó. Se nombró a un comandante para investigarlo, pero su informe no está en el expediente. Cuando lo reclamaron, el mando de Canarias respondió que había enviado toda la documentación en 1991. Sin ese papel, el caso no se puede evaluar.
 P: Un papel perdido no demuestra que se ocultara nada. Tampoco ayuda a descartarlo.
 
-# sagunto-1968|El Caravelle y las tres luces|ovni|abi|1968|4 de noviembre de 1968|Sagunto|Valencia|39.6000,-0.2000,z||expediente,avión,luces,sin-cotejar|https://www.ufoscans.com/1968-11-04-avistamiento-entre-valencia-sagunto/=Expediente 681104, PDF original y resumen automático;https://www.eldebate.com/espana/comunidad-valenciana/20241209/siete-expedientes-ovni-comunidad-valenciana-desclasificados-ministerio-defensa_250947_amp.html=Siete expedientes valencianos, El Debate
+# sagunto-1968|El Caravelle y las tres luces|ovni|abi|1968|4 de noviembre de 1968|Sagunto|Valencia|39.6000,-0.2000,z||expediente,avión,luces|https://www.ufoscans.com/1968-11-04-avistamiento-entre-valencia-sagunto/=Expediente 681104, documento original escaneado;https://www.eldebate.com/espana/comunidad-valenciana/20241209/siete-expedientes-ovni-comunidad-valenciana-desclasificados-ministerio-defensa_250947_amp.html=Siete expedientes valencianos, El Debate
 H: Una luz enorme con otras dos a los lados se cruzó con un avión de Iberia.
-C: El vuelo 249 iba de Barcelona a Alicante. La luz bajó, se apagó, volvió a encenderse y se fue hacia el mar.
-S: El control de Barcelona no vio nada en el radar, aunque la zona quedaba fuera de su alcance. El informe dice que faltan datos y apunta una posibilidad: un avión con un foco en la panza, como los de aterrizaje, que deja de verse desde arriba.
+C: El vuelo 249 iba de Barcelona a Alicante. La luz se apagó de repente, bajó hacia el mar, volvió a subir, se encendió otra vez y se perdió hacia el Mediterráneo.
+S: El control de Barcelona no vio nada en el radar, pero la zona quedaba fuera de su alcance. Solo se conserva la conversación por radio y nadie investigó más. La revisión de 1992 dice que faltan datos y apunta una posibilidad para el apagón: un foco en la panza, como los de aterrizaje, que deja de verse cuando el aparato desciende.
 P: Una luz grande y dos pequeñas también describe un avión visto de frente.
 
-# san-javier-1965|El disco de la Ciudad del Aire|ovni|abi|1965|16 de noviembre de 1965|San Javier|Murcia|37.7750,-0.8100,z||expediente,base aérea,militares,sin-cotejar|https://www.ufoscans.com/1965-11-16-avistamiento-en-san-javier-murcia/=Expediente 651116, PDF original y resumen automático
+# san-javier-1965|El disco de la Ciudad del Aire|ovni|abi|1965|16 de noviembre de 1965|San Javier|Murcia|37.7750,-0.8100,z||expediente,base aérea,militares|https://www.ufoscans.com/1965-11-16-avistamiento-en-san-javier-murcia/=Expediente 651116, documento original escaneado
 H: Tres brigadas de aviación, uno de ellos fotógrafo, y ninguna foto que sepamos.
-C: Hacia las seis y media de la mañana vieron un disco gris plomo con un halo claro. Calcularon dos o tres metros de diámetro. Se movió hacia Cabo de Palos, después hacia Alicante, y se perdió a los cuatro minutos. No hacía ruido.
-S: El caso ocurrió en la base donde tres años antes se había visto otra luz. Los militares lo revisaron en 1996 y solo decidieron que ya no hacía falta mantenerlo en secreto. No dieron explicación.
+C: Hacia las seis y media de la mañana vieron un disco gris plomo con un halo más claro. Le calcularon entre uno y dos metros de diámetro. Uno lo perdió de vista en un minuto y otros lo siguieron unos cuatro. El primero no oyó ningún ruido.
+S: El caso ocurrió en la base donde tres años antes se había visto otra luz. El expediente recoge dos declaraciones, que no coinciden en el rumbo: una habla de Alicante y la otra de Elche. En las páginas que se pueden leer no hay conclusión ni explicación.
 P: Eran profesionales acostumbrados a los aviones. Eso los hace mejores testigos, pero no infalibles.
 
-# la-linea-1968|El triángulo mudo de La Línea|ovni|abi|1968|13 de octubre de 1968|La Línea de la Concepción|Cádiz|36.1611,-5.3486,z||expediente,triángulo,silencio,sin-cotejar|https://www.ufoscans.com/1968-10-13-avistamiento-en-la-linea/=Expediente 681013, PDF original y resumen automático
+# la-linea-1968|El triángulo mudo de La Línea|ovni|abi|1968|13 de octubre de 1968|La Línea de la Concepción|Cádiz|36.1611,-5.3486,z||expediente,triángulo,silencio|https://www.ufoscans.com/1968-10-13-avistamiento-en-la-linea/=Expediente 681013, documento original escaneado
 H: Cruzó el cielo de punta a punta en diez segundos y no se oyó nada.
 C: Un sargento y dos soldados vieron tres luces blancas en triángulo. La de delante iba fija y las otras dos cambiaron de posición.
-S: El equipo de su unidad no registró ningún eco de radar. Preguntaron a la estación de seguimiento espacial de Robledo de Chavela, que no aportó nada útil. En 1992, los evaluadores concluyeron que no había datos para una hipótesis fiable. Echaron en falta las declaraciones de cada testigo por separado.
-P: Si los tres declaran juntos, ¿tienes tres testigos o uno?
+S: El controlador de radar de la unidad no vio ningún eco. La estación espacial de Robledo de Chavela tampoco captó nada, aunque sus antenas servían para seguir naves lejanas. En 1992, los evaluadores concluyeron que faltaban datos para una hipótesis fiable. Salvo por el silencio, lo descrito les parecía normal en un avión de combate.
+P: El expediente no guarda la declaración de cada testigo por separado. Entonces, ¿tienes tres testigos o uno?
 
-# canarias-1979|La tarde de los misiles|ovni|exp|1979|5 de marzo de 1979|Arona|Santa Cruz de Tenerife|28.0500,-16.7200,z||misil,submarino,fotografía,sin-cotejar|https://www.ufoscans.com/1979-03-05-avistamiento-en-canarias/=Expediente 790305, PDF original y resumen automático;https://www.skeptic.org.uk/?p=48132=Ovnis o misiles en Canarias, en The Skeptic (en inglés);https://diariodeavisos.elespanol.com/2016/10/ejercito-desclasifica-expedientes-ovni-canarias/=Los expedientes canarios, Diario de Avisos
+# canarias-1979|La tarde de los misiles|ovni|exp|1979|5 de marzo de 1979|Arona|Santa Cruz de Tenerife|28.0500,-16.7200,z||misil,submarino,fotografía,sin-cotejar|https://www.ufoscans.com/1979-03-05-avistamiento-en-canarias/=Expediente 790305, PDF original y resumen automático;https://www.skeptic.org.uk/?p=48132=Ovnis o misiles en Canarias, en The Skeptic (en inglés);https://fotocat.blogspot.com/2013_06_12_archive.html?m=0=Las fotos del 5 de marzo de 1979, FOTOCAT (en inglés);https://diariodeavisos.elespanol.com/2016/10/ejercito-desclasifica-expedientes-ovni-canarias/=Los expedientes canarios, Diario de Avisos
 H: Miles de personas vieron salir algo del horizonte y dejar un cono de luz en el cielo.
 C: Hubo quien habló de una nave que ascendía en zigzag a velocidades imposibles. J. J. Benítez defendió que era extraterrestre.
 S: El primer informe militar dejó el origen como desconocido. La prensa contó en 1987 que una comisión del Ejército del Aire lo atribuía a dos misiles lanzados desde un submarino soviético. Más tarde se identificaron como misiles Poseidón, que son de la Armada de Estados Unidos. En lo que coinciden las explicaciones es en que eran misiles.
@@ -88,10 +88,10 @@ C: Vio algo al noroeste de Vinaròs, hacia Xert y Morella, y avisó a la Policí
 S: Un diputado del Grupo Popular preguntó por el caso en el Congreso. En el expediente, su nombre está tapado. No consta que se investigara después.
 P: Hubo más papeleo por la pregunta que por el objeto.
 
-# burgos-1970|Tres fotos desde una avioneta|ovni|exp|1970|16 de junio de 1970|Burgos|Burgos|42.5000,-3.3000,z||fotografía,globo,expediente,sin-cotejar|https://www.ufoscans.com/1970-06-16-avistamiento-en-burgos/=Expediente 700616, PDF original y resumen automático
+# burgos-1970|Tres fotos desde una avioneta|ovni|exp|1970|16 de junio de 1970|Burgos|Burgos|42.5000,-3.3000,z||fotografía,globo,expediente|https://www.ufoscans.com/1970-06-16-avistamiento-en-burgos/=Expediente 700616, documento original escaneado
 H: El testigo era fotógrafo aéreo e iba con la cámara preparada.
-C: Un piloto y un fotógrafo vieron un objeto brillante con forma de lenteja, quieto muy por encima de ellos durante un cuarto de hora. Subieron todo lo que pudieron e hicieron tres fotos.
-S: La radio de la avioneta estaba averiada y no pudieron avisar. Los militares concluyeron que era probablemente un globo meteorológico, porque la prensa hablaba de uno sobre Ávila. El expediente se desclasificó en julio de 1993.
+C: Un piloto y un fotógrafo vieron un objeto blanco y brillante con forma de lenteja, quieto muy por encima de ellos durante un cuarto de hora. Subieron a 11.500 pies e hicieron tres fotos.
+S: La radio de la avioneta falló y no pudieron avisar. Los militares concluyeron que podía ser un globo meteorológico, por la altura, la forma y la foto. También citaron la prensa, que hablaba de uno visto durante horas sobre Ávila. No investigaron más «debido a la claridad del hecho». El expediente se desclasificó en 1993.
 P: Un globo a gran altura brilla y casi no se mueve. Encaja con buena parte de los ovnis diurnos de aquellos años.
 
 # zubialde|Zubialde, la Altamira pintada con estropajo|fraudes|fra|1991|13 de marzo de 1991|Zigoitia|Álava|42.8681,-2.6997,z|Cueva de Zubialde|cueva,pinturas,estafa,arqueología|

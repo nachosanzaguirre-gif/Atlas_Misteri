@@ -75,18 +75,18 @@ S: Reavivó una revuelta que ya estaba casi vencida, con Xàtiva y Alzira como b
 P: Tras su muerte salieron nuevos Encubiertos. ¿Qué necesitaba creer aquella gente?
 # globos-1968|Los globos de mayo de 1968|ovni|exp|1968|13-17 de mayo de 1968|Lleida|Lleida|41.6176,0.6200,z||ejército del aire,globo,cazas|https://www.ufoscans.com/1968-05-17-avistamiento-en-lerida/=Expediente del 17 de mayo de 1968 (Lérida);https://www.ufoscans.com/1968-05-15-avistamiento-en-madrid-barcelona/=Expediente de mayo de 1968 (Madrid-Barcelona)
 H: Cazas en el aire, radares en alerta y un objeto metálico a más de veinte mil metros.
-C: Durante varios días de mayo, pilotos de Iberia y otros testigos vieron cuerpos brillantes en forma de tetraedro sobre el centro y el nordeste de España. El día 17, dos cazas salieron a buscar uno sobre Lérida.
+C: Durante varios días de mayo, pilotos de Iberia y otros testigos vieron cuerpos brillantes, uno de ellos de forma piramidal, en distintos puntos de España. El día 17, dos parejas de cazas salieron a buscar uno sobre Lérida.
 S: Los expedientes del Ejército del Aire, abiertos al público en 1992 y 1993, lo explican: eran globos estratosféricos del CNES, la agencia espacial francesa. Llevaban un reflector para el radar y volaban muy por encima de los cazas.
 P: El testimonio era bueno: había un objeto, era metálico y no era un avión. Fallaba el salto siguiente.
 # asturias-1969|El trapecio transparente de Asturias|ovni|exp|1969|26 de junio de 1969|Castrillón|Asturias|43.5636,-6.0346,m||ejército del aire,globo,aeropuerto|https://www.ufoscans.com/1969-06-26-avistamiento-en-gijon/=Expediente del 26 de junio de 1969
 H: Más de una hora mirando al cielo desde el aeropuerto. El objeto era translúcido y tenía forma de trapecio.
 C: Entre las once menos cuarto y las doce de la mañana, un cuerpo extraño permaneció a la vista sobre la costa asturiana.
-S: El expediente militar concluye que era un globo meteorológico. Se hizo público en septiembre de 1993.
+S: Un aficionado que lo miró con prismáticos lo identificó como un globo sonda, parecido al que se había visto en Madrid en septiembre de 1968. El expediente militar lo dio por bueno y no investigó más. Se desclasificó en 1993.
 P: Un globo a gran altura brilla, cambia de forma y apenas parece moverse. Es difícil reconocerlo si nunca has visto uno.
 # girona-1969|Dos luces sobre el aeropuerto de Girona|ovni|exp|1969|26 de septiembre de 1969|Vilobí d'Onyar|Girona|41.9010,2.7606,m||ejército del aire,globo,aeropuerto|https://www.ufoscans.com/1969-09-26-avistamiento-en-gerona/=Expediente del 26 de septiembre de 1969
-H: El expediente ovni más tranquilo del archivo: nadie investigó más «debido a la claridad del hecho».
-C: Cuatro trabajadores del aeropuerto de Girona-Costa Brava vieron dos objetos luminosos.
-S: El Ejército del Aire los identificó como globos sonda franceses. El expediente se abrió al público en septiembre de 1993.
+H: Tres horas mirando una luz sobre Tossa de Mar.
+C: El personal del aeropuerto de Girona-Costa Brava y los viajeros vieron un objeto muy brillante y quieto. Veinte minutos después apareció otro hacia el norte, que duró poco.
+S: Varios testigos ya sospechaban que eran globos sonda franceses, porque habían visto otros. El Ejército del Aire llegó a la misma conclusión en noviembre de 1969. El expediente se desclasificó en 1993.
 P: Muchos archivos secretos guardan esto: un susto, una explicación y un sello.
 # quintanaortuno|Los cuatro soldados de Quintanaortuño|ovni|abi|1975|1 de enero de 1975|Quintanaortuño|Burgos|42.4380,-3.7060,z||soldados,campo quemado,nochevieja|https://www.agronewscastillayleon.com/el-misterio-del-ovni-de-la-localidad-burgalesa-de-quintanaortuno-aun-sin-esclarecer=Agronews Castilla y León
 H: Amanece el día de Año Nuevo. Cuatro soldados viajan en un Mini cuando ven una luz.
