@@ -22,7 +22,7 @@ C: La tradición habla de una reunión de brujas en Sant Segimon, en el Montseny
 S: Entre 1618 y 1622, los años peores de la persecución en Cataluña, fueron ejecutadas catorce mujeres en el proceso de Viladrau. En toda la comarca de Osona colgaron a más de treinta. La mayoría de estas causas las llevaron los tribunales locales, no la Inquisición. Desde 1997, el pueblo celebra cada 31 de octubre un Baile de las Brujas en la plaza Mayor para recordar la persecución.
 P: ¿Una fiesta es buena forma de recordar catorce muertes?
 
-# cosme-soler|Tarragó, el cazador de brujas|brujeria|doc|1617|20 de mayo de 1617|La Baronia de Rialb|Lleida|41.9270,1.2230,z|Cosme Soler|cazador,estafa,inquisición,sensible|
+# cosme-soler|Tarragó, el cazador de brujas|brujeria|doc|1617|20 de mayo de 1617|La Baronia de Rialb|Lleida|41.9279,1.1980,z|Cosme Soler|cazador,estafa,inquisición,sensible|
 H: Frotaba espaldas con agua bendita y cobraba por cada bruja.
 C: Decía que el diablo marcaba a las suyas con una señal como un pie de gallina y que él sabía hacerla aparecer.
 S: Cosme Soler, alias Tarragó, era curandero y herbolario. Pactaba con los pueblos un pago por cada mujer que señalase. La Inquisición lo detuvo el 20 de mayo de 1617, y él mismo reconoció sus actuaciones en varios pueblos, entre ellos Castelló de Farfanya, donde ahorcaron a tres acusadas. Lo soltaron el 2 de junio con la advertencia de que lo dejara. Siguió con el negocio por el Lluçanès, Sallent y Manresa.

@@ -650,5 +650,46 @@
    "villaflores",
    "la-estrella"
   ]
+ },
+ {
+  "id": "girona",
+  "t": "Girona en piedra y leyenda",
+  "ic": "scroll-text",
+  "dias": "1 día",
+  "d": "Una bruja que mira al suelo, una leona con beso obligatorio y las moscas que salieron de una tumba. Después, el tapiz de la catedral y los cráneos de Ullastret.",
+  "p": [
+   "bruja-girona",
+   "tapiz-creacion",
+   "moscas-narcis",
+   "leona-girona",
+   "cocollona",
+   "ullastret-craneos"
+  ]
+ },
+ {
+  "id": "emblemas",
+  "t": "Sevilla y Granada en clave",
+  "ic": "key-round",
+  "dias": "3 días",
+  "d": "Un jeroglífico mal leído, una giganta de bronce, una espada en un corazón y una mano que no debe tocar la llave.",
+  "p": [
+   "nodo-sevilla",
+   "giraldillo",
+   "casa-tiros",
+   "puerta-justicia"
+  ]
+ },
+ {
+  "id": "tierra-tiembla",
+  "t": "Cuando la tierra tembló",
+  "ic": "landmark",
+  "dias": "Para leer en casa",
+  "d": "Los grandes terremotos de la historia de España y los pueblos que hubo que levantar de nuevo.",
+  "p": [
+   "terremoto-1428",
+   "terremoto-torrevieja",
+   "terremoto-1884",
+   "maremoto-cadiz"
+  ]
  }
 ]
