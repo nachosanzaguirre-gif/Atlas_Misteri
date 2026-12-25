@@ -1,0 +1,120 @@
+# colon-origen|¿De dónde era Colón?|historia|dis|1451|Hacia 1451|Sevilla|Sevilla|37.3858,-5.9930,e|Tumba de Cristóbal Colón|colón,adn,génova,galicia|https://www.npr.org/2024/10/16/g-s1-28462/christopher-columbus-spanish-jew-documentary=NPR (2024), en inglés;https://es.euronews.com/cultura/2026/04/10/un-estudio-genetico-apunta-por-primera-vez-a-que-colon-descendia-de-la-nobleza-gallega=Euronews (2026): la hipótesis gallega
+H: Genovés, catalán, gallego, mallorquín, judío valenciano, portugués... El hombre que más pueblos se disputan.
+C: Ocultó su origen toda la vida, y su hijo Hernando también lo hizo. Escribía en castellano hasta a los italianos. En 2024, un documental de TVE anunció que el ADN lo señalaba como judío sefardí del Mediterráneo occidental.
+S: La mayoría de los historiadores sostiene que nació en Génova, apoyada en actas notariales y en su propio testamento de 1498. El equipo de José Antonio Lorente no había publicado los datos genéticos al emitirse el documental, y recibió muchas críticas. En 2026, un trabajo aún sin revisión por pares propuso un vínculo con la nobleza gallega a partir de sus descendientes.
+P: El ADN puede hablar de antepasados, no de la ciudad en la que alguien nació.
+# colon-tumba|Las dos tumbas de Colón|historia|dis|1506|1506-2006|Valladolid|Valladolid|41.6530,-4.7230,z|Tumba de Cristóbal Colón|colón,santo domingo,adn,huesos|
+H: Navegó más muerto que vivo: Valladolid, Sevilla, Santo Domingo, La Habana y Sevilla otra vez. O no.
+C: En 1877 apareció en Santo Domingo una caja de plomo con el nombre del Almirante. España, por lo tanto, se habría llevado los huesos equivocados.
+S: Murió en Valladolid en 1506. Los restos de Sevilla son pocos, unos 150 gramos. Los análisis de ADN mitocondrial de la Universidad de Granada, en 2006, coinciden con los de su hermano Diego. La República Dominicana no ha permitido analizar los suyos.
+P: Pueden ser auténticos los dos. A nadie le ha aparecido un esqueleto completo.
+# felipe-hermoso|La muerte de Felipe el Hermoso|historia|dis|1506|25 de septiembre de 1506|Burgos|Burgos|42.3400,-3.6990,e|Felipe I de Castilla|veneno,juana la loca,peste|
+H: Bebe un vaso de agua fría tras un partido de pelota. Seis días después es un cadáver al que su mujer no quiere enterrar.
+C: Fernando el Católico lo mandó envenenar para recuperar Castilla. Juana, loca de amor, recorrió la meseta de noche con el ataúd y lo abría para besarlo.
+S: Tenía 28 años y murió en la Casa del Cordón, con fiebre y manchas en la piel. Sus médicos no hallaron señales de veneno, y se ha propuesto que fue peste u otra infección. El viaje del féretro era un traslado a Granada, donde él quería reposar. Juana pasó 46 años encerrada en Tordesillas, por conveniencia de su padre y luego de su hijo.
+P: ¿Estaba loca? Los historiadores actuales son mucho más prudentes que la leyenda.
+# don-carlos|El príncipe don Carlos|historia|exp|1568|18 de enero - 24 de julio de 1568|Madrid|Madrid|40.4180,-3.7145,e|Carlos de Austria (príncipe de Asturias)|felipe ii,leyenda negra,ópera|
+H: El rey entra de noche con armadura en el cuarto de su propio hijo y manda clavar las ventanas.
+C: Felipe II lo habría matado por enamorarse de su madrastra, Isabel de Valois, o por apoyar a los rebeldes de Flandes. Schiller y Verdi lo convirtieron en héroe romántico.
+S: Don Carlos tenía graves problemas de conducta, agravados por una caída en 1562 y una trepanación. Planeaba huir a Flandes. Murió preso después de negarse a comer, beber agua helada y dormir sobre hielo. No hay pruebas del asesinato, que difundieron los enemigos del rey, como Guillermo de Orange y Antonio Pérez.
+P: Felipe II se negó a explicar por escrito sus motivos. Ese silencio alimentó todo lo demás.
+# pastelero|El pastelero de Madrigal|historia|fra|1595|1594-1595|Madrigal de las Altas Torres|Ávila|41.0890,-4.9990,m|Gabriel de Espinosa|impostor,portugal,rey sebastián|
+H: Vende empanadas en un pueblo de Ávila y dice ser el rey de Portugal, muerto en África 16 años antes.
+C: Sebastián I desapareció en Alcácer Quibir y nadie vio bien su cadáver. Gabriel de Espinosa se le parecía, montaba como un noble y hablaba idiomas. Ana de Austria, sobrina del rey y monja a la fuerza, se enamoró de él.
+S: Lo organizó un fraile portugués, fray Miguel de los Santos, que buscaba un candidato contra Felipe II. Espinosa fue ahorcado el 1 de agosto de 1595 y el fraile, en octubre. A doña Ana la encerraron, y más tarde llegó a ser abadesa de Las Huelgas.
+P: Nunca se supo quiénes eran sus padres. Subió al cadalso con mucha dignidad y sin aclararlo.
+# cervantes-tumba|Los huesos de Cervantes|historia|dis|1616|1616 / 2015|Madrid|Madrid|40.4131,-3.6985,e|Miguel de Cervantes|convento,trinitarias,osario|
+H: Lo encontraron, seguramente, mezclado con otras quince personas en una cripta.
+C: Lo dejaron perder por desidia. También se dice que no murió el 23 de abril ni a la vez que Shakespeare.
+S: Lo segundo es cierto: murió el 22, y en Inglaterra regía otro calendario. En 2015, el equipo del forense Francisco Etxeberria halló en las Trinitarias un conjunto de restos del que, según los datos históricos y arqueológicos, es posible que formen parte los de Cervantes y su esposa. No hay ADN con el que comparar.
+P: Una mandíbula con pocos dientes, un brazo dañado en Lepanto... La prueba definitiva no ha llegado.
+# clavijo|La batalla de Clavijo|historia|fra|844|23 de mayo de 844 (supuesta)|Clavijo|La Rioja|42.3480,-2.4270,e|Batalla de Clavijo|santiago,impuesto,matamoros|
+H: España pagó durante siglos un impuesto por una batalla que no existió.
+C: Santiago apareció en un caballo blanco y ayudó a Ramiro I a liberar a cien doncellas que se entregaban cada año a Córdoba.
+S: Las crónicas de la época no la mencionan. El relato sale de un documento falso del siglo XII, atribuido a un canónigo de Compostela, que obligaba a pagar el Voto de Santiago. El tributo lo abolieron las Cortes de Cádiz. Sí hubo un combate en el monte Laturce, el de Albelda, bajo el reinado de Ordoño I.
+P: Un consejo para cualquier investigador: mira quién cobra.
+# calatanazor|Donde Almanzor perdió el tambor|historia|ley|1002|Julio de 1002 (supuesta)|Calatañazor|Soria|41.7000,-2.8167,m|Batalla de Calatañazor|almanzor,cid,soria|
+H: El mismo día de la derrota, un pescador lloraba en Córdoba y se deshacía en el aire si alguien se acercaba.
+C: Reyes y condes cristianos vencieron por fin al caudillo que había arrasado León, Barcelona y Santiago. Herido, murió poco después en Medinaceli.
+S: Almanzor murió en agosto de 1002, enfermo, al volver de una campaña en La Rioja. Ninguna crónica de su tiempo habla de esa derrota. El primero en contarla, Lucas de Tuy, escribió más de dos siglos después e incluye entre los vencedores a un rey, Vermudo II, que ya había muerto.
+P: Se le enterró con el polvo de sus más de cincuenta campañas. Su tumba, en Medinaceli, no se ha encontrado.
+# campana-huesca|La campana de Huesca|historia|ley|1135|Hacia 1135-1136|Huesca|Huesca|42.1410,-0.4090,e|Campana de Huesca|rey monje,cabezas,aragón|
+H: Un rey monje promete una campana que se oirá en todo el reino. La construye con trece cabezas.
+C: Los nobles se reían de Ramiro II. Preguntó a su antiguo abad qué hacer, y este, sin hablar, cortó las coles más altas del huerto. Ramiro llamó a los nobles uno a uno, los decapitó y colgó al más rebelde de badajo.
+S: Lo de las plantas más altas lo cuenta ya Heródoto de otro tirano. Es posible que recoja un hecho: los Anales Toledanos anotan en esos años la muerte de unos nobles en Huesca. La sala donde se sitúa se puede visitar en el museo provincial.
+P: ¿Hubo ejecuciones? Probablemente sí. ¿Campana? No.
+# sobrarbe|El reino que nunca existió|historia|fra|1137|Siglos XIII-XVI|Aínsa-Sobrarbe|Huesca|42.4180,0.1400,e|Reino de Sobrarbe|fueros,aragón,rey|
+H: «Nos, que somos y valemos tanto como vos...». El juramento más citado de Aragón es falso.
+C: En Sobrarbe, unos montañeses eligieron rey tras ver una cruz de fuego sobre una encina. Primero dictaron las leyes y luego nombraron a quien debía cumplirlas.
+S: No hay rastro de ese reino independiente en las fuentes medievales. Los Fueros de Sobrarbe se escribieron para defender los privilegios de Aragón frente al rey. El famoso juramento lo difundieron autores del siglo XVI como François Hotman. Aun así, la cruz sobre el árbol está en el escudo de Aragón.
+P: Mentira histórica, efecto real: esos textos se usaron de verdad para poner límites al poder.
+# palomares|La bomba perdida de Palomares|historia|doc|1966|17 de enero de 1966|Cuevas del Almanzora|Almería|37.2490,-1.7970,e|Incidente de Palomares|bomba,guerra fría,plutonio|
+H: Cayeron cuatro bombas termonucleares. Una tardó ochenta días en aparecer, y la señaló un pescador.
+C: Se dijo que había más bombas, que la que enseñaron era otra y que el baño del ministro Fraga fue en una playa distinta y lejana.
+S: Un B-52 chocó con un avión cisterna. Dos bombas se rompieron y esparcieron plutonio. Francisco Simó, «Paco el de la bomba», había visto caer la cuarta al mar, y el submarino Alvin la localizó. Estados Unidos se llevó 1.400 toneladas de tierra. Fraga se bañó dos veces: una en Mojácar y otra en Quitapellejos, en Palomares.
+P: Quedan zonas valladas con tierra contaminada y sin un acuerdo de limpieza ejecutado.
+# islero|El Proyecto Islero|historia|doc|1963|1963-1981|Madrid|Madrid|40.4520,-3.7270,z|Proyecto Islero|bomba atómica,franquismo,carrero|
+H: La bomba atómica española tenía nombre de toro: el que mató a Manolete.
+C: Estados Unidos ordenó matar a Carrero Blanco porque quería la bomba. La víspera del atentado se había reunido con Kissinger.
+S: El físico militar Guillermo Velarde dirigió el estudio y dedujo por su cuenta el diseño de una bomba de hidrógeno a partir de los restos de Palomares, según relató él mismo. España renunció bajo presión de Estados Unidos y firmó el Tratado de No Proliferación en 1987. Carrero se reunió con Kissinger el 19 de diciembre de 1973, y murió al día siguiente en un atentado de ETA.
+P: La coincidencia de fechas es real. No existe ninguna prueba de que la CIA participara.
+# agotes|Los agotes de Bozate|historia|abi|1400|Siglos XIII-XX|Baztan|Navarra|43.1770,-1.4700,e|Agote|discriminación,navarra,origen|
+H: Entraban por otra puerta de la iglesia y les daban la comunión con un palo. Nadie sabe por qué.
+C: No tenían lóbulo en las orejas, olían mal, quemaban la hierba al pisarla. Serían descendientes de godos, de leprosos, de cátaros o de sarracenos.
+S: Vivieron marginados a ambos lados del Pirineo durante siglos. Trabajaban la madera y la piedra. En 1514 pidieron ayuda al papa León X, que les dio la razón. Las Cortes de Navarra prohibieron la discriminación en 1819. No tenían ninguna diferencia física ni religión distinta.
+P: Los estudios no han demostrado un origen étnico aparte. ¿Puede existir una casta sin que nadie recuerde el motivo?
+# vaqueiros|Los vaqueiros de alzada|historia|dis|1500|Desde el siglo XV|Valdés|Asturias|43.4600,-6.5000,z|Vaqueiros de alzada|asturias,ganaderos,origen|
+H: «No pasen de aquí a oír misa los vaqueiros». La viga con la inscripción sigue en la iglesia.
+C: Se los creyó descendientes de esclavos moriscos, de vikingos, de judíos o de una tribu prerromana.
+S: Subían con el ganado a las brañas altas en mayo y bajaban en otoño. Los aldeanos los despreciaban, y hubo pleitos por sentarse en la iglesia. La viga de San Martín de Luiña conserva la prohibición. Jovellanos escribió en el siglo XVIII que eran tan asturianos como los demás, y que la diferencia venía de su modo de vida.
+P: Los estudios genéticos los muestran algo diferenciados, lo que encaja con siglos de matrimonios entre ellos.
+# hombre-palo|El hombre de palo de Juanelo|historia|dis|1560|Siglo XVI|Toledo|Toledo|39.8580,-4.0240,e|Juanelo Turriano|autómata,ingeniero,toledo|
+H: Un muñeco de madera sale solo de casa, pide limosna, hace una reverencia y vuelve con el pan.
+C: El ingeniero de Carlos V, arruinado porque no le pagaban, construyó un autómata que recorría las calles de Toledo para mendigar por él.
+S: Juanelo Turriano existió y era un genio: hizo relojes astronómicos y subió el agua del Tajo al Alcázar, casi cien metros, con un mecanismo que nadie ha podido reconstruir con certeza. La calle Hombre de Palo existe. Pudo ser una figura fija con un cepillo de limosnas. El Smithsonian conserva un monje autómata que se le atribuye.
+P: Dos enigmas en uno: el muñeco y la máquina del agua.
+# william-martin|El hombre que nunca existió|historia|exp|1943|30 de abril de 1943|Punta Umbría|Huelva|37.1700,-7.0200,z|Operación Mincemeat|segunda guerra mundial,espías,cadáver|
+H: Un pescador de Huelva encuentra a un oficial británico ahogado. Todo en él es mentira, y engaña a Hitler.
+C: Se sospechó que el cadáver era de un marinero del portaaviones Dasher, hundido poco antes. Alguien dejó flores en la tumba durante años.
+S: Los servicios británicos arrojaron un cuerpo con cartas falsas que situaban el desembarco aliado en Grecia. Sabían que los agentes alemanes en Huelva las copiarían. El fallecido se identificó en los noventa como Glyndwr Michael, un galés sin hogar muerto por raticida. Desde 1998 su nombre aparece en la lápida, en el cementerio de La Soledad.
+P: Algunos autores siguen defendiendo la hipótesis del Dasher.
+# cava|Florinda la Cava|historia|ley|711|Hacia 710|Toledo|Toledo|39.8565,-4.0350,e|Florinda la Cava|rodrigo,toledo,conquista|
+H: Un rey espía a una joven que se baña en el Tajo y pierde España.
+C: Rodrigo la violó, y ella avisó a su padre, el conde Julián, gobernador de Ceuta, que abrió las puertas del Estrecho a los musulmanes. En Toledo se ve su fantasma junto al río, en el torreón llamado Baño de la Cava.
+S: Las primeras crónicas cristianas no la nombran. El episodio llega por fuentes árabes posteriores, y «Florinda» es un nombre inventado en el siglo XVI. El torreón es el resto de un puente. La conquista se explica mejor por la guerra civil entre partidarios de Rodrigo y de los hijos de Witiza.
+P: Durante siglos resultó cómodo echarle la culpa a una mujer.
+# monja-alferez|La monja alférez|historia|dis|1603|1592-1650|Donostia/San Sebastián|Guipúzcoa|43.3220,-1.9850,m|Catalina de Erauso|identidad,américa,duelos|
+H: Se escapa del convento, se corta el pelo y pasa veinte años peleando en América como hombre.
+C: Mató a su propio hermano en un duelo a oscuras. Se libró de la horca varias veces, y el papa le dio permiso para vestir de varón.
+S: Sus servicios militares en Chile están documentados, y Felipe IV le concedió una pensión en 1625. El obispo de Huamanga la descubrió tras su confesión. Lo que se discute es la autobiografía, publicada en 1829: quizá la escribió otra persona sobre datos reales. Desapareció en México hacia 1650.
+P: ¿Cómo quería que la llamaran? Usó Antonio de Erauso en sus últimos años.
+# ayanz|Jerónimo de Ayanz, el Leonardo olvidado|historia|doc|1606|1553-1613|Guendulain|Navarra|42.7800,-1.7200,z|Jerónimo de Ayanz y Beaumont|inventor,vapor,submarino|
+H: Patentó una máquina de vapor cien años antes que los ingleses. No lo ponía ningún libro de texto.
+C: Lo llamaban «el Hércules español» porque doblaba platos y partía barras con las manos. Lope de Vega lo metió en una comedia.
+S: Felipe III le concedió en 1606 privilegios para casi cincuenta inventos: bombas de vapor para desaguar minas, un equipo de buceo que probó en el Pisuerga ante el rey, un sumergible, hornos y aire acondicionado. El investigador Nicolás García Tapia encontró los documentos en Simancas en los años ochenta.
+P: ¿Por qué se olvidó? Murió en 1613 sin discípulos y sus minas no dieron el dinero esperado.
+# blasco-garay|El vapor de Blasco de Garay|historia|fra|1543|17 de junio de 1543|Barcelona|Barcelona|41.3750,2.1830,e|Blasco de Garay|vapor,barcelona,archivo|
+H: Un barco se mueve sin velas ni remos en Barcelona, 260 años antes de Fulton. Balzac escribió un drama sobre ello.
+C: En 1825, el archivero de Simancas anunció que Garay había movido la nave Trinidad con una caldera de agua hirviendo delante de los hombres de Carlos V.
+S: La prueba de Barcelona fue real, con un barco de 200 toneladas. Lo que movía las ruedas eran hombres empujando un cabrestante. Los documentos se revisaron en el siglo XIX, y no aparece ninguna caldera. Garay presentó además un equipo para bucear y un molino para barcos.
+P: ¿El archivero se equivocó o se dejó llevar por el patriotismo?
+# marin-aguilera|El pastor que voló|historia|doc|1793|15 de mayo de 1793|Coruña del Conde|Burgos|41.7660,-3.3930,m|Diego Marín Aguilera|aviación,castilla,quema|
+H: Saltó desde el castillo con unas alas de hierro y plumas de águila. Voló más de trescientos metros.
+C: «Voy a Burgo de Osma y de ahí a Soria», les dijo a sus dos acompañantes. Los vecinos pensaron que era cosa del diablo y quemaron el aparato.
+S: Diego Marín era un campesino con ingenio, que mejoró también molinos y batanes. Estudió el vuelo de las águilas durante años. Un perno se rompió y aterrizó con algún rasguño. La fuente principal es un relato local del siglo XIX, así que las distancias hay que tomarlas con cautela. Un avión del Ejército lo homenajea junto al castillo.
+P: Murió en 1800, con 42 años, triste, dicen, por no haber podido repetirlo.
+# himmler|Himmler busca el Grial en Montserrat|historia|doc|1940|23 de octubre de 1940|Monistrol de Montserrat|Barcelona|41.5933,1.8375,e|Macizo de Montserrat|nazis,grial,montserrat|
+H: El jefe de las SS sube a un monasterio y pide ver los documentos sobre el Santo Grial.
+C: Convencido por el escritor Otto Rahn de que Montserrat era el Montsalvat de Wagner, Himmler buscaba túneles que llevaran a la reliquia.
+S: La visita es segura: hay fotografías. El día en que Franco y Hitler se reunían en Hendaya, él estaba en Cataluña. El abad se negó a recibirlo y lo acompañó el padre Andreu Ripol, que hablaba alemán y contó después lo del Grial. En el hotel Ritz de Barcelona le desapareció una cartera con documentos.
+P: ¿Qué llevaba la cartera, y quién se la quitó? Se han señalado desde agentes británicos hasta un simple ladrón.
+# cadiz-1947|La explosión de Cádiz|historia|abi|1947|18 de agosto de 1947|Cádiz|Cádiz|36.5170,-6.2790,e||explosión,armada,franquismo|https://armada.defensa.gob.es/archivo/rgm/2010/10/cap04.pdf=Revista General de Marina (2010), PDF;https://diariobahiadecadiz.com/cadiz/74-anos-de-la-explosion-de-cadiz-y-todavia-sin-explicacion=Diario Bahía de Cádiz
+H: A las 21:45 el cielo se volvió rojo. Lo vieron desde Ceuta y se oyó en Portugal.
+C: Se habló de un sabotaje de comunistas, de un cigarro y de un castigo. El régimen dijo poco y prefirió que no se preguntara.
+S: Estallaron 1.600 minas y cargas submarinas guardadas en un almacén de la Armada, junto a barrios habitados. Murieron unas 150 personas y hubo miles de heridos. Los estudios técnicos posteriores apuntan a la descomposición espontánea de la nitrocelulosa de unas cargas viejas con el calor de agosto.
+P: La instrucción se cerró sin determinar la causa. Las quejas previas por el peligro del depósito constaban por escrito.
+# machichaco|El «Cabo Machichaco»|historia|doc|1893|3 de noviembre de 1893|Santander|Cantabria|43.4600,-3.8080,e|Cabo Machichaco (vapor)|explosión,puerto,dinamita|
+H: Un barco arde en el puerto y la ciudad entera baja a mirar. Nadie ha dicho que lleva cincuenta toneladas de dinamita.
+C: Se cuenta que el ancla cayó a kilómetros de distancia y que el agua de la bahía se abrió hasta el fondo.
+S: Murieron unas 590 personas, entre ellas casi todas las autoridades. El capitán había declarado la dinamita, pero no se avisó a la multitud. Cuatro meses y medio después, los trabajos para retirar el resto de la carga provocaron otra explosión y más muertos.
+P: Existe un monumento en el muelle. El nombre viene del cabo vizcaíno, que a su vez tiene sus propias leyendas de brujas.

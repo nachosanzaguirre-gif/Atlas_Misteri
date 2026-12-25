@@ -1,0 +1,170 @@
+# santa-compana|La Santa Compaña|criaturas|ley|1500|Tradición oral|Pontevedra|Pontevedra|42.5500,-8.3800,z|Santa Compaña|galicia,ánimas,noche,camino|
+H: Si ves una fila de luces y huele a cera, no cojas la vela que te ofrecen.
+C: Una procesión de muertos con túnica recorre de noche los caminos y las parroquias para avisar de una muerte. La encabeza un vivo que lleva una cruz y un caldero, y por la mañana no recuerda nada. Solo se libra si le pasa la cruz a otro. Hay defensas: trazar un círculo en el suelo, tumbarse boca abajo o subir a un cruceiro.
+S: Es un mito con parientes en Asturias (la Güestia), León, Zamora y Extremadura, y en toda Europa en forma de cacería salvaje. El folclorista Elisardo Becoña y otros han recogido decenas de versiones. Se han propuesto como refuerzo los fuegos fatuos, las procesiones reales de madrugada y el contrabando.
+P: En algunas aldeas quedan personas que aseguran haberla visto. Los etnógrafos recogen esos testimonios como lo que son: una forma de hablar de la muerte.
+# hombre-pez|El hombre pez de Liérganes|criaturas|ley|1674|1674-1679|Liérganes|Cantabria|43.3450,-3.7430,m|Hombre pez de Liérganes|cantabria,mar,feijoo|
+H: Se tiró al río en Bilbao. Cinco años después lo pescaron en la bahía de Cádiz, con escamas en la piel.
+C: Francisco de la Vega desapareció nadando en la ría de Bilbao la víspera de San Juan de 1674. En 1679, unos pescadores atraparon en Cádiz a un joven que solo decía «Liérganes». Un fraile lo llevó a su pueblo y su madre lo reconoció. Vivió allí nueve años, casi sin hablar, hasta que volvió al mar.
+S: El padre Feijoo publicó la historia en el siglo XVIII a partir de cartas de personas que consideró fiables. Gregorio Marañón propuso en 1934 que Francisco pudo sufrir cretinismo e ictiosis, una enfermedad que da a la piel aspecto de escamas. La travesía a nado no tiene explicación posible.
+P: Se han encontrado partidas de la familia en los archivos parroquiales. El joven quizá existió; el viaje es otra cosa.
+# romasanta|Romasanta, el hombre lobo de Allariz|criaturas|doc|1852|1852-1853|Allariz|Ourense|42.1910,-7.8010,m|Manuel Blanco Romasanta|licantropía,juicio,galicia,sensible|
+H: Confesó trece asesinatos y se defendió ante el juez diciendo que se convertía en lobo.
+C: Manuel Blanco era un vendedor ambulante que acompañaba a mujeres y niños hacia una vida mejor en Santander. Nunca llegaban. Se le conocía como «el hombre del unto», porque se decía que vendía la grasa de sus víctimas. Declaró que una maldición lo transformaba en lobo.
+S: El proceso, la «Causa contra el hombre lobo», se conserva en el Archivo del Reino de Galicia. Los médicos concluyeron que no estaba loco y fue condenado a garrote por nueve muertes. Isabel II conmutó la pena después de que un supuesto hipnotizador francés pidiera estudiarlo. Murió en prisión en Ceuta en 1863.
+P: Hoy se discute si padecía licantropía clínica o si se inventó el lobo para salvar el cuello.
+# mari|Mari, la dama de Anboto|criaturas|ley|1000|Mitología vasca|Abadiño|Vizcaya|43.0920,-2.6000,e|Mari (diosa)|diosa,montaña,cueva,euskadi|
+H: Cuando la cumbre se cubre de nubes, es que ella está en casa.
+C: Mari vive en las cuevas más altas y cambia de residencia cada pocos años: Anboto, Txindoki, Aketegi. Cruza el cielo como una hoz de fuego, decide las tormentas y castiga la mentira. Quien entra en su cueva debe salir igual que entró, sin darle la espalda.
+S: Los relatos los reunió sobre todo José Miguel de Barandiaran en el siglo XX. Suele presentarse como una diosa anterior al cristianismo, aunque esa antigüedad es una interpretación: los textos que conservamos son mucho más recientes. En la cara este de Anboto hay una cavidad llamada Mariren Koba.
+P: ¿Diosa prehistórica o personaje de cuento crecido con los siglos? Los especialistas no se ponen de acuerdo.
+# basajaun|Basajaun, el señor del bosque|criaturas|ley|1000|Mitología vasca|Orbaitzeta|Navarra|42.9900,-1.1900,z|Basajaun|gigante,bosque,navarra|
+H: Grita en la montaña cuando se acerca la tormenta, para que los pastores recojan el rebaño.
+C: Es enorme, peludo y fuerte, con una melena que le llega a las rodillas. Vive en lo más hondo del bosque, protege a las ovejas y conoce secretos que los humanos le robaron con astucia: la siembra del trigo, la sierra, la soldadura.
+S: Pertenece a la familia europea de los hombres salvajes. A veces se lee que es un recuerdo de los neandertales, una idea bonita sin ninguna prueba: ninguna tradición oral conocida puede seguirse durante cuarenta mil años.
+P: El bosque de Irati es un buen sitio para entender por qué alguien necesitó imaginarlo.
+# tartalo|Tartalo, el cíclope de Zegama|criaturas|ley|1000|Mitología vasca|Zegama|Guipúzcoa|42.9750,-2.2900,z|Ojáncanu|cíclope,cueva,anillo|
+H: Un gigante de un solo ojo, dos hermanos y un anillo que grita «¡Aquí estoy!».
+C: Tartalo encerró a dos hermanos en su cueva y se comió a uno. El otro le quemó el ojo con el asador y escapó cubierto con una piel de oveja. El gigante le lanzó un anillo mágico que delataba dónde estaba, y el joven se cortó el dedo para librarse.
+S: El argumento es el de Ulises y Polifemo, un cuento conocido de Irlanda al Cáucaso. Los folcloristas lo han estudiado como ejemplo de relato que viaja durante milenios. La variante del anillo parlante aparece también en otros países.
+P: ¿Llegó por los libros de la Odisea o bebe de la misma fuente que Homero?
+# ojancanu|El ojáncanu|criaturas|ley|1000|Mitología cántabra|Cabuérniga|Cantabria|43.2200,-4.3000,z|Ojáncanu|cíclope,gigante,cantabria|
+H: Tiene un solo ojo y un único punto débil: un pelo blanco escondido en la barba roja.
+C: Derriba puentes, seca fuentes y arranca árboles por maldad. Diez dedos en cada mano, dos filas de dientes. Teme a las lechuzas y a los sapos voladores. Si alguien le arranca el pelo blanco, muere.
+S: Lo que sabemos procede de escritores costumbristas como Manuel Llano, que publicó en los años veinte y treinta y dio forma literaria a lo que oía. Es difícil separar la tradición de su pluma. Su contrapunto bueno es la anjana, el hada de los montes.
+P: Extremadura tiene un pariente cercano: el jáncanu.
+# anjana|Las anjanas|criaturas|ley|1900|Mitología cántabra|Reocín|Cantabria|43.3600,-4.0900,z|Anjana|hada,agua,cantabria|
+H: Hadas de medio metro que premian a quien ayuda y castigan a quien miente.
+C: Visten túnica blanca y capa azul, llevan un báculo que brilla y curan a los animales heridos. En la noche de Reyes, cada cuatro años, dejan regalos a los niños pobres.
+S: El personaje se conoce por la obra de Manuel Llano, que decía haber oído los cuentos a pastores de los valles de Cabuérniga y alrededores. Se relaciona por el nombre con las xanas asturianas y con la diosa Diana, una etimología muy repetida.
+P: ¿Cuánto hay de tradición y cuánto de Llano? Es una pregunta abierta entre los estudiosos del folclore cántabro.
+# cuelebre|El cuélebre|criaturas|ley|1000|Mitología asturiana|Llanes|Asturias|43.4200,-4.7600,z|Cuélebre|dragón,cueva,tesoro,asturias|
+H: Una serpiente con alas que vigila tesoros y crece hasta que no cabe en la cueva.
+C: Guarda a las xanas cautivas y se come el ganado. Las escamas viejas son tan duras que solo se le puede herir en la garganta, o engañándolo con un pan lleno de alfileres o una piedra al rojo. Cuando envejece se va al mar, donde sigue cuidando riquezas.
+S: Es la versión del dragón en Asturias, León y Cantabria. En la noche de San Juan pierde poder, y entonces se puede rescatar a la doncella, un motivo compartido con otras culturas europeas. Los bestiarios y los sermones medievales ayudaron a darle forma.
+P: Muchas cuevas de la costa oriental asturiana tienen su propio cuélebre.
+# xana|Las xanas|criaturas|ley|1000|Mitología asturiana|Santo Adriano|Asturias|43.2780,-5.9830,e|Xana|hada,agua,san juan,asturias|
+H: Se peinan junto a la fuente con peines de oro. No aceptes el peine si piensas mirar el reloj.
+C: Viven en fuentes, cuevas y desfiladeros. Hilan madejas de oro, y a veces cambian a sus hijos por los de los humanos para que los críen. En San Juan salen a bailar y es posible desencantarlas.
+S: Los topónimos con «xana» son abundantes en Asturias y León. Suele derivarse el nombre de la diosa romana Diana. Las historias de niños cambiados servían en toda Europa para explicar enfermedades infantiles que nadie entendía.
+P: El desfiladero de las Xanas es hoy una ruta de senderismo muy transitada. Los peines los pone cada cual.
+# nuberu|El nuberu|criaturas|ley|1000|Mitología asturiana y cántabra|Caso|Asturias|43.1800,-5.3300,z|Nuberu (mitología)|tormenta,montaña,asturias|
+H: Viaja montado en las nubes y descarga el granizo sobre quien le cae mal.
+C: Es feo, moreno, viste pieles y un gran sombrero. Un campesino que le dio posada fue recibido años después en su ciudad de Egipto y devuelto a casa a lomos de una nube, justo a tiempo de impedir que su mujer se casara con otro.
+S: La creencia en conductores de tormentas está documentada desde la Edad Media: el arzobispo Agobardo de Lyon la criticaba ya en el siglo IX. En los pueblos se tocaban las campanas «a nublo» para alejarlo.
+P: ¿Por qué Egipto? Es uno de los detalles más raros y repetidos del cuento.
+# trasgu|El trasgu|criaturas|ley|1500|Tradición oral|Villaviciosa|Asturias|43.4800,-5.4300,z|Trasgo|duende,casa,asturias|
+H: La familia se muda para librarse de él, y él aparece en el carro con el candil olvidado.
+C: Pequeño, con gorro rojo y un agujero en la mano izquierda. De noche desordena la cocina, o la ordena si está de buenas. Para echarlo hay que mandarle algo imposible: blanquear una piel de carnero negro, traer un cesto de agua del mar o recoger grano, que se le cae por la mano agujereada.
+S: El cuento del duende que se muda con la familia existe en Dinamarca, Inglaterra y Polonia con los mismos detalles. El teatro español del Siglo de Oro está lleno de duendes, y había gente que pleiteaba por casas alquiladas con ruidos.
+P: ¿Cuántos trasgos eran ratones, vigas que crujen o vecinos con ganas de bajar el precio?
+# dip|El dip de Pratdip|criaturas|ley|1600|Desde el siglo XVII en retablos|Pratdip|Tarragona|41.0510,0.8710,m|Dip (mitología)|vampiro,perro,cataluña|
+H: Un pueblo lleva en su escudo un perro vampiro cojo.
+C: Los dips salían de noche y chupaban la sangre del ganado y de los borrachos que volvían tarde. Eran negros, peludos y cojos, como toda criatura del diablo.
+S: El animal aparece en el escudo local y en un retablo de los siglos XVI-XVII. La lectura vampírica se popularizó con la novela «Les històries naturals» (1960) de Joan Perucho. Antes de esa fecha no hay pruebas firmes de que la leyenda se contara así.
+P: ¿Fue el perro el que dio nombre al pueblo, o el nombre del pueblo el que creó al perro?
+# pesanta|La pesanta|criaturas|exp|1700|Tradición catalana|La Garrotxa|Girona|42.1820,2.4900,z|Pesanta|perro,sueño,cataluña|
+H: Despiertas, no puedes moverte y algo pesa sobre tu pecho.
+C: Un perro negro enorme, con patas de hierro agujereadas, atraviesa las paredes de noche y se sienta sobre los dormidos hasta que casi no respiran.
+S: La descripción coincide con la parálisis del sueño: al despertar en fase REM, el cuerpo sigue inmóvil y el cerebro añade una presencia y una opresión. Hay personajes iguales en muchas culturas, y la palabra inglesa nightmare nombra a uno de ellos.
+P: Explicado el mecanismo, queda lo fascinante: gente de todo el mundo «ve» casi lo mismo.
+# muladona|La muladona|criaturas|ley|1800|Tradición catalana|Beceite|Teruel|40.8300,0.1800,z|Muladona|mula,maldición,els ports|
+H: Mujer por delante y mula por detrás, condenada por reírse de lo sagrado.
+C: Una muchacha irreverente fue maldecida y quedó convertida en un ser mitad mujer y mitad mula. Relinchaba en los barrancos de noche y espantaba a las recuas, que se despeñaban.
+S: Es un relato de advertencia con moraleja para las chicas que se saltaban las normas. El entorno de Els Ports, con caminos de herradura muy peligrosos, daba motivos reales para temer un susto nocturno.
+P: Brasil tiene su «mula sem cabeça», una mujer castigada con una transformación parecida.
+# cocollona|La cocollona del Onyar|criaturas|ley|1800|Leyenda de origen incierto|Girona|Girona|41.9870,2.8240,e|Cocollona|girona,monja,río|
+H: Una monja encerrada se convierte en cocodrilo. Con alas de mariposa.
+C: Las monjas de un convento de Girona encerraron a una compañera que les reprochaba su vida relajada. En la mazmorra húmeda le salieron escamas, y por su pureza, también unas alas de mariposa. Murió, y en noches de luna llena nada como un fantasma por el Onyar.
+S: Su origen es dudoso: no hay testimonios antiguos seguros, y se sospecha que es una creación moderna. Aun así tiene ya vida propia en cuentos, esculturas y visitas guiadas.
+P: ¿Puede una leyenda inventada hace poco convertirse en tradición? Girona demuestra que sí.
+# conde-arnau|El conde Arnau|criaturas|ley|1500|Balada documentada desde la Edad Moderna|Gombrèn|Girona|42.2490,2.0920,e|Conde Arnau|conde,caballo,condenado,cataluña|
+H: Cabalga por toda la eternidad con fuego en los ojos, por no pagar a sus trabajadores.
+C: Arnau se entendía con la abadesa de Sant Joan y engañó a los obreros que le construyeron una escalera. Tras morir vuelve a hablar con su viuda, en una canción escalofriante: le pide la mano, y ella le contesta que la quemaría.
+S: La balada es una de las piezas mayores del folclore catalán, y Joan Maragall la convirtió en poema. Mezcla un personaje de la nobleza local, los señores de Mataplana, con un episodio de 1017: la expulsión de las monjas de Sant Joan de les Abadesses.
+P: El castillo de Mataplana está excavado y se puede visitar. El caballo, solo de oído.
+# estruch|El conde Estruch|criaturas|fra|1991|Leyenda ambientada en 1173|Llers|Girona|42.2950,2.9120,m|Conde Estruch|vampiro,novela,cataluña|
+H: El «primer vampiro de Europa» era catalán. Y salió de una novela de 1991.
+C: Guifred Estruch, héroe de guerra, murió envenenado en el castillo de Llers hacia 1173. Volvió de la tumba rejuvenecido, bebía la sangre de los vecinos y dejaba embarazadas a las mujeres. Lo destruyó una monja, o un ermitaño judío, según quién lo cuente.
+S: El personaje procede de «Estruch», novela del cineasta y escritor Salvador Sáinz publicada en 1991. Desde entonces se repite en internet y en libros como si fuera una leyenda medieval. Llers sí tenía fama antigua de pueblo de brujas.
+P: ¿Usó Sáinz alguna tradición previa? Nadie ha presentado un texto anterior a la novela.
+# brujas-llers|Llers, pueblo de brujas|brujeria|ley|1924|Tradición recogida en 1924|Llers|Girona|42.2972,2.9133,m|Llers|dalí,poesía,cataluña|
+H: Un poeta reunió a las brujas del pueblo y un desconocido Salvador Dalí las dibujó.
+C: En el Ampurdán se decía que las brujas de Llers volaban con la tramontana, malograban las cosechas y se convertían en gatos. Cada casa vieja del pueblo tenía la suya.
+S: En 1924, Carles Fages de Climent publicó «Les bruixes de Llers», ilustrado por un Dalí de veinte años. En 1939, el ejército republicano en retirada voló el polvorín instalado en el castillo y destruyó casi todo el casco antiguo.
+P: Se perdieron las casas de las brujas, así que hoy la leyenda vive sobre todo en el libro.
+# lagarto-jaen|El lagarto de la Malena|criaturas|ley|1600|Documentada desde el siglo XVII|Jaén|Jaén|37.7720,-3.7960,e|Lagarto de la Malena|dragón,jaén,agua|
+H: Lo mataron haciéndole tragar un cordero relleno de yesca. Todavía se dice «así revientes».
+C: Un lagarto monstruoso vivía en el manantial de la Magdalena y devoraba a quien iba a por agua. Un preso ofreció matarlo a cambio de su libertad: lo atrajo con panes y le dio a comer una piel llena de pólvora. Otras versiones hablan de un pastor o de un caballero vestido de espejos.
+S: Comparte estructura con muchos mitos en los que un dragón guarda el agua de una ciudad. El raudal de la Magdalena abasteció Jaén desde la Antigüedad. En 2009 se incluyó en una lista de tesoros del patrimonio inmaterial de España promovida por una organización cultural.
+P: ¿Fue el lagarto una forma de contar las crecidas y el peligro del manantial?
+# coco|El Coco y el Sacamantecas|criaturas|ley|1500|Desde el siglo XV en textos|Toledo|Toledo|39.8570,-4.0240,z|Coco (folclore)|infancia,miedo,nana|
+H: No tiene forma. Por eso da tanto miedo.
+C: Se lleva a los niños que duermen poco. Goya lo pintó en «Que viene el Coco» como un bulto con capucha. Con él trabajan otros asustaniños: el hombre del saco, el sacamantecas, la mano negra, el tío Camuñas.
+S: Aparece en textos españoles y portugueses desde finales de la Edad Media, y Cervantes lo cita. Los marineros portugueses llamaron coco al fruto por su «cara» de tres agujeros. García Lorca le dedicó parte de una conferencia sobre las nanas.
+P: El hombre del saco dejó de ser un cuento en 1910: ver la ficha del crimen de Gádor.
+# guayota|Guayota, el demonio del Teide|criaturas|ley|1492|Mitología guanche|La Orotava|Santa Cruz de Tenerife|28.2724,-16.6425,e|Guayota|volcán,guanche,canarias|
+H: Dentro del volcán hay un ser maligno, y el volcán es la puerta de su casa.
+C: Guayota vivía en Echeyde, el Teide. Según la versión más popular, raptó al dios del sol, Magec, y los guanches pidieron ayuda a Achamán, que lo encerró y taponó el cráter con el pan de azúcar.
+S: Las crónicas de los siglos XVI y XVII sí mencionan a Guayota y el infierno en el Teide. El combate con Achamán es una elaboración literaria moderna, sin base en esas fuentes. En cuevas volcánicas se han hallado vasijas que podrían ser ofrendas.
+P: Buena parte de la mitología guanche que circula se ha escrito en el siglo XX. Distinguirla exige volver a las crónicas.
+# tibicenas|Las tibicenas|criaturas|ley|1490|Creencia de los antiguos canarios|Tejeda|Las Palmas|27.9950,-15.6150,z|Tibicenas|perro,canarias,cueva|
+H: Perros lanudos y enormes que salen de noche de los barrancos.
+C: Los antiguos canarios temían a unos demonios con forma de perro grande y pelo largo que vivían en cuevas hondas y atacaban a hombres y ganado.
+S: Las crónicas de la conquista y los primeros historiadores de las islas recogen la palabra y la descripción. Los perros existían en las islas antes de los europeos, tal y como muestra la arqueología. También en Tenerife se citan seres similares con otro nombre.
+P: No sabemos cuánto tradujeron los cronistas a su propio demonio cristiano lo que oyeron.
+# garoe|El Garoé, el árbol que daba agua|criaturas|exp|1610|Hasta 1610|Valverde|Santa Cruz de Tenerife|27.7960,-17.9440,e|Garoé|árbol,agua,el hierro,canarias|
+H: Un solo árbol daba de beber a una isla entera sin ríos.
+C: Los bimbaches de El Hierro recogían el agua que caía de sus hojas y la guardaban en albercas. Según la leyenda, taparon el árbol para ocultárselo a los castellanos y una joven enamorada, Agarfa, reveló el secreto.
+S: Era un tilo canario. Sus hojas atrapaban las gotas de niebla del mar de nubes, un fenómeno real que hoy se llama precipitación horizontal y se estudia con captanieblas. Un huracán lo derribó en 1610. En 1949 se plantó otro en el mismo sitio.
+P: Resuelto el prodigio, sigue siendo uno de los lugares más emocionantes de Canarias.
+# serrana|La Serrana de la Vera|criaturas|ley|1550|Romance del siglo XVI|Garganta la Olla|Cáceres|40.1110,-5.7770,m|La Serrana de la Vera|bandolera,romance,extremadura|
+H: Llevaba a los hombres a su cueva, los emborrachaba y al amanecer había un muerto más.
+C: Isabel de Carvajal, engañada por un sobrino del obispo de Plasencia, se echó al monte. Atraía a los caminantes, dormía con ellos y los mataba. Uno logró escapar mientras ella dormía y la delató.
+S: El romance se canta en media España, y Lope de Vega y Vélez de Guevara lo llevaron al teatro. Se discute si hubo una bandolera real o si es un ser mítico, señora de los animales, que con el tiempo se vistió de noble deshonrada. Julio Caro Baroja defendió el origen mítico.
+P: En Garganta la Olla enseñan su estatua y su supuesta casa.
+# san-borondon|San Borondón, la isla que aparece|criaturas|exp|1721|Siglos XV-XVIII|El Paso|Santa Cruz de Tenerife|28.6500,-18.3500,z|Isla de San Borondón|isla,mar,espejismo,canarias|
+H: Enviaron cuatro expediciones oficiales a buscar una isla que se veía desde la costa.
+C: La octava isla canaria surge al oeste de La Palma y se borra cuando alguien se acerca. Los navegantes contaban que habían desembarcado y visto huellas de gigante. El nombre viene de san Brandán, el monje irlandés que dijo misa sobre el lomo de una ballena.
+S: Figuró en mapas durante siglos y hubo expediciones, la última en 1721. Los testigos no mentían: capas de aire a distinta temperatura desvían la luz y pueden mostrar islas o nubes donde no las hay. En 1958, el diario ABC publicó una supuesta fotografía.
+P: En los tratados sobre la conquista llegó a repartirse por si aparecía.
+# gigante-altzo|El gigante de Altzo|criaturas|doc|1818|1818-1861|Altzo|Guipúzcoa|43.1000,-2.0880,m|Miguel Joaquín Eleicegui|gigante,feria,cuerpo robado|
+H: Medía 2,27 metros y seguía creciendo. Durante siglo y medio, además, su cadáver figuró como robado.
+C: Miguel Joaquín Eleizegi empezó a crecer sin freno a los veinte años. Recorrió Europa exhibiéndose ante reyes. Se cuenta que, al morir, su cuerpo desapareció del cementerio de Altzo.
+S: Es un caso bien documentado de gigantismo, causado por exceso de hormona del crecimiento. En 2020 un equipo de la sociedad Aranzadi halló en el cementerio de Altzo unos huesos de gran tamaño que se han atribuido a él. Su vida inspiró la película «Handia» (2017).
+P: Durante siglo y medio se dio por seguro el robo del cadáver. Los huesos estaban en su pueblo.
+# gigante-extremeno|El gigante extremeño|criaturas|doc|1875|1849-1875|Puebla de Alcocer|Badajoz|38.9850,-5.2560,m|Agustín Luengo Capilla|gigante,museo,cuerpo|
+H: Un médico le pagó por adelantado su propio cadáver, a plazos.
+C: Agustín Luengo medía 2,35 metros. El doctor González Velasco le compró el cuerpo en vida a cambio de una renta diaria. Agustín murió con 26 años, y el médico se quedó con el esqueleto y mandó hacer un vaciado.
+S: Alfonso XII lo recibió y le regaló unas botas, una de las cuales se enseña en su pueblo. Los restos y el molde estuvieron en el Museo Nacional de Antropología de Madrid, fundado por González Velasco en 1875.
+P: El trato económico se repite en todas las versiones, aunque sus términos exactos son difíciles de probar.
+# negro-banyoles|El hombre disecado de Banyoles|historia|doc|1830|1830-2000|Banyoles|Girona|42.1190,2.7660,e|Molawa VIII|museo,colonialismo,sensible|
+H: Un museo español exhibió a una persona disecada hasta 1997.
+C: Durante décadas, los escolares visitaban el Museo Darder para ver al «negro de Bañolas» con su lanza y su escudo. Muchos vecinos lo consideraban parte del pueblo y se manifestaron para que se quedara.
+S: Los hermanos Verreaux robaron el cadáver de una tumba en el sur de África hacia 1830 y lo disecaron. En 1991, el médico Alphonse Arcelin denunció la exhibición, y varios países africanos y la ONU intervinieron. Los restos se enterraron en Gaborone, Botsuana, en octubre de 2000. Hoy se le identifica con el nombre de Molawa.
+P: No era bosquimano ni de Botsuana. Las investigaciones más recientes lo identifican como Molawa VIII, líder de una comunidad de la actual Sudáfrica, así que probablemente está enterrado en el país equivocado.
+# monstrua|Eugenia Martínez Vallejo|criaturas|exp|1680|1674-1699|Merindad de Montija|Burgos|43.0600,-3.5000,m|Eugenia Martínez Vallejo|corte,carlos ii,prado,cuadro|
+H: Carlos II la mandó pintar dos veces: vestida y desnuda.
+C: La llamaban «la Monstrua». Con seis años pesaba ya cerca de setenta kilos y la llevaron a palacio como una maravilla de la naturaleza. Se imprimieron hojas con su retrato.
+S: Juan Carreño de Miranda la retrató hacia 1680, y los dos cuadros están en el Prado. Los médicos han propuesto que sufría un síndrome de Prader-Willi, una enfermedad genética, o un trastorno endocrino. Murió con unos 25 años.
+P: El diagnóstico a partir de un cuadro siempre es provisional.
+# gonsalvus|Petrus Gonsalvus, el hombre salvaje|criaturas|exp|1547|1537-1618|Santa Cruz de Tenerife|Santa Cruz de Tenerife|28.4680,-16.2540,z|Petrus Gonsalvus|canarias,corte,hipertricosis|
+H: Nació en Tenerife cubierto de pelo, lo regalaron a un rey y acabó hablando latín.
+C: Con diez años lo enviaron a la corte de Enrique II de Francia, donde esperaban a un salvaje. El rey le dio educación y lo casó con una dama, Catherine. Se dice que su historia inspiró «La bella y la bestia».
+S: Padecía hipertricosis congénita y varios de sus hijos la heredaron. Los retratos de la familia se conservan en el castillo de Ambras, en Austria, y por eso también se la llama síndrome de Ambras. La relación con el cuento es una hipótesis.
+P: A sus hijos con pelo los regalaron a nobles como curiosidades. ¿Quién era el salvaje?
+# olentzero|Olentzero|criaturas|ley|1500|Tradición navideña|Lesaka|Navarra|43.2470,-1.7040,m|Olentzero|navidad,carbonero,navarra|
+H: Antes de traer regalos, bajaba por la chimenea con una hoz.
+C: Un carbonero gordo y borrachín baja del monte en Nochebuena para anunciar la Navidad. En versiones viejas es el último de los gentiles, los gigantes paganos, que vio una luz en el cielo y entendió que su mundo se acababa.
+S: La palabra se documenta en el siglo XVI como nombre de la propia época navideña. La costumbre se conservó en la comarca de Bidasoa, con Lesaka como uno de sus focos, y desde mediados del siglo XX se extendió como personaje que reparte juguetes.
+P: ¿Cuánto queda del gigante pagano en el carbonero bonachón que reparte juguetes?
+# tarasca|La Tarasca de Granada|criaturas|ley|1500|Corpus Christi|Granada|Granada|37.1760,-3.5990,m|Tarasca (criatura mitológica)|dragón,corpus,fiesta|
+H: Un dragón pasea por la ciudad con un maniquí encima que dicta la moda del verano.
+C: Santa Marta amansó con agua bendita a un monstruo que aterrorizaba Tarascón, en Provenza. En España, su figura salió en las procesiones del Corpus para representar el pecado derrotado, entre gigantes y cabezudos.
+S: Fue habitual en Sevilla, Madrid, Toledo y otras ciudades hasta que Carlos III prohibió danzas y gigantones en el Corpus en 1780. Granada la mantiene viva y su salida es uno de los momentos esperados de la feria.
+P: ¿Por qué lo que más gente atraía de una procesión sagrada era el monstruo?
+# drac-na-coca|El drac de na Coca|criaturas|exp|1776|1776|Palma|Baleares|39.5680,2.6490,e||dragón,cocodrilo,mallorca|https://mallorcaglobalmag.es/drac-na-coca-parc-de-la-mar/=Mallorca Global: la leyenda del drac
+H: El dragón de Palma existe, está disecado y es un cocodrilo.
+C: Un monstruo salía de las cloacas de la ciudad vieja y se decía que se comía a los niños. El capitán Bartomeu Coch se lo encontró una noche mientras cortejaba a su novia, na Coca, y lo mató con la espada.
+S: El animal momificado se conserva en Palma y se trata de un cocodrilo de pequeño tamaño. La explicación más aceptada es que llegó en un barco y escapó en el puerto.
+P: Es el raro caso de leyenda de dragón con el dragón en una vitrina.

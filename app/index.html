@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Atlas del misterio en España</title>
+<meta name="description" content="Casos, leyendas, crímenes y enigmas de España sobre el mapa. Qué se cuenta, qué se sabe y qué sigue abierto.">
+<meta name="theme-color" content="#020617">
+<meta property="og:title" content="Atlas del misterio en España">
+<meta property="og:description" content="Qué se cuenta, qué se sabe y qué sigue abierto.">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/icono-192.png">
+<link rel="stylesheet" href="/lib/leaflet/leaflet.css">
+<link rel="stylesheet" href="/lib/markercluster/MarkerCluster.css">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<a class="salto" href="#panel">Ir al contenido</a>
+<div id="mapa" aria-label="Mapa de casos"></div>
+
+<header id="barra">
+  <button id="marca" type="button" aria-label="Atlas del misterio, inicio"><img src="/icons/icono.svg" alt="" width="34" height="34"><span>Atlas del<br><b>misterio</b></span></button>
+  <label class="buscar"><svg class="ic"><use href="/icons/sprite.svg#search"/></svg><input id="q" type="search" placeholder="Busca un caso, un pueblo, un ser…" autocomplete="off" aria-label="Buscar"></label>
+  <button id="b-filtros" class="bot" type="button" aria-expanded="false" aria-controls="filtros"><svg class="ic"><use href="/icons/sprite.svg#sliders-horizontal"/></svg><span class="solo-pc">Filtros</span><b id="n-filtros" hidden></b></button>
+</header>
+
+<nav id="nav" aria-label="Secciones">
+  <a href="#/" data-v="mapa"><svg class="ic"><use href="/icons/sprite.svg#map"/></svg>Mapa</a>
+  <a href="#/casos" data-v="casos"><svg class="ic"><use href="/icons/sprite.svg#list"/></svg>Casos</a>
+  <a href="#/rutas" data-v="rutas"><svg class="ic"><use href="/icons/sprite.svg#signpost"/></svg>Rutas</a>
+  <a href="#/tiempo" data-v="tiempo"><svg class="ic"><use href="/icons/sprite.svg#clock"/></svg>Tiempo</a>
+  <a href="#/jugar" data-v="jugar"><svg class="ic"><use href="/icons/sprite.svg#dices"/></svg>Jugar</a>
+  <a href="#/cuaderno" data-v="cuaderno"><svg class="ic"><use href="/icons/sprite.svg#notebook-pen"/></svg>Cuaderno</a>
+</nav>
+
+<div id="flotantes">
+  <button type="button" id="b-azar" title="Sorpréndeme" aria-label="Sorpréndeme con un caso"><svg class="ic"><use href="/icons/sprite.svg#shuffle"/></svg></button>
+  <button type="button" id="b-cerca" title="Cerca de mí" aria-label="Casos cerca de mí"><svg class="ic"><use href="/icons/sprite.svg#locate-fixed"/></svg></button>
+  <button type="button" id="b-capas" title="Mapa de fondo" aria-label="Cambiar el mapa de fondo" aria-expanded="false"><svg class="ic"><use href="/icons/sprite.svg#layers"/></svg></button>
+  <div id="capas" hidden></div>
+  <button type="button" class="isla" data-z="peninsula" title="Península">PEN</button>
+  <button type="button" class="isla" data-z="canarias" title="Canarias">CAN</button>
+  <button type="button" class="isla" data-z="baleares" title="Baleares">BAL</button>
+</div>
+
+<div id="filtros" role="dialog" aria-label="Filtros" hidden></div>
+
+<main id="panel" tabindex="-1">
+  <button id="asa" type="button" aria-label="Ampliar o reducir el panel"><i></i></button>
+  <div id="contenido" aria-live="polite"><p class="cargando">Abriendo los expedientes…</p></div>
+</main>
+
+<div id="visor" role="dialog" aria-label="Imagen ampliada" hidden></div>
+<div id="aviso" role="status"></div>
+<script src="/lib/leaflet/leaflet.js"></script>
+<script src="/lib/markercluster/leaflet.markercluster.js"></script>
+<script type="module" src="/js/main.js"></script>
+</body>
+</html>

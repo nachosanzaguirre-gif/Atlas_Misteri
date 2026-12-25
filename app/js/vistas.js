@@ -1,0 +1,118 @@
+// Portada, listado, rutas, línea del tiempo, cuaderno y noche de historias.
+import { CATS, VERS, EPOCAS, casos, rutas, porId, cuaderno, guardar, importar, filtro, filtrar, nFiltros, casoDelDia, esc, ic, ver, foto, propia, fila, mini, km, num, barajar, aviso } from "./datos.js";
+import { trazar, posicion } from "./mapa.js";
+import { leer, callar } from "./ficha.js";
+
+export function portada(r) {
+  const d = casoDelDia(), n = {}; casos.forEach((c) => { n[c.c] = (n[c.c] || 0) + 1; });
+  const abiertos = casos.filter((c) => c.v === "abi").length;
+  r.innerHTML = `<div class="portada-v">
+  <a class="dia" href="#/caso/${d.id}"><img data-f="${propia(d)}" src="${esc(foto(d.i[0], 500))}" alt=""><span class="velo"></span><span class="t"><small class="mono">EXPEDIENTE DEL DÍA</small><b>${esc(d.t)}</b><i>${esc(d.H)}</i></span></a>
+  <div class="cifras"><div><b class="mono">${casos.length}</b>casos</div><div><b class="mono">${abiertos}</b>sin resolver</div><div><b class="mono">${Object.keys(cuaderno.leido).filter((i) => porId.has(i)).length}</b>leídos por ti</div></div>
+  <div class="atajos"><a href="#/noche">${ic("moon-star")}<b>Noche de historias</b><small>Cinco relatos en voz alta</small></a><a href="#/jugar">${ic("dices")}<b>Ponte a prueba</b><small>Tres juegos</small></a></div>
+  <h2>Elige tu misterio</h2>
+  <div class="cats">${Object.entries(CATS).map(([k, [t, i]]) => `<button type="button" data-cat="${k}">${ic(i)}<span>${t}</span><i class="mono">${n[k] || 0}</i></button>`).join("")}</div>
+  <h2>Cómo leer el mapa</h2><p class="pie">El color de cada punto dice cuánto se sabe. Toca uno para ver solo esos casos.</p>
+  <div class="leyenda">${Object.entries(VERS).map(([k, [t, cl, d2]]) => `<button type="button" data-ver="${k}"><span class="ver ${cl}">${t}</span><small>${d2}</small></button>`).join("")}</div>
+  <details class="acerca"><summary>Sobre este atlas</summary>
+  <p>Cada ficha separa lo que se cuenta de lo que se sabe. Los textos son propios y se han contrastado con los artículos y documentos enlazados. Si una cifra no aparece en el artículo de Wikipedia enlazado, la ficha lo avisa.</p>
+  <p>La colección crece por tandas y no está cerrada. Se han dejado fuera los crímenes recientes con víctimas a las que este formato haría daño.</p>
+  <p>Imágenes de Wikimedia Commons, con autor y licencia en cada una. Mapas del Instituto Geográfico Nacional (CC BY 4.0) y de OpenStreetMap. Iconos de Lucide.</p>
+  <p>Tus notas, sellos y puntuaciones se quedan en este dispositivo.</p></details></div>`;
+}
+
+let tope = 40;
+export function listado(r, mantener) {
+  if (!mantener) tope = 40;
+  const l = filtrar(), nf = nFiltros();
+  r.innerHTML = `<h1>${nf || filtro.q ? `${l.length} ${l.length === 1 ? "caso" : "casos"}` : "Todos los casos"}</h1>
+  <div class="chips-activos">${[...filtro.c].map((k) => `<button type="button" class="chip" data-quita="c:${k}">${CATS[k][0]}${ic("x")}</button>`).join("")}${[...filtro.v].map((k) => `<button type="button" class="chip" data-quita="v:${k}">${VERS[k][0]}${ic("x")}</button>`).join("")}${nf || filtro.q ? `<button type="button" class="chip" data-quita="todo">Quitar filtros</button>` : ""}</div>
+  ${l.length ? `<div class="rejilla">${l.slice(0, tope).map((c) => `<a class="tarjeta" href="#/caso/${c.id}">${mini(c)}<span class="txt">${ver(c.v)}<b>${esc(c.t)}</b><small>${esc(c.m)} · <span class="mono">${esc(c.f)}</span></small></span>${cuaderno.fav[c.id] ? ic("heart", "fav") : ""}</a>`).join("")}</div>` : `<p class="cargando">Nada con esos filtros. Quita alguno o prueba con otra palabra.</p>`}
+  ${l.length > tope ? `<button type="button" class="btn ancho" data-mas>Ver más (${l.length - tope})</button>` : ""}`;
+  const m = r.querySelector("[data-mas]"); if (m) m.onclick = () => { tope += 40; const y = r.parentElement.scrollTop; listado(r, true); r.parentElement.scrollTop = y; };
+}
+
+/* ---- Rutas ---- */
+const largo = (p) => p.reduce((s, c, i) => s + (i ? km(p[i - 1], c) : 0), 0);
+/** Google Maps admite un origen, un destino y hasta 9 paradas intermedias; la ruta más larga tiene 9 paradas en total. */
+const enMaps = (p) => `https://www.google.com/maps/dir/?api=1&origin=${p[0].lat},${p[0].lon}&destination=${p.at(-1).lat},${p.at(-1).lon}${p.length > 2 ? `&waypoints=${p.slice(1, -1).slice(0, 9).map((c) => `${c.lat},${c.lon}`).join("%7C")}` : ""}`;
+export function listaRutas(r) {
+  r.innerHTML = `<h1>Rutas</h1><p class="pie">Recorridos preparados para hacerlos de verdad o desde el sofá.</p>
+  <button type="button" class="btn ancho" id="mi-ruta">${ic("wand-sparkles")}Crear una ruta con mis casos guardados</button>
+  ${rutas.map((x) => { const p = x.p.map((i) => porId.get(i)), h = x.p.filter((i) => cuaderno.visto[i]).length, f = p.find((c) => c.i.length);
+    return `<a class="ruta" href="#/ruta/${x.id}">${f ? `<img data-f src="${propia(f)}" alt="" loading="lazy">` : ""}<span class="velo"></span><span class="t"><b>${ic(x.ic)}${esc(x.t)}</b><small class="mono">${p.length} paradas · ${x.dias}${h ? ` · ${h} hechas` : ""}</small></span></a>`; }).join("")}`;
+  r.querySelector("#mi-ruta").onclick = () => { if (Object.keys(cuaderno.fav).filter((i) => porId.has(i)).length < 2) aviso("Guarda al menos dos casos con el corazón y vuelve."); else location.hash = "#/ruta/mia"; };
+}
+function rutaMia() {
+  // Orden por vecino más próximo, empezando por el caso situado más al oeste
+  let q = Object.keys(cuaderno.fav).map((i) => porId.get(i)).filter(Boolean).sort((a, b) => a.lon - b.lon); const p = [q.shift()];
+  while (q.length) { q.sort((a, b) => km(p.at(-1), a) - km(p.at(-1), b)); p.push(q.shift()); }
+  return { id: "mia", t: "Mi ruta", ic: "heart", dias: "a tu ritmo", d: "Tus casos guardados, ordenados por cercanía.", p: p.map((c) => c.id) };
+}
+export function ruta(r, id) {
+  const x = id === "mia" ? rutaMia() : rutas.find((o) => o.id === id);
+  if (!x || !x.p.length) { location.replace("#/rutas"); return; }
+  const p = x.p.map((i) => porId.get(i));
+  if (p.length < 2) { location.replace("#/rutas"); return; }
+  r.innerHTML = `<a class="volver" href="#/rutas">${ic("chevron-left")}Rutas</a><h1>${esc(x.t)}</h1><p class="gancho">${esc(x.d)}</p>
+  <div class="cifras"><div><b class="mono">${p.length}</b>paradas</div><div><b class="mono">${num(largo(p))}</b>km en línea recta</div><div><b class="mono">${x.dias}</b>orientativo</div></div>
+  <div class="acciones"><button type="button" class="acc" data-ver-ruta>${ic("map")}<span>Ver en el mapa</span></button>${p.length <= 11 ? `<a class="acc" href="${enMaps(p)}" target="_blank" rel="noopener">${ic("navigation")}<span>Abrir en Google Maps</span></a>` : ""}</div>
+  <ol class="paradas">${p.map((c, i) => `<li><i class="mono">${i + 1}</i>${fila(c, i ? ` · <span class="mono">+${num(km(p[i - 1], c))} km</span>` : "")}<label class="hecho"><input type="checkbox" data-visto="${c.id}"${cuaderno.visto[c.id] ? " checked" : ""}> Estuve aquí</label></li>`).join("")}</ol>
+  <p class="pie">Antes de salir, comprueba horarios y accesos. Varias paradas son ruinas o fincas privadas y se ven solo desde fuera.</p>`;
+  const ver2 = () => trazar({ l: [{ p: p.map((c) => [c.lat, c.lon]), n: x.t, c: "ambar" }], m: p.map((c) => [c.lat, c.lon, c.t, c.id]) }, true);
+  ver2();
+  r.querySelector("[data-ver-ruta]").onclick = () => { ver2(); document.dispatchEvent(new CustomEvent("hoja", { detail: "baja" })); };
+  r.onchange = (e) => { const i = e.target.dataset.visto; if (!i) return; if (e.target.checked) cuaderno.visto[i] = Date.now(); else delete cuaderno.visto[i]; guardar(); };
+}
+
+/* ---- Tiempo ---- */
+export function tiempo(r) {
+  const l = filtrar(), g = EPOCAS.map(([t, a, b]) => [t, l.filter((c) => c.y >= a && c.y < b).sort((x, y) => x.y - y.y)]), mx = Math.max(1, ...g.map((x) => x[1].length));
+  r.innerHTML = `<h1>Línea del tiempo</h1><p class="pie">La fecha es la del hecho o, en las leyendas, la época en que se sitúan. Respeta los filtros activos.</p>
+  <div class="histo">${g.map(([t, c], i) => `<button type="button" data-ep="${i}" title="${t}: ${c.length} casos"><i style="height:${Math.round(4 + 76 * c.length / mx)}px"></i><b class="mono">${c.length}</b><small>${t.replace("Siglos ", "").replace("Siglo ", "")}</small></button>`).join("")}</div>
+  ${g.map(([t, c], i) => c.length ? `<section class="epoca" id="ep-${i}"><h2>${t}</h2>${c.map((o) => `<div class="hito"><span class="mono">${esc(o.f)}</span>${fila(o)}</div>`).join("")}</section>` : "").join("")}`;
+  r.querySelector(".histo").onclick = (e) => { const b = e.target.closest("[data-ep]"); if (b) document.getElementById(`ep-${b.dataset.ep}`)?.scrollIntoView({ behavior: "smooth" }); };
+}
+
+/* ---- Cuaderno ---- */
+const NIVELES = [[0, "Curioso"], [10, "Aprendiz de investigador"], [30, "Buscador de rarezas"], [75, "Investigador de campo"], [150, "Archivero de lo oculto"], [260, "Maestro del misterio"]];
+export function cuadernoV(r) {
+  const de = (k) => Object.keys(cuaderno[k]).filter((i) => porId.has(i)).map((i) => porId.get(i)), leidos = de("leido"), vistos = de("visto"), favs = de("fav");
+  const puntos = leidos.length + vistos.length * 3 + Object.values(cuaderno.puntos).reduce((a, b) => a + (+b || 0), 0), nivel = NIVELES.filter((n) => puntos >= n[0]).at(-1), sig = NIVELES.find((n) => n[0] > puntos);
+  const cat = Object.entries(CATS).map(([k, [t, i]]) => { const n = casos.filter((c) => c.c === k).length, h = leidos.filter((c) => c.c === k).length; return [t, i, h, n]; });
+  r.innerHTML = `<h1>Cuaderno de campo</h1>
+  <div class="nivel">${ic("trophy")}<div><small>Tu rango</small><b>${nivel[1]}</b><progress max="${sig ? sig[0] - nivel[0] : 1}" value="${sig ? puntos - nivel[0] : 1}"></progress><small class="mono">${puntos} ${puntos === 1 ? "punto" : "puntos"}${sig ? ` · faltan ${sig[0] - puntos} para «${sig[1]}»` : ""}</small></div></div>
+  <p class="pie">Leer un caso suma 1 punto, visitarlo 3, y los juegos, tu mejor marca.</p>
+  <h2>Sellos por categoría</h2><div class="sellos">${cat.map(([t, i, h, n]) => `<div class="${h === n ? "lleno" : h ? "algo" : ""}">${ic(i)}<b class="mono">${h}/${n}</b><small>${t}</small></div>`).join("")}</div>
+  <h2>Guardados <span class="mono">${favs.length}</span></h2>${favs.map((c) => fila(c)).join("") || `<p class="pie">Toca el corazón de una ficha para guardarla aquí.</p>`}
+  <h2>Lugares visitados <span class="mono">${vistos.length}</span></h2>${vistos.map((c) => fila(c)).join("") || `<p class="pie">Marca «Estuve aquí» cuando pises el sitio.</p>`}
+  ${de("nota").length ? `<h2>Mis notas</h2>${de("nota").map((c) => `${fila(c)}<blockquote>${esc(cuaderno.nota[c.id])}</blockquote>`).join("")}` : ""}
+  <h2>Copia de seguridad</h2><div class="acciones"><button type="button" class="acc" id="exp"><span>Descargar cuaderno</span></button><label class="acc"><span>Recuperar una copia</span><input type="file" id="imp" accept="application/json" hidden></label></div>`;
+  r.querySelector("#exp").onclick = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(cuaderno)], { type: "application/json" })); a.download = "cuaderno-misterio.json"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1e3); };
+  r.querySelector("#imp").onchange = async (e) => { try { importar(await e.target.files[0].text()); aviso("Cuaderno recuperado"); cuadernoV(r); } catch { aviso("Ese archivo no es una copia del cuaderno."); } };
+}
+
+/* ---- Cerca de mí ---- */
+export async function cerca(r) {
+  r.innerHTML = `<h1>Cerca de mí</h1><p class="cargando">Buscando tu posición…</p>`;
+  const p = await posicion(); if (location.hash !== "#/cerca") return;
+  if (!p) { r.innerHTML = `<h1>Cerca de mí</h1><p class="pie">Sin tu ubicación no podemos ordenar los casos. Puedes buscar tu pueblo o tu provincia arriba.</p>`; return; }
+  const l = casos.map((c) => [km(p, c), c]).sort((a, b) => a[0] - b[0]).slice(0, 20);
+  r.innerHTML = `<h1>Cerca de mí</h1><p class="pie">Distancias en línea recta. Tu posición no sale del dispositivo.</p>${l.map(([d, c]) => fila(c, ` · <span class="mono">${num(d)} km</span>`)).join("")}`;
+}
+
+/* ---- Noche de historias ---- */
+export function noche(r) {
+  const l = barajar(casos.filter((c) => !c.s && ["leyendas", "criaturas", "casas", "brujeria", "tesoros"].includes(c.c))).slice(0, 5); let n = 0;
+  document.body.classList.add("de-noche");
+  const pon = (voz) => {
+    callar(); const c = l[n];
+    r.innerHTML = `<div class="noche">${c.i[0] ? `<img data-f="${propia(c)}" src="${esc(foto(c.i[0], 960))}" alt="">` : ""}<div class="n-txt"><small class="mono">HISTORIA ${n + 1} DE ${l.length} · ${esc(c.p)}</small><h1>${esc(c.t)}</h1><p class="gancho">${esc(c.H)}</p><p>${esc(c.C)}</p><details><summary>¿Y qué hay de cierto?</summary><p>${esc(c.S)}</p><a href="#/caso/${c.id}">Abrir el expediente</a></details>
+    <div class="acciones"><button type="button" class="acc${voz ? " on" : ""}" data-v>${ic(voz ? "pause" : "volume-2")}<span>${voz ? "Parar" : "Escuchar"}</span></button><button type="button" class="acc" data-s>${ic(n < l.length - 1 ? "chevron-right" : "shuffle")}<span>${n < l.length - 1 ? "Siguiente" : "Otras cinco"}</span></button><a class="acc" href="#/">${ic("x")}<span>Salir</span></a></div></div></div>`;
+    const sig = () => { if (n < l.length - 1) { n++; pon(true); } else noche(r); };
+    r.querySelector("[data-s]").onclick = () => { if (n < l.length - 1) { n++; pon(voz); } else noche(r); };
+    r.querySelector("[data-v]").onclick = () => pon(!voz);
+    if (voz) leer([c.t + ".", c.H, c.C], () => { if (location.hash === "#/noche" && n < l.length - 1) setTimeout(() => { if (location.hash === "#/noche") sig(); }, 1500); });
+  };
+  pon(false);
+}

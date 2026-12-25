@@ -1,0 +1,38 @@
+# Atlas del misterio en España
+
+Casos, leyendas, crímenes históricos y enigmas de España sobre el mapa. Cada ficha separa **lo que se cuenta** de **lo que se sabe** y lleva un dictamen: documentado, explicado, leyenda, cuestión de fe, en disputa, sin resolver o fraude.
+
+Aplicación estática (HTML, CSS y módulos de JavaScript). No hay compilación ni dependencias que instalar para publicarla.
+
+## Publicar en Vercel
+
+Importa el repositorio en <https://vercel.com/new> y deja las opciones como están. `vercel.json` ya define las rutas. Cada `git push` a la rama principal publica una versión nueva.
+
+## Probar en local
+
+    python scripts/servir.py        # http://localhost:8080
+
+## Añadir casos
+
+1. Escribe la ficha en `fuentes/casos/*.txt`:
+
+       # id|Título|categoría|dictamen|año|fecha|municipio|provincia|lat,lon,precisión|Artículo en es.wikipedia|etiquetas|url=Nombre;url=Nombre
+       H: gancho de una línea
+       C: lo que se cuenta
+       S: lo que se sabe
+       P: preguntas abiertas
+
+   - Dictamen: `doc`, `exp`, `ley`, `fe`, `dis`, `abi`, `fra`. Precisión: `e` exacta, `m` municipio, `z` zona. Años antes de Cristo, en negativo.
+   - La etiqueta `sensible` marca casos con víctimas reales y los saca de los juegos y de la noche de historias.
+2. `python scripts/imagenes.py` busca fotos con licencia libre y avisa de las cifras que no salen en el artículo enlazado. Revisa el resultado a ojo.
+3. `python scripts/miniaturas.py` guarda las miniaturas.
+4. `python scripts/construir.py` valida todo y genera `data/` y `app/caso/`.
+5. Si cambia el código de `app/`, sube el número de `VERSION` en `app/sw.js`.
+
+Las rutas están en `fuentes/rutas.json`, los recorridos sobre el mapa en `fuentes/trazos.json` y los esquemas en `app/js/esquemas.js`.
+
+## Créditos
+
+- Imágenes: Wikimedia Commons. Autor y licencia de cada una, en su ficha y en `fuentes/imagenes.json`. Las miniaturas de `app/fotos/` son versiones reducidas de esas imágenes y conservan su licencia.
+- Mapas: Instituto Geográfico Nacional (CC BY 4.0) y OpenStreetMap (ODbL). Contornos provinciales: [es-atlas](https://github.com/martgnz/es-atlas), con datos del IGN.
+- [Leaflet](https://leafletjs.com), [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster), iconos [Lucide](https://lucide.dev), tipografías Barlow y JetBrains Mono (OFL).

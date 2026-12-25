@@ -1,0 +1,5 @@
+# Solo se publican app/ y data/
+fuentes/
+scripts/
+docs/
+.github/

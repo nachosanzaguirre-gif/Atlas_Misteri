@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+# Vercel
+.vercel/
+# Capturas de prueba grandes y temporales
+docs/capturas/*.tmp.png
+
+# Capturas de las pruebas (se quedan en local)
+docs/capturas/

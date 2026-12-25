@@ -1,0 +1,80 @@
+# astronauta|El astronauta de la catedral|simbolos|exp|1992|1992|Salamanca|Salamanca|40.9608,-5.6660,e|Catedral Nueva de Salamanca|salamanca,escultura,viral|
+H: Un astronauta con botas, casco y tubos en una puerta del siglo XVI. Miles de webs juran que es la prueba.
+C: Los canteros medievales habrían visto a un visitante del futuro o de las estrellas y lo dejaron tallado entre las hojas.
+S: Lo hizo el cantero Miguel Romero en la restauración de 1992, dirigida por Jerónimo García de Quiñones. Es tradición firmar las restauraciones con un motivo de la época. Hay también un dragón que come un helado de tres bolas, un lince, una cigüeña y un cangrejo de río. En 2010 alguien rompió la cara del astronauta y se reparó.
+P: Está en la Puerta de Ramos, a la izquierda y a la altura de los ojos. Buscad el helado.
+# rana-salamanca|La rana de la Universidad|simbolos|dis|1529|Hacia 1529|Salamanca|Salamanca|40.9613,-5.6670,e|Fachada de la Universidad de Salamanca|salamanca,estudiantes,calavera|
+H: Si la encuentras sin ayuda, aprobarás. Unamuno se quejaba de que la gente solo miraba eso.
+C: La rana sobre la calavera trae suerte en los exámenes, asegura una boda en un año y avisa a los estudiantes de los peligros de los burdeles.
+S: Es un animal, quizá un sapo, sobre una calavera, en la pilastra derecha. En la simbología de la época, el sapo se asociaba con la lujuria y la calavera con la muerte. Otra lectura propone que las tres calaveras recuerdan a los hijos muertos de los Reyes Católicos, y que la rana alude al médico que no pudo salvar al príncipe Juan.
+P: No se conserva ningún documento que explique el programa de la fachada.
+# rio-lobos|La ermita templaria de Río Lobos|simbolos|dis|1200|Principios del siglo XIII|Ucero|Soria|41.7517,-3.0683,e|Ermita de San Bartolomé (Comunidad de Herrera de Soria, Nafría de Ucero y Ucero)|templarios,cañón,soria|
+H: En el fondo de un cañón, una ermita a la misma distancia de los dos extremos de España. O eso dicen.
+C: Los templarios la pusieron en un punto mágico, equidistante del cabo de Creus y del de Finisterre. El rosetón dibuja una estrella invertida, y en el solsticio la luz cae sobre una losa.
+S: Es una iglesia de transición del románico al gótico. Se ha identificado con San Juan de Otero, una posesión templaria citada en un documento, aunque la relación no es segura. El pentáculo entrelazado era un motivo cristiano corriente. La equidistancia sale bien según qué puntos exactos elijas.
+P: Enfrente está la Cueva Grande, con grabados prehistóricos. Alguien consideró especial el sitio mucho antes.
+# eunate|Santa María de Eunate|simbolos|dis|1170|Siglo XII|Muruzábal|Navarra|42.6720,-1.7610,e|Iglesia de Santa María de Eunate|templarios,octógono,camino|
+H: Ocho lados desiguales y un claustro que no toca la iglesia, en medio de un campo de cereal.
+C: La levantaron los templarios copiando el Santo Sepulcro. Hay que dar tres vueltas descalzo alrededor para recibir la energía de la tierra. Un maestro gigante labró una portada igual en una noche.
+S: No hay documentos que la relacionen con el Temple. Aparecieron enterramientos con conchas de peregrino y una cofradía la cuidó desde antiguo, así que pudo ser capilla funeraria. Los errores de trazado, vistos con calma, son errores.
+P: ¿Por qué construir algo tan cuidado y tan solo? El nombre se ha traducido como «cien puertas».
+# vera-cruz|La Vera Cruz de Segovia|simbolos|dis|1208|Consagrada en 1208|Segovia|Segovia|40.9556,-4.1326,e|Iglesia de la Vera Cruz (Segovia)|templarios,segovia,cámara|
+H: Doce lados, un edificio dentro de otro y dos cuartos a los que solo se entra con una escalera de mano.
+C: En la cámara central, los caballeros velaban las armas toda la noche ante un trozo de la cruz. Un cadáver velado aquí sufrió el ataque de los grajos, y por eso una maldición los mantiene lejos del tejado.
+S: Una inscripción fecha la consagración en 1208. La historia tradicional la da a los templarios. Los estudios modernos creen que perteneció a la Orden del Santo Sepulcro, y hoy es de la Orden de Malta. El uso de los dos cuartos altos se desconoce.
+P: ¿Escondites, archivos o celdas de penitencia?
+# baudelio|San Baudelio de Berlanga|simbolos|doc|1100|Finales del siglo XI|Caltojar|Soria|41.4183,-2.7903,e|Ermita de San Baudelio de Berlanga|soria,pinturas,camello,expolio|
+H: Por fuera es un cubo. Dentro, una palmera de piedra sostiene el techo y había un camello pintado.
+C: Un ermitaño vivió en la cueva a la que se entra desde la propia iglesia. La columna es el árbol de la vida.
+S: El centro del edificio es un pilar del que salen ocho arcos. Dentro del pilar, arriba, hay una cámara diminuta de uso desconocido. En 1922 un comerciante compró las pinturas a los vecinos. Los tribunales le dieron la razón y se arrancaron. Están en museos de Estados Unidos, y seis volvieron al Prado como depósito a cambio de un ábside.
+P: ¿Qué hacía un elefante y un dromedario en un pueblo de Soria hacia 1100?
+# plomos|Los plomos del Sacromonte|simbolos|fra|1595|1588-1682|Granada|Granada|37.1830,-3.5760,e|Libros plúmbeos|granada,moriscos,falsificación|
+H: Un quinto evangelio en árabe, dictado por la Virgen, sale de una cueva de Granada.
+C: Los libros, escritos por discípulos de Santiago, contaban que los primeros cristianos de Granada eran árabes. Aparecieron junto con cenizas de mártires.
+S: Los escribieron, con mucha probabilidad, los moriscos Alonso del Castillo y Miguel de Luna, traductores del rey. Querían que la cultura árabe tuviera un sitio en la España cristiana cuando se acercaba la expulsión. Roma los condenó en 1682. El Vaticano los devolvió a Granada en el año 2000. La abadía del Sacromonte se construyó por ellos.
+P: Pocas falsificaciones tienen un motivo tan triste.
+# escorial|El Escorial y la boca del infierno|simbolos|ley|1563|1563-1584|San Lorenzo de El Escorial|Madrid|40.5890,-4.1477,e|Real Monasterio de San Lorenzo de El Escorial|felipe ii,salomón,perro negro|
+H: Felipe II puso un monasterio encima de una entrada al infierno. Para taparla.
+C: Un perro negro aullaba por las noches durante las obras y aterraba a los obreros. El edificio copia el Templo de Salomón, y en la biblioteca hay libros de magia y alquimia que solo leía el rey.
+S: El perro existió: fray José de Sigüenza cuenta que lo atraparon y lo ahorcaron en un corredor. Era de un vecino. El rey tenía un laboratorio de destilación y reunió más de siete mil reliquias. Las estatuas de David y Salomón presiden la entrada. La forma de parrilla recuerda a san Lorenzo.
+P: ¿Hasta dónde influyó el Templo de Salomón? Los historiadores del arte siguen escribiendo sobre ello.
+# angel-caido|El Ángel Caído a 666 metros|simbolos|exp|1885|1877-1885|Madrid|Madrid|40.4110,-3.6824,e|Fuente del Ángel Caído|madrid,retiro,diablo|
+H: Una estatua del Diablo en el parque más querido de Madrid, a 666 metros sobre el nivel del mar.
+C: Es un monumento a Lucifer, el único del mundo, colocado por masones a la altura exacta de la Bestia.
+S: Ricardo Bellver la presentó en Roma en 1877, inspirado en un verso de «El paraíso perdido» de Milton. Ganó medalla y el Estado la compró por 4.500 pesetas. La plaza está cerca de la cota 666, según cómo se mida. No es la única escultura del Diablo: hay otras en Turín, Quito y Santa Cruz de Tenerife.
+P: Representa una derrota. Quien rinde culto a esa figura no ha mirado bien su cara.
+# meninas|Los secretos de Las meninas|simbolos|dis|1656|1656|Madrid|Madrid|40.4138,-3.6921,e|Las meninas|velázquez,prado,espejo|
+H: ¿Qué está pintando Velázquez? Llevamos casi cuatro siglos dentro de la habitación y no lo sabemos.
+C: Las cabezas forman la constelación de la Corona Boreal, cuya estrella principal se llama Margarita. La cruz roja la pintó el propio Felipe IV cuando el artista ya había muerto.
+S: El espejo refleja a los reyes, o al lienzo que Velázquez tiene delante. La cruz de Santiago se añadió después de 1659. Lo de las estrellas lo propuso el ingeniero Ángel del Campo en los años setenta, y es una idea ingeniosa sin apoyo en documentos. En el taller aparece un aposentador, José Nieto, que podría entrar o salir.
+P: Hay un personaje, el guardadamas, del que Palomino no recordó el nombre.
+# penyiscola|El papa que no se rindió|simbolos|doc|1411|1411-1423|Peníscola|Castellón|40.3585,0.4080,e|Castillo Palacio de Peñíscola|papa luna,templarios,cisma|
+H: Se encerró en un castillo con sus libros y siguió siendo papa contra el mundo entero. De ahí viene «seguir en sus trece».
+C: Construyó en una noche una escalera hasta el mar. Lo envenenaron con dulces, y se salvó con una receta que todavía se vende como «tisana del Papa Luna». Escondió el tesoro de los papas de Aviñón.
+S: Pedro de Luna, Benedicto XIII, fue depuesto en 1417 y vivió aquí hasta 1423, con más de noventa años. El intento de envenenamiento con arsénico consta en su época. El castillo lo habían levantado los templarios entre 1294 y 1307. Su cráneo, robado del palacio de Sabiñán en el año 2000, fue recuperado.
+P: ¿Dónde está su biblioteca? Se dispersó, y una parte acabó en París.
+# ponferrada|El castillo de Ponferrada|simbolos|dis|1178|Desde 1178|Ponferrada|León|42.5440,-6.5940,e|Castillo de Ponferrada|templarios,bierzo,camino|
+H: Doce torres para doce constelaciones, un arca perdida y una Virgen dentro de una encina.
+C: Los templarios guardaron aquí el Arca de la Alianza y el Grial. Las torres dibujan el mapa del cielo. Cuando los detuvieron, enterraron el tesoro.
+S: El Temple tuvo Ponferrada desde 1178 hasta principios del siglo XIV. Gran parte de lo que se ve es posterior, obra de los condes de Lemos y de los Reyes Católicos. La interpretación astronómica es del siglo XX. Enrique Gil y Carrasco, con «El señor de Bembibre» (1844), creó buena parte del ambiente.
+P: En el siglo XX el patio se usó como campo de fútbol. El tesoro no apareció.
+# san-juan-pena|San Juan de la Peña|simbolos|ley|1071|Siglos X-XIV|Jaca|Huesca|42.5073,-0.6725,e|Real Monasterio de San Juan de la Peña|grial,aragón,panteón|
+H: Un monasterio debajo de una roca que gotea. Aquí estuvo la copa que hoy guarda Valencia.
+C: Un noble, Voto, persiguió a un ciervo y su caballo se lanzó al vacío. Invocó a san Juan, y el animal se posó en el suelo sin daño. Al bajar halló el cuerpo de un ermitaño. En ese lugar se escondió el Grial durante siglos.
+S: Fue panteón de los primeros reyes de Aragón. Aquí se celebró en 1071 la primera misa con rito romano de la península. La copa salió en 1399, cuando Martín I la reclamó, y ese traslado sí está documentado.
+P: ¿Dio origen este valle a la historia de Perceval? Se ha propuesto muchas veces, sin una prueba clara.
+# torre-hercules|La Torre de Hércules|simbolos|ley|110|Finales del siglo I|A Coruña|A Coruña|43.3859,-8.4065,e|Torre de Hércules|faro,hércules,galicia|
+H: Un faro romano encendido sobre la calavera de un gigante.
+C: Hércules luchó tres días con Gerión, le cortó la cabeza, la enterró y construyó encima la torre. La primera habitante de la ciudad se llamaba Crunia. En otra versión, el rey Breogán vio desde aquí Irlanda.
+S: Lo construyó Cayo Sevio Lupo, arquitecto de Coímbra, que dejó su firma en una roca. Es el faro romano más antiguo en servicio y Patrimonio Mundial. El escudo de A Coruña lleva la calavera. Lo de Breogán viene de un manuscrito irlandés medieval, el Libro de las invasiones.
+P: Desde lo alto no se ve Irlanda. Hay mil kilómetros de mar y la curvatura de la Tierra.
+# comillas|El Ángel Exterminador de Comillas|simbolos|doc|1895|1893-1895|Comillas|Cantabria|43.3901,-4.2939,e|Cementerio de Comillas|cementerio,modernismo,ángel|
+H: Un ángel con espada vigila un cementerio construido dentro de una iglesia en ruinas.
+C: El pueblo abandonó el templo por una pelea en misa: los hombres del duque del Infantado reservaron los mejores bancos. Los vecinos juraron no volver y se hicieron otra iglesia.
+S: La anécdota se transmite como tradición y encaja con los pleitos señoriales. Las ruinas se usaron como camposanto, y Lluís Domènech i Montaner lo reformó a finales del siglo XIX. El ángel es de Josep Llimona.
+P: Merece la pena verlo al atardecer desde el camino de la playa.
+# sagrada-familia|El cuadrado mágico de la Sagrada Familia|simbolos|exp|1987|1987|Barcelona|Barcelona|41.4036,2.1744,e|Templo Expiatorio de la Sagrada Familia|gaudí,masonería,números|
+H: Sumes como sumes, sale 33. La edad de Cristo. ¿O el grado más alto de la masonería?
+C: Gaudí sería masón y habría escondido claves en el templo. Los conspiranoicos señalan también a la tortuga, el pelícano y la forma de las torres.
+S: El cuadrado está en la fachada de la Pasión y es de Josep Maria Subirachs, que empezó a trabajar allí en 1987, sesenta años después de morir Gaudí. Repite el 14 y el 10 y omite el 12 y el 16 para que las filas sumen 33. No hay pruebas de que Gaudí fuera masón, y era un católico muy practicante.
+P: Hay más de trescientas combinaciones que suman 33. A ver cuántas encontráis.

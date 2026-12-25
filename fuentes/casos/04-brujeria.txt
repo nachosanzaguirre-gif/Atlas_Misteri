@@ -1,0 +1,115 @@
+# zugarramurdi|Las brujas de Zugarramurdi|brujeria|doc|1610|1609-1614|Zugarramurdi|Navarra|43.2697,-1.5470,e|Brujas de Zugarramurdi|inquisición,cueva,navarra,auto de fe|
+H: Una criada vuelve de Francia contando que ha volado. Dos años después arden once personas, algunas en efigie.
+C: María de Ximildegui confesó que había asistido a aquelarres en la cueva y dio nombres. Se habló de reuniones con un macho cabrío, vuelos, naufragios provocados y niños asesinados. El miedo se extendió por todos los valles.
+S: El tribunal de Logroño celebró un gran auto de fe en noviembre de 1610. Seis personas murieron en la hoguera y otras cinco fueron quemadas en efigie porque ya habían muerto en prisión. El inquisidor Alonso de Salazar revisó después el caso, tomó cientos de declaraciones y no encontró una sola prueba de brujería.
+P: Las instrucciones de 1614, inspiradas en su informe, frenaron las hogueras en España mientras en media Europa seguían ardiendo.
+# salazar|El inquisidor que no creía en brujas|brujeria|doc|1611|1611-1614|Logroño|La Rioja|42.4660,-2.4480,m|Alonso de Salazar y Frías|inquisición,razón,logroño|
+H: «No hubo brujas ni embrujados hasta que se empezó a tratar y escribir de ellos».
+C: Alonso de Salazar firmó la condena de Zugarramurdi con dudas. Enviado a recorrer Navarra con un edicto de gracia, escuchó a casi dos mil personas, muchas de ellas niños que aseguraban haber volado.
+S: Comprobó ungüentos con animales y con médicos, contrastó las declaraciones y mandó vigilar los supuestos lugares de reunión. Concluyó que todo era falso. El antropólogo danés Gustav Henningsen lo dio a conocer en 1980 con el libro «El abogado de las brujas».
+P: Aplicó algo muy parecido a un método científico, dentro de la Inquisición y en 1611.
+# cueva-salamanca|La cueva de Salamanca|brujeria|ley|1300|Edad Media|Salamanca|Salamanca|40.9601,-5.6647,e|Cueva de Salamanca|diablo,universidad,nigromancia|
+H: Siete alumnos, siete años de clase y un profesor: el Diablo. El último en salir paga la matrícula con su alma.
+C: En la cripta de una iglesia, Satanás enseñaba magia a grupos de siete estudiantes. Al terminar, uno debía quedarse para siempre. A Enrique de Villena le tocó, y escapó dejando atrás solo su sombra.
+S: El lugar es la cripta de la iglesia de San Cebrián, demolida en el siglo XVI. Se ha sugerido que allí se daban clases particulares o reuniones discretas. La fama fue tan grande que en Argentina y otros países se llama «salamanca» al antro de las brujas. Cervantes le dedicó un entremés.
+P: La cueva está abierta a las visitas. Sale todo el mundo.
+# villena|Enrique de Villena, el nigromante|brujeria|exp|1434|1384-1434|Madrid|Madrid|40.4150,-3.7080,z|Enrique de Villena|libros,hoguera,magia|
+H: Cuando murió, el rey mandó dos carretas a por sus libros y un obispo los quemó.
+C: Se contaba que pidió a sus criados que lo trocearan y lo metieran en una redoma para renacer. Que se hacía invisible, que sangraba el sol con una piedra y que sabía todo lo que enseña el Diablo.
+S: Fue un noble culto, traductor de la Eneida y de Dante, autor de un tratado de cortar la carne y de otro sobre el mal de ojo. Juan II encargó el examen de su biblioteca a fray Lope de Barrientos, que quemó parte y, según se cree, guardó otra.
+P: ¿Qué libros ardieron? La lista se ha perdido.
+# trasmoz|Trasmoz, el pueblo excomulgado|brujeria|dis|1511|Siglos XIII-XVI|Trasmoz|Zaragoza|41.8264,-1.7236,m|Trasmoz|bécquer,castillo,moncayo,maldición|
+H: Se dice que es el único pueblo de España excomulgado y maldito, y que nadie ha levantado la condena.
+C: Su castillo lo levantó un mago en una noche. Allí se reunían las brujas del Moncayo, y la última, la tía Casca, fue despeñada por sus vecinos en el siglo XIX. El abad de Veruela excomulgó al pueblo y en 1511 lo maldijo.
+S: Bécquer recogió las historias de las brujas en sus «Cartas desde mi celda» (1864). Detrás hay un pleito real con el monasterio de Veruela por la leña, el agua y los impuestos. También hay noticias de moneda falsa acuñada en el castillo, un buen motivo para querer que nadie se acercara de noche.
+P: La historia de la excomunión y la maldición se repite mucho en la prensa. El documento original casi nadie lo cita.
+# laspaules|Las brujas de Laspaúles|brujeria|doc|1593|Febrero de 1593|Laspaúles|Huesca|42.4720,0.5990,m|Brujas de Laspaúles|ahorcadas,archivo,ribagorza|
+H: Un párroco esconde unos papeles en la pared del campanario. Cuatro siglos después, alguien los encuentra.
+C: Veinticuatro mujeres de un pueblo diminuto fueron acusadas de pactar con el Diablo, torturadas y ahorcadas en unos pocos días.
+S: La documentación hallada en la iglesia relata las ejecuciones, con una fecha clave: el 19 de febrero de 1593. El historiador Carlos Garcés la ha estudiado y calcula que unas 120 mujeres murieron por brujería en la provincia de Huesca entre 1461 y 1645. Los responsables fueron los tribunales locales, no la Inquisición.
+P: Casi la mitad de las casas del pueblo perdió a alguien. Cuesta imaginar cómo siguieron viviendo juntos los demás.
+# villanua|Guirandana de Lay|brujeria|doc|1461|1461|Villanúa|Huesca|42.6770,-0.5340,m|Guirandana de Lay|curandera,pirineo,cueva|
+H: Una curandera muy solicitada pasa a ser la jefa de las brujas en cuanto muere quien no debía.
+C: Se la acusó de dirigir el aquelarre de Villanúa, reunido en la cueva de las Güixas, y de envenenar a niños y adultos con sus polvos.
+S: La causa judicial de 1461, en Jaca, se conserva. Fue condenada a la hoguera junto con otras vecinas. Las acusadas eran curanderas y parteras, mujeres pobres que manejaban remedios. La cueva de las Güixas, cuyo nombre se relaciona con las brujas, es visitable.
+P: Es uno de los procesos por brujería más antiguos que se conservan con detalle en España.
+# tena|Las endemoniadas del valle de Tena|brujeria|doc|1637|1637-1643|Tramacastilla de Tena|Huesca|42.7150,-0.3180,m|Endemoniadas del valle de Tena|posesión,exorcismo,pirineo|
+H: Sesenta y dos mujeres ladran, se retuercen y vomitan agujas en tres pueblos del Pirineo.
+C: Las posesiones empezaron en Tramacastilla y saltaron a Saqués y Sandiniés. Las mujeres señalaron a Pedro de Arruebo, un hombre rico, como el hechicero que les metía los demonios. Un exorcista, Francisco Blasco de Lanuza, luchó contra el Diablo durante años.
+S: La Inquisición procesó a Arruebo y a otros dos hombres en 1638. El propio Blasco de Lanuza lo contó en un libro. Los historiadores, entre ellos María Tausiet, lo estudian como un episodio de contagio social. Se ha hablado también de cornezuelo del centeno, sin prueba directa.
+P: El exorcista conocía las explicaciones médicas y las rechazó por escrito. Quería demostrar que los espíritus existen.
+# cernegula|La charca de Cernégula|brujeria|ley|1700|Tradición oral|Merindad de Río Ubierna|Burgos|42.6389,-3.6242,m|Cernégula|charca,vuelo,cantabria|
+H: Las brujas cántabras tenían un destino fijo los sábados: una charca helada de Burgos.
+C: Salían por la chimenea gritando «¡Sin Dios y sin Santa María, por la chimenea arriba!» y volaban hasta Cernégula. Bailaban alrededor de un espino y se zambullían en el agua gélida.
+S: El relato se conoce sobre todo por escritores y folcloristas de Cantabria, desde el siglo XIX. La charca existe, junto al pueblo. No se conoce un proceso inquisitorial que sitúe allí grandes aquelarres.
+P: ¿Por qué cruzar media provincia para bañarse? Cernégula estaba en el camino de arrieros entre la costa y la meseta, y los cuentos viajan con la mercancía.
+# maria-solina|María Soliña|brujeria|doc|1621|1621|Cangas|Pontevedra|42.2640,-8.7840,m|María Soliño|inquisición,galicia,mar,viuda|
+H: Era viuda, tenía tierras y derechos sobre dos iglesias. Eso la convirtió en bruja.
+C: Tras el ataque de los piratas berberiscos a Cangas en 1617, donde perdió a su familia, María iba cada noche a la playa a llorar. La gente empezó a decir que hablaba con el Demonio.
+S: La Inquisición de Santiago la juzgó en 1621, la torturó y la obligó a llevar el sambenito. Los historiadores ven un móvil económico: los nobles de la zona, arruinados por el ataque, codiciaban sus derechos de patronazgo. No se sabe cuándo murió ni dónde está enterrada.
+P: Celso Emilio Ferreiro le escribió un poema, y su nombre es hoy un símbolo en Galicia.
+# anaga|Las brujas del Bailadero|brujeria|ley|1600|Tradición oral|Santa Cruz de Tenerife|Santa Cruz de Tenerife|28.5510,-16.2010,e|Brujas del Bailadero de Anaga|canarias,bosque,baile|
+H: Bailaban alrededor del fuego en la cumbre y bajaban desnudas a bañarse a la playa.
+C: En la niebla de Anaga las brujas se reunían los fines de semana, volaban a la costa y chupaban la sangre a los recién nacidos.
+S: El nombre podría venir de «baladero»: un lugar donde los guanches reunían a las cabras y las separaban de sus crías para que balaran pidiendo lluvia. Hay varios topónimos iguales en las islas. La laurisilva, húmeda y oscura, hizo el resto.
+P: Dos ritos distintos comparten el mismo claro del bosque. ¿Hereda uno del otro?
+# burras-guimar|Las burras de Güímar|brujeria|ley|1800|Carnaval|Güímar|Santa Cruz de Tenerife|28.3150,-16.4130,m|Las Burras de Güímar|carnaval,canarias,fiesta|
+H: Las brujas se disfrazaban de burras para que nadie las molestara. El pueblo lo representa cada año.
+C: En carnaval, las brujas se transformaban en asnos y así hacían maleficios sin llamar la atención. Solo San Antón, con ayuda, conseguía devolverlas a la forma humana.
+S: La leyenda local se recuperó como espectáculo a finales del siglo XX y se celebra el viernes siguiente al martes de carnaval, con danza, fuego y teatro. Mezcla tradición oral e invención reciente, y sus creadores no lo ocultan.
+P: Es una de las noches más extrañas y bonitas del calendario canario.
+# malet|Joan Malet, cazador de brujas|brujeria|doc|1549|1548-1549|Tarragona|Tarragona|41.1190,1.2580,z|Joan Malet|cataluña,inquisición,impostor|
+H: Cobraba por mirar a una mujer a la cara y decir si era bruja.
+C: Malet afirmaba que había volado con ellas y que por eso las reconocía. Recorrió el Camp de Tarragona de pueblo en pueblo, y las autoridades locales le pagaban y colgaban a las que señalaba.
+S: Era un morisco de Flix, cojo y pobre. El inquisidor de Barcelona, Diego Sarmiento, usó su testimonio en un auto de fe el 18 de enero de 1549 en el que murieron seis mujeres. La Suprema investigó el abuso, y Malet acabó en la hoguera ese mismo verano.
+P: Quien vivía de acusar terminó acusado. El inquisidor perdió el puesto.
+# pla-bruixes|El Pla de les Bruixes|brujeria|ley|1600|Tradición oral|Arenys de Munt|Barcelona|41.6358,2.5333,e|Pla de les Bruixes|menhir,cataluña,montnegre|
+H: Un claro con menhires caídos donde las brujas ensayaban las tormentas.
+C: En este llano se reunían las brujas del Maresme para provocar granizadas y bailar en las noches señaladas. En una cueva, un pastor encontró una virgen negra.
+S: Hay restos megalíticos, con un bloque cubierto de incisiones. En Cataluña hay muchos «llanos de las brujas» junto a monumentos prehistóricos. Las piedras que nadie recuerda haber puesto acaban teniendo dueño, y casi siempre es el Diablo o una bruja.
+P: ¿Quedaba en la memoria popular algo del uso antiguo del lugar, o bastó con lo raro de las piedras?
+# carlos-ii|Los hechizos de Carlos II|brujeria|exp|1698|1698-1700|Madrid|Madrid|40.4180,-3.7140,e|Carlos II de España|rey,exorcismo,herencia,chocolate|
+H: El Diablo declaró, por boca de unas monjas asturianas, que al rey lo embrujaron con una taza de chocolate.
+C: Sin hijos y siempre enfermo, el rey sospechaba que lo habían hechizado. Su confesor, Froilán Díaz, consultó a un exorcista de Cangas del Narcea. El demonio respondió que en 1675 le habían dado sesos de un muerto disueltos en chocolate.
+S: Generaciones de matrimonios entre parientes lo dejaron con una salud pésima. Un estudio genético de 2009 calculó su consanguinidad: superior a la de un hijo de hermanos. Los autores propusieron dos enfermedades hereditarias, y otros han planteado el síndrome X frágil. Froilán Díaz fue procesado y al final absuelto.
+P: Murió sin heredero, y su cama se convirtió en una guerra europea.
+# san-placido|Las endemoniadas de San Plácido|brujeria|doc|1628|1628-1631|Madrid|Madrid|40.4227,-3.7048,e||convento,posesión,velázquez,olivares|https://en.wikipedia.org/wiki/Convent_of_San_Pl%C3%A1cido_(Madrid)=Wikipedia (inglés): convento de San Plácido;https://dialnet.unirioja.es/descarga/articulo/7821346.pdf=Dialnet: artículo académico
+H: Veinticinco monjas poseídas a la vez, a cinco minutos del palacio real.
+C: Los demonios anunciaban por su boca que de aquel convento saldría la reforma de la Iglesia. Otra leyenda cuenta que Felipe IV quiso entrar por un túnel a ver a una monja, sor Margarita, y que la encontró fingiéndose muerta entre cirios.
+S: La Inquisición detuvo en 1628 al confesor, fray Francisco García Calderón, a la priora Teresa Valle de la Cerda y a otras monjas. Él fue condenado a reclusión por alumbrado. Años más tarde se revisó la causa y se rehabilitó a las religiosas. La historia del rey y el Cristo de Velázquez es un relato posterior.
+P: Había mucha política: el convento estaba bajo la protección de la gente de Olivares, y tenía enemigos.
+# lucrecia|Lucrecia de León, la soñadora|brujeria|doc|1588|1587-1595|Madrid|Madrid|40.4110,-3.7010,z|Lucrecia de León|profecía,armada,felipe ii|
+H: Una madrileña de 19 años sueña el desastre de la Armada antes de que zarpe.
+C: Tres hombres misteriosos se le aparecían en sueños y le mostraban el futuro: la derrota de la Armada, la ruina de España y la muerte de Felipe II. Sus seguidores llegaron a acondicionar un refugio para el fin del mundo.
+S: Dos clérigos transcribieron más de cuatrocientos sueños entre 1587 y 1590, y se conservan. Las profecías criticaban al rey y tenían mucho que ver con el círculo de Antonio Pérez. La Inquisición la detuvo en 1590. En 1595 la condenó a cien azotes, destierro y reclusión.
+P: Después de la sentencia se le pierde la pista. ¿Soñaba, inventaba o repetía lo que otros querían oír?
+# magdalena-cruz|Magdalena de la Cruz, la santa del Diablo|brujeria|doc|1546|1487-1560|Córdoba|Córdoba|37.8860,-4.7760,m|Magdalena de la Cruz|falsa santa,convento,estigmas|
+H: La emperatriz le mandó la ropa del futuro Felipe II para que la bendijera. Ella tenía un trato con dos demonios.
+C: Vivía solo de la hostia consagrada, levitaba y profetizaba. Nobles y reyes le pedían consejo. En 1543, enferma, confesó que desde niña tenía un pacto con un demonio llamado Balbán.
+S: La Inquisición la juzgó y en 1546 celebró un auto de fe en Córdoba. La recluyeron a perpetuidad en un convento de Andújar. No la quemaron por su confesión espontánea. Su caso hizo que durante décadas se desconfiara de cualquier monja con visiones, santa Teresa incluida.
+P: ¿Engañó a todos durante cuarenta años o llegó a creérselo?
+# beata-dolores|La beata Dolores|brujeria|doc|1781|24 de agosto de 1781|Sevilla|Sevilla|37.3790,-5.9880,z|María de los Dolores López|inquisición,última hoguera,sevilla|
+H: La última persona ejecutada por la Inquisición en la hoguera murió en la Sevilla de la Ilustración.
+C: Se contaba que ponía huevos después de tratar con el demonio, y que nada la quemaba.
+S: María de los Dolores López era ciega. La acusaron de herejía y de relaciones con sus confesores, a los que decía que guiaba la Virgen. La lectura de la sentencia duró desde las nueve de la mañana hasta la una. Se arrepintió en las últimas horas, y por eso la ahorcaron antes de quemar el cuerpo.
+P: Ocho años después empezaba la Revolución francesa.
+# cespedes|Eleno de Céspedes|brujeria|doc|1587|1545-después de 1588|Toledo|Toledo|39.8610,-4.0280,z|Eleno de Céspedes|identidad,cirujano,inquisición|
+H: Nació esclava, fue sastre, soldado y cirujano, y se casó con una mujer. El tribunal no sabía de qué acusarle.
+C: Vestía de hombre desde joven y contaba que al dar a luz le había cambiado el cuerpo. Los médicos lo examinaron antes de la boda y certificaron que era varón.
+S: Nació en Alhama de Granada en 1545. Ejerció de cirujano con título. En 1587 lo denunciaron y pasó a la Inquisición de Toledo, que descartó el pacto con el demonio y lo condenó por bigamia a doscientos azotes y diez años de servicio en un hospital. Había tanta gente que quería que lo curase él que el administrador se quejó.
+P: ¿Persona trans, intersexual o mujer que buscó libertad? Los historiadores lo siguen debatiendo.
+# sor-patrocinio|Sor Patrocinio, la monja de las llagas|brujeria|dis|1836|1811-1891|Madrid|Madrid|40.4090,-3.7120,z|Sor Patrocinio|estigmas,isabel ii,política|
+H: Sus llagas curaron cuando intervino el juez. Según otros, nunca se cerraron.
+C: Aparecía con las heridas de Cristo, y se contó que el Diablo la había sacado volando del convento hasta el tejado. Isabel II la tenía por consejera y le atribuían la caída de gobiernos.
+S: En 1836, los médicos nombrados por el juzgado cuidaron y vendaron las llagas, y cicatrizaron. Se dictó sentencia de destierro. Ella habría declarado que un fraile le dio una sustancia para provocarlas. Sus partidarias siempre lo negaron, y tiene un proceso de beatificación abierto.
+P: Los liberales la odiaban y los carlistas la adoraban. Es difícil encontrar un testigo neutral.
+# santo-nino|El Santo Niño de La Guardia|brujeria|fra|1491|1490-1491|La Guardia|Toledo|39.7880,-3.4730,m|Santo Niño de La Guardia|libelo de sangre,inquisición,antisemitismo,sensible|
+H: Un crimen sin cadáver, sin nombre y sin niño desaparecido llevó a la hoguera a varios judíos y conversos.
+C: Se dijo que un grupo de judíos y conversos había crucificado a un niño cristiano para fabricar un hechizo con su corazón y una hostia.
+S: Ninguna familia denunció una desaparición y nunca se halló un cuerpo. Las confesiones se obtuvieron con tortura y se contradicen. Los acusados murieron en Ávila en noviembre de 1491, cuatro meses antes del decreto de expulsión de los judíos, al que la propaganda del caso preparó el terreno. Los historiadores lo consideran un libelo de sangre.
+P: El culto local ha llegado hasta nuestros días, y eso obliga a contar bien la historia.
+# dominguito|Dominguito de Val|brujeria|fra|1250|1250 (leyenda)|Zaragoza|Zaragoza|41.6550,-0.8760,e|Dominguito de Val|libelo de sangre,seo,antisemitismo,sensible|
+H: El patrón de los monaguillos probablemente nunca existió.
+C: Un niño del coro de La Seo desapareció el 31 de agosto de 1250. Dijeron que los judíos lo habían clavado en una pared, y que unas luces revelaron dónde estaba el cuerpo.
+S: Es el primer libelo de sangre que se conoce en España, copiado de casos ingleses como el de Hugo de Lincoln. No hay documentos de la época. Las supuestas actas se redactaron siglos después para apoyar su canonización. La Iglesia lo retiró del calendario general en los años sesenta.
+P: Su capilla sigue en la catedral. La acusación era falsa y costó vidas en toda Europa.

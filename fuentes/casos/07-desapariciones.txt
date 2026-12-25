@@ -1,0 +1,50 @@
+# somosierra|El niño de Somosierra|desapariciones|abi|1986|25 de junio de 1986|Somosierra|Madrid|41.1340,-3.5820,m|Desaparición de Juan Pedro Martínez|camión,ácido,sensible,años 80|
+H: Un camión cisterna vuelca en el puerto. Dentro viajaban tres personas, y solo se encuentran dos.
+C: Juan Pedro, de diez años, iba con sus padres de Murcia a Bilbao. En la bajada de Somosierra el camión perdió el control. El tacógrafo registró una docena de paradas muy cortas en la subida. Unos pastores dijeron que una furgoneta blanca se había parado y que alguien bajó un bulto.
+S: Los padres murieron. El vehículo llevaba más de 20.000 litros de ácido sulfúrico, pero los peritos descartaron que el ácido pudiera borrar un cuerpo en tan poco tiempo. Se investigó una pista de narcotráfico al hallarse, según se publicó, restos de droga en el camión. La Interpol lo consideró uno de los casos más extraños de Europa.
+P: ¿Por qué paró tantas veces el camión, si en la subida no había dónde?
+# nino-pintor|El niño pintor de Málaga|desapariciones|abi|1987|6 de abril de 1987|Málaga|Málaga|36.7180,-4.4560,z||sensible,arte,años 80|https://www.libertaddigital.com/opinion/2016-10-06/francisco-perez-abellan-el-nino-pintor-6426901/=Libertad Digital: el niño pintor;https://theolivepress.es/spain-news/2020/02/13/case-of-missing-child-painter-reopened-33-years-after-disappearing-from-spains-malaga=The Olive Press (2020), en inglés
+H: Salió de casa hacia una galería que exponía su cuadro. Había unos cientos de metros hasta el autobús.
+C: David Guerrero, de 13 años, dibujaba como un adulto. Lo esperaba una entrevista de radio en la galería La Maison. No llegó. Se siguió la pista de un hombre suizo que se había alojado en Málaga y que habría escrito el nombre del niño en un papel.
+S: La policía interrogó a cientos de personas. En 2016 la familia obtuvo la declaración legal de fallecimiento. En 2019 y 2020, la aparición de un dibujo volvió a mover la investigación, sin que se aclarase el caso.
+P: Su familia pide que cualquiera que sepa algo hable. SOS Desaparecidos y QSDglobal mantienen canales de contacto.
+# cuatro-vientos|El último vuelo del «Cuatro Vientos»|desapariciones|dis|1933|20 de junio de 1933|Sevilla|Sevilla|37.4150,-5.8800,z||aviación,méxico,república|https://www.excelsior.com.mx/nacional/misterio-del-cuatro-vientos/1679700=Excélsior: el misterio del Cuatro Vientos;https://en.wikipedia.org/wiki/Mariano_Barber%C3%A1n=Wikipedia (inglés): Mariano Barberán
+H: Cruzaron el Atlántico sin escalas. Desaparecieron en el trayecto fácil, entre La Habana y México.
+C: Mariano Barberán y Joaquín Collar salieron de Sevilla el 10 de junio y volaron unas cuarenta horas hasta Camagüey, en Cuba. Diez días después despegaron hacia la capital mexicana, donde los esperaba una multitud. Se cuenta que cayeron en la sierra Mazateca y que unos vecinos los mataron para robarles.
+S: Un temporal cubría la zona del golfo ese día. Se han buscado restos en el mar y en la sierra. En los años ochenta y noventa, periodistas y militares recorrieron la Mazateca, y se hallaron objetos y piezas que nunca se pudieron atribuir con seguridad al avión.
+P: ¿Mar o montaña? Las dos hipótesis siguen vivas.
+# reina-regente|El crucero «Reina Regente»|desapariciones|exp|1895|9-10 de marzo de 1895|Tarifa|Cádiz|36.0000,-5.9000,z|Reina Regente (1888)|naufragio,armada,estrecho|
+H: Un barco de guerra con unos 420 hombres zarpa de Tánger por la mañana y no llega a Cádiz.
+C: Dos barcos lo vieron luchando contra las olas frente al cabo Espartel. Después, nada. Se dice que un marinero se salvó porque se había quedado borracho en Tánger. Otros hablaron de botellas con mensajes y de voces en la costa.
+S: El crucero tenía demasiado peso arriba por la artillería que se le había puesto, y lo sorprendió un temporal enorme. Aparecieron banderas, trozos de madera y algún objeto en las playas. El pecio se ha buscado varias veces, y no hay una localización confirmada de manera oficial.
+P: La causa parece clara. El lugar exacto donde descansan sus hombres, no.
+# lorca|¿Dónde está Lorca?|desapariciones|abi|1936|Agosto de 1936|Víznar|Granada|37.2430,-3.5480,z|Federico García Lorca|guerra civil,poeta,fosa,sensible|
+H: El desaparecido más famoso del mundo hispano está en algún lugar de una carretera de dos kilómetros.
+C: Un enterrador, Manuel Castilla, señaló un olivo entre Víznar y Alfacar. También se ha dicho que la familia lo sacó en secreto a los pocos días, o que está en un pozo cercano.
+S: Fue detenido en casa de los Rosales el 16 de agosto de 1936 y fusilado en los días siguientes, junto a un maestro y dos banderilleros. Un informe policial de 1965, conocido en 2015, admite la detención y la ejecución. La excavación de 2009 en el parque de Alfacar no encontró restos humanos, y las posteriores en la zona tampoco lo han identificado.
+P: En el barranco de Víznar sí se están exhumando e identificando otras víctimas.
+# triangulo-baleares|El vuelo de Air France y el triángulo de las Baleares|desapariciones|fra|1980|Mito creado en el siglo XX|Sóller|Baleares|39.9000,2.5000,z|Triángulo de las Bermudas|mar,aviación,mito|
+H: Dicen que entre Alicante, Mallorca y la costa argelina los barcos se esfuman.
+C: Revistas de los setenta y ochenta dibujaron un «triángulo del silencio» en el Mediterráneo occidental, con brújulas locas, el imán gigante de Es Vedrà y luces submarinas.
+S: Es una copia del triángulo de las Bermudas, un mito inventado por escritores de revistas desde los años cincuenta. Las cifras de accidentes se corresponden con el tráfico: el Mediterráneo occidental es una de las zonas con más barcos y vuelos del planeta. No hay anomalía magnética conocida que afecte a la navegación.
+P: ¿Quién pintó el primer triángulo? Falta localizar el artículo original.
+# monte-oiz|El accidente del monte Oiz|desapariciones|exp|1985|19 de febrero de 1985|Munitibar|Vizcaya|43.2286,-2.5900,e|Vuelo 610 de Iberia|avión,sensible,años 80|
+H: Un avión roza una antena a la que nadie había puesto en el mapa de vuelo.
+C: Corrieron versiones de atentado, porque el País Vasco vivía los peores años de ETA. También se culpó al piloto y a su vida privada en la prensa.
+S: El Boeing 727 «Alhambra de Granada» descendía hacia Bilbao entre nubes. Chocó con la antena de televisión de la cima y murieron 148 personas. La investigación señaló una lectura errónea del altímetro y un exceso de confianza en el sistema de captura de altitud, y se comprobó que la antena no figuraba en las cartas.
+P: Entre las víctimas estaba el exministro Gregorio López-Bravo. El rumor del atentado carece de pruebas.
+# torre-bierzo|El tren del túnel 20|desapariciones|dis|1944|3 de enero de 1944|Torre del Bierzo|León|42.5942,-6.3394,m|Accidente ferroviario de Torre del Bierzo de 1944|tren,censura,franquismo|
+H: Un tren sin frenos entra en un túnel ocupado. La dictadura ordena que se hable poco.
+C: Los vecinos hablaron de quinientos muertos y hasta de ochocientos. El tren iba cargado de gente sin billete que volvía de las fiestas y de estraperlistas a los que nadie podía contar.
+S: El correo de Galicia chocó con una máquina en maniobras y con un mercante cargado de carbón, y el incendio duró dos días. La sentencia fijó 83 muertos. Una investigación publicada en 2019 identificó a cien personas por su nombre. El túnel se eliminó en los años ochenta.
+P: La censura convirtió un accidente en leyenda. La cifra más sólida es la que tiene nombres.
+# barco-arroz|El barco del arroz|desapariciones|ley|1949|Años cuarenta a noventa|Málaga|Málaga|36.7100,-4.4150,z|Barco del arroz|leyenda urbana,puerto,hambre|
+H: «Te has perdido más que el barco del arroz». Nadie sabe qué barco era.
+C: En los años del hambre, un barco cargado de arroz debía llegar a Andalucía. La gente bajó al puerto a esperarlo. No apareció.
+S: Se cuentan versiones en Málaga, Cádiz, Huelva y Sevilla, con fechas de los años cuarenta a los noventa. Una de ellas habla de un buque enviado por Argentina en tiempos de Perón. El dicho está vivo, y ningún naufragio concreto encaja con todas las historias.
+P: ¿Naufragó, lo desviaron o alguien vendió el arroz de estraperlo? Lo último era lo que pensaba la gente.
+# cranio-goya|La cabeza perdida de Goya|desapariciones|abi|1888|1828-1888|Madrid|Madrid|40.4254,-3.7256,e|Francisco de Goya|goya,cráneo,frenología|https://www.madrid.es/UnidadesDescentralizadas/MuseosMunicipales/ErmitaDeSanAntonioDeLaFlorida/CentenarioentierroGoya/La%20tumba%20de%20Goya%20en%20SA%20Florida.pdf=Ayuntamiento de Madrid: la tumba de Goya (PDF);https://www.publico.es/culturas/macabro-misterio-goya-decapitado.html=Público: el misterio de Goya decapitado
+H: El cónsul abre la tumba en Burdeos y escribe a Madrid: hay dos cuerpos y una sola cabeza. Le contestan: mándelos todos.
+C: Un médico amigo le habría cortado la cabeza para estudiar el origen de su genio. Un cuadro de 1849 firmado por Dionisio Fierros lleva detrás la nota «El cráneo de Goya». Un estudiante lo habría hecho estallar con garbanzos en Salamanca.
+S: Goya murió en Burdeos en 1828 y lo enterraron junto a su consuegro, Martín Miguel de Goicoechea. Al exhumarlo en 1888 faltaba el cráneo. En aquella época, los frenólogos coleccionaban cabezas de personajes célebres. Los restos de los dos hombres llegaron a España en 1899 y descansan desde 1919 en San Antonio de la Florida.
+P: Es la tumba bajo los frescos que él mismo pintó. Le sigue faltando la cabeza.

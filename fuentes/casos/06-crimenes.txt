@@ -1,0 +1,100 @@
+# prim|¿Quién mató a Prim?|crimen|abi|1870|27-30 de diciembre de 1870|Madrid|Madrid|40.4188,-3.6967,e|Juan Prim|magnicidio,momia,autopsia,calle del turco|
+H: El presidente del Gobierno sale del Congreso una noche de nieve. Dos coches le cortan el paso.
+C: En la calle del Turco, hoy Marqués de Cubas, varios hombres dispararon contra su berlina. El Gobierno dijo que las heridas eran leves. Murió tres días después, cuando Amadeo de Saboya llegaba a España. En 2012 se anunció que además lo habían estrangulado en la cama.
+S: El sumario, enorme y mutilado, apunta al republicano Paúl y Angulo, al entorno del general Serrano y al del duque de Montpensier. En 2012 una comisión estudió la momia y habló de marcas de lazo. En 2013, un equipo de la Universidad Complutense las atribuyó a la presión de la ropa y descartó el estrangulamiento.
+P: Nadie fue condenado. Los ejecutores tienen nombres probables; quien pagó, no.
+# galindos|Los Galindos|crimen|abi|1975|22 de julio de 1975|Paradas|Sevilla|37.2650,-5.4500,z|Crimen de Los Galindos|cortijo,prescrito,sensible,años 70|
+H: Cinco muertos en un cortijo en plena ola de calor. Tres versiones oficiales y ningún juicio.
+C: Los trabajadores vieron humo y encontraron un reguero de sangre. Se culpó primero al capataz, después a un tractorista por celos. Se ha hablado de fraude con el grano, de drogas y de un visitante que nadie quiso nombrar.
+S: Las víctimas fueron cinco: el capataz y su mujer, dos tractoristas y la esposa de uno de ellos. La escena se contaminó desde la primera hora. En 1983, el forense Luis Frontela repitió las autopsias y descartó que el asesino estuviera entre los muertos. El caso prescribió en 1995 y el sumario sufrió daños en 2014.
+P: El crimen ya no puede juzgarse. Las familias siguen pidiendo saber.
+# fuencarral|El crimen de la calle Fuencarral|crimen|dis|1888|2 de julio de 1888|Madrid|Madrid|40.4290,-3.7020,z|Crimen de la calle Fuencarral|prensa,galdós,garrote,sensible|
+H: El primer gran juicio mediático de España, con Galdós de cronista.
+C: Luciana Borcino, viuda rica, apareció apuñalada y medio quemada. Estaban la criada, Higinia Balaguer, y un perro drogado. Higinia acusó al hijo de la víctima, el Pollo Varela, que debía de estar preso en la cárcel Modelo. Y se supo que salía cuando quería.
+S: Varios periódicos se unieron para ejercer la acción popular, algo inédito. Higinia cambió de versión muchas veces. La condenaron a muerte y fue ejecutada en 1890, en la última ejecución pública de Madrid. El director interino de la cárcel, José Millán-Astray, tuvo que dimitir.
+P: Sus últimas palabras, «¡Dolores, catorce mil duros!», señalaban a una amiga. ¿Dónde fue a parar el dinero?
+# urquijo|Los marqueses de Urquijo|crimen|dis|1980|1 de agosto de 1980|Madrid|Madrid|40.4640,-3.7900,z|Crimen de los marqueses de Urquijo|sensible,juicio,años 80|
+H: «Solo o en compañía de otros». Esa frase de la sentencia dejó la puerta abierta para siempre.
+C: Los marqueses murieron a tiros mientras dormían en su chalé de Somosaguas. El administrador mandó lavar los cuerpos antes de que llegase el forense y se quemaron papeles. Los casquillos desaparecieron del juzgado.
+S: Rafael Escobedo, exyerno de las víctimas, fue condenado en 1983 como autor. Apareció muerto en la cárcel de El Dueso en 1988. Su amigo Javier Anastasio huyó antes del juicio y su causa prescribió. Otro amigo fue condenado por encubrimiento.
+P: Si hubo más personas en aquella casa, la justicia no las identificó.
+# cuenca|El crimen de Cuenca|crimen|exp|1910|1910-1926|Osa de la Vega|Cuenca|39.6600,-2.7550,m|Crimen de Cuenca|error judicial,tortura,pastor|
+H: Dos hombres cumplieron doce años de cárcel por un asesinato. El muerto escribió para pedir su partida de bautismo.
+C: El pastor José María Grimaldos, «el Cepa», desapareció en 1910 tras vender unas ovejas. Se acusó a León Sánchez y a Gregorio Valero, que confesaron. Según ellos, habían echado el cuerpo a los cerdos.
+S: Los guardias civiles los torturaron hasta hacerles firmar. En 1918 los condenaron a 18 años. En 1926 el cura de Tresjuncos recibió una carta: Grimaldos vivía en un pueblo cercano y quería casarse. El Supremo anuló la sentencia. La película de Pilar Miró, de 1979, fue secuestrada por la autoridad militar.
+P: Resuelto el enigma, la pregunta que queda es cuántos casos parecidos no tuvieron carta.
+# gador|El crimen de Gádor|crimen|doc|1910|28 de junio de 1910|Gádor|Almería|36.9411,-2.4767,m|Crimen de Gádor|hombre del saco,tuberculosis,sensible|
+H: El hombre del saco existió, y tenía nombres y apellidos.
+C: Un vecino rico enfermo de tuberculosis pagó a un curandero, Francisco Leona, para que le consiguiera un remedio terrible: la sangre y la grasa de un niño sano. Metieron a Bernardo, de siete años, en un saco cuando volvía de bañarse.
+S: Todo salió a la luz porque los asesinos discutieron por el dinero y uno acabó denunciando dónde estaba el cadáver. Leona murió en la cárcel, y otros condenados fueron ejecutados por garrote. El caso consolidó en toda España la figura del hombre del saco.
+P: La creencia en la sangre como medicina era vieja y europea. Aquí hubo quien la tomó en serio en pleno siglo XX.
+# garayo|El Sacamantecas de Vitoria|crimen|doc|1870|1870-1879|Vitoria-Gasteiz|Álava|42.8500,-2.6720,m|Juan Díaz de Garayo|asesino en serie,vitoria,sensible|
+H: Una niña lo vio por la calle, se asustó de su cara y gritó: «¡El Sacamantecas!». Y lo era.
+C: Durante nueve años murieron mujeres en los caminos de la Llanada alavesa. La gente creyó que un monstruo buscaba grasa humana para untar los trenes o hacer medicinas.
+S: Juan Díaz de Garayo, labrador, confesó seis asesinatos y fue ejecutado a garrote en Vitoria en 1881. El psiquiatra José María Esquerdo lo visitó y sostuvo que era un enfermo mental, en un debate pionero en España. No sacaba mantecas: el apodo era anterior a él.
+P: ¿Cuántas víctimas tuvo? Además de las seis, hubo otras agresiones, y la muerte de una de sus esposas quedó sin aclarar.
+# enriqueta|Enriqueta Martí, la «vampira» del Raval|crimen|dis|1912|27 de febrero de 1912|Barcelona|Barcelona|41.3806,2.1639,e|Enriqueta Martí|barcelona,prensa,mito,sensible|
+H: La prensa le contó docenas de víctimas. El sumario, casi ninguna.
+C: Secuestraba niños, los prostituía para la alta sociedad y con sus restos fabricaba ungüentos que vendía a los ricos. En su piso de la calle Poniente encontraron frascos, huesos y una lista de clientes que nunca se publicó.
+S: Lo probado es el secuestro de la niña Teresita Guitart, que apareció viva. Investigadores como Jordi Corominas y Elsa Plaza concluyen que Enriqueta era una mujer marginal con problemas mentales, y que los huesos eran de animales o de uso curandero. Murió en prisión en 1913, sin juicio, por un cáncer.
+P: ¿A quién le venía bien un monstruo en un barrio donde desaparecían niños pobres sin que nadie los buscara?
+# broto|Carmen Broto|crimen|dis|1949|11 de enero de 1949|Barcelona|Barcelona|41.4080,2.1610,z|Carmen Broto|posguerra,barcelona,cianuro,sensible|
+H: Un coche con sangre, un huerto recién cavado y dos sospechosos muertos por cianuro en horas.
+C: Carmen Broto era la mujer rubia más vista en los locales de lujo de la posguerra. Se dijo que la mataron porque sabía demasiado de un obispo, de un empresario y de gente del régimen.
+S: Jesús Navarro hijo confesó que la mataron para robarle las joyas. Su padre y un cómplice, Jaime Viñas, se suicidaron. Él fue condenado y salió de prisión años después. Juan Marsé se inspiró en el caso para «Si te dicen que caí».
+P: La explicación del robo es la oficial y la más simple. El rumor sobre los poderosos nunca se ha probado.
+# expreso|El crimen del expreso de Andalucía|crimen|doc|1924|11 de abril de 1924|Aranjuez|Madrid|40.0350,-3.6170,m|Crimen del expreso de Andalucía|tren,robo,garrote|
+H: Cinco ladrones, vino con narcóticos y un vagón cerrado que llega a Córdoba con dos muertos.
+C: El plan era dormir a los funcionarios del vagón correo y salir con el dinero. Los somníferos no hicieron efecto y los mataron a golpes. Bajaron del tren en Alcázar de San Juan y volvieron a Madrid en taxi.
+S: El taxista los reconoció en la prensa. Uno de los asaltantes, Antonio Teruel, se suicidó. Tres fueron ejecutados a garrote en menos de un mes, juzgados por un tribunal militar en plena dictadura de Primo de Rivera. Otro, José Donday, se salvó.
+P: El botín en metálico fue mucho menor de lo que esperaban.
+# jarabo|Jarabo|crimen|doc|1958|19-21 de julio de 1958|Madrid|Madrid|40.4180,-3.6760,z|José María Jarabo|madrid,garrote,sensible,años 50|
+H: Cuatro muertes por recuperar un anillo que no era suyo.
+C: Era un vividor de buena familia educado en Puerto Rico. Fue al juicio con un traje distinto cada día, y media ciudad hizo cola para verlo.
+S: José María Jarabo quería recuperar una joya empeñada y una carta de una mujer casada. Mató a un prestamista, a su esposa, a la criada y, dos días después, al otro socio. Lo delató un traje manchado que llevó a la tintorería. Fue ejecutado en 1959.
+P: Aquí hay pocas dudas sobre lo ocurrido. Lo raro es la fascinación que despertó.
+# villamediana|El asesinato del conde de Villamediana|crimen|abi|1622|21 de agosto de 1622|Madrid|Madrid|40.4163,-3.7067,e|Conde de Villamediana|poeta,corte,felipe iv|
+H: «Mentidero de Madrid, decidnos, ¿quién mató al conde?».
+C: Un hombre salió de un portal de la calle Mayor y le clavó una ballesta o un cuchillo en el coche. Se rumoreó que el poeta cortejaba a la reina: habría salido a la plaza con un traje cubierto de monedas de reales y el lema «Son mis amores».
+S: Juan de Tassis escribía sátiras feroces contra ministros y nobles. El crimen no se castigó. Narciso Alonso Cortés encontró documentos que lo relacionaban, después de muerto, con un proceso por sodomía. Hay unos versos atribuidos a Góngora que apuntan a un «impulso soberano».
+P: ¿Celos del rey, orden de Olivares, el proceso secreto o la venganza de un ofendido?
+# escobedo|El asesinato de Escobedo|crimen|dis|1578|31 de marzo de 1578|Madrid|Madrid|40.4152,-3.7120,e|Juan de Escobedo|felipe ii,éboli,antonio pérez|
+H: Intentaron envenenarlo tres veces. A la cuarta usaron una espada.
+C: Escobedo descubrió los amores de Antonio Pérez con la princesa de Éboli y amenazó con contarlo. El secretario del rey se adelantó.
+S: Pérez había convencido a Felipe II de que Escobedo empujaba a Juan de Austria a conspirar. El rey consintió el crimen, y después vio que lo habían engañado. Pérez confesó bajo tortura, huyó a Aragón y provocó allí una crisis política en 1591. Acabó en Francia, escribiendo contra el rey.
+P: ¿Qué sabía exactamente la princesa? Pasó sus últimos años encerrada en Pastrana.
+# mano-negra|La Mano Negra|crimen|dis|1883|1882-1884|Jerez de la Frontera|Cádiz|36.6850,-6.1260,m|La Mano Negra|anarquismo,andalucía,campo|
+H: La policía encontró el reglamento de una sociedad secreta debajo de una piedra.
+C: Una organización anarquista decidía muertes en tribunales nocturnos y firmaba con una mano negra. Hubo asesinatos en los campos de Jerez, con miles de detenidos.
+S: Los crímenes ocurrieron. La existencia de la sociedad como grupo organizado se discute desde entonces. Los historiadores coinciden en que el Gobierno la usó para aplastar el sindicalismo jornalero. Siete personas fueron ejecutadas en la plaza del Mercado de Jerez en junio de 1884.
+P: ¿Reglamento auténtico, texto viejo o falsificación policial?
+# nani|El caso del Nani|desapariciones|doc|1983|12 de noviembre de 1983|Madrid|Madrid|40.4169,-3.7035,e|Santiago Corella|policía,tortura,sensible,años 80|
+H: Entró detenido en la Puerta del Sol y no hay quien diga dónde salió.
+C: La versión policial sostuvo que Santiago Corella escapó durante un traslado a un descampado de Vicálvaro. Alguien dijo haberlo visto después. Su familia no lo creyó.
+S: Corella era un delincuente común al que acusaron de un atraco que no había cometido. En 1988 condenaron a tres policías por torturas y detención ilegal con desaparición forzada, algo sin precedentes en la España democrática. El Supremo lo confirmó en 1990. El caso destapó una red de policías corruptos.
+P: El cuerpo no ha aparecido. Se ha buscado en pozos y fincas.
+# nin|¿Dónde está Nin?|desapariciones|dis|1937|Junio de 1937|Alcalá de Henares|Madrid|40.4820,-3.3640,z|Andrés Nin|guerra civil,nkvd,poum|
+H: En las paredes escribían «¿Dónde está Nin?». Y debajo: «En Salamanca o en Berlín».
+C: El dirigente del POUM fue detenido en Barcelona y llevado a un chalé en Alcalá. La versión oficial decía que un comando de la Gestapo lo había liberado, y para demostrarlo dejaron billetes alemanes.
+S: Era un montaje de la policía secreta soviética, dirigida en España por Alexander Orlov. Los archivos del KGB abiertos en los noventa confirmaron la operación y las cartas falsas que lo acusaban de espía. Lo torturaron para arrancarle una confesión y no la dio.
+P: Se cree que lo enterraron en el campo entre Alcalá y Perales de Tajuña. No se ha encontrado.
+# colza|El síndrome tóxico|crimen|dis|1981|Desde el 1 de mayo de 1981|Torrejón de Ardoz|Madrid|40.4580,-3.4790,m|Enfermedad del aceite tóxico de colza|salud pública,aceite,sensible,años 80|
+H: Una neumonía nueva mata a un niño en Torrejón. Un ministro culpa a «un bichito que si se cae de la mesa se mata».
+C: Pronto surgieron teorías alternativas: unos tomates de Almería tratados con pesticidas, un escape en la base estadounidense de Torrejón, un ensayo de armas químicas.
+S: Más de veinte mil personas enfermaron y murieron centenares. La epidemiología señaló un aceite de colza desnaturalizado para uso industrial, refinado y vendido a granel. Los tribunales condenaron a los responsables. La OMS respalda la relación con el aceite, aunque no se ha podido identificar con certeza la molécula exacta que causó el daño.
+P: Ese hueco científico real es donde crecen las teorías. No invalida los datos: quienes enfermaron habían consumido aquel aceite.
+# calixtino|El robo del Códice Calixtino|crimen|exp|2011|Julio de 2011 - julio de 2012|Santiago de Compostela|A Coruña|42.8803,-8.5440,e|Codex Calixtinus|robo,manuscrito,catedral|
+H: El libro más valioso de Galicia desaparece de una cámara con la llave puesta.
+C: Se pensó en un encargo de un coleccionista millonario, en bandas internacionales y en guerras internas entre canónigos.
+S: Lo tenía el electricista de la catedral, Manuel Fernández Castiñeiras, despedido después de más de 25 años de trabajo. Estaba en un garaje de Milladoiro, envuelto en bolsas de plástico, junto con más de un millón de euros sacados poco a poco del templo. Fue condenado a diez años.
+P: El códice es la primera «guía» del Camino, del siglo XII, y también recoge música. Volvió casi intacto.
+# vellido|Vellido Dolfos y el portillo|crimen|dis|1072|7 de octubre de 1072|Zamora|Zamora|41.5010,-5.7560,e|Vellido Dolfos|cid,cerco de zamora,rey|
+H: Traidor en los romances y héroe para muchos zamoranos. En 2010 le cambiaron el nombre a la puerta.
+C: Con Zamora sitiada, Vellido salió fingiendo que desertaba. Convenció a Sancho II para enseñarle una entrada secreta y lo atravesó con una lanza mientras el rey hacía sus necesidades. El Cid lo persiguió, pero se había dejado las espuelas.
+S: Sancho murió durante el cerco de Zamora, y su hermano Alfonso VI heredó. Una crónica casi contemporánea habla de engaño, sin dar el nombre del asesino. Vellido y su familia pertenecen a los cantares. El «Portillo de la Traición» se llama hoy oficialmente «de la Lealtad».
+P: ¿Lo sabían Urraca y Alfonso? La jura de Santa Gadea, en la que el Cid se lo pregunta, también es leyenda.
+# nijar|El crimen que inspiró «Bodas de sangre»|crimen|doc|1928|22 de julio de 1928|Níjar|Almería|36.8657,-2.0750,e|Cortijo del Fraile|lorca,cortijo,boda|
+H: La novia se fugó con su primo unas horas antes de la boda. A los ocho kilómetros había un hombre muerto.
+C: Francisca Cañadas, «Paquita la Coja», se iba a casar con Casimiro. En la madrugada huyó en mula con Francisco Montes, su verdadero amor. Alguien los esperaba en el camino.
+S: A Francisco lo mató a tiros José Pérez Pino, hermano del novio. Fue condenado y cumplió poco tiempo. Francisca sobrevivió a un intento de estrangularla y vivió recluida hasta 1987. Federico García Lorca leyó la noticia en el periódico, y Carmen de Burgos escribió antes «Puñal de claveles».
+P: El cortijo del Fraile, protegido como bien cultural, ha pasado décadas en ruina.
