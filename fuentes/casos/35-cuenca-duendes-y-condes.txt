@@ -1,0 +1,101 @@
+# beata-villar|La beata que decía llevar a Dios dentro|fe|doc|1801|1797-1804|Torrejoncillo del Rey|Cuenca|39.9651,-2.5359,z|Villar del Águila|inquisición,beata,procesión|https://olcades.es/herraiz-isabel-maria/=Isabel María Herráiz (Olcades);https://www.editorial.unican.es/libro/la-tentacion-de-ser-dios-vida-y-prodigios-de-la-beata-de-villar-del-aguila=Adelina Sarrión, La tentación de ser Dios (Universidad de Cantabria);https://marble.nd.edu/item/e0a1db6d-d529-4584-b9db-1d4f1fbbf309=Resumen de la causa, 1804 (Universidad de Notre Dame), en inglés
+H: La sacaban en procesión bajo palio, como al Santísimo.
+C: Isabel María Herráiz, casada con un labrador, aseguraba desde 1797 que Cristo se había unido a ella. Sus seguidores creían que su cuerpo se había convertido en el de Cristo y le llevaban luces. Había profetizado que moriría en Roma y subiría al cielo al tercer día.
+S: En 1801 la Inquisición la encarceló con su criada, varios frailes y un cura. Murió en la cárcel de Cuenca en febrero de 1802, después de retractarse. La sentencia se leyó en 1804 y castigó a varios clérigos con destierro o encierro. La historiadora Adelina Sarrión cuenta más de veinte procesados y lo considera el último gran caso de ese tribunal.
+P: Villar del Águila es hoy una pedanía de Torrejoncillo del Rey.
+
+# giraldo-cuenca|El día que cayó la torre de las campanas|historia|doc|1902|13 de abril de 1902|Cuenca|Cuenca|40.0787,-2.1293,e|Catedral de Cuenca|catedral,campanas,derrumbe,sensible|https://campaners.com/php/textos.php?text=5247=El hundimiento de la torre (Campaners de la Catedral de València);https://mirandoacuenca.net/2023/04/14/el-derrumbe-de-la-catedral-de-cuenca-a-traves-de-la-prensa/=El derrumbe a través de la prensa (Mirando a Cuenca)
+H: Dijeron que las grietas no tenían importancia.
+C: El domingo 13 de abril de 1902, la torre del Giraldo se vino abajo con varias personas dentro. Entre ellas estaban la hija del campanero y unos niños. Corrió el rumor de que el campanero llevaba tiempo quejándose del estado de la torre.
+S: Murieron la hija del campanero y varios niños. Las crónicas no coinciden ni en el número de muertos ni en la hora. A dos niños los sacaron ilesos en la madrugada del 16. El obispo reconoció que había visto grietas el año anterior, y desde 1888 había una petición de dinero para restaurarla sin resolver. No se fijó una causa definitiva.
+P: Después se desmontó la fachada antigua. La que ves la diseñó Vicente Lampérez.
+
+# solan-cabras|El agua que debía dar un heredero al rey|naturaleza|doc|1826|Julio y agosto de 1826|Beteta|Cuenca|40.5108,-2.1270,e|Solán de Cabras|balneario,fernando vii,manantial|https://www.revistamansiegona.com/wp-content/uploads/157_Solan_Cabras_Real_Sitio.pdf=José Luis Muñoz, Solán de Cabras, Real Sitio (Mansiegona);https://aytobeteta.es/patrimonio/real-balneario-de-solan-de-cabras-y-sus-aguas-minerales/=El Real Balneario (Ayuntamiento de Beteta)
+H: Un rey sin hijos, una reina joven y un manantial famoso.
+C: Un pastor vio que sus cabras enfermas se curaban al bañarse en una fuente. La fama del agua creció tanto que Fernando VII fue a probarla para tener descendencia.
+S: Lo de las cabras es leyenda. Está documentado que Carlos IV declaró el lugar Real Sitio en 1790. Fernando VII y María Josefa Amalia pasaron allí del 6 de julio al 12 de agosto de 1826. No funcionó: la reina murió en 1829 sin haber tenido hijos.
+P: Hay un Mirador del Rey y un Mirador de la Reina.
+
+# torca-novia|La torca de la Novia|leyendas|ley|1900|Leyenda sin fecha|Cuenca|Cuenca|40.0236,-1.9591,m|Torcas de los Palancares|torca,boda,fuente-debil|http://ciervaantonia.blogspot.com/2014/02/torca-de-la-novia.html=Torca de la Novia (blog);https://www.tuscasasrurales.com/blog/las-torcas-de-los-palancares-cuenca/=Las torcas de los Palancares (blog de turismo)
+H: Un agujero enorme en el pinar y una boda que nadie quería.
+C: A una muchacha la obligaron a casarse con un hombre al que no amaba. El día de la boda se arrojó a la torca. Los detalles cambian según quién lo cuente.
+S: No he encontrado ningún documento ni fecha que respalde la historia. Las torcas son hundimientos circulares: el agua disuelve la roca caliza por debajo y el techo acaba cediendo.
+P: Hay un sendero que recorre varias torcas. No te acerques al borde.
+
+# brujas-tinajas|El falso milagro de Carravillalba|brujeria|doc|1538|1538|Tinajas|Cuenca|40.3258,-2.5822,z||inquisición,milagro,alcarria|https://agoracuenca.wordpress.com/2016/03/30/brujas-de-la-alcarria/=María Lara, Brujas de la Alcarria (2016);https://www.recursosacademicos.net/las-brujas-que-atemorizaron-a-la-vieja-ciudad-de-cuenca-en-el-siglo-xvii/=Las brujas de Cuenca (Recursos Académicos)
+H: Primero hizo un milagro. Después tuvo que huir.
+C: En 1538, en Tinajas, María la Herrera anunció un prodigio junto a la cruz de Carravillalba. También se cuenta que se valió de una hostia consagrada.
+S: El milagro se tuvo por falso y ella escapó. El caso figura entre los que persiguió la Inquisición de Cuenca. La historiadora María Lara reúne otros procesos de la comarca: Villalba del Rey en 1519, las hermanas León en 1640 y Gascueña en 1711.
+P: La Alcarria se reparte hoy entre las provincias de Cuenca, Guadalajara y Madrid.
+
+# brujas-pareja|Las brujas de Pareja|brujeria|doc|1558|Siglo XVI|Pareja|Guadalajara|40.5564,-2.6494,z|Pareja (Guadalajara)|inquisición,tortura,alcarria,sensible|https://www.elrecuenco.com/wp-content/uploads/2020/04/Prensa_4.pdf=Javier Fernández Ortea, brujería en la Alcarria (PDF);https://agoracuenca.wordpress.com/2016/03/30/brujas-de-la-alcarria/=María Lara, Brujas de la Alcarria (2016)
+H: Una murió presa en la fortaleza del pueblo. Otra logró escapar.
+C: Se decía que unas vecinas de Pareja eran brujas y tenían tratos con el demonio.
+S: Juana la Morillas murió encerrada en la fortaleza. A Francisca la Ansarona la condenaron, pero el Consejo de la Inquisición le rebajó la pena. A Quiteria la torturaron; huyó a Sacedón y al final tuvo que abjurar. Más tarde juzgaron a Ana la Roa y a María Parra: a María le dieron cien azotes y la desterraron, y el proceso de Ana quedó suspendido.
+P: La acusación de brujería siguió viva en la Alcarria: en 1762 procesaron a un vecino de Gárgoles de Abajo por un pacto firmado con sangre.
+
+# casa-penafiel|Devuélvame el dinero, que la casa tiene duende|casas|doc|1590|1588-1590|Peñafiel|Valladolid|41.5975,-4.1227,z|Peñafiel|duende,pleito,vivienda|https://www.cultura.gob.es/en/cultura/areas/archivos/mc/archivos/acv/actividades/doc-destacados/casa-encantada/presentacion.html=La casa encantada (Archivo de la Real Chancillería de Valladolid);https://elfolio.es/casa-encantada-de-penafiel-juicio-de-1590/=El juicio de 1590 (El Folio)
+H: Compró una casa encantada, demandó al vendedor y ganó.
+C: Lorenzo López compró en 1588 una casa en la calle del Puente. Según él, dentro había un «duende, trasgo o diablo» y allí no se podía vivir. Varios testigos lo apoyaron.
+S: El corregidor rechazó la demanda. López recurrió a la Chancillería de Valladolid, que en diciembre de 1590 ordenó devolverle los 500 ducados. Los vendedores alegaron que el duende apareció justo cuando le tocaba pagar el segundo plazo. La sentencia anuló la venta, pero no prueba que hubiera duendes.
+P: El pleito se conserva en el Archivo de la Real Chancillería de Valladolid.
+
+# duende-esquivias|El duende que se mudaba con la familia|casas|ley|1918|Leyenda publicada en 1918|Esquivias|Toledo|40.1031,-3.7647,z|Esquivias|duende,cervantes,mudanza,una-fuente|https://www.scielo.org.mx/j/biblio/a/wxSzRB468DpGpGgswcLvjbS/?lang=es=Rodríguez y Vera, Duendes en la España contemporánea (2025)
+H: El dueño huía de su duende. El duende ya estaba subido al carro.
+C: Martinito, un trasgo vestido de capuchino, vivía en la casa de Cervantes de Esquivias. El dueño cargó los muebles para irse. Entonces el duende apareció en el carro y le dijo que él también se mudaba. El hombre se quedó.
+S: Lo publicó la revista La Esfera el 3 de agosto de 1918. Es un cuento popular, y el atlas tiene otro duende de nombre parecido en Mondéjar. Cervantes se casó en Esquivias, pero que viviera en esa casa es discutido.
+P: La casa es hoy un museo dedicado al escritor.
+
+# dolores-calatayud|Pregunta por la Dolores|leyendas|dis|1892|1819-1894|Calatayud|Zaragoza|41.3535,-1.6432,z|La Dolores (ópera)|copla,ópera,calumnia|https://www.libertaddigital.com/cultura/musica/2016-10-09/la-verdadera-historia-de-la-dolores-de-la-copla-1276584062/=La verdadera historia de la Dolores (Libertad Digital, 2016)
+H: Una copla de cuatro versos le arruinó el nombre a una mujer.
+C: «Si vas a Calatayud, pregunta por la Dolores, que es una chica muy guapa y amiga de hacer favores». La Dolores sería una moza de mesón de vida alegre.
+S: El dramaturgo José Feliú y Codina dijo que oyó la copla en la estación de Binéfar, y con ella escribió un drama estrenado en 1892. Tomás Bretón lo convirtió en ópera en 1895. El investigador Antonio Sánchez Portero la identificó con Dolores Peinador, nacida en Calatayud en 1819, hija de un abogado y muerta en Madrid en 1894. No hay pruebas de que fuera infiel. Otros estudios restan importancia a si existió o no.
+P: Calatayud tiene un museo dedicado a ella.
+
+# comte-mal|El Comte Mal y su caballo en llamas|leyendas|ley|1694|Siglo XVII|Calvià|Baleares|39.6330,2.4900,m||fantasma,conde,caballo,mallorca|https://ca.wikipedia.org/wiki/Comte_Mal=Ramon Burgues Safortesa (Viquipèdia), en catalán;https://culturacalvia.wordpress.com/2014/05/06/el-comte-mal-tradicio-i-llegenda-de-la-possessio-de-galatzo/comment-page-1/=El Comte Mal, tradició i llegenda (Cultura Calvià), en catalán
+H: Dicen que vuelve de noche sobre un caballo negro envuelto en fuego.
+C: El conde fue tan cruel que quedó condenado a cabalgar para siempre por su finca de Galatzó. Entra en la casa por la Puerta del Infierno, y en la pared estaría su corazón convertido en piedra.
+S: El conde existió: Ramon Burgues Safortesa (1627-1694), que fue dos veces virrey interino de Mallorca. Quiso ampliar sus derechos sobre Santa Margalida y los vecinos se rebelaron. De ahí el apodo. La gente le aplicó la leyenda catalana del conde Arnau, otro noble condenado a cabalgar sin descanso.
+P: Galatzó es una finca pública. El punto del mapa es aproximado.
+
+# cautivo-peroniel|El arca que voló desde Argel|leyendas|ley|1860|Leyenda situada en el siglo XV|Almenar de Soria|Soria|41.6860,-2.2020,z|Peroniel del Campo|cautivo,argel,arca,virgen|https://www.cervantesvirtual.com/obra-visor/el-cautivo-de-peroniel-1134175/html/ce0ae6e2-b802-44d2-91f5-533dee686b8c_2.html=Manuel Ibo Alfaro, El cautivo de Peroniel (1860);https://guiadesoria.es/patrimonio/leyendas-de-soria/2019-el-cautivo-de-peroniel.html=El cautivo de Peroniel, dos versiones (Guía de Soria)
+H: Se durmió encadenado en Argel. Se despertó en Soria.
+C: Manuel Martínez, de Peroniel, era esclavo en Argel. Su amo lo encerraba cada noche en un arca y dormía encima para que no escapara. Una noche el arca voló con los dos y los dejó en la ermita de la Virgen de la Llana.
+S: En la ermita de Almenar se guardan un arca, cadenas y grillos que la tradición atribuye al cautivo. Manuel Ibo Alfaro contó la historia en 1860 y dijo haber visto un pergamino antiguo con la noticia. No he encontrado ese documento. Otra versión añade un amor con la hija del marqués.
+P: La fiesta del cautivo se celebraba el segundo día de Pentecostés.
+
+# san-saturio|El santo que esperó mil años por un papel|fe|fe|1542|Siglo VI, según la tradición|Soria|Soria|41.7556,-2.4547,m|San Saturio|ermita,duero,cueva,patrón|https://www.tribunasoria.com/noticias/461019/san-saturio-el-hombre-la-leyenda-y-el-patron-que-soria-hizo-suyo=San Saturio, el hombre y la leyenda (Tribuna de Soria);https://sorianoticias.com/noticia/2026-10-02-conoces-los-milagros-de-san-saturio-dos-historias-separadas-por-1-200-anos-137288=Los milagros de san Saturio (SoriaNoticias, 2026)
+H: Un niño cayó desde la ermita hasta el río y se levantó como si nada.
+C: Saturio repartió su herencia entre los pobres y se fue a vivir a una cueva junto al Duero. Su discípulo Prudencio cruzó el río sin mojarse sobre la capa del santo. En 1772, el niño Romualdo Barranco cayó por una ventana de la ermita y salió ileso.
+S: Ningún documento del siglo VI habla de él. Las primeras noticias claras de su culto son de 1542, unos mil años después. Soria lo hizo patrón en 1628 y el papa Benedicto XIV lo aprobó en 1743.
+P: Busca en la ermita la Ventana del Milagro.
+
+# elima-brihuega|La princesa Elima y la Virgen de la peña|leyendas|ley|1085|Leyenda situada en el siglo XI|Brihuega|Guadalajara|40.7600,-2.8700,z|Brihuega|princesa,virgen,procesión,castillo|https://henaresaldia.com/brihuega-tierra-de-tradiciones/=Brihuega, tierra de tradiciones (Henares al Día, 2020);https://www.herreracasado.com/2001/03/16/milagros-y-leyendas-de-la-virgen/=Antonio Herrera Casado, Milagros y leyendas de la Virgen (2001);https://www.herreracasado.com/1986/07/11/literatura-popular-en-guadalajara-cuentos-leyendas-autos-sacramentales/=Antonio Herrera Casado, Literatura popular en Guadalajara (1986)
+H: Una princesa musulmana vio una luz en el barranco.
+C: Elima vivía en el castillo de la Peña Bermeja con su padre, el rey de Toledo. Un esclavo cristiano, el Cimbre, le hablaba de su religión. Una noche se le apareció la Virgen. Bajaron por la peña y encontraron una imagen en un hueco. Elima se convirtió.
+S: Es una leyenda, y sus versiones no se ponen de acuerdo: en unas Elima es hija del rey y en otras, hermana del príncipe. El santuario de la Virgen de la Peña es del siglo XIII. La provincia tiene más leyendas de moros convertidos, como las de Cobeta y Sopetrán.
+P: La procesión de la Cera, el 14 de agosto, recuerda el hallazgo con velas y calles alfombradas de espliego.
+
+# pedro-madruga|Pedro Madruga, el conde de las dos muertes|desapariciones|dis|1486|1486|Soutomaior|Pontevedra|42.3293,-8.5681,e|Pedro Madruga|colón,castillo,nobleza,adn|https://es-us.noticias.yahoo.com/estudio-gen%C3%A9tico-apunta-col%C3%B3n-espa%C3%B1ol-071711403.html=Un estudio genético apunta a la nobleza gallega (Yahoo, 2026);https://www.diariodepontevedra.es/articulo/pontevedra/apoyo-cautela-asociaciones-reaccionan-nuevo-estudio-colon/202604080500001441758.html=Apoyo y cautela ante el estudio (Diario de Pontevedra, 2026)
+H: Unos dijeron que murió de enfermedad. Otros, que le echaron un garrote al cuello.
+C: En 1486, Pedro Álvarez de Sotomayor viajó a Castilla a pedir perdón a los Reyes Católicos. Se detuvo en Alba de Tormes y allí se pierde su pista. Hay quien cree que no murió, sino que cambió de nombre y se convirtió en Cristóbal Colón.
+S: El cronista Vasco de Aponte ya recogía las dos versiones de su muerte y no sabía cuál creer. En 2026, un equipo de Citogen y la Universidad Complutense dijo que el ADN de unos restos de Gelves (Sevilla) apunta a la familia Sotomayor. Era un borrador sin revisar por otros científicos y no analizaba el ADN de Colón. Sus propios autores hablan de prueba indirecta.
+P: Su castillo se visita. La otra pista gallega, la de García de la Riega, tiene ficha propia.
+
+# cuetu-lledias|El ayudante que se inventó una cueva prehistórica|fraudes|fra|1936|1933-1936|Llanes|Asturias|43.4211,-4.7531,z|Llanes|cueva,pinturas,falsificación|https://dialnet.unirioja.es/servlet/articulo?codigo=7337836=Díaz y Polledo, Las falsas cuevas de Socampo y Cuetu Lledías (Nailos, 2019);https://www.atlanticaxxii.org/cuevas-falsas-cuando-la-burla-se-convierte-en-arte/=Cuevas falsas, cuando la burla se convierte en arte (Atlántica XXII)
+H: Dijo que la encontró cavando para criar conejos.
+C: En 1936, Cesáreo Cardín anunció en Posada de Llanes una cueva, Cuetu Lledías, con una treintena de animales pintados. Tres años antes, unos vecinos de Nueva habían encontrado otra: Socampo.
+S: Cardín había sido ayudante del conde de la Vega del Sella, un prestigioso prehistoriador. En los años cincuenta, Noel Llopis Lladó y Francisco Jordá vieron que las pinturas y los huesos grabados eran falsos. Se atribuyen al propio Cardín, que mezcló piezas buenas con otras hechas por él. Fructuoso Díaz y Miguel Polledo publicaron en 2019 un estudio que da por falsas las dos cuevas.
+P: ¿Por qué lo hizo? Hay quien cree que quería burlarse del conde.
+
+# zulema-jucar|Zulema y el moro Garadén|leyendas|ley|1200|Leyenda situada en la Edad Media|Alcalá del Júcar|Albacete|39.1930,-1.4290,m|Castillo de Alcalá del Júcar|castillo,princesa,río,fuente-debil|https://www.lugaresconhistoria.com/alcala-del-jucar-albacete=Alcalá del Júcar, un pueblo de leyenda (Lugares con Historia)
+H: En una versión salta desde el castillo. En la otra se escapa.
+C: Zulema era una cristiana a la que pretendía el moro Garadén. Para no renunciar a su fe, se arrojó al vacío. Otra versión la hace musulmana e hija de Garadén, y cuenta que huyó con un caballero cristiano.
+S: Las dos versiones se contradicen y no he encontrado ningún documento que las respalde. El castillo es de origen almohade, de los siglos XII y XIII. Los nombres salen del paisaje: cerca hay una aldea llamada Zulema y una cueva fortificada llamada Garadén.
+P: Muchas casas del pueblo están excavadas en la roca.
+
+# purullena|La emparedada del palacio de Purullena|casas|ley|1789|Siglo XVIII|El Puerto de Santa María|Cádiz|36.6010,-6.2270,z||palacio,fantasma,dama blanca,fuente-debil|https://www.cadizdirecto.com/creencias/misterios-enigmas/fantasmas-cadiz-puerto-santa-maria-entre-la-leyenda-y-la-realidad-el-palacio-encantado-de-purullena/=El palacio encantado de Purullena (Cádiz Directo, 2021)
+H: Dicen que en la pared asomaba una melena.
+C: El marqués habría emparedado a su hija por enamorarse de un esclavo. Otros dicen que la víctima fue su mujer. Desde entonces, una dama de blanco ronda la torre.
+S: La marquesa, Florentina Montanaro, murió veintisiete años después que su marido, así que esa versión no se sostiene. El periodista José Manuel García Bautista revisó el árbol genealógico y no vio desapariciones extrañas. Una de sus hipótesis es que el cuento naciera de un pleito por la tutela de la heredera, Pascuala, que pasó un tiempo encerrada en un convento.
+P: El edificio es sede de la Fundación Luis Goytisolo.

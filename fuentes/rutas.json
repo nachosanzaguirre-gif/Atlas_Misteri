@@ -582,10 +582,12 @@
   "t": "Duendes con expediente",
   "ic": "ghost",
   "dias": "Por etapas",
-  "d": "Ruidos que acabaron en manos de alcaldes, guardias y arquitectos. Un recorrido por los duendes que dejaron papeles.",
+  "d": "Ruidos que acabaron en manos de alcaldes, guardias, inquisidores y jueces. Un recorrido por los duendes que dejaron papeles.",
   "p": [
    "marcola",
    "duende-zaragoza",
+   "casa-penafiel",
+   "martinico",
    "duende-esparto"
   ]
  },
@@ -1069,6 +1071,34 @@
    "torreparedones-piernas",
    "pompeyos",
    "boabdil-lucena"
+  ]
+ },
+ {
+  "id": "cuenca-alta",
+  "t": "Cuenca, del agua al abismo",
+  "ic": "mountain",
+  "dias": "2 días",
+  "d": "Un balneario para un rey sin hijos, una torre que se vino abajo, un Cristo escondido y un agujero con nombre de novia.",
+  "p": [
+   "solan-cabras",
+   "ciudad-encantada",
+   "giraldo-cuenca",
+   "cristo-pasadizo",
+   "perro-condesa",
+   "torca-novia"
+  ]
+ },
+ {
+  "id": "alcarria-brujas",
+  "t": "La Alcarria que persiguió la Inquisición",
+  "ic": "flame",
+  "dias": "2 días",
+  "d": "Milagros falsos, brujas presas, un duende y una beata a la que sacaban en procesión.",
+  "p": [
+   "martinico",
+   "brujas-pareja",
+   "brujas-tinajas",
+   "beata-villar"
   ]
  }
 ]

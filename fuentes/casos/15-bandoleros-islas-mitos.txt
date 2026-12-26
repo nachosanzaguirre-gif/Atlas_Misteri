@@ -263,10 +263,10 @@ H: Un dragón verde de dos toneladas que echa humo por la nariz.
 C: Se le atribuye un origen antiquísimo, como dios de los ilergetes y padre espiritual de Indíbil.
 S: El artículo enlazado recoge esa historia, pero lo que se puede fechar es más reciente. En 1551 un dragón salió en la procesión de la Asunción. En 1907 se construyó un Marraco municipal, en 1941 otro, y el actual es de 1957. Mide 8,5 metros de largo.
 P: Entre el dios ibero y el dragón de 1551 hay un vacío enorme. No hemos encontrado pruebas que lo llenen.
-# martinico|El Martinico de Mondéjar|criaturas|ley|1799|Siglo XVIII|Mondéjar|Guadalajara|40.3239,-3.1083,z|Martinico|duendes|
+# martinico|El Martinico de Mondéjar|criaturas|ley|1799|Siglo XVIII|Mondéjar|Guadalajara|40.3239,-3.1083,z|Martinico|duendes|https://www.scielo.org.mx/j/biblio/a/wxSzRB468DpGpGgswcLvjbS/?lang=es=Rodríguez y Vera, Duendes en la España contemporánea (2025)
 H: Un duende cabezón con hábito de fraile que cambia las cosas de sitio.
 C: Entra en las casas, gasta bromas y prefiere dejarse ver por los niños.
-S: Es el duende más característico de Castilla. Goya los dibujó en sus Caprichos y Calderón describió uno como «fraile tamañito». Tuvieron fama los de Mondéjar, La Guardia, Villaluenga de la Sagra y Cazalegas. El padre Feijoo combatió la creencia en sus ensayos.
+S: Es el duende más característico de Castilla. Goya los dibujó en sus Caprichos y Calderón describió uno como «fraile tamañito». En 1760, Teresa Murillo habló del de Mondéjar ante la Inquisición. También tuvieron fama los de La Guardia, Villaluenga de la Sagra y Cazalegas. El padre Feijoo combatió la creencia en sus ensayos.
 P: Calderón ya sospechaba que algunos duendes eran amantes escondidos en casa ajena.
 # tio-camunas|El Tío Camuñas existió|criaturas|exp|1811|1762-1811|Camuñas|Toledo|39.4289,-3.4589,z|Tío Camuñas|asustaniños,guerrilla|
 H: Antes de asustar a los niños, asustó a los soldados de Napoleón.
