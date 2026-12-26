@@ -116,5 +116,16 @@ try {
 } catch (e) {
   console.error(e); cont.innerHTML = `<p class="cargando">No se han podido abrir los expedientes. Comprueba la conexión y <a href="">vuelve a cargar</a>.<br><small>${esc(e.message)}</small></p>`;
 }
-if ("serviceWorker" in navigator && location.protocol === "https:" || location.hostname === "localhost") navigator.serviceWorker?.register("/sw.js").catch(() => {});
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
+  const habiaControl = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener("controllerchange", () => { if (habiaControl) location.reload(); });
+  navigator.serviceWorker.register("/sw.js", { updateViaCache: "none" }).then((reg) => {
+    reg.update();
+    document.getElementById("b-actualizar")?.addEventListener("click", async () => {
+      aviso("Comprobando si hay una versión nueva…");
+      try { await reg.update(); setTimeout(() => { if (!reg.installing && !reg.waiting) aviso("El atlas ya está actualizado."); }, 1800); }
+      catch { aviso("No se pudo comprobar la actualización. Revisa la conexión."); }
+    });
+  }).catch((e) => console.warn("No se pudo comprobar la actualización:", e));
+}
 addEventListener("offline", () => aviso("Sin conexión: las fichas siguen disponibles; algunas imágenes y mapas, no."));
