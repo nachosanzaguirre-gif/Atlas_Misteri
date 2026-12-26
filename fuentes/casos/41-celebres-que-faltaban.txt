@@ -4,17 +4,17 @@ C: El cuerpo de san Isidro no se corrompía y curaba. Por eso lo llevaban junto 
 S: Se conserva momificado en la colegiata de San Isidro. La Universidad Complutense presentó en 2022 un estudio forense: es un hombre de entre 35 y 45 años, no de 90 como decía la tradición, y medía entre 167 y 186 centímetros. Tenía una infección dental que pudo causarle la muerte, aunque no es seguro.
 P: El estudio vio en la garganta un objeto parecido a una moneda. ¿Quién se la puso y cuándo?
 
-# doctor-velasco|El doctor Velasco y su hija embalsamada|leyendas|ley|1864|Muerte de Concha: 12 de mayo de 1864|Madrid|Madrid|40.40769,-3.68898,e|Pedro González de Velasco|momia,médico,museo,sensible|https://madridatravesdelobjetivo.blogspot.com/2020/06/la-momia-de-la-hija-del-doctor-velasco.html=Madrid a través del objetivo, La momia de la hija del doctor Velasco
+# doctor-velasco|El doctor Velasco y su hija embalsamada|leyendas|ley|1864|Muerte de Concha: 12 de mayo de 1864|Madrid|Madrid|40.40769,-3.68898,e|Pedro González de Velasco|momia,médico,museo,sensible|https://revistas.ucm.es/index.php/REML/article/download/REML1010130010A/22910=Revista de la Escuela de Medicina Legal, La momia de la hija del doctor Velasco (2010)
 H: Decían que al atardecer salía una berlina con las cortinas echadas. Dentro irían el médico y su hija muerta.
-C: Concha, de 15 años, murió de tifus después de que su padre le diera un purgante contra el consejo de otro médico. Él la embalsamó, la sentaba a la mesa y la paseaba en coche por Madrid.
-S: La muerte y el embalsamamiento constan. Años después, el doctor exhumó el cuerpo y lo guardó en su casa museo, el actual Museo Nacional de Antropología. Los paseos y las comidas son rumores de la época sin pruebas. La viuda devolvió a la hija al cementerio de San Isidro.
-P: Ramón J. Sender escribió un cuento sobre ella. ¿Cuánto de la leyenda viene de los cafés y cuánto de los libros?
+C: Concha, de 15 años, murió de tifus después de que su padre le diera un remedio contra el consejo de otro médico. Él la embalsamó, la sentaba a la mesa y la paseaba en coche por Madrid.
+S: El doctor embalsamó a su hija y en 1875, once años después de enterrarla, la llevó a una capilla de su museo, el actual Museo Nacional de Antropología. Los paseos y las comidas no están documentados. En 1886 la viuda la devolvió al cementerio de San Isidro, donde sigue.
+P: La Facultad de Medicina guardaba una momia con el cartel de «hija del Dr. Velasco». Un estudio de 2010 concluyó que es otra niña, de unos 12 años.
 
-# caballo-felipe-iii|El caballo que se tragaba los gorriones|historia|doc|1931|Abril de 1931|Madrid|Madrid|40.41544,-3.70738,e|Estatua ecuestre de Felipe III|estatua,pájaros,plaza mayor|https://madridsecreto.co/estatua-cementerio-pajaros/=Madrid Secreto, la estatua que fue un cementerio de pájaros
-H: Una explosión abrió el caballo de bronce y la plaza Mayor se llenó de huesecillos.
-C: Los gorriones se posaban en la boca del caballo, resbalaban por el cuello y ya no podían salir. Durante siglos, la estatua fue su tumba.
-S: La estatua de Felipe III es de 1616, obra de Giambologna y Pietro Tacca. En abril de 1931, al proclamarse la República, alguien metió un explosivo por la boca del caballo y aparecieron los restos de los pájaros. Al restaurarla se cerró la boca.
-P: Lleva en la plaza Mayor desde 1848. Antes estuvo en la Casa de Campo.
+# caballo-felipe-iii|El caballo que se tragaba los gorriones|historia|dis|1931|Abril de 1931|Madrid|Madrid|40.41544,-3.70738,e|Estatua ecuestre de Felipe III|estatua,pájaros,plaza mayor|https://madridsecreto.co/estatua-cementerio-pajaros/=Madrid Secreto, la estatua que fue un cementerio de pájaros;https://www.comunidad.madrid/patrimonio-cultural/monumento-ecuestre-rey-felipe-iii-plaza-mayor-madrid=Comunidad de Madrid, monumento ecuestre a Felipe III
+H: Metieron petardos en la boca del caballo. Con los pedazos de bronce cayeron huesecillos.
+C: Los gorriones se posaban en la boca del caballo, resbalaban por el cuello y ya no podían salir. La estatua fue su tumba hasta que reventó.
+S: En abril de 1931, al proclamarse la República, unos petardos metidos por la boca destrozaron la estatua. El caballo perdió la cabeza y el jinete también. El escultor Juan Cristóbal la recompuso y acabó en 1934. Lo de los pájaros se repite en muchos relatos, pero la ficha oficial del monumento, que detalla los daños, no lo menciona.
+P: Es de principios del siglo XVII, y lleva en la plaza Mayor desde 1848. Antes estuvo en la Casa de Campo.
 
 # leones-congreso|El león del Congreso al que le falta algo|simbolos|doc|1865|Fundidos en 1865|Madrid|Madrid|40.41613,-3.69682,e|Leones del Congreso de los Diputados|escultura,cañones,mitología|https://revistaplacet.es/leones-del-congreso/=Revista Plácet, Leones del Congreso
 H: Son dos leones casi iguales. A uno le faltan los testículos y nadie dejó escrito por qué.
@@ -70,10 +70,10 @@ C: Un sacerdote y una monja del convento de San Pelayo se veían a escondidas po
 S: La sombra existe y se ve cada noche: la proyecta la iluminación de la catedral sobre un pilar de granito. La historia de los amantes no tiene ningún respaldo documental.
 P: Búscala de noche en la plaza de la Quintana, que también fue cementerio.
 
-# mola-avion|El avión del general Mola|historia|dis|1937|3 de junio de 1937|Alcocero de Mola|Burgos|42.4747,-3.3569,z|Emilio Mola|guerra civil,accidente,franco,sensible|https://nuevarevolucion.es/la-muerte-de-mola/=Nueva Revolución, La muerte de Mola
+# mola-avion|El avión del general Mola|historia|dis|1937|3 de junio de 1937|Alcocero de Mola|Burgos|42.4747,-3.3569,z|Emilio Mola|guerra civil,accidente,franco,sensible|https://nuevarevolucion.es/la-muerte-de-mola/=Nueva Revolución, La muerte de Mola;https://www.baaa-acro.com/crash/crash-airspeed-as6-envoy-alcocero-de-mola-6-killed=Archivo de accidentes aéreos B3A, Airspeed Envoy en Alcocero
 H: Murió el general que había organizado el golpe. Franco se quedó sin rival.
 C: Desde el primer día se habló de sabotaje. También se ha dicho que lo derribó por error un caza de su propio bando.
-S: El Airspeed Envoy en el que volaba se estrelló contra una colina cerca de Alcocero con muy mal tiempo. Murieron con él otros cuatro militares. La versión oficial culpó a la niebla. No hay pruebas de sabotaje, aunque su muerte favorecía a Franco. Mola usaba ese avión con frecuencia.
+S: El Airspeed Envoy en el que volaba se estrelló contra una colina cerca de Alcocero con muy mal tiempo. Murieron todos los ocupantes. La versión oficial culpó a la niebla. No hay pruebas de sabotaje, aunque su muerte favorecía a Franco. Mola usaba ese avión con frecuencia.
 P: El pueblo se llama desde entonces Alcocero de Mola.
 
 # huellas-ojo-guarena|Las huellas descalzas de Ojo Guareña|arqueologia|doc|1969|Huellas de hace unos 4.600 años, halladas en 1969|Merindad de Sotoscueva|Burgos|43.0344,-3.6631,m|Ojo Guareña|cueva,prehistoria,pisadas,antorchas|https://www.cenieh.es/en/press/news/human-footprints-ojo-guarena=CENIEH, las huellas humanas de Ojo Guareña
@@ -100,13 +100,13 @@ C: Los franceses avanzaban por el Bruc. El eco de un solo tambor en la montaña 
 S: En junio de 1808 hubo dos combates en el Bruc y los franceses se retiraron. En ellos lucharon somatenes, soldados y mercenarios suizos, y en el segundo pesó la artillería. El papel del tambor es leyenda. Se le puso el nombre de Isidre Lluçà, un joven de Santpedor que sí existió y murió en abril de 1809.
 P: El relato épico empezó a circular ese mismo septiembre, en el «Diario de Manresa».
 
-# submarino-peral|¿Quién hundió el submarino de Peral?|historia|dis|1890|1888-1890|Cartagena|Murcia|37.5979,-0.9873,e|Submarino Peral|invento,espionaje,armas,marina|https://www.labrujulaverde.com/2017/10/basil-zaharoff-el-oscuro-intrigante-del-negocio-armamentistico-que-frustro-el-submarino-de-isaac-peral=La Brújula Verde, Basil Zaharoff y el submarino de Peral
-H: El submarino funcionó. La Marina lo descartó y mandó desmontarlo.
+# submarino-peral|¿Quién hundió el submarino de Peral?|historia|dis|1890|1888-1890|Cartagena|Murcia|37.5979,-0.9873,e|Submarino Peral|invento,espionaje,armas,marina|https://vidamaritima.com/2010/11/las-pruebas-del-prototipo-de-sumergible-peral/=Vida Marítima, Las pruebas del prototipo de sumergible Peral;https://www.labrujulaverde.com/2017/10/basil-zaharoff-el-oscuro-intrigante-del-negocio-armamentistico-que-frustro-el-submarino-de-isaac-peral=La Brújula Verde, Basil Zaharoff y el submarino de Peral
+H: El submarino funcionó a medias. La Marina lo descartó y nació la sospecha.
 C: El traficante de armas Basil Zaharoff quiso comprar la patente. Como Peral se negó, saboteó las pruebas y movió sus contactos para que el Gobierno abandonara el invento.
-S: El submarino se botó en 1888. Superó los simulacros de ataque nocturno, pero en el diurno lo vieron a mil metros. La comisión alegó falta de autonomía y el proyecto se cerró en 1890. El sabotaje y los sobornos se repiten a menudo, sin un documento que los pruebe.
+S: El submarino se botó en 1888. En las pruebas de 1890 navegó una hora a diez metros de profundidad y atacó de noche sin que lo vieran, pero de día lo descubrieron de lejos y fallaron los tanques de lastre. Peral propuso construir otro mejorado y el proyecto se cerró ese año. También pesaron sus enfrentamientos con la comisión. Del sabotaje no se conoce ningún documento.
 P: El casco se salvó y está en el Museo Naval de Cartagena.
 
-# funeral-carlos-v|El emperador que ensayó su entierro|historia|dis|1558|1558|Cuacos de Yuste|Cáceres|40.1142,-5.7389,e|Monasterio de Yuste|carlos v,ataúd,monjes,muerte|https://redderutascarlosv.wordpress.com/2022/04/12/ensayo-el-emperador-carlos-v-su-propio-funeral/=Red de Rutas Carlos V, ¿Ensayó el emperador su propio funeral?
+# funeral-carlos-v|El emperador que ensayó su entierro|historia|dis|1558|1558|Cuacos de Yuste|Cáceres|40.1142,-5.7389,e|Monasterio de Yuste|carlos v,ataúd,monjes,muerte|https://revistas.uma.es/index.php/boletin-de-arte/en/article/view/11707=Boletín de Arte 22, Exequias privadas y funerales de Estado por Carlos I/V;https://redderutascarlosv.wordpress.com/2022/04/12/ensayo-el-emperador-carlos-v-su-propio-funeral/=Red de Rutas Carlos V, ¿Ensayó el emperador su propio funeral?
 H: Se cuenta que Carlos V se metió en el ataúd y escuchó cantar su propia misa de difuntos.
 C: Retirado en Yuste y obsesionado con la muerte, mandó celebrar sus exequias en vida. Poco después murió de verdad.
 S: Lo cuentan los monjes jerónimos, y en el siglo XVIII el historiador Robertson lo adornó. Los testigos civiles que escribieron desde Yuste no lo mencionan. El historiador F. Javier Campos cree que hubo una misa de réquiem con túmulo, en la que el emperador ofreció una vela, pero sin ataúd.
@@ -124,17 +124,17 @@ C: Tenían la torre inclinada más conocida de España y la tiraron por miedo a 
 S: La ciudad la levantó a comienzos del siglo XVI para poner un reloj. Empezó a inclinarse pronto y se desviaba casi tres metros. En los Sitios sirvió para vigilar a los franceses. El Ayuntamiento acordó el derribo en 1892 y acabó al año siguiente, pese a la campaña de los hermanos Gascón de Gotor, que lo llamaron «torricidio».
 P: Busca la escultura del niño en la plaza de San Felipe y mira adonde mira.
 
-# arbues|El inquisidor de la cota de malla|crimen|doc|1485|14 y 15 de septiembre de 1485|Zaragoza|Zaragoza|41.6546,-0.8758,m|Pedro Arbués|inquisición,conversos,catedral,sangre|https://citaclio.blogspot.com/2023/02/el-asesinato-de-pedro-de-arbues.html=Cita con Clío, El asesinato de Pedro de Arbués
+# arbues|El inquisidor de la cota de malla|crimen|doc|1485|14 y 15 de septiembre de 1485|Zaragoza|Zaragoza|41.6546,-0.8758,m|Pedro Arbués|inquisición,conversos,catedral,sangre|https://ifc.dpz.es/recursos/publicaciones/38/74/09carretero.pdf=Institución Fernando el Católico, la devoción a san Pedro Arbués
 H: Rezaba de rodillas con una cota de malla bajo el hábito. Los asesinos lo sabían y fueron al cuello.
-C: Su sangre se volvió líquida semanas después, y la gente mojaba pañuelos en ella. La campana de Velilla tocó sola.
-S: Pedro Arbués, inquisidor de Aragón, fue apuñalado de noche en la Seo y murió el 17 de septiembre. Pagaron el crimen judeoconversos que querían frenar a la Inquisición. Consiguieron lo contrario: los autores fueron ejecutados en 1486 y la persecución alcanzó a muchas familias conversas. Lo canonizaron en 1867.
-P: Hay quien sospecha que el rey Fernando dejó hacer. No hay ningún documento que lo pruebe.
+C: Su sangre hirvió y se multiplicó durante tres días en el suelo de la catedral.
+S: Pedro Arbués, inquisidor de Aragón, fue apuñalado de noche en la Seo y murió el 17 de septiembre. Pagaron el crimen judeoconversos. Consiguieron lo contrario de lo que buscaban: los autores fueron ejecutados en 1486 y creció la persecución. El prodigio de la sangre procede del relato de un notario que recogieron sus biógrafos.
+P: Los intentos de hacerlo santo empezaron en 1537, pero Roma desconfiaba. No lo fue hasta 1867.
 
-# bombas-pilar|Las bombas del Pilar que no explotaron|fe|dis|1936|3 de agosto de 1936|Zaragoza|Zaragoza|41.6569,-0.8783,e|Bombardeo de la Basílica del Pilar|guerra civil,milagro,bombas,virgen|https://historiaragon.com/2017/08/03/el-bombardeo-de-la-basilica-del-pilar/=Historia Aragón, El bombardeo de la basílica del Pilar
+# bombas-pilar|Las bombas del Pilar que no explotaron|fe|dis|1936|3 de agosto de 1936|Zaragoza|Zaragoza|41.6569,-0.8783,e|Bombardeo de la Basílica del Pilar|guerra civil,milagro,bombas,virgen|https://historiaragon.com/2017/08/03/el-bombardeo-de-la-basilica-del-pilar/=Historia Aragón, El bombardeo de la basílica del Pilar;https://www.aragondigital.es/articulo/zaragoza/bombas-que-estallaron-pilar-historia-que-detras-supuesto-milagro/20260803111025999746.html=Aragón Digital, las bombas que no estallaron en el Pilar
 H: Cuatro bombas cayeron de madrugada sobre el Pilar o junto a él. No estalló ninguna.
 C: La Virgen protegió su templo. Una de las bombas quedó clavada en la plaza, y dentro se exponen dos como prueba.
 S: Un avión republicano lanzó cuatro bombas el 3 de agosto de 1936. Una cayó al Ebro, otra en la plaza y dos atravesaron el techo. Se han dado varias explicaciones: volaba demasiado bajo, las bombas no llevaban espoleta o estaban mal montadas. Tampoco hay acuerdo sobre quién pilotaba.
-P: Un libro de 2023 sostiene que el piloto lo hizo por una apuesta de bar.
+P: Un libro de 2023 sostiene que el piloto actuó por su cuenta, tras una apuesta de bar, y que en el aeródromo habían manipulado las espoletas para que no estallaran.
 
 # arbol-malato|El Árbol Malato|simbolos|ley|1730|Cruz de 1730|Luyando|Álava|43.0939,-3.0025,m|Árbol Malato|frontera,fuero,jaun zuria,árbol|https://www.naiz.eus/en/info/noticia/20220911/arrigorriaga-luiaondo-y-el-mito-fundacional-del-senorio-de-bizkaia=Naiz, Arrigorriaga, Luiaondo y el mito fundacional
 H: Hasta aquel árbol, los vizcaínos luchaban gratis. Un paso más allá, había que pagarles.
@@ -172,9 +172,9 @@ C: Francesc Canals trabajaba en los almacenes El Siglo, ayudaba a todo el mundo 
 S: Murió en 1899, a los 22 años. No está claro si fue de tuberculosis. El incendio de El Siglo ocurrió en 1932, 33 años después. La Iglesia nunca ha reconocido el culto. En 1908 el Ayuntamiento trasladó sus restos a un nicho más bajo porque iba demasiada gente.
 P: Los nichos vacíos de al lado se usan para dejar flores y exvotos.
 
-# cachorro|El gitano que prestó su cara al Cristo|leyendas|ley|1682|1682|Sevilla|Sevilla|37.3836,-6.0052,z|Hermandad del Cachorro (Sevilla)|semana santa,triana,escultura,duelo|https://amarguras.es/2023/01/18/la-leyenda-de-cachorro-el-cantaor/=Amarguras, Cachorro, el cantaor;https://es.wikipedia.org/wiki/Francisco_Ruiz_Gij%C3%B3n=Wikipedia, Francisco Ruiz Gijón
+# cachorro|El gitano que prestó su cara al Cristo|leyendas|ley|1682|1682|Sevilla|Sevilla|37.3836,-6.0052,z|Hermandad del Cachorro (Sevilla)|semana santa,triana,escultura,duelo|https://hermandaddelcachorro.org/leyendadelcachorro/=Hermandad del Cachorro, Leyenda del Cachorro;https://es.wikipedia.org/wiki/Francisco_Ruiz_Gij%C3%B3n=Wikipedia, Francisco Ruiz Gijón
 H: El escultor no encontraba el rostro de un moribundo. Lo halló en una pelea a cuchillo.
-C: Al Cachorro, un gitano de Triana, lo apuñaló siete veces un hombre que lo creía amante de su mujer. Ruiz Gijón lo vio agonizar y dibujó su cara a carboncillo. Cuando salió el Cristo, los vecinos lo reconocieron.
+C: Al Cachorro, un gitano de Triana, lo apuñaló siete veces un hombre que lo creía amante de su mujer. En realidad era hermano de ella. El escultor lo vio agonizar y puso esa cara al Cristo.
 S: La hermandad encargó el Cristo de la Expiración a Francisco Ruiz Gijón en 1682. De la pelea no hay ninguna prueba. En 1973 ardió la iglesia y un hermano entró por una ventana para apartar la imagen, que se quemó en las piernas.
 P: Sale el Viernes Santo. Fíjate en la mirada: ¿te parece el retrato de alguien?
 
@@ -184,10 +184,10 @@ C: Era hijo de Isabel Zamora, de Mojácar, y de un médico del pueblo. La madre 
 S: El artículo salió en «Primer Plano» en 1940. No hay ninguna prueba, y la partida oficial dice que nació en Chicago el 5 de diciembre de 1901. El propio Disney lo negó en 1957, cuando se lo preguntó el periodista Manuel del Arco.
 P: En los años cuarenta, dos periodistas estadounidenses fueron a mirar los archivos parroquiales. No sacaron nada en claro.
 
-# dama-cadiz|La dama que dormía bajo la cama del arqueólogo|arqueologia|doc|1980|26 de septiembre de 1980|Cádiz|Cádiz|36.5350,-6.2963,e|Dama de Cádiz|fenicios,sarcófago,museo,casualidad|https://www.gentedelpuerto.com/2013/12/20/1-963-pelayo-quintero-atauri-arqueologo/=Gente del Puerto, Pelayo Quintero Atauri
-H: Buscó un sarcófago fenicio de mujer durante buena parte de su vida. Estaba debajo de su casa.
-C: Pelayo Quintero estaba convencido de que el sarcófago masculino hallado en el siglo XIX tenía pareja. Murió sin encontrarla, y resultó que había dormido encima de ella.
-S: El sarcófago apareció el 26 de septiembre de 1980, cuando una excavadora chocó con el mármol en unas obras de la calle Ruiz de Alda. Allí había estado la casa de Quintero. Lo de que quedaba justo debajo de la cama es un adorno que no se ha probado.
+# dama-cadiz|La dama que dormía bajo la cama del arqueólogo|arqueologia|doc|1980|Septiembre de 1980|Cádiz|Cádiz|36.5350,-6.2963,e|Dama de Cádiz|fenicios,sarcófago,museo,casualidad|https://dialnet.unirioja.es/descarga/articulo/3643483.pdf=Mainake XXXII, estudio sobre los sarcófagos antropoides de Cádiz (2010);https://www.museosdeandalucia.es/web/museodecadiz/obras-singulares/-/asset_publisher/GRnu6ntjtLfp/content/sarcofago-antropoide-femeni-2?inheritRedirect=true=Museo de Cádiz, sarcófago antropoide femenino
+H: Buscó un sarcófago fenicio de mujer durante buena parte de su vida. Estaba en su propio terreno.
+C: Pelayo Quintero estaba convencido de que el sarcófago masculino hallado en 1887 tenía pareja. Murió sin encontrarla, y resultó que había dormido encima de ella.
+S: El sarcófago apareció a finales de septiembre de 1980, en unas obras de la calle Ruiz de Alda. El solar había sido de Quintero, que incluso excavó allí sin resultado. Lo de que quedaba justo debajo de su cama es un adorno que no se ha probado. El museo lo fecha hacia el año 470 antes de Cristo.
 P: Los dos sarcófagos están juntos en el Museo de Cádiz.
 
 # pozo-airon|El Pozo Airón de La Almarcha|leyendas|ley|1629|Citada en 1629|La Almarcha|Cuenca|39.6867,-2.3797,z|Airón (dios)|laguna,dios prerromano,crimen,sin fondo|https://funjdiaz.net/folklore/07ficha.php?ID=4253&NUM=425=Revista de Folklore 425, el Pozo Airón
@@ -208,8 +208,8 @@ C: Don García cazaba en 1044 cuando el halcón y su presa se metieron en una gr
 S: El rey García fundó allí un monasterio, consagrado en 1052, y la cueva sigue dentro de la iglesia. La imagen de la cueva es una talla gótica del siglo XIII, traída del alcázar, así que no es la de la leyenda.
 P: Dicen que el «rubí» de la corona británica salió de una Virgen de este monasterio. En realidad es una espinela.
 
-# cristo-candas|El Cristo pescado en Irlanda|fe|fe|1550|Siglo XVI (según la tradición)|Candás|Asturias|43.5890,-5.7656,m|Candás|marineros,ballenas,imagen,mar|https://elblogdeacebedo.blogspot.com/2019/09/el-cristo-de-las-leyendas-i.html=El Blog de Acebedo, El Cristo de las leyendas
+# cristo-candas|El Cristo pescado en Irlanda|fe|fe|1550|Siglo XVI (según la tradición)|Candás|Asturias|43.5890,-5.7656,m|Candás|marineros,ballenas,imagen,mar|https://www.ayto-carreno.es/en/elementos-de-interes/-/asset_publisher/6a0ba5aba397/content/iglesia-de-san-felix=Ayuntamiento de Carreño, iglesia de San Félix;https://elblogdeacebedo.blogspot.com/2019/09/el-cristo-de-las-leyendas-i.html=El Blog de Acebedo, El Cristo de las leyendas
 H: Salieron a por ballenas y volvieron con un Cristo.
 C: Unos pescadores de Candás encontraron un crucifijo flotando en aguas de Irlanda, lo subieron a bordo y lo llevaron al pueblo.
-S: Los marineros de Candás iban de verdad a por ballenas, pero no hay ningún documento del hallazgo. En el siglo XVII la imagen ya tenía cofradía, y la primera rogativa documentada es de 1699. En 1790, el canónigo González de Posada pensaba que pudo ir en un barco naufragado.
+S: Los marineros de Candás iban de verdad a por ballenas, pero no se conoce ningún documento del hallazgo. La primera rogativa documentada es de 1699. En 1790, el canónigo González de Posada pensaba que la imagen pudo ir en un barco naufragado. La talla antigua se destruyó en 1936 y la actual es una copia de 1938.
 P: La fiesta es el 14 de septiembre.
