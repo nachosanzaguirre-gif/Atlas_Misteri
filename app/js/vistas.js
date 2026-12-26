@@ -50,12 +50,23 @@ export function listado(r, mantener) {
 const largo = (p) => p.reduce((s, c, i) => s + (i ? km(p[i - 1], c) : 0), 0);
 /** Google Maps admite un origen, un destino y hasta 9 paradas intermedias; la ruta más larga tiene 9 paradas en total. */
 const enMaps = (p) => `https://www.google.com/maps/dir/?api=1&origin=${p[0].lat},${p[0].lon}&destination=${p.at(-1).lat},${p.at(-1).lon}${p.length > 2 ? `&waypoints=${p.slice(1, -1).slice(0, 9).map((c) => `${c.lat},${c.lon}`).join("%7C")}` : ""}`;
+let modoR = "todas";
+const norm = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 export function listaRutas(r) {
+  const tarjeta = (x) => { const p = x.p.map((i) => porId.get(i)), h = x.p.filter((i) => cuaderno.visto[i]).length, f = p.find((c) => c.i.length);
+    return `<a class="ruta" href="#/ruta/${x.id}">${f ? `<img data-f src="${propia(f)}" alt="" loading="lazy">` : ""}<span class="velo"></span><span class="t"><b>${ic(x.ic)}${esc(x.t)}</b><small class="mono">${p.length} paradas · ${x.dias}${h ? ` · ${h} hechas` : ""}</small></span></a>`; };
+  // Las rutas con «u» se recorren dentro de una ciudad
+  const ciudades = [...new Set(rutas.map((x) => x.u).filter(Boolean))].sort((a, b) => a.localeCompare(b, "es"));
+  const cuerpo = () => modoR === "ciudad"
+    ? `<div class="chips salto-ciudad">${ciudades.map((u) => `<button type="button" class="chip" data-ciudad="${esc(norm(u))}">${esc(u)}</button>`).join("")}</div>${ciudades.map((u) => `<section id="ciudad-${esc(norm(u).replace(/ /g, "-"))}"><h2>${esc(u)}</h2>${rutas.filter((x) => x.u === u).map(tarjeta).join("")}</section>`).join("")}`
+    : rutas.filter((x) => modoR === "todas" || !x.u).map(tarjeta).join("");
   r.innerHTML = `<h1>Rutas</h1><p class="pie">Recorridos preparados para hacerlos de verdad o desde el sofá.</p>
   <button type="button" class="btn ancho" id="mi-ruta">${ic("wand-sparkles")}Crear una ruta con mis casos guardados</button>
-  ${rutas.map((x) => { const p = x.p.map((i) => porId.get(i)), h = x.p.filter((i) => cuaderno.visto[i]).length, f = p.find((c) => c.i.length);
-    return `<a class="ruta" href="#/ruta/${x.id}">${f ? `<img data-f src="${propia(f)}" alt="" loading="lazy">` : ""}<span class="velo"></span><span class="t"><b>${ic(x.ic)}${esc(x.t)}</b><small class="mono">${p.length} paradas · ${x.dias}${h ? ` · ${h} hechas` : ""}</small></span></a>`; }).join("")}`;
+  <div class="chips modo-rutas" role="group" aria-label="Tipo de ruta">${[["todas", `Todas (${rutas.length})`], ["ciudad", `Por ciudades (${ciudades.length})`], ["viaje", "De viaje"]].map(([k, n]) => `<button type="button" class="chip${modoR === k ? " on" : ""}" data-modo="${k}" aria-pressed="${modoR === k}">${n}</button>`).join("")}</div>
+  <div id="lista-rutas">${cuerpo()}</div>`;
   r.querySelector("#mi-ruta").onclick = () => { if (Object.keys(cuaderno.fav).filter((i) => porId.has(i)).length < 2) aviso("Guarda al menos dos casos con el corazón y vuelve."); else location.hash = "#/ruta/mia"; };
+  r.querySelector(".modo-rutas").onclick = (e) => { const m = e.target.closest("[data-modo]"); if (m) { modoR = m.dataset.modo; listaRutas(r); } };
+  r.querySelector("#lista-rutas").onclick = (e) => { const c = e.target.closest("[data-ciudad]"); if (c) document.getElementById(`ciudad-${c.dataset.ciudad.replace(/ /g, "-")}`)?.scrollIntoView({ behavior: "smooth" }); };
 }
 function rutaMia() {
   // Orden por vecino más próximo, empezando por el caso situado más al oeste

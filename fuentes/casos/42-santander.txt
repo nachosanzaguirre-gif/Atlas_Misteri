@@ -1,0 +1,65 @@
+# santos-martires-santander|Las cabezas que llegaron en un barco de piedra|fe|ley|1533|Redescubiertas en 1533|Santander|Cantabria|43.4606,-3.8077,e|Catedral de Santander|reliquias,mártires,barco de piedra,catedral|https://web.unican.es/campuscultural/Documents/Aula%20de%20Patrimonio%20Cultural/La%20pieza%20del%20mes/2009/Pieza%20del%20mes%2009-2009.pdf=Universidad de Cantabria, relicarios de san Emeterio y san Celedonio (2009);https://www.santander.es/servicios-ciudadano/areas-tematicas/dinamizacion-social/historia-santos-martires-santander=Ayuntamiento de Santander, historia de los Santos Mártires
+H: Dos cabezas cortadas bajan por el Ebro, dan la vuelta a la península y desembarcan en Santander.
+C: Emeterio y Celedonio, soldados romanos, fueron decapitados en Calahorra por no renegar de su fe. Sus cabezas navegaron en una barca de piedra, atravesaron una roca a la entrada de la bahía y se quedaron en el cerro donde hoy está la catedral.
+S: Lo más probable es que las trajeran en el siglo VIII unos cristianos que huían hacia el norte. Se escondieron, se olvidaron y reaparecieron en 1533 en una pequeña capilla. Los cráneos siguen allí, en dos relicarios con forma de busto. En 1982 se excavó el lugar y salió un horno de unas termas romanas.
+P: El nombre de la ciudad viene del santo: «Sant'Emter» acabó siendo Santander.
+
+# horadada-puente-diablo|Los dos arcos que Santander perdió en el mar|naturaleza|doc|2005|19 de enero de 2005|Santander|Cantabria|43.46438,-3.76842,e|Isla de la Horadada|temporal,roca,barco de piedra,puente del diablo|https://www.espanafascinante.com/articulo/lugares/el-puente-del-diablo-de-santander-historia-de-un-derrumbe-anunciado/20210506160050274591.html=España Fascinante, el Puente del Diablo de Santander
+H: La roca que atravesó el barco de los mártires ya no tiene agujero. Se lo llevó un temporal.
+C: La barca de piedra que traía las cabezas de san Emeterio y san Celedonio chocó contra esta isla y la perforó.
+S: El arco era natural, obra del mar. Un temporal lo derribó el 19 de enero de 2005. Se calculó que rehacerlo costaría unos 200.000 euros y no se hizo. Unos años más tarde cayó también el Puente del Diablo, otro arco de roca en los acantilados de Cueto, cuyo deterioro llevaban años denunciando los vecinos.
+P: La isla se ve desde la playa de los Bikinis. Antes la llamaban peña de los Santos Mártires.
+
+# farero-mouro|El farero que convivió con un muerto|historia|doc|1896|Temporal de 1896|Santander|Cantabria|43.47312,-3.75584,e|Faro de Mouro|faro,isla,temporal,aislamiento|https://www.guiasantander.com/sitios-de-interes/faros/faro-de-mouro/=Guía de Santander, faro de Mouro
+H: Dos fareros en una roca, un temporal que no para y uno de ellos muere de repente.
+C: En la isla de Mouro, el farero que quedó vivo tuvo que pasar varios días con el cadáver de su compañero.
+S: Ocurrió en 1896, y hasta que amainó nadie pudo llegar a la isla. No era la primera desgracia: en 1865 una ola arrastró a otro farero, que murió. Los fareros vivieron allí hasta 1921, y muchas veces quedaban incomunicados. El faro funciona desde 1860.
+P: Desde la península de la Magdalena se ve la isla entera. Con mala mar, las olas llegan a tapar el faro.
+
+# panteon-ingles|El panteón de un inglés que no está dentro|historia|doc|1889|Septiembre de 1889|Santander|Cantabria|43.49309,-3.80610,e|Panteón del Inglés|acantilado,monumento,amistad,caballo|https://descubresantander.es/itinerario-de-cueto-monte-san-roman-y-penacastillo/panteon-del-ingles/=Descubre Santander, Panteón del Inglés
+H: Una casita de piedra sola frente al acantilado. Parece una tumba, pero no hay nadie.
+C: Dos amigos cabalgaban junto al mar. Las olas rompían con tanta furia que un caballo se asustó, tiró a su jinete y rodó por el acantilado.
+S: El jinete era William Rowland y murió del golpe en la cabeza. Su amigo José Jackson Veyán, jefe del semáforo de Cueto y autor de teatro, contó el accidente en unas notas. El cuerpo se llevó a Inglaterra. El monumento se terminó en 1892, como recuerdo.
+P: Casi todo lo que se sabe viene de las notas del propio Jackson.
+
+# carrington-santander|Leonora Carrington, encerrada en Santander|historia|doc|1940|1940|Santander|Cantabria|43.4580,-3.8420,z|Leonora Carrington|sensible,surrealismo,psiquiatría,pintura|https://www.publico.es/politica/torturas-psiquiatria-franquista-clinica-santander-historia-artista-leonora-carrington.html=Público, Leonora Carrington en la clínica de Santander;https://eldiario.es/norte/cantabria/cantabrosconhistoria/Leonora-Carrington-ultima-surrealista_6_767883234.html=elDiario.es, Leonora Carrington, la última surrealista
+H: Una pintora surrealista huye de la guerra, y su familia la ingresa a la fuerza en un psiquiátrico.
+C: André Breton la vio después como una vidente, alguien que había vuelto «del otro lado». Ella contó su encierro en «Memorias de abajo».
+S: La sedaron en Madrid y la llevaron en coche al sanatorio del doctor Morales. Pasó allí unos seis meses, y hubo días en que la ataron a la cama. Le inyectaron tres veces cardiazol, un fármaco que provoca convulsiones. Escapó después en Lisboa, cuando iban a mandarla a otra clínica, y acabó en México. Escribió su relato en 1943.
+P: La finca es hoy el parque del Doctor Morales, al que llaman «parque de la Vaca». Una placa recuerda a Carrington.
+
+# peste-santander-1497|La flota de la princesa que trajo la peste|historia|doc|1497|Marzo de 1497|Santander|Cantabria|43.4613,-3.8068,m|Historia de Santander|epidemia,princesa,flota,reyes católicos|https://cantabriainusual.com/la-plaga-que-asolo-santander/=Cantabria Inusual, la plaga que asoló Santander
+H: Con la princesa desembarcaron una boda real y una epidemia.
+C: Margarita de Austria venía a casarse con el príncipe Juan, heredero de los Reyes Católicos, después de una travesía llena de tormentas. Con ella bajó a tierra la peste.
+S: La epidemia de 1497 está documentada, y las historias de la ciudad la atribuyen a esa flota. Suele repetirse que murieron unas 6.000 personas de 8.000, pero las páginas consultadas no dicen de dónde sale la cuenta. Santander tardó unos tres siglos en recuperarse.
+P: El novio murió a los seis meses de la boda, y la hija que esperaban no sobrevivió al parto.
+
+# conde-magdalena|El conde maldito de un palacio que no existía|leyendas|fra|1909|Palacio construido entre 1909 y 1911|Santander|Cantabria|43.46917,-3.76611,e|Palacio de la Magdalena (Santander)|palacio,fantasma,bulo,realeza,fuente-debil|https://descubresantander.es/cuentos/los-espectros-del-palacio-de-la-magdalena/=Descubre Santander, Los espectros del Palacio de la Magdalena;https://www.eldiarioalerta.com/articulo/santander/reales-apariciones-leyendas-urbanas-misterios-que-rodean-santander/20251013040000573298.html=Diario Alerta, los misterios que rodean a Santander
+H: Un conde del siglo XIX invocaba demonios en el sótano. El problema es la fecha del sótano.
+C: El conde murió en uno de sus rituales. Desde entonces se le ve por los pasillos con ropa de época, y sus criados arrastran cadenas. También se habla de pasos, voces y sombras en las ventanas.
+S: El palacio se construyó entre 1909 y 1911, pagado por la ciudad y sus vecinos, para que veraneara Alfonso XIII. Nunca hubo allí un conde del siglo XIX. El relato circula por webs y prensa local, sin testigos con nombre ni fechas.
+P: Antes del palacio hubo aquí un fortín que protegía la entrada a la bahía.
+
+# vapor-alfonso-xiii|El vapor que se hundió delante de la ciudad|historia|doc|1915|5 de febrero de 1915|Santander|Cantabria|43.4550,-3.7900,z||naufragio,viento sur,bahía,emigrantes|https://vidamaritima.com/2010/01/el-hundimiento-del-vapor-correo-alfonso-xiii/=Vida Marítima, el hundimiento del vapor correo Alfonso XIII;https://www.losreginas.com/historias-bahia-santander/=Los Reginas, historias de la bahía de Santander
+H: Estaba amarrado y a salvo, dentro de la bahía. Le faltaba apretar unos remaches.
+C: En el puerto se decía que ponerle a un barco el nombre de Alfonso XIII traía mala suerte.
+S: Unos operarios habían quitado una plancha del casco para repararla y la dejaron sin remachar del todo. Esa noche el viento del sur inclinó el barco, el agua entró por la junta y no hubo forma de pararla. Se rescató a los hombres que había a bordo. No consiguieron reflotarlo y se vendió como chatarra.
+P: El otro «Alfonso XIII», un acorazado rebautizado «España», se hundió por una mina en abril de 1937, también frente a esta costa.
+
+# virgen-mar-santander|La Virgen que no quiso vivir en tierra firme|fe|fe|1315|Imagen citada en 1315|Santander|Cantabria|43.47843,-3.87735,e|Ermita de la Virgen del Mar (Santander)|ermita,isla,imagen,patrona|https://eltomavistasdesantander.com/2013/06/28/la-leyenda-de-la-virgen-del-mar/=El tomavistas de Santander, la leyenda de la Virgen del Mar
+H: Empezaban la ermita en un sitio y, a la mañana siguiente, los materiales aparecían en otro.
+C: La imagen llegó flotando sobre una tabla. Los vecinos quisieron hacerle una ermita en Rostrío, pero cada día encontraban los materiales junto al lugar donde había aparecido. Entendieron el mensaje y la levantaron en la isla.
+S: Hay constancia de la imagen desde 1315, y la ermita primitiva es de 1400. Los temporales la han derribado en parte varias veces. Se ha propuesto que la talla viajara en un barco que naufragó, pero no está probado. Los materiales que cambian de sitio aparecen en leyendas de ermitas por toda España.
+P: Es la patrona de Santander, pero solo desde 1979.
+
+# isla-pedrosa|Pedrosa, la isla de las cuarentenas|casas|ley|1869|Lazareto desde 1869|Marina de Cudeyo|Cantabria|43.4150,-3.8050,e|Isla de Pedrosa|isla,hospital,abandono,psicofonías|https://www.eldiario.es/cantabria/ultimas-noticias/isla-pedrosa-paseo-memoria-antiguo-lazareto-sanatorio-infantil-abandonado-bahia-santander_1_12339758.html=elDiario.es, la isla de Pedrosa y su memoria;https://turismodecantabria.com/blog/pedrosa-la-isla-misteriosa/=Turismo de Cantabria, Pedrosa, la isla misteriosa
+H: Primero aislaron aquí a los marineros. Después, a los niños.
+C: Un grupo que pasó la noche en un pabellón abandonado dijo haber visto bajar por la escalera a unos niños con una enfermera. Otros hablan de golpes, destellos y voces grabadas.
+S: Los barcos sospechosos de contagio hacían la cuarentena en esta isla desde 1869. En el siglo XX fue un sanatorio para niños con tuberculosis ósea y secuelas de polio, que cerró en 1988 y llegó a tener 600 camas. De las apariciones solo hay relatos, sin ninguna prueba.
+P: El «Cabo Machichaco» pasó aquí su cuarentena antes de explotar en Santander en 1893.
+
+# principe-gales-santander|El príncipe que se marchó sin la infanta|historia|doc|1623|Septiembre de 1623|Santander|Cantabria|43.4611,-3.8010,m|Carlos I de Inglaterra|realeza,boda,tormenta,diplomacia|https://theconversation.com/el-desconocido-viaje-del-principe-de-gales-por-la-espana-vaciada-218491=The Conversation, el desconocido viaje del príncipe de Gales;https://yngalaterra.omeka.net/exhibits/show/prince-of-wales-jornada-1623/dates-and-itinerary=Spanish Connections, fechas e itinerario del viaje a Santander
+H: Vino a España a por una esposa. Se embarcó en Santander sin ella y en plena tormenta.
+C: Carlos Estuardo, príncipe de Gales, se empeñó en subir a su barco aunque el temporal no había pasado.
+S: El 9 de septiembre salió de El Escorial. Entre Reinosa y la costa tuvo que hacer tramos a pie, porque los coches no cabían por el camino. Llegó a Santander el 22, esperó a bordo a que amainara y zarpó el 24. La boda con la infanta María Ana no se celebró nunca, porque la Corona española le exigía hacerse católico.
+P: Fue rey dos años después, como Carlos I. Acabó decapitado en Londres en 1649.

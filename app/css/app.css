@@ -124,3 +124,4 @@ blockquote{margin:0 0 12px 80px;color:var(--t2);white-space:pre-wrap}
 .aspecto{border-top:1px solid var(--bo);margin-top:6px;padding-top:4px!important;display:flex!important}
 .bot-mapa{color:var(--tx)}
 .autor{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:center;text-align:center;margin:14px 0 18px;padding:18px;background:var(--f2);border:1px solid var(--bo);border-radius:14px}.autor img{border-radius:12px;width:100%;max-width:340px;height:auto}.autor .btn,.portada-v .btn{text-decoration:none}.autor h2{margin:0;font-size:27px}.autor p{margin:6px 0 12px}.autor .correo{margin:12px 0 0;overflow-wrap:anywhere}
+.modo-rutas{margin:14px 0}.salto-ciudad{margin-bottom:20px}#lista-rutas section{scroll-margin-top:28px}

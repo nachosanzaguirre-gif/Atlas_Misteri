@@ -63,7 +63,8 @@
    "cervantes-tumba",
    "reina-sofia",
    "angel-caido"
-  ]
+  ],
+  "u": "Madrid"
  },
  {
   "id": "becquer",
@@ -92,7 +93,8 @@
    "pozo-amargo",
    "cava",
    "cristo-vega"
-  ]
+  ],
+  "u": "Toledo"
  },
  {
   "id": "galicia",
@@ -666,7 +668,8 @@
    "leona-girona",
    "cocollona",
    "ullastret-craneos"
-  ]
+  ],
+  "u": "Girona"
  },
  {
   "id": "emblemas",
@@ -984,7 +987,8 @@
    "cruz-carne",
    "cabeza-diego",
    "hiniesta-perdiz"
-  ]
+  ],
+  "u": "Zamora"
  },
  {
   "id": "montes-mari",
@@ -1025,7 +1029,8 @@
    "baldomera",
    "frailes-envenenadores",
    "caramelos-envenenados"
-  ]
+  ],
+  "u": "Madrid"
  },
  {
   "id": "toledo-leyendas",
@@ -1041,7 +1046,8 @@
    "pozo-amargo",
    "cava",
    "mujer-arquitecto"
-  ]
+  ],
+  "u": "Toledo"
  },
  {
   "id": "badajoz-escondido",
@@ -1274,7 +1280,8 @@
    "san-isidro-cuerpo",
    "calle-cabeza",
    "doctor-velasco"
-  ]
+  ],
+  "u": "Madrid"
  },
  {
   "id": "santiago-muxia",
@@ -1294,12 +1301,15 @@
   "t": "Zaragoza, entre el Pilar y la Seo",
   "ic": "compass",
   "dias": "1 día",
-  "d": "Una torre que ya no está, dos bombas que no estallaron y un inquisidor asesinado, en un paseo por el centro.",
+  "d": "Una torre que ya no está, dos bombas que no estallaron, un inquisidor asesinado, un niño mártir que nunca existió y un cabalista que quiso convertir al papa.",
   "p": [
    "torre-nueva",
    "bombas-pilar",
-   "arbues"
-  ]
+   "arbues",
+   "dominguito",
+   "abulafia"
+  ],
+  "u": "Zaragoza"
  },
  {
   "id": "tenerife-corsario",
@@ -1313,5 +1323,392 @@
    "siervita",
    "piedra-zanata"
   ]
+ },
+ {
+  "id": "sevilla-giralda",
+  "t": "Sevilla, a la sombra de la Giralda",
+  "ic": "moon-star",
+  "dias": "Medio día",
+  "d": "Un santo recortado a cuchillo, un lagarto colgado, una giganta de bronce y una calavera con vecinos. Casi todo cabe en el barrio de Santa Cruz.",
+  "p": [
+   "manara",
+   "san-antonio-cortado",
+   "lagarto-sevilla",
+   "justa-rufina",
+   "giraldillo",
+   "colon-origen",
+   "susona",
+   "murillo-tumba"
+  ],
+  "u": "Sevilla"
+ },
+ {
+  "id": "sevilla-noche",
+  "t": "Sevilla, del jeroglífico al órgano",
+  "ic": "ghost",
+  "dias": "Medio día",
+  "d": "Una madeja que quizá no dice lo que dicen, la cabeza de un rey asesino y un organista que vuelve. Acaba en Triana, con el Cristo del gitano.",
+  "p": [
+   "maese-perez",
+   "cabeza-pedro",
+   "nodo-sevilla",
+   "cachorro"
+  ],
+  "u": "Sevilla"
+ },
+ {
+  "id": "salamanca-pie",
+  "t": "Salamanca, piedra a piedra",
+  "ic": "landmark",
+  "dias": "1 día",
+  "d": "Diez paradas entre el Tormes y la plaza Mayor: el toro de Lázaro, la cueva del Diablo, la rana, el astronauta y la última tarde de Unamuno.",
+  "p": [
+   "toro-salamanca",
+   "cueva-salamanca",
+   "astronauta",
+   "rana-salamanca",
+   "cielo-salamanca",
+   "deciamos-ayer",
+   "conchas",
+   "maria-brava",
+   "casa-muertes",
+   "muerte-unamuno"
+  ],
+  "u": "Salamanca"
+ },
+ {
+  "id": "barcelona-vella",
+  "t": "Barcelona, del Raval al puerto",
+  "ic": "drama",
+  "dias": "1 día",
+  "d": "Una supuesta vampira, una bomba que no estalló, un príncipe que hacía milagros, una hoguera de libros y un vapor inventado.",
+  "p": [
+   "enriqueta",
+   "bomba-liceo",
+   "cuatro-barras",
+   "carlos-viana",
+   "auto-fe-1861",
+   "blasco-garay"
+  ],
+  "u": "Barcelona"
+ },
+ {
+  "id": "cordoba-pie",
+  "t": "Córdoba, fantasmas y cautivos",
+  "ic": "moon-star",
+  "dias": "1 día",
+  "d": "Una facultad con fantasmas, una cruz hecha con la uña, un caimán en una pared y la torre de la mal muerta.",
+  "p": [
+   "facultad-cordoba",
+   "cautivo-mezquita",
+   "martires-cordoba",
+   "caiman-fuensanta",
+   "palacio-orive",
+   "magdalena-cruz",
+   "malmuerta"
+  ],
+  "u": "Córdoba"
+ },
+ {
+  "id": "granada-pie",
+  "t": "Granada, del Gran Capitán a la Alhambra",
+  "ic": "key-round",
+  "dias": "1 día",
+  "d": "Una calavera robada, un cura que se aparece en una oficina, una mano y una llave, y un taller de antigüedades falsas.",
+  "p": [
+   "craneo-gran-capitan",
+   "diputacion-granada",
+   "tarasca",
+   "casa-tiros",
+   "puerta-justicia",
+   "abencerrajes",
+   "esperandola-cielo",
+   "flores-alcazaba"
+  ],
+  "u": "Granada"
+ },
+ {
+  "id": "valladolid-pie",
+  "t": "Valladolid, capital de los condenados",
+  "ic": "scale",
+  "dias": "Medio día",
+  "d": "Un valido decapitado, la casa de un hereje, derribada, un príncipe irlandés sin tumba y un sillón que mataba a quien no debía sentarse.",
+  "p": [
+   "cazalla",
+   "alvaro-luna",
+   "red-hugh",
+   "colon-tumba",
+   "sillon-diablo",
+   "zorrilla-abuela",
+   "cadena-felipe-ii"
+  ],
+  "u": "Valladolid"
+ },
+ {
+  "id": "santiago-catedral",
+  "t": "Santiago sin salir de la catedral",
+  "ic": "church",
+  "dias": "Medio día",
+  "d": "Una tumba discutida, un impuesto inventado, una cruz robada, un códice en un garaje y un incensario que salió volando. Todo alrededor del mismo edificio.",
+  "p": [
+   "santiago-tumba",
+   "voto-santiago",
+   "botafumeiro",
+   "cruz-alfonso-iii",
+   "calixtino",
+   "sombra-peregrino"
+  ],
+  "u": "Santiago de Compostela"
+ },
+ {
+  "id": "avila-murallas",
+  "t": "Ávila, dentro y fuera de la muralla",
+  "ic": "castle",
+  "dias": "1 día",
+  "d": "Un ejército de sombreros, una santa con barba, un rey de trapo destronado y un constructor arrepentido.",
+  "p": [
+   "cuatro-postes",
+   "paula-barbada",
+   "san-segundo",
+   "mosen-rubi",
+   "farsa-avila",
+   "prisciliano",
+   "san-vicente-avila",
+   "ximena-blazquez"
+  ],
+  "u": "Ávila"
+ },
+ {
+  "id": "burgos-catedral",
+  "t": "Burgos, la catedral y sus trampas",
+  "ic": "sparkles",
+  "dias": "Medio día",
+  "d": "Un Cristo con uñas, un cofre lleno de arena, un reloj que hace muecas, un falsificador y una muerte real bajo sospecha.",
+  "p": [
+   "cristo-burgos",
+   "cofre-cid",
+   "papamoscas",
+   "lupian-zapata",
+   "felipe-hermoso",
+   "tizona-burgos"
+  ],
+  "u": "Burgos"
+ },
+ {
+  "id": "cuenca-pie",
+  "t": "Cuenca, la ciudad colgada",
+  "ic": "mountain",
+  "dias": "Medio día",
+  "d": "Una garra en la piedra, un Cristo en un pasadizo, un médico que volaba y una torre que se vino abajo.",
+  "p": [
+   "cruz-diablo-cuenca",
+   "doctor-torralba",
+   "cristo-pasadizo",
+   "martin-alhaja",
+   "giraldo-cuenca"
+  ],
+  "u": "Cuenca"
+ },
+ {
+  "id": "oviedo-camara",
+  "t": "Oviedo en una sola sala",
+  "ic": "gem",
+  "dias": "Un par de horas",
+  "d": "Casi todo está en la Cámara Santa: un sudario, un arca que nadie se atrevía a abrir, una cruz hecha por ángeles y un obispo que retocaba la historia.",
+  "p": [
+   "sudario-oviedo",
+   "arca-santa",
+   "cruz-angeles",
+   "cruz-victoria",
+   "pelayo-obispo"
+  ],
+  "u": "Oviedo"
+ },
+ {
+  "id": "valencia-pie",
+  "t": "Valencia, del cáliz al duende",
+  "ic": "ghost",
+  "dias": "Medio día",
+  "d": "Una copa que quizá sea la Última Cena, un duende con policías en la escalera, un murciélago en el escudo y el último ahorcado por hereje.",
+  "p": [
+   "santo-caliz",
+   "duende-esparto",
+   "murcielago-valencia",
+   "ripoll-valencia"
+  ],
+  "u": "Valencia"
+ },
+ {
+  "id": "segovia-pie",
+  "t": "Segovia, del acueducto al Alcázar",
+  "ic": "flame",
+  "dias": "Medio día",
+  "d": "El Diablo albañil, un ministro que se descolgó del Alcázar, una iglesia de doce lados y una mujer que cayó y no se mató.",
+  "p": [
+   "acueducto-diablo",
+   "ripperda",
+   "vera-cruz",
+   "maria-salto"
+  ],
+  "u": "Segovia"
+ },
+ {
+  "id": "san-sebastian-pie",
+  "t": "San Sebastián, ruletas y aviones",
+  "ic": "compass",
+  "dias": "Medio día",
+  "d": "Una monja con espada, una ciudad quemada por sus aliados, un médico que curaba por la nariz, una ruleta trucada y un avión en la bahía.",
+  "p": [
+   "estraperlo",
+   "san-sebastian-1813",
+   "monja-alferez",
+   "asuero",
+   "degrelle"
+  ],
+  "u": "San Sebastián"
+ },
+ {
+  "id": "cadiz-pie",
+  "t": "Cádiz, espejos y mar",
+  "ic": "palmtree",
+  "dias": "Medio día",
+  "d": "Una dama de piedra bajo la cama del arqueólogo, una ola gigante, una casa llena de espejos y un navío que quizá llegó antes que nadie a la Antártida.",
+  "p": [
+   "dama-cadiz",
+   "maremoto-cadiz",
+   "casa-espejos",
+   "san-telmo-antartida",
+   "buscapie"
+  ],
+  "u": "Cádiz"
+ },
+ {
+  "id": "palma-pie",
+  "t": "Palma, la luz y el dragón",
+  "ic": "sparkles",
+  "dias": "Medio día",
+  "d": "Un cocodrilo que fue dragón, un ocho de luz en la catedral, un canto del fin del mundo y un navegante que solo existe en un mapa.",
+  "p": [
+   "jaume-ferrer",
+   "drac-na-coca",
+   "chuetas",
+   "ocho-palma",
+   "sibila"
+  ],
+  "u": "Palma"
+ },
+ {
+  "id": "leon-pie",
+  "t": "León, el cáliz, el topo y Genarín",
+  "ic": "scroll-text",
+  "dias": "Medio día",
+  "d": "Un topo que no era topo, un cáliz con demasiada fama y el entierro más raro de la Semana Santa.",
+  "p": [
+   "topo-leon",
+   "genarin",
+   "villasinda",
+   "caliz-urraca"
+  ],
+  "u": "León"
+ },
+ {
+  "id": "teruel-pie",
+  "t": "Teruel en torno a sus torres",
+  "ic": "castle",
+  "dias": "Medio día",
+  "d": "Dos amantes, dos torres rivales, una batalla bajo cero y la noche en que ardió el cielo.",
+  "p": [
+   "amantes-teruel",
+   "torres-teruel",
+   "batalla-teruel",
+   "aurora-1938"
+  ],
+  "u": "Teruel"
+ },
+ {
+  "id": "malaga-pie",
+  "t": "Málaga, náufragos y falsarios",
+  "ic": "compass",
+  "dias": "Medio día",
+  "d": "Un canónigo que inventaba antigüedades, un cementerio para los que se enterraban de noche y dos barcos con historia.",
+  "p": [
+   "medina-conde",
+   "cementerio-ingles-malaga",
+   "gneisenau",
+   "barco-arroz"
+  ],
+  "u": "Málaga"
+ },
+ {
+  "id": "alicante-pie",
+  "t": "Alicante, la cara y el puerto",
+  "ic": "scan-face",
+  "dias": "Medio día",
+  "d": "Una cara en la roca, un vecino que quiso cazar un ovni, un submarino que estorbaba y el último barco de la guerra.",
+  "p": [
+   "cara-moro",
+   "alicante-1981",
+   "cosme-garcia",
+   "stanbrook"
+  ],
+  "u": "Alicante"
+ },
+ {
+  "id": "vitoria-pie",
+  "t": "Vitoria, entre arcos torcidos",
+  "ic": "church",
+  "dias": "Medio día",
+  "d": "Una catedral que se hundía, el Sacamantecas, un aldeano que baja del cielo y una promesa cumplida durante siglos.",
+  "p": [
+   "santa-maria-vitoria",
+   "garayo",
+   "celedon",
+   "judimendi"
+  ],
+  "u": "Vitoria"
+ },
+ {
+  "id": "palencia-pie",
+  "t": "Palencia, reyes y prodigios de ciudad",
+  "ic": "scroll-text",
+  "dias": "Medio día",
+  "d": "Un jabalí en una cripta, un Cristo inquietante, una teja que mató a un rey y un caballo que hizo un santo.",
+  "p": [
+   "antolin",
+   "teja-enrique",
+   "caballo-san-telmo",
+   "cristo-claras"
+  ],
+  "u": "Palencia"
+ },
+ {
+  "id": "santander-puerto",
+  "t": "Santander, peste, fuego y dinamita",
+  "ic": "flame",
+  "dias": "Medio día",
+  "d": "Las desgracias y prodigios del casco viejo, a pie por el centro y los muelles: dos cabezas viajeras, una princesa con la peste, un barco cargado de dinamita y la noche en que ardió la ciudad.",
+  "p": [
+   "santos-martires-santander",
+   "incendio-santander",
+   "peste-santander-1497",
+   "machichaco",
+   "principe-gales-santander"
+  ],
+  "u": "Santander"
+ },
+ {
+  "id": "santander-costa",
+  "t": "Santander, faros y acantilados",
+  "ic": "compass",
+  "dias": "1 día",
+  "d": "Una roca agujereada por un barco de piedra, un conde que no pudo existir, un farero encerrado con un muerto y una tumba sin nadie. Mejor en bici o en coche: Mouro se mira desde la Magdalena.",
+  "p": [
+   "horadada-puente-diablo",
+   "conde-magdalena",
+   "farero-mouro",
+   "panteon-ingles",
+   "virgen-mar-santander"
+  ],
+  "u": "Santander"
  }
 ]

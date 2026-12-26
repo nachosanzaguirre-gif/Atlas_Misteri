@@ -33,7 +33,7 @@ Importa el repositorio en <https://vercel.com/new> y deja las opciones como est�
    `data/casos.json` lleva lo que necesitan el mapa, el listado y el buscador. `data/detalle.json` lleva el resto de cada ficha y se carga después.
 5. Si cambia el código de `app/`, sube el número de `VERSION` en `app/sw.js`.
 
-Las rutas están en `fuentes/rutas.json`, los recorridos sobre el mapa en `fuentes/trazos.json` y los esquemas en `app/js/esquemas.js`.
+Las rutas están en `fuentes/rutas.json` (las que llevan `"u"` son de una ciudad y salen en «Por ciudades»), los recorridos sobre el mapa en `fuentes/trazos.json` y los esquemas en `app/js/esquemas.js`.
 
 ## Créditos
 
