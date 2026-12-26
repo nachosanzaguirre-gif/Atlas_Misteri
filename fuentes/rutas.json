@@ -1261,5 +1261,57 @@
    "ero-armenteira",
    "lanzada"
   ]
+ },
+ {
+  "id": "madrid-reliquias",
+  "t": "Madrid de huesos y estatuas",
+  "ic": "compass",
+  "dias": "1 día",
+  "d": "Un santo al que visitaban los reyes, una hija embalsamada, gorriones atrapados en un caballo y una cabeza bajo la capa. Se hace a pie.",
+  "p": [
+   "leones-congreso",
+   "caballo-felipe-iii",
+   "san-isidro-cuerpo",
+   "calle-cabeza",
+   "doctor-velasco"
+  ]
+ },
+ {
+  "id": "santiago-muxia",
+  "t": "De la Quintana a la barca de piedra",
+  "ic": "compass",
+  "dias": "2 días",
+  "d": "Un peregrino de sombra, un incensario que salió volando y un libro de tesoros en Santiago. Al día siguiente, la roca de Muxía.",
+  "p": [
+   "sombra-peregrino",
+   "botafumeiro",
+   "ciprianillo",
+   "pedra-abalar"
+  ]
+ },
+ {
+  "id": "zaragoza-pilar-seo",
+  "t": "Zaragoza, entre el Pilar y la Seo",
+  "ic": "compass",
+  "dias": "1 día",
+  "d": "Una torre que ya no está, dos bombas que no estallaron y un inquisidor asesinado, en un paseo por el centro.",
+  "p": [
+   "torre-nueva",
+   "bombas-pilar",
+   "arbues"
+  ]
+ },
+ {
+  "id": "tenerife-corsario",
+  "t": "El corsario, la monja y la piedra falsa",
+  "ic": "compass",
+  "dias": "2 días",
+  "d": "La Laguna de Amaro Pargo y la Siervita, la casa de Catalina Lercaro y, en el norte de Tenerife, la piedra Zanata.",
+  "p": [
+   "lercaro",
+   "amaro-pargo",
+   "siervita",
+   "piedra-zanata"
+  ]
  }
 ]

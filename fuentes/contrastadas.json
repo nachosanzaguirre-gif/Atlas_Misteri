@@ -1,633 +1,668 @@
 {
- "cortijo-jurado": [
-  "1890",
-  "1920"
- ],
- "reina-sofia": [
-  "1965"
- ],
- "canfranc": [
-  "1942"
- ],
- "hombre-pez": [
-  "1934"
- ],
- "brujas-llers": [
-  "1939"
- ],
- "coco": [
-  "1910"
- ],
- "tarasca": [
-  "1780"
- ],
- "trasmoz": [
-  "1864"
- ],
- "sudario-oviedo": [
-  "1.300"
- ],
- "pantaleon": [
-  "1991"
- ],
- "mano-teresa": [
-  "2024"
- ],
- "gallina": [
-  "1350"
- ],
- "velilla": [
-  "1601"
- ],
- "agreda": [
-  "1650"
- ],
- "arca-santa": [
-  "1934"
- ],
- "santiago-tumba": [
-  "1884"
- ],
- "escobedo": [
-  "1591"
- ],
- "nijar": [
-  "1987"
- ],
- "torredonjimeno": [
-  "711"
- ],
- "carambolo": [
-  "120",
-  "2005"
- ],
- "villena-tesoro": [
-  "2023"
- ],
- "menga": [
-  "2024"
- ],
- "momias-guanches": [
-  "1770"
- ],
- "risco-caido": [
-  "1996"
- ],
- "julan": [
-  "1873"
- ],
- "iruna-veleia": [
-  "2020"
- ],
- "orce": [
-  "1,4"
- ],
- "azuer": [
-  "4.200",
-  "1300"
- ],
- "cerro-santos": [
-  "1873"
- ],
- "colon-origen": [
-  "1498"
- ],
- "william-martin": [
-  "1998"
- ],
- "blasco-garay": [
-  "260"
- ],
- "baudelio": [
-  "1100"
- ],
- "penyiscola": [
-  "1417",
-  "1423"
- ],
- "ponferrada": [
-  "1844"
- ],
- "amantes-teruel": [
-  "1555",
-  "1619"
- ],
- "sanabria": [
-  "1959",
-  "144"
- ],
- "laguna-negra": [
-  "1.750"
- ],
- "acueducto-diablo": [
-  "112"
- ],
- "aralar": [
-  "1979"
- ],
- "susona": [
-  "1481"
- ],
- "cid-cardena": [
-  "1099",
-  "1808",
-  "1948"
- ],
- "guadiana": [
-  "2013"
- ],
- "las-hurdes": [
-  "1933"
- ],
- "batuecas": [
-  "1693",
-  "1599"
- ],
- "sarnago": [
-  "1979"
- ],
- "tiermas": [
-  "1959"
- ],
- "olmedilla": [
-  "4.500"
- ],
- "gormaz": [
-  "966"
- ],
- "boveda": [
-  "1926",
-  "1931",
-  "2024"
- ],
- "craneo-luna": [
-  "1423"
- ],
- "balma": [
-  "1934"
- ],
- "farena": [
-  "1617"
- ],
- "almodovar": [
-  "1091",
-  "1108"
- ],
- "bardenas-ovni": [
-  "1975"
- ],
- "alcaniz-murales": [
-  "2025"
- ],
- "eximeno-luna": [
-  "1296",
-  "1338"
- ],
- "cerro-moreno": [
-  "1991"
- ],
- "la-hoya": [
-  "2020"
- ],
- "san-juan-latinam": [
-  "23,1",
-  "3380"
- ],
- "luz-mafasca": [
-  "2009"
- ],
- "maria-brava": [
-  "1465"
- ],
- "asdrubal": [
-  "1667",
-  "1767",
-  "2017"
- ],
- "torre-sangrienta": [
-  "1312"
- ],
- "lagarto-calzadilla": [
-  "1994"
- ],
- "buscapie": [
-  "1976"
- ],
- "roden": [
-  "1937",
-  "2017"
- ],
- "castellar-meca": [
-  "1200"
- ],
- "tumba-velazquez": [
-  "2015"
- ],
- "san-lesmes": [
-  "1929",
-  "1975"
- ],
- "malsin-ribadavia": [
-  "1606"
- ],
- "hornachos-sale": [
-  "1627",
-  "1631",
-  "1668"
- ],
- "alumbrados-llerena": [
-  "1573",
-  "1579",
-  "346"
- ],
- "laroya": [
-  "300"
- ],
- "arintero": [
-  "1490"
- ],
- "virgen-camino": [
-  "1514",
-  "1516"
- ],
- "san-gines": [
-  "1677"
- ],
- "toro-salamanca": [
-  "1554"
- ],
- "casa-fuset": [
-  "1936"
- ],
- "calderon-restos": [
-  "1902",
-  "1936"
- ],
- "murillo-tumba": [
-  "1811"
- ],
- "chantre": [
-  "1765"
- ],
- "empalaos": [
-  "1600"
- ],
- "picaos": [
-  "1551",
-  "1799"
- ],
- "verges": [
-  "1773"
- ],
- "barahona": [
-  "1526",
-  "1527"
- ],
- "viladrau": [
-  "1617",
-  "1997"
- ],
- "ninos-vera": [
-  "1611"
- ],
- "vegamian": [
-  "1994"
- ],
- "estela-barros": [
-  "1,66",
-  "1,75",
-  "1977"
- ],
- "ullastret-craneos": [
-  "2025"
- ],
- "secchi-desert": [
-  "1860"
- ],
- "terremoto-torrevieja": [
-  "3.000"
- ],
- "riada-1879": [
-  "5.700"
- ],
- "almonlligar": [
-  "134",
-  "1957",
-  "1963",
-  "4.000"
- ],
- "falso-batallador": [
-  "1174"
- ],
- "cristo-bonillo": [
-  "1641"
- ],
- "munecas-ontur": [
-  "1.600",
-  "1946"
- ],
- "esfinge-haches": [
-  "1948"
- ],
- "lamia-ceanuri": [
-  "1931"
- ],
- "lavanderas-usansolo": [
-  "1931"
- ],
- "cierva-doiras": [
-  "2024"
- ],
- "maragato": [
-  "1806"
- ],
- "eufemia-castulo": [
-  "1644"
- ],
- "cagots-morella": [
-  "1945"
- ],
- "miss-amaroi": [
-  "1820"
- ],
- "cap-pla-vinebre": [
-  "2017"
- ],
- "cova-moro-arnes": [
-  "2005"
- ],
- "serena-pandols": [
-  "2005"
- ],
- "caballo-veiga": [
-  "2016"
- ],
- "pedra-moura-nocelo": [
-  "2018"
- ],
- "oro-lumbre-nocelo": [
-  "2019"
- ],
- "tres-xuncas": [
-  "2006"
- ],
- "copon-plasencia": [
-  "1813"
- ],
- "cruz-lanuza": [
-  "1624"
- ],
- "una-san-fausto": [
-  "1963"
- ],
- "ayamonte-1755": [
-  "1.275"
- ],
- "reina-quilama": [
-  "1982"
- ],
- "santo-panal": [
-  "1238"
- ],
- "burro-solsona": [
-  "1971"
- ],
- "fallas-isil": [
-  "1902",
-  "2015"
- ],
- "frescos-mur": [
-  "1919"
- ],
- "vilars-arbeca": [
-  "175"
- ],
- "murcielagos-albunol": [
-  "1857",
-  "1868",
-  "6.200",
-  "9.500"
- ],
- "cruz-carne": [
-  "1611"
- ],
- "dama-murumendi": [
-  "1955",
-  "1957"
- ],
- "gaiztozulo": [
-  "1955",
-  "1956"
- ],
- "barco-benidorm": [
-  "1963"
- ],
- "cueva-calaveras": [
-  "1768"
- ],
- "sant-jordi-alcoi": [
-  "1668"
- ],
- "agramonte": [
-  "1939"
- ],
- "poltergeist-gracia": [
-  "1935"
- ],
- "retrato-cervantes": [
-  "1600",
-  "1910"
- ],
- "caramelos-envenenados": [
-  "1834"
- ],
- "falso-modena": [
-  "1748",
-  "1749"
- ],
- "noche-toledana": [
-  "700"
- ],
- "judia-toledo": [
-  "1182"
- ],
- "puerta-sol-toledo": [
-  "1224"
- ],
- "perro-condesa": [
-  "1971"
- ],
- "torreparedones-piernas": [
-  "219"
- ],
- "crimen-don-benito": [
-  "1903"
- ],
- "beata-villar": [
-  "1797",
-  "1801",
-  "1802",
-  "1804"
- ],
- "giraldo-cuenca": [
-  "1888",
-  "1902"
- ],
- "brujas-pareja": [
-  "1762"
- ],
- "casa-penafiel": [
-  "1588",
-  "1590"
- ],
- "duende-esquivias": [
-  "1918"
- ],
- "dolores-calatayud": [
-  "1819",
-  "1892",
-  "1894"
- ],
- "cautivo-peroniel": [
-  "1860"
- ],
- "san-saturio": [
-  "1542",
-  "1772"
- ],
- "cuetu-lledias": [
-  "1936"
- ],
- "ciego-alcaraz": [
-  "132",
-  "1947"
- ],
- "pena-bermeja": [
-  "1581"
- ],
- "celina-taibilla": [
-  "1941"
- ],
- "ordelinda": [
-  "1400",
-  "1915"
- ],
- "princesa-rusa": [
-  "1834",
-  "1878",
-  "1899"
- ],
- "cobijada-vejer": [
-  "1936"
- ],
- "cristo-limpias": [
-  "80.000"
- ],
- "ezkioga": [
-  "1933",
-  "1934",
-  "250",
-  "70.000"
- ],
- "argamasilla": [
-  "1923"
- ],
- "peludines": [
-  "147",
-  "1999",
-  "2001",
-  "2003",
-  "2008"
- ],
- "guadalupe": [
-  "1440",
-  "1636"
- ],
- "ictineo": [
-  "1862"
- ],
- "malaspina-preso": [
-  "1885"
- ],
- "sant-pere-rodes": [
-  "1693",
-  "1798"
- ],
- "roso-luna": [
-  "1902"
- ],
- "pozo-aines": [
-  "1535",
-  "2013"
- ],
- "golpes-pascual": [
-  "1609",
-  "1912",
-  "1936",
-  "1994"
- ],
- "alto-rey": [
-  "1.800",
-  "1532",
-  "1580"
- ],
- "alumbrados-guadalajara": [
-  "1519",
-  "1524",
-  "1529",
-  "1531"
- ],
- "tafarron": [
-  "1707"
- ],
- "cuerpo-juan-cruz": [
-  "1819"
- ],
- "sagrada-forma": [
-  "1572",
-  "1594",
-  "1684"
- ],
- "u966": [
-  "1943",
-  "2018",
-  "966"
- ],
- "principe-asturias": [
-  "445"
- ],
- "valdejimena": [
-  "1742",
-  "1748",
-  "1892"
- ],
- "mozos-monleon": [
-  "1902",
-  "1931"
- ],
- "giribaile": [
-  "1588"
- ],
- "debod": [
-  "1.350"
- ],
- "perejil-calipso": [
-  "1904"
- ],
- "masegoso": [
-  "1766",
-  "1786"
- ],
- "promesa-gomara": [
-  "1692"
- ],
- "enemiguillos-oteo": [
-  "1963"
- ],
- "casa-moro-sepulveda": [
-  "939"
- ],
- "rayo-luna": [
-  "1862"
- ]
+"cortijo-jurado": [
+"1890",
+"1920"
+],
+"reina-sofia": [
+"1965"
+],
+"canfranc": [
+"1942"
+],
+"hombre-pez": [
+"1934"
+],
+"brujas-llers": [
+"1939"
+],
+"coco": [
+"1910"
+],
+"tarasca": [
+"1780"
+],
+"trasmoz": [
+"1864"
+],
+"sudario-oviedo": [
+"1.300"
+],
+"pantaleon": [
+"1991"
+],
+"mano-teresa": [
+"2024"
+],
+"gallina": [
+"1350"
+],
+"velilla": [
+"1601"
+],
+"agreda": [
+"1650"
+],
+"arca-santa": [
+"1934"
+],
+"santiago-tumba": [
+"1884"
+],
+"escobedo": [
+"1591"
+],
+"nijar": [
+"1987"
+],
+"torredonjimeno": [
+"711"
+],
+"carambolo": [
+"120",
+"2005"
+],
+"villena-tesoro": [
+"2023"
+],
+"menga": [
+"2024"
+],
+"momias-guanches": [
+"1770"
+],
+"risco-caido": [
+"1996"
+],
+"julan": [
+"1873"
+],
+"iruna-veleia": [
+"2020"
+],
+"orce": [
+"1,4"
+],
+"azuer": [
+"4.200",
+"1300"
+],
+"cerro-santos": [
+"1873"
+],
+"colon-origen": [
+"1498"
+],
+"william-martin": [
+"1998"
+],
+"blasco-garay": [
+"260"
+],
+"baudelio": [
+"1100"
+],
+"penyiscola": [
+"1417",
+"1423"
+],
+"ponferrada": [
+"1844"
+],
+"amantes-teruel": [
+"1555",
+"1619"
+],
+"sanabria": [
+"1959",
+"144"
+],
+"laguna-negra": [
+"1.750"
+],
+"acueducto-diablo": [
+"112"
+],
+"aralar": [
+"1979"
+],
+"susona": [
+"1481"
+],
+"cid-cardena": [
+"1099",
+"1808",
+"1948"
+],
+"guadiana": [
+"2013"
+],
+"las-hurdes": [
+"1933"
+],
+"batuecas": [
+"1693",
+"1599"
+],
+"sarnago": [
+"1979"
+],
+"tiermas": [
+"1959"
+],
+"olmedilla": [
+"4.500"
+],
+"gormaz": [
+"966"
+],
+"boveda": [
+"1926",
+"1931",
+"2024"
+],
+"craneo-luna": [
+"1423"
+],
+"balma": [
+"1934"
+],
+"farena": [
+"1617"
+],
+"almodovar": [
+"1091",
+"1108"
+],
+"bardenas-ovni": [
+"1975"
+],
+"alcaniz-murales": [
+"2025"
+],
+"eximeno-luna": [
+"1296",
+"1338"
+],
+"cerro-moreno": [
+"1991"
+],
+"la-hoya": [
+"2020"
+],
+"san-juan-latinam": [
+"23,1",
+"3380"
+],
+"luz-mafasca": [
+"2009"
+],
+"maria-brava": [
+"1465"
+],
+"asdrubal": [
+"1667",
+"1767",
+"2017"
+],
+"torre-sangrienta": [
+"1312"
+],
+"lagarto-calzadilla": [
+"1994"
+],
+"buscapie": [
+"1976"
+],
+"roden": [
+"1937",
+"2017"
+],
+"castellar-meca": [
+"1200"
+],
+"tumba-velazquez": [
+"2015"
+],
+"san-lesmes": [
+"1929",
+"1975"
+],
+"malsin-ribadavia": [
+"1606"
+],
+"hornachos-sale": [
+"1627",
+"1631",
+"1668"
+],
+"alumbrados-llerena": [
+"1573",
+"1579",
+"346"
+],
+"laroya": [
+"300"
+],
+"arintero": [
+"1490"
+],
+"virgen-camino": [
+"1514",
+"1516"
+],
+"san-gines": [
+"1677"
+],
+"toro-salamanca": [
+"1554"
+],
+"casa-fuset": [
+"1936"
+],
+"calderon-restos": [
+"1902",
+"1936"
+],
+"murillo-tumba": [
+"1811"
+],
+"chantre": [
+"1765"
+],
+"empalaos": [
+"1600"
+],
+"picaos": [
+"1551",
+"1799"
+],
+"verges": [
+"1773"
+],
+"barahona": [
+"1526",
+"1527"
+],
+"viladrau": [
+"1617",
+"1997"
+],
+"ninos-vera": [
+"1611"
+],
+"vegamian": [
+"1994"
+],
+"estela-barros": [
+"1,66",
+"1,75",
+"1977"
+],
+"ullastret-craneos": [
+"2025"
+],
+"secchi-desert": [
+"1860"
+],
+"terremoto-torrevieja": [
+"3.000"
+],
+"riada-1879": [
+"5.700"
+],
+"almonlligar": [
+"134",
+"1957",
+"1963",
+"4.000"
+],
+"falso-batallador": [
+"1174"
+],
+"cristo-bonillo": [
+"1641"
+],
+"munecas-ontur": [
+"1.600",
+"1946"
+],
+"esfinge-haches": [
+"1948"
+],
+"lamia-ceanuri": [
+"1931"
+],
+"lavanderas-usansolo": [
+"1931"
+],
+"cierva-doiras": [
+"2024"
+],
+"maragato": [
+"1806"
+],
+"eufemia-castulo": [
+"1644"
+],
+"cagots-morella": [
+"1945"
+],
+"miss-amaroi": [
+"1820"
+],
+"cap-pla-vinebre": [
+"2017"
+],
+"cova-moro-arnes": [
+"2005"
+],
+"serena-pandols": [
+"2005"
+],
+"caballo-veiga": [
+"2016"
+],
+"pedra-moura-nocelo": [
+"2018"
+],
+"oro-lumbre-nocelo": [
+"2019"
+],
+"tres-xuncas": [
+"2006"
+],
+"copon-plasencia": [
+"1813"
+],
+"cruz-lanuza": [
+"1624"
+],
+"una-san-fausto": [
+"1963"
+],
+"ayamonte-1755": [
+"1.275"
+],
+"reina-quilama": [
+"1982"
+],
+"santo-panal": [
+"1238"
+],
+"burro-solsona": [
+"1971"
+],
+"fallas-isil": [
+"1902",
+"2015"
+],
+"frescos-mur": [
+"1919"
+],
+"vilars-arbeca": [
+"175"
+],
+"murcielagos-albunol": [
+"1857",
+"1868",
+"6.200",
+"9.500"
+],
+"cruz-carne": [
+"1611"
+],
+"dama-murumendi": [
+"1955",
+"1957"
+],
+"gaiztozulo": [
+"1955",
+"1956"
+],
+"barco-benidorm": [
+"1963"
+],
+"cueva-calaveras": [
+"1768"
+],
+"sant-jordi-alcoi": [
+"1668"
+],
+"agramonte": [
+"1939"
+],
+"poltergeist-gracia": [
+"1935"
+],
+"retrato-cervantes": [
+"1600",
+"1910"
+],
+"caramelos-envenenados": [
+"1834"
+],
+"falso-modena": [
+"1748",
+"1749"
+],
+"noche-toledana": [
+"700"
+],
+"judia-toledo": [
+"1182"
+],
+"puerta-sol-toledo": [
+"1224"
+],
+"perro-condesa": [
+"1971"
+],
+"torreparedones-piernas": [
+"219"
+],
+"crimen-don-benito": [
+"1903"
+],
+"beata-villar": [
+"1797",
+"1801",
+"1802",
+"1804"
+],
+"giraldo-cuenca": [
+"1888",
+"1902"
+],
+"brujas-pareja": [
+"1762"
+],
+"casa-penafiel": [
+"1588",
+"1590"
+],
+"duende-esquivias": [
+"1918"
+],
+"dolores-calatayud": [
+"1819",
+"1892",
+"1894"
+],
+"cautivo-peroniel": [
+"1860"
+],
+"san-saturio": [
+"1542",
+"1772"
+],
+"cuetu-lledias": [
+"1936"
+],
+"ciego-alcaraz": [
+"132",
+"1947"
+],
+"pena-bermeja": [
+"1581"
+],
+"celina-taibilla": [
+"1941"
+],
+"ordelinda": [
+"1400",
+"1915"
+],
+"princesa-rusa": [
+"1834",
+"1878",
+"1899"
+],
+"cobijada-vejer": [
+"1936"
+],
+"cristo-limpias": [
+"80.000"
+],
+"ezkioga": [
+"1933",
+"1934",
+"250",
+"70.000"
+],
+"argamasilla": [
+"1923"
+],
+"peludines": [
+"147",
+"1999",
+"2001",
+"2003",
+"2008"
+],
+"guadalupe": [
+"1440",
+"1636"
+],
+"ictineo": [
+"1862"
+],
+"malaspina-preso": [
+"1885"
+],
+"sant-pere-rodes": [
+"1693",
+"1798"
+],
+"roso-luna": [
+"1902"
+],
+"pozo-aines": [
+"1535",
+"2013"
+],
+"golpes-pascual": [
+"1609",
+"1912",
+"1936",
+"1994"
+],
+"alto-rey": [
+"1.800",
+"1532",
+"1580"
+],
+"alumbrados-guadalajara": [
+"1519",
+"1524",
+"1529",
+"1531"
+],
+"tafarron": [
+"1707"
+],
+"cuerpo-juan-cruz": [
+"1819"
+],
+"sagrada-forma": [
+"1572",
+"1594",
+"1684"
+],
+"u966": [
+"1943",
+"2018",
+"966"
+],
+"principe-asturias": [
+"445"
+],
+"valdejimena": [
+"1742",
+"1748",
+"1892"
+],
+"mozos-monleon": [
+"1902",
+"1931"
+],
+"giribaile": [
+"1588"
+],
+"debod": [
+"1.350"
+],
+"perejil-calipso": [
+"1904"
+],
+"masegoso": [
+"1766",
+"1786"
+],
+"promesa-gomara": [
+"1692"
+],
+"enemiguillos-oteo": [
+"1963"
+],
+"casa-moro-sepulveda": [
+"939"
+],
+"rayo-luna": [
+"1862"
+],
+"san-isidro-cuerpo": [
+"167"
+],
+"amaro-pargo": [
+"1746"
+],
+"ciprianillo": [
+"1609"
+],
+"pedra-abalar": [
+"1978",
+"2016"
+],
+"botafumeiro": [
+"1501"
+],
+"huellas-ojo-guarena": [
+"1969",
+"4.200",
+"4.600"
+],
+"santet-poblenou": [
+"1899",
+"1908"
+],
+"pozo-airon": [
+"1629"
+],
+"pere-gran": [
+"725"
+],
+"cristo-candas": [
+"1699",
+"1790"
+]
 }
