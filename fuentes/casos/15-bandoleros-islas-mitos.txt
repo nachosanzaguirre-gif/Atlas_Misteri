@@ -103,11 +103,11 @@ H: Aurora Rodríguez planeó una hija que cambiara el mundo. La mató cuando qui
 C: Se dijo que Aurora, la madre, había desaparecido durante la guerra sin dejar rastro.
 S: Aurora concibió a Hildegart como un experimento, para que fuera la mujer del futuro. La hija empezó a tener ideas y vida propias. El 9 de junio de 1933 la madre le disparó cuatro veces mientras dormía. La condenaron a 26 años. Su historial médico apareció en 1977 y aclaró su final: murió en el psiquiátrico de Ciempozuelos el 28 de diciembre de 1955.
 P: El punto del mapa es aproximado, en Madrid. El misterio de su desaparición lo resolvió un archivo.
-# prisciliano|Prisciliano, ¿el muerto de Compostela?|fe|dis|385|Siglo IV|Santiago de Compostela|A Coruña|42.8806,-8.5449,e|Prisciliano|herejes,tumbas,camino de Santiago|
-H: Hay quien cree que los peregrinos llevan siglos visitando la tumba de un hereje.
-C: Los discípulos de Prisciliano llevaron sus restos desde Tréveris hasta su tierra. Siglos después apareció en Galicia un sepulcro que se atribuyó al apóstol Santiago.
-S: Prisciliano, obispo de Ávila, fue acusado de practicar magia, torturado y decapitado en Tréveris en 385. En 1900 Louis Duchesne sugirió que podía ser él quien está enterrado en Compostela. Unamuno y Sánchez-Albornoz se hicieron eco de la idea.
-P: Es una hipótesis popular y sin prueba arqueológica directa. Tampoco está demostrado que los restos sean del apóstol.
+# prisciliano|Prisciliano, el obispo decapitado por brujo|brujeria|doc|385|385|Ávila|Ávila|40.6558,-4.6977,z|Prisciliano|herejes,obispo,magia|
+H: Fue obispo de Ávila. Lo acusaron de magia y acabó sin cabeza.
+C: Predicaba una vida austera y tenía muchos seguidores. Sus rivales lo acusaron de practicar magia. El emperador Magno Máximo lo mandó decapitar en Tréveris, en la actual Alemania.
+S: El proceso y la muerte están documentados, y varios obispos protestaron por la condena. Sus ideas siguieron vivas en Gallaecia mucho tiempo. En 1900, Louis Duchesne sugirió que su tumba podía ser la que se venera en Compostela. No hay pruebas.
+P: La duda sobre esa tumba tiene ficha propia: «¿Quién está enterrado en Compostela?».
 # virila|San Virila y los trescientos años|leyendas|ley|900|Leyenda medieval|Yesa|Navarra|42.6357,-1.1723,e|Virila de Navarra|monasterios,tiempo|
 H: Salió a pasear, escuchó un ruiseñor y volvió tres siglos tarde.
 C: Al abad de Leyre le resultaba incomprensible el gozo eterno. Un día se sentó junto a una fuente a escuchar un ruiseñor y se durmió. Al volver, nadie lo reconocía. En los archivos encontraron que un abad Virila había desaparecido trescientos años antes.

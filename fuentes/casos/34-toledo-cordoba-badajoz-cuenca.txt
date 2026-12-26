@@ -1,0 +1,113 @@
+# noche-toledana|La noche toledana|historia|dis|797|797|Toledo|Toledo|39.8580,-4.0220,z|Jornada del foso de Toledo|emirato,banquete,matanza|https://www.realacademiatoledo.es/downloads/publicaciones_cont1/1615/algunas-leyendas-toledanas-y-su-base-historica.pdf=Julio Porres, Algunas leyendas toledanas y su base histórica (1984)
+H: Los invitaron a cenar. Cientos no volvieron a casa.
+C: Toledo se rebelaba contra el emir. Su gobernador, Amrús, invitó a los notables de la ciudad a un gran banquete. Según llegaban, los degollaban y los echaban a un foso.
+S: Unos cronistas hablan de unos 700 muertos y otros de 5.000. El historiador Julio Porres cree que el relato coincide bastante con los hechos. El arabista Álvaro Galmés de Fuentes sospechaba que era una leyenda anterior al islam. El punto del mapa es orientativo.
+P: «Pasar una noche toledana» es no pegar ojo. En 1611, Covarrubias le echaba la culpa a los mosquitos.
+
+# cristo-luz|El caballo que se arrodilló ante una mezquita|leyendas|ley|1085|25 de mayo de 1085, según la tradición|Toledo|Toledo|39.8606,-4.0243,e|Cristo de la Luz|alfonso vi,caballo,lámpara,mezquita|https://www.realacademiatoledo.es/downloads/publicaciones_cont1/1615/algunas-leyendas-toledanas-y-su-base-historica.pdf=Julio Porres, Algunas leyendas toledanas y su base histórica (1984)
+H: Tras el muro había una lámpara encendida desde hacía más de trescientos años.
+C: Alfonso VI entraba en Toledo cuando su caballo cayó de rodillas ante una pequeña mezquita y no quiso levantarse. Buscaron en el edificio y encontraron un crucifijo. A su lado ardía todavía la lamparilla que dejaron los cristianos al esconderlo.
+S: La mezquita es real y se reconstruyó hacia el año 1000. Lo demás encaja mal: el rey acampaba al otro lado del río, y lo más probable es que entrara por el puente de Alcántara. Según Julio Porres, el nombre de Cristo de la Luz es del siglo XVII.
+P: Una piedra blanca en el suelo marca dónde se arrodilló el caballo.
+
+# mujer-arquitecto|La mujer que quemó el puente|leyendas|ley|1390|Hacia 1390|Toledo|Toledo|39.8566,-4.0342,e|Puente de San Martín (Toledo)|puente,arzobispo,incendio|https://www.realacademiatoledo.es/downloads/publicaciones_cont1/1615/algunas-leyendas-toledanas-y-su-base-historica.pdf=Julio Porres, Algunas leyendas toledanas y su base histórica (1984)
+H: Su marido se había equivocado en los cálculos. Ella le prendió fuego a la prueba.
+C: El arquitecto descubrió que el arco se hundiría al quitar el andamio de madera. Una noche de tormenta, su mujer salió disfrazada y lo quemó todo. El arco cayó y hubo que rehacerlo, esta vez bien. Cuando ella confesó, el arzobispo Tenorio la perdonó y mandó esculpirla en la clave del puente.
+S: El arzobispo Pedro Tenorio sí rehízo el puente hacia 1390, después de los daños de 1368. La figura de la clave lleva mitra: el erudito Sixto Ramón Parro vio en ella a un arzobispo, quizá el propio Tenorio. La historia circula sobre todo gracias a Eugenio de Narbona, biógrafo del arzobispo.
+P: Mira la clave del arco central. ¿Mujer u obispo?
+
+# judia-toledo|La judía que hechizó a un rey|leyendas|ley|1195|Siglo XII|Toledo|Toledo|39.8548,-4.0240,z|Rahel la Fermosa|alfonso viii,alarcos,judería|https://www.realacademiatoledo.es/downloads/publicaciones_cont1/1615/algunas-leyendas-toledanas-y-su-base-historica.pdf=Julio Porres, Algunas leyendas toledanas y su base histórica (1984)
+H: Le echaron la culpa de una batalla perdida.
+C: Alfonso VIII se encerró siete años con Raquel, una judía de Toledo, y se olvidó del reino. Los nobles la mataron. La derrota de Alarcos, en 1195, habría sido el castigo de Dios.
+S: Ningún documento de la época habla de esos amores. La primera noticia aparece un siglo después, en los consejos de Sancho IV a su hijo. Las versiones siguientes añadieron la hechicería, y Lope de Vega, el nombre de Raquel. Hubo en Toledo una Fermosa de carne y hueso, pero en 1182 vendía una viña por apuros de dinero.
+P: No la confundas con la Raquel del Pozo Amargo, que es otra leyenda.
+
+# puerta-sol-toledo|La cabeza en la bandeja de la Puerta del Sol|simbolos|exp|1224|Leyenda sobre Fernando III|Toledo|Toledo|39.8608,-4.0233,m|Puerta del Sol (Toledo)|fernando iii,sarcófago,justicia,una-fuente|https://www.realacademiatoledo.es/downloads/publicaciones_cont1/1615/algunas-leyendas-toledanas-y-su-base-historica.pdf=Julio Porres, Algunas leyendas toledanas y su base histórica (1984)
+H: La piedra se leyó mal durante siglos.
+C: El señor de Yegros prometió matrimonio a dos toledanas a la vez. Las dos se quejaron a Fernando III, que lo mandó decapitar. El relieve de la puerta mostraría su cabeza servida en una bandeja.
+S: Es un trozo de sarcófago cristiano del siglo IV y representa la negación de san Pedro. Los Anales Toledanos sí cuentan que hubo ejecuciones cuando el rey visitó la ciudad en 1224.
+P: Otra versión del cuento habla de dos niños secuestrados y da nombre al callejón de los Niños Hermosos.
+
+# montalban-temple|El tesoro templario de Montalbán|tesoros|ley|1420|Castillo de los siglos XIV y XV|San Martín de Montalbán|Toledo|39.7530,-4.4238,e|Castillo de Montalbán|templarios,castillo,mesa de salomón,asedio|https://www.realacademiatoledo.es/downloads/lista_patrimonio/16/castillo-de-montalban.pdf=Castillo de Montalbán (Real Academia de Toledo)
+H: Aquí buscan un tesoro. Lo que sí hubo fue un rey sitiado.
+C: Los templarios habrían escondido aquí sus riquezas. Hay quien añade la mesa de Salomón y un vínculo secreto con la iglesia vecina de Santa María de Melque.
+S: Consta que la orden tuvo una encomienda en la zona, pero los restos del castillo son de los siglos XIV y XV, cuando el Temple ya no existía. En 1420, Juan II se refugió dentro y lo sitiaron las tropas del infante don Enrique. También se hizo fuerte aquí Juana Pimentel, la viuda de Álvaro de Luna.
+P: La Triste Condesa y la mesa de Salomón tienen su propia ficha.
+
+# cristo-pasadizo|El Cristo del Pasadizo|leyendas|ley|1682|Leyenda situada en el siglo XVII|Cuenca|Cuenca|40.0797,-2.1287,m||amor,juramento,hoz|https://dialnet.unirioja.es/descarga/articulo/4721925.pdf=Lorena Valera, tres leyendas conquenses (Oceánide, 2014);https://www.guiarepsol.com/es/viajar/vamos-de-excursion/cuenca-que-ver-monumentos-miradores-historias-leyendas/=Historias y leyendas de Cuenca (Guía Repsol)
+H: Juraron quererse delante de un Cristo. Él se fue a Flandes.
+C: Angustias y Julián se prometieron amor eterno ante la imagen que había junto a la ventana de ella. Pasaron los años y Angustias aceptó a otro, Gerardo. Julián volvió y los encontró juntos. Lucharon y cayeron los dos a la hoz del Huécar. Ella se metió monja.
+S: La imagen existe, tras una reja, en un pasadizo de la calle Julián Romero. La talla se fecha en 1682. La investigadora Lorena Valera cree que la leyenda adapta la del Cristo de la Vega de Toledo, aunque sin milagro.
+P: Todavía van parejas a pedirle un amor duradero.
+
+# perro-condesa|El perro de la condesa|leyendas|ley|1893|Publicada el 19 de marzo de 1893|Cuenca|Cuenca|40.2070,-2.0060,z|Ciudad Encantada|ciudad encantada,perro,roca,una-fuente|https://dialnet.unirioja.es/descarga/articulo/4721925.pdf=Lorena Valera, tres leyendas conquenses (Oceánide, 2014)
+H: Una roca con forma de perro y una historia hecha a su medida.
+C: Doña Mencía de Sandoval iba a fugarse con Tirso. Su primo Cayo interceptó la carta, la engañó y la mató. Favorino, el perro de la condesa, murió al lanzarse contra él. Con los años apareció un perro de piedra en la Ciudad Encantada.
+S: No se conoce ningún crimen real detrás. La historia salió en un periódico, La Semana Conquense, firmada por Enrique Mhartin y Guix. María Luisa Vallejo la amplió en 1971. Nació para explicar la roca.
+P: El perro es una de las figuras del recorrido. Búscalo.
+
+# ibn-firnas|El hombre que voló sobre Córdoba|historia|dis|875|Hacia 875|Córdoba|Córdoba|37.9130,-4.7900,z|Abbás Ibn Firnás|vuelo,inventos,al-ándalus|https://aama.es/wp-content/uploads/2026/03/h1-10-abbas-ibn-firnas-comp.pdf=Abbás Ibn Firnás, las fuentes del vuelo;https://www.legadoandalusi.es/magazine/ibn-firnas-the-longing-to-fly-2/?lang=en=Ibn Firnas, the longing to fly (El legado andalusí), en inglés
+H: Con unos 65 años se cubrió de plumas y saltó.
+C: Abbás Ibn Firnás, poeta e inventor de la corte de Córdoba, reunió a la gente y se lanzó con unas alas de plumas. Voló un buen trecho y cayó mal. Se le había olvidado la cola, que los pájaros usan para aterrizar.
+S: Lo cuentan Ibn Hayyan, un siglo largo después, y al-Maqqari, en el XVII. Se suele situar en la Arruzafa, a las afueras. Las fuentes no coinciden en las heridas: la espalda, las piernas o el trasero. El salto con una capa en el año 852 se atribuye a un tal Armen Firman, al que ninguna crónica cordobesa menciona.
+P: Un cráter de la Luna y un puente de Córdoba llevan su nombre.
+
+# cautivo-mezquita|La cruz que un preso grabó con la uña|simbolos|ley|1000|Leyenda sin fecha|Córdoba|Córdoba|37.8789,-4.7794,m||mezquita,cautivo,columna,fuente-debil|https://www.atlasobscura.com/places/cross-of-the-captive=Cross of the Captive (Atlas Obscura), en inglés;https://www.viajeselcorteingles.es/blog/destinos/curiosidades-de-la-mezquita-de-cordoba/=Curiosidades de la Mezquita de Córdoba
+H: Mármol, una cadena y una uña.
+C: Un cristiano se enamoró de una musulmana que quiso bautizarse por él. La mataron la noche del bautizo. A él lo encadenaron a una columna de la mezquita, y allí grabó una cruz con la uña.
+S: La cruz existe. Es pequeña y tosca, y está protegida por una reja junto a una inscripción que cuenta el prodigio. No se sabe quién la hizo ni cuándo. Podría ser una simple marca de cantero.
+P: Otra columna, la del Infierno, huele a azufre si la rascas, según se cuenta. No lo pruebes.
+
+# boabdil-lucena|El día que atraparon a Boabdil en el barro|historia|doc|1483|Abril de 1483|Lucena|Córdoba|37.4079,-4.4847,m|Batalla de Lucena|nazaríes,batalla,prisionero|https://ehumanista.ucsb.edu/sites/default/files/sitefiles/conversos/volume8/ehumconv8.boloix.peinado.pdf=Boloix y Peinado, los nazaríes en la guerra de Granada (2020)
+H: Lo delató la ropa.
+C: Boabdil quiso tomar Lucena y le salió mal. Al huir, su caballo se atascó en el fango y él se escondió entre la maleza. Lo encontró un soldado de a pie. Nadie sabía quién era, pero iba demasiado bien vestido.
+S: Lo encerraron en el castillo de Lucena y después en Porcuna. Para recuperar la libertad ofreció vasallaje a Fernando el Católico. En octubre de ese año, los ulemas de Granada condenaron por escrito su pacto con Castilla. En la batalla murió su suegro, Aliatar.
+P: Ropas y espadas atribuidas a aquel día se guardan en el Museo del Ejército, en Toledo.
+
+# ategua|Ategua, la ciudad que se rindió a César|historia|doc|-45|Enero y febrero del 45 a. C.|Córdoba|Córdoba|37.7553,-4.5729,e|Ategua|roma,césar,asedio,sensible|https://juntadeandalucia.es/sites/default/files/2021-02/FOLLETO_ATEGUA_WEB_ESP.pdf=Enclave arqueológico de Ategua (Junta de Andalucía);https://revistas.uva.es/index.php/hispaanti/en/article/view/1537/1299=Sabino Perea, Julio César en Hispania en el 45 a. C. (2017)
+H: Dentro mataban a los sospechosos. Fuera esperaba Julio César.
+C: Ategua había elegido el bando de los hijos de Pompeyo. César la rodeó en enero. El jefe de la guarnición, Munacio Flaco, mandó matar a los vecinos partidarios de César.
+S: El asedio lo narra el Bellum Hispaniense, una crónica de la guerra. La matanza se fecha el 15 de febrero y la capitulación, el 19. Poco después César ganó en Munda. El cerro siguió habitado, con pausas, hasta los siglos XIV o XV.
+P: Napoleón III mandó a un coronel a buscar aquí el rastro de César.
+
+# torreparedones-piernas|El santuario de las piernas de piedra|arqueologia|abi|-100|Siglos II a. C. a II d. C.|Baena|Córdoba|37.7545,-4.3775,e|Yacimiento arqueológico de Torreparedones|íberos,exvotos,diosa|https://juntadeandalucia.es/cultura/tabula/bitstream/20.500.11947/27403/1/AAA_2006_540_morenalopezjoseantonio_torreparedones_cordoba_borrador.pdf=Excavación del santuario de Torreparedones, 2006-2007 (Junta de Andalucía)
+H: Dejaban piernas de piedra a los pies de una diosa sin cara.
+C: Durante siglos, la gente subió a un santuario fuera de las murallas para pedir algo. Dejaba figuritas de caliza y, muchas veces, solo unas piernas.
+S: En la campaña de 2006 y 2007 salieron 219 exvotos. De ellos, 64 representan partes del cuerpo y siempre son piernas. La diosa se identifica con Caelestis, y su imagen era una columna. Se suele pensar en peticiones de salud, pero ningún texto lo explica.
+P: El yacimiento también guarda la tumba de los Pompeyos, que tiene su ficha.
+
+# barcarrota|Los libros prohibidos detrás del tabique|historia|abi|1992|Hallados en agosto de 1992|Barcarrota|Badajoz|38.5148,-6.8486,m|Biblioteca de Barcarrota|inquisición,lazarillo,amuleto,libros|https://ojs.unito.it/index.php/artifara/article/download/2987/2880=Reseña de El secreto de los Peñaranda (Artifara);https://www.xataka.com/p/342728=El amuleto de Fernão Brandão (Xataka, 2026)
+H: Un albañil tiró un tabique y encontró un Lazarillo que nadie conocía.
+C: Alguien envolvió sus libros en paja, los emparedó y no volvió a por ellos. Eran textos peligrosos en tiempos de la Inquisición: Erasmo, quiromancia, exorcismos y un manuscrito erótico.
+S: Son diez libros y un manuscrito, más un amuleto de papel firmado en Roma en 1551. El historiador Fernando Serrano los atribuyó a Francisco de Peñaranda, médico converso. El filólogo Pedro Martín Baños señala a Fernão Brandão, el portugués del amuleto, perseguido por la Inquisición de su país. No hay prueba definitiva.
+P: El Lazarillo es de Medina del Campo, 1554, y no se conoce otro ejemplar de esa edición.
+
+# diablas-valverde|La Diabla que se escapa cada agosto|leyendas|ley|1900|Fiesta de origen centenario|Valverde de Leganés|Badajoz|38.6717,-6.9817,m|Valverde de Leganés|fiesta,diablo,san bartolomé|https://admin.turismoextremadura.juntaex.es/en/explora/Las-Diablas-00003/?lang=en=Las Diablas (Turismo de Extremadura);https://dialnet.unirioja.es/descarga/articulo/7016485.pdf=Pedro M. López, Introducción a la mitología extremeña (2018)
+H: Una noche al año, la que está encadenada bajo el santo se suelta.
+C: A los pies de san Bartolomé hay una diabla con cadenas. En agosto las rompe, sale a vengarse del pueblo, golpea las puertas y se lleva a los niños. Para ahuyentarla se ponen calabazas con velas o un muñeco hecho con palos de escoba.
+S: La fiesta viene de finales del siglo XIX o principios del XX. Casi se perdió en los años setenta y los vecinos la recuperaron. Hoy, La Diabla recorre las calles entre fuegos artificiales hasta que la vence un ejército de ángeles.
+P: Suele celebrarse el fin de semana más cercano al 15 de agosto. Confirma la fecha antes de ir.
+
+# pantarujas-nogales|Las pantarujas del castillo de Nogales|criaturas|ley|1900|Tradición oral|Nogales|Badajoz|38.5898,-6.7543,e|Castillo de Nogales|espantos,castillo,niños,una-fuente|https://dialnet.unirioja.es/descarga/articulo/7016485.pdf=Pedro M. López, Introducción a la mitología extremeña (2018)
+H: Sombras veladas de negro en un castillo del siglo XV.
+C: De noche, los espíritus que viven entre los muros salen a asustar a los vecinos, sobre todo a los niños. Los mayores recitaban coplas para protegerse.
+S: Es un asustaniños de la comarca de Tierra de Barros, también llamado espantaruja. El castillo se levantó hacia 1458 para los Suárez de Figueroa. En Almendralejo queman por las Candelas una figura llamada pantaruja.
+P: ¿Qué nombre tenía el espanto de tu pueblo?
+
+# crimen-don-benito|El crimen de Don Benito|crimen|doc|1902|Junio de 1902|Don Benito|Badajoz|38.9560,-5.8616,z|Don Benito|caciquismo,juicio,sensible|https://www.cambridge.org/core/books/writing-wrongdoing-in-spain-18001936/mad-bad-or-typically-spanish-don-benito-chronotope-of-a-crime-and-its-significance/6C3AFD37469AC6ABCE9608A35707C1F4=El crimen de Don Benito, en Writing Wrongdoing in Spain (Cambridge), en inglés;https://www.libertaddigital.com/opinion/fin-de-semana/el-crimen-de-don-benito-1276230778.html=El crimen de Don Benito (Libertad Digital, 2005)
+H: Todo el pueblo sabía a quién señalar. Costó que alguien se atreviera a declarar.
+C: Una lechera encontró muertas en su casa a Catalina Barragán y a su hija Inés María. Los vecinos miraron hacia Carlos García de Paredes, de una familia poderosa, que llevaba tiempo acosando a la joven.
+S: Los vecinos pagaron por suscripción una acusación popular. Un labrador que había visto a los asesinos declaró semanas después. En 1903 condenaron a muerte a García de Paredes y a Ramón Martín de Castejón, ejecutados en 1905. Al sereno, que los ayudó, le cayó cadena perpetua. Hay fuentes que fechan el crimen en julio.
+P: La prensa de toda España siguió el caso, y se discutió tanto del poder de los caciques como del crimen.
+
+# espantaperros|La torre que espantaba con una campana|simbolos|dis|1169|Hacia 1169|Badajoz|Badajoz|38.8811,-6.9673,e|Torre de Espantaperros|almohades,campana,alcazaba,fuente-debil|https://prensamercosur.org/2025/03/19/torre-espantaperros-badajoz-origen-que-conocida-ese-nombre_2025031867d9319c9d5e650001708123-html/=El origen del nombre de Espantaperros (Prensa Mercosur, 2025);https://www.spain.info/es/lugares-interes/torre-espantaperros/=Torre Espantaperros (Turespaña)
+H: Los perros del nombre no eran perros.
+C: Dicen que el toque de su campana ahuyentaba a los musulmanes, a los que los cristianos insultaban llamándolos «perros».
+S: La torre es almohade, de ocho lados, y se levantó hacia 1169. La campana llegó mucho después, con el remate del siglo XVI. La explicación del nombre es popular y no está documentada.
+P: La campana antigua está en el Museo Arqueológico. Desde 2021 hay otra nueva en la torre.
+
+# siete-sillas|Las siete sillas de los reyes moros|arqueologia|exp|1910|Excavado desde 1910|Mérida|Badajoz|38.9154,-6.3387,e|Teatro romano de Mérida|teatro,roma,reyes moros|https://turismomerida.org/roman-theatre=Teatro romano (Turismo de Mérida), en inglés
+H: Siete asientos gigantes asomaban del suelo. Debajo había un teatro.
+C: Siete reyes moros se sentaron allí a decidir el destino de Mérida, uno en cada silla.
+S: Eran los restos de la parte alta de las gradas del teatro romano. Las bóvedas de los accesos se habían hundido y quedaban en pie siete bloques. José Ramón Mélida empezó a excavar en 1910 y sacó a la luz el resto.
+P: Desde 1933 acoge un festival de teatro clásico.

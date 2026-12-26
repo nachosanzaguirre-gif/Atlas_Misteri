@@ -1024,5 +1024,51 @@
    "frailes-envenenadores",
    "caramelos-envenenados"
   ]
+ },
+ {
+  "id": "toledo-leyendas",
+  "t": "Toledo, una leyenda en cada esquina",
+  "ic": "landmark",
+  "dias": "1 día",
+  "d": "Un paseo por la ciudad con el historiador Julio Porres como guía: qué se cuenta en cada sitio y qué hay debajo.",
+  "p": [
+   "cristo-luz",
+   "puerta-sol-toledo",
+   "noche-toledana",
+   "cueva-hercules",
+   "pozo-amargo",
+   "cava",
+   "mujer-arquitecto"
+  ]
+ },
+ {
+  "id": "badajoz-escondido",
+  "t": "Badajoz escondido",
+  "ic": "scroll-text",
+  "dias": "2 días",
+  "d": "Libros tras un tabique, un castillo con espantos y siete sillas que resultaron ser un teatro.",
+  "p": [
+   "espantaperros",
+   "diablas-valverde",
+   "barcarrota",
+   "pantarujas-nogales",
+   "siete-sillas",
+   "crimen-don-benito"
+  ]
+ },
+ {
+  "id": "cordoba-dos-mundos",
+  "t": "Córdoba: del planeador a la trampa de barro",
+  "ic": "moon-star",
+  "dias": "2 días",
+  "d": "Un inventor que voló, una cruz hecha con la uña, un asedio de César y un sultán atascado en el fango.",
+  "p": [
+   "ibn-firnas",
+   "cautivo-mezquita",
+   "ategua",
+   "torreparedones-piernas",
+   "pompeyos",
+   "boabdil-lucena"
+  ]
  }
 ]

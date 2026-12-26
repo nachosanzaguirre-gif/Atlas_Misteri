@@ -1,10 +1,10 @@
-# hiniesta-perdiz|El halcón, la perdiz y la Virgen|fe|ley|1290|1290, según el privilegio|La Hiniesta|Zamora|41.5525,-5.7988,e|La Hiniesta|rey,caza,virgen|
+# hiniesta-perdiz|El halcón, la perdiz y la Virgen|fe|ley|1290|1290, según el privilegio|La Hiniesta|Zamora|41.5525,-5.7988,e|La Hiniesta|rey,caza,virgen|https://www.romanicodigital.com/sites/default/files/pdfs/files/zamora_LA_HINIESTA.pdf=La Hiniesta (Románico Digital)
 H: Un rey fue a por una perdiz y encontró una Virgen.
-C: Sancho IV cazaba por tierras de Zamora. Su halcón abatió una perdiz y el rey fue a recogerla. Entre la retama, que también se llama hiniesta, había una pequeña imagen de la Virgen.
-S: La aparición es leyenda. Los hechos que la acompañan son más firmes: en 1290 el rey libró de impuestos a los pobladores y se levantó una iglesia con una portada magnífica. La imagen sigue siendo motivo de una romería el lunes de Pentecostés.
+C: Sancho IV cazaba por tierras de Zamora. Perseguía una perdiz, que se escondió en una mata de retama, o hiniesta. Allí mismo había una pequeña imagen de la Virgen.
+S: La aparición es leyenda. Los hechos que la acompañan son más firmes: en 1290 el rey libró de impuestos a un clérigo y a doce pobladores, a cambio de que pagaran la obra de la iglesia. La imagen sigue siendo motivo de una romería el lunes de Pentecostés.
 P: Busca la retama en el nombre del pueblo.
 
-# anillo-atilano|El anillo que volvió dentro de un pez|leyendas|ley|900|Hacia el año 900, según la leyenda|Zamora|Zamora|41.4988,-5.7481,m|Atilano de Zamora|obispo,anillo,duero,pez|
+# anillo-atilano|El anillo que volvió dentro de un pez|leyendas|ley|900|Hacia el año 900, según la leyenda|Zamora|Zamora|41.4988,-5.7481,m|Atilano de Zamora|obispo,anillo,duero,pez|https://aacadigital.com/articulos/mil-anos-de-veneracion-a-san-atilano-en-tarazona/?print=pdf=Mil años de veneración a san Atilano (AACA)
 H: Tiró su anillo al Duero y se lo sirvieron para cenar.
 C: El obispo Atilano se marchó a Jerusalén a hacer penitencia. Al cruzar el puente arrojó su anillo al río: si lo recuperaba, estaría perdonado. Volvió dos años después, de incógnito. Al abrir un pez que le dieron de limosna, encontró el anillo, y las campanas tocaron solas.
 S: Atilano fue el primer obispo de Zamora y es uno de sus patronos. El anillo en el pez es un motivo muy antiguo: Heródoto ya lo contaba del tirano Polícrates. El punto del mapa señala el puente actual, posterior al santo.
@@ -52,22 +52,22 @@ C: La talla apareció en la bahía de Pasaia. Lezo, Pasaia y Errenteria la quer�
 S: Es una leyenda. La talla es famosa por representar a Cristo sin barba, algo poco habitual en España. Hay un detalle curioso: al limpiarla se descubrió que sí tenía un poco.
 P: ¿Cuántas imágenes del atlas han elegido ellas mismas su iglesia? Unas cuantas.
 
-# sitio-hondarribia|Dos meses y dieciséis mil proyectiles|historia|doc|1638|1 de julio a 7 de septiembre de 1638|Hondarribia|Guipúzcoa|43.3629,-1.7915,m|Fuenterrabía|asedio,alarde,franceses|https://es.wikipedia.org/wiki/Sitio_de_Fuenterrab%C3%ADa=Sitio de Fuenterrabía
+# sitio-hondarribia|Dos meses y dieciséis mil proyectiles|historia|doc|1638|1 de julio a 7 de septiembre de 1638|Hondarribia|Guipúzcoa|43.3629,-1.7915,m|Fuenterrabía|asedio,alarde,franceses|https://es.wikipedia.org/wiki/Sitio_de_Fuenterrab%C3%ADa=Sitio de Fuenterrabía;https://ojs.eusko-ikaskuntza.eus/index.php/mediatika/article/view/62/76=Javier Díaz Noci, las fuentes de la liberación de Hondarribia (2004);https://core.ac.uk/download/287776655.pdf=Roberto T. Yáñez, las fortificaciones de Fuenterrabía (tesis, 2019)
 H: Quedaron unos trescientos. No se rindieron.
 C: Un ejército francés de miles de hombres rodeó la ciudad por tierra y por mar. Se dice que cayeron 16.000 proyectiles dentro de las murallas y que solo sobrevivieron trescientas personas, casi todas mujeres y niños.
-S: El asedio de 1638 está documentado. Las cifras son redondas y conviene tomarlas con cautela. Cada septiembre, el Alarde celebra que la ciudad resistió. La patrona es la Virgen de Guadalupe, que tiene su santuario en el monte Jaizkibel.
+S: El asedio de 1638 está documentado. Duró 69 días. Las cifras bailan: las relaciones de la época hablan de catorce mil o de dieciocho mil sitiadores, y una cuenta solo treinta vecinos vivos. Cada septiembre, el Alarde celebra que la ciudad resistió. La patrona es la Virgen de Guadalupe, que tiene su santuario en el monte Jaizkibel.
 P: La isla de los Faisanes, donde se firmó la paz, está a un paso. También tiene ficha.
 
-# san-sebastian-1813|La ciudad que quemaron sus aliados|historia|doc|1813|31 de agosto de 1813|San Sebastián|Guipúzcoa|43.3240,-1.9845,m|Asedio de San Sebastián|incendio,wellington,napoleón,sensible|
+# san-sebastian-1813|La ciudad que quemaron sus aliados|historia|doc|1813|31 de agosto de 1813|San Sebastián|Guipúzcoa|43.3240,-1.9845,m|Asedio de San Sebastián|incendio,wellington,napoleón,sensible|https://boe.es/gazeta/dias/1813/10/23/pdfs/E01155-01158.pdf=La respuesta de Wellington (Gaceta, 23 de octubre de 1813);https://dialnet.unirioja.es/descarga/articulo/9092359.pdf=Rosario Roquero, la beneficencia en San Sebastián desde 1813
 H: Entraron a liberarla y ardió durante siete días.
 C: Las tropas británicas y portuguesas tomaron San Sebastián, ocupada por los franceses. Después la saquearon. Un soldado inglés señaló una casa en llamas y le dijo a un vecino: «Recuérdalo, mañana todas estarán así».
-S: Hubo asesinatos y violaciones, contados por testigos. Se destruyeron unos seiscientos edificios y se salvó un puñado de casas. El Ayuntamiento y los vecinos publicaron un manifiesto contra la conducta de las tropas. Los supervivientes se reunieron en Zubieta y decidieron reconstruir la ciudad.
+S: Hubo asesinatos y violaciones, contados por testigos. De unas seiscientas casas quedaron cuarenta. El Ayuntamiento y los vecinos publicaron un manifiesto contra la conducta de las tropas. Wellington admitió el saqueo, pero negó que sus soldados prendieran el fuego. Los supervivientes se reunieron en Zubieta y decidieron reconstruir la ciudad.
 P: La calle que se salvó lleva la fecha: 31 de Agosto.
 
-# lope-aguirre|Lope de Aguirre, el traidor que se hizo príncipe|historia|doc|1561|1561|Oñati|Guipúzcoa|43.0050,-2.4300,z|Lope de Aguirre|conquista,rebelión,fantasma|
-H: Firmó una carta al rey con su apodo: «el Traidor».
+# lope-aguirre|Lope de Aguirre, el traidor que se hizo príncipe|historia|doc|1561|1561|Oñati|Guipúzcoa|43.0050,-2.4300,z|Lope de Aguirre|conquista,rebelión,fantasma|https://www.redalyc.org/pdf/640/64047937002.pdf=Eduardo Ayala, Lope de Aguirre (2016);https://dialnet.unirioja.es/descarga/articulo/4848249.pdf=Julián Díez, la carta de Lope de Aguirre a Felipe II
+H: Se rebeló contra Felipe II y se lo contó por carta, tratándolo de tú.
 C: Buscaba El Dorado por el Amazonas. Acabó matando a sus jefes, declarando la guerra a Felipe II y asesinando a su propia hija antes de que lo atraparan. En Venezuela, los fuegos fatuos son su alma y la de sus hombres.
-S: La rebelión está documentada. El 23 de marzo de 1561 hizo firmar a 186 hombres una declaración que lo proclamaba príncipe del Perú, y el 26 de octubre lo mataron. Se suele decir que nació en Araotz, en Oñati, pero un cronista del siglo XVI lo hace de Aramaio, en Álava.
+S: La rebelión está documentada. El 23 de marzo de 1561 hizo firmar a 186 hombres una declaración que lo proclamaba príncipe del Perú, y a finales de octubre lo mataron en Barquisimeto. En la carta dice ser de Oñate, y la tradición concreta el barrio de Araotz, pero un cronista del siglo XVI lo hace de Aramaio, en Álava.
 P: De una de las expediciones más crueles salieron una película y varias novelas.
 
 # barco-benidorm|El barco sin tripulación de Benidorm|historia|doc|1740|15 de marzo de 1740|Benidorm|Alicante|38.5340,-0.1310,m|Benidorm|barco,virgen,fuego,archivo|https://es.hispanopedia.com/wiki/Virgen_del_Sufragio=Virgen del Sufragio, con los expedientes de Simancas (Hispanopedia);https://elespanol.com/alicante/vivir/20211116/virgen-sufragio-benidorm-resurgio-cenizas-50-anos-representacion/627438081_0.html=La Virgen que resurgió de las cenizas (El Español, 2021)
@@ -106,11 +106,11 @@ C: El clérigo Antoni Bonaventura Guerau paseaba por la Font Roja días después
 S: Se abrió un proceso que llegó hasta Felipe IV. El momento importa: España discutía con pasión sobre la Inmaculada, y Guerau la defendía. Hoy llamaríamos pareidolia a ver figuras en formas naturales, aunque el milagro es cuestión de fe.
 P: El bosque de la Font Roja merece el viaje con lirios o sin ellos.
 
-# stanbrook|El último barco de Alicante|historia|doc|1939|28 de marzo de 1939|Alicante|Alicante|38.3385,-0.4880,z|Stanbrook|guerra civil,exilio,barco,sensible|
-H: Iba a cargar naranjas y azafrán. Se llevó a la gente.
-C: El capitán Archibald Dickson vio a miles de refugiados en el puerto. Le habían prohibido evacuar civiles. Dejó subir a todos los que cupieron y puso rumbo a Orán.
+# stanbrook|El último barco de Alicante|historia|doc|1939|28 de marzo de 1939|Alicante|Alicante|38.3385,-0.4880,z|Stanbrook|guerra civil,exilio,barco,sensible|https://vscw.ca/en/node/682=Carta del capitán Dickson desde Orán, 3 de abril de 1939, en inglés;https://digitum.um.es/digitum/bitstream/10201/8240/1/2656380.pdf=Juan B. Vilar, La aventura del Stanbrook (2008)
+H: Fue a por un cargamento. Se llevó a la gente.
+C: El capitán Archibald Dickson vio a miles de refugiados en el puerto. Tenía órdenes de no llevar refugiados salvo necesidad real. Dejó subir a todos los que cupieron y puso rumbo a Orán.
 S: Fue la última gran evacuación republicana desde Alicante. Zarpó con 2.638 personas a bordo. Más de 15.000 quedaron después atrapadas en el puerto y acabaron en campos de concentración. Un submarino alemán hundió el Stanbrook en noviembre de ese mismo año. Dickson murió en el naufragio.
-P: Otro barco, el triple de grande, salió horas después con unas treinta personas.
+P: Otro barco, el Maritime, zarpó el mismo día con 32 personas. Su capitán no quiso subir a más.
 
 # barbudo|Jaime el Barbudo, entre bandido y soldado|crimen|doc|1824|1783-1824|Crevillent|Alicante|38.2480,-0.8100,z|Jaime el Barbudo|bandolero,sierra,cueva|https://www.cuevascastellon.uji.es/articulos/paisatgeiconflictesocial_covesillegendesvalencianes.pdf=Joan Borja, coves i llegendes valencianes, en valenciano
 H: Mató a un bandolero y tuvo que hacerse bandolero.
