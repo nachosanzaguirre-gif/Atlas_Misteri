@@ -1180,5 +1180,30 @@
    "moreneta",
    "sant-pere-rodes"
   ]
+ },
+ {
+  "id": "mascaras-zamora",
+  "t": "Los enmascarados de Zamora",
+  "ic": "drama",
+  "dias": "3 días",
+  "d": "Tres pueblos y tres fiestas entre Navidad y Reyes. Confirma fechas y horas antes de viajar.",
+  "p": [
+   "tafarron",
+   "carochos",
+   "zangarron-montamarta"
+  ]
+ },
+ {
+  "id": "reliquias-viajeras",
+  "t": "Reliquias con aventuras",
+  "ic": "church",
+  "dias": "5 días",
+  "d": "Un cuerpo robado de noche, una mano que acompañó a Franco y una hostia que cruzó Europa.",
+  "p": [
+   "cuerpo-juan-cruz",
+   "mano-teresa",
+   "sagrada-forma",
+   "sepulcro-teresa"
+  ]
  }
 ]
