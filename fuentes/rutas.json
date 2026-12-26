@@ -1205,5 +1205,34 @@
    "sagrada-forma",
    "sepulcro-teresa"
   ]
+ },
+ {
+  "id": "menorca",
+  "t": "Menorca encantada",
+  "ic": "moon-star",
+  "dias": "2 días",
+  "d": "Una ciudad que sale del mar, una dama con peineta de oro y un toro que se arrodilla.",
+  "p": [
+   "perella",
+   "tudons",
+   "dama-murada",
+   "monte-toro",
+   "talayots",
+   "xoroi"
+  ]
+ },
+ {
+  "id": "diablo-albanil",
+  "t": "El Diablo, albañil",
+  "ic": "flame",
+  "dias": "6 días",
+  "d": "Puentes, un acueducto y una casa que la gente le adjudicó al Diablo.",
+  "p": [
+   "puente-diablo-tarragona",
+   "puente-martorell",
+   "puente-castrejana",
+   "acueducto-diablo",
+   "casa-diablo-palmitos"
+  ]
  }
 ]
