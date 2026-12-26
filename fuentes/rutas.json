@@ -1529,12 +1529,13 @@
   "t": "Valencia, del cáliz al duende",
   "ic": "ghost",
   "dias": "Medio día",
-  "d": "Una copa que quizá sea la Última Cena, un duende con policías en la escalera, un murciélago en el escudo y el último ahorcado por hereje.",
+  "d": "Una copa que quizá sea la Última Cena, una veleta que miraban los niños abandonados, un murciélago en el escudo, un duende con policías en la escalera y el último ahorcado por hereje.",
   "p": [
+   "ripoll-valencia",
+   "pardal-sant-joan",
    "santo-caliz",
-   "duende-esparto",
    "murcielago-valencia",
-   "ripoll-valencia"
+   "duende-esparto"
   ],
   "u": "Valencia"
  },
@@ -1543,9 +1544,10 @@
   "t": "Segovia, del acueducto al Alcázar",
   "ic": "flame",
   "dias": "Medio día",
-  "d": "El Diablo albañil, un ministro que se descolgó del Alcázar, una iglesia de doce lados y una mujer que cayó y no se mató.",
+  "d": "El Diablo albañil, una sinagoga arrebatada con un milagro, un ministro que se descolgó del Alcázar, una iglesia de doce lados y una mujer que cayó y no se mató.",
   "p": [
    "acueducto-diablo",
+   "corpus-segovia",
    "ripperda",
    "vera-cruz",
    "maria-salto"
@@ -1617,8 +1619,9 @@
   "t": "Teruel en torno a sus torres",
   "ic": "castle",
   "dias": "Medio día",
-  "d": "Dos amantes, dos torres rivales, una batalla bajo cero y la noche en que ardió el cielo.",
+  "d": "Un toro bajo una estrella, dos amantes, dos torres rivales, una batalla bajo cero y la noche en que ardió el cielo.",
   "p": [
+   "torico",
    "amantes-teruel",
    "torres-teruel",
    "batalla-teruel",
@@ -1631,8 +1634,9 @@
   "t": "Málaga, náufragos y falsarios",
   "ic": "compass",
   "dias": "Medio día",
-  "d": "Un canónigo que inventaba antigüedades, un cementerio para los que se enterraban de noche y dos barcos con historia.",
+  "d": "La torre que falta en la catedral, un canónigo que inventaba antigüedades, un cementerio para los que se enterraban de noche y dos barcos con historia.",
   "p": [
+   "manquita",
    "medina-conde",
    "cementerio-ingles-malaga",
    "gneisenau",
@@ -1645,9 +1649,10 @@
   "t": "Alicante, la cara y el puerto",
   "ic": "scan-face",
   "dias": "Medio día",
-  "d": "Una cara en la roca, un vecino que quiso cazar un ovni, un submarino que estorbaba y el último barco de la guerra.",
+  "d": "Una cara en la roca, un general que visitó la bomba que iba a matarlo, un vecino que quiso cazar un ovni, un submarino que estorbaba y el último barco de la guerra.",
   "p": [
    "cara-moro",
+   "mina-alicante",
    "alicante-1981",
    "cosme-garcia",
    "stanbrook"
@@ -1659,9 +1664,10 @@
   "t": "Vitoria, entre arcos torcidos",
   "ic": "church",
   "dias": "Medio día",
-  "d": "Una catedral que se hundía, el Sacamantecas, un aldeano que baja del cielo y una promesa cumplida durante siglos.",
+  "d": "Una catedral que se hundía, un machete para los malos políticos, el Sacamantecas, un aldeano que baja del cielo y una promesa cumplida durante siglos.",
   "p": [
    "santa-maria-vitoria",
+   "machete-vitoria",
    "garayo",
    "celedon",
    "judimendi"
@@ -1885,10 +1891,11 @@
   "t": "Cáceres, manos y maldiciones",
   "ic": "castle",
   "dias": "Una mañana a pie",
-  "d": "Tres paradas en la ciudad vieja y una cueva con manos pintadas a las afueras. La cueva está cerrada al público, pero al lado hay un centro de interpretación.",
+  "d": "Cuatro paradas en la ciudad vieja y una cueva con manos pintadas a las afueras. La cueva está cerrada al público, pero al lado hay un centro de interpretación.",
   "p": [
    "torre-bujaco",
    "cristo-negro-caceres",
+   "casa-mono",
    "princesa-gallina",
    "maltravieso"
   ],
@@ -1907,5 +1914,78 @@
    "amaro-pargo"
   ],
   "u": "La Laguna"
+ },
+ {
+  "id": "pamplona-pie",
+  "t": "Pamplona, nieve, balas y ladrones",
+  "ic": "castle",
+  "dias": "Una mañana a pie",
+  "d": "Un santo sin papeles, una ciudadela tomada con engaños, la bala que cambió la vida de Ignacio de Loyola y un robo con las llaves en el cajón.",
+  "p": [
+   "ciudadela-nieve",
+   "loyola-pamplona",
+   "san-fermin",
+   "robo-catedral-pamplona"
+  ],
+  "u": "Pamplona"
+ },
+ {
+  "id": "merida-pie",
+  "t": "Mérida, maldiciones y milagros",
+  "ic": "landmark",
+  "dias": "Una mañana a pie",
+  "d": "Una mártir bajo la nieve, un obispo cirujano, una maldición por seis túnicas y las siete sillas de los reyes moros.",
+  "p": [
+   "eulalia-merida",
+   "obispo-paulo",
+   "ataecina-merida",
+   "siete-sillas"
+  ],
+  "u": "Mérida"
+ },
+ {
+  "id": "soria-pie",
+  "t": "Soria, amores y ánimas",
+  "ic": "feather",
+  "dias": "Un día a pie",
+  "d": "Un olmo que buscan los poetas, un Cristo olvidado, un infante preso y enamorado, un santo junto al Duero y las leyendas de Bécquer.",
+  "p": [
+   "cristo-olvido",
+   "olmo-machado",
+   "infante-soria",
+   "san-saturio",
+   "rayo-luna",
+   "monte-animas"
+  ],
+  "u": "Soria"
+ },
+ {
+  "id": "santacruz-pie",
+  "t": "Santa Cruz, la cruz, el cañón y las esfinges",
+  "ic": "landmark",
+  "dias": "Una mañana a pie",
+  "d": "La cruz de la fundación, el cañón de Nelson, las momias guanches y un templo masónico con cueva.",
+  "p": [
+   "canon-tigre",
+   "cruz-tenerife",
+   "momias-guanches",
+   "templo-masonico-tenerife"
+  ],
+  "u": "Santa Cruz de Tenerife"
+ },
+ {
+  "id": "laspalmas-pie",
+  "t": "Las Palmas, Vegueta y sus perros",
+  "ic": "paw-print",
+  "dias": "Una mañana a pie",
+  "d": "Un ídolo de origen dudoso, ocho perros, la noche de Colón, una armada que robó campanas y, ya lejos del centro, la prisión de El Corredera.",
+  "p": [
+   "idolo-tara",
+   "perros-santa-ana",
+   "holandeses-1599",
+   "colon-las-palmas",
+   "corredera"
+  ],
+  "u": "Las Palmas de Gran Canaria"
  }
 ]
