@@ -1602,12 +1602,13 @@
   "t": "León, el cáliz, el topo y Genarín",
   "ic": "scroll-text",
   "dias": "Medio día",
-  "d": "Un topo que no era topo, un cáliz con demasiada fama y el entierro más raro de la Semana Santa.",
+  "d": "Un topo que no era topo, un cáliz con demasiada fama, el entierro más raro de la Semana Santa y un alquimista de paso.",
   "p": [
    "topo-leon",
    "genarin",
    "villasinda",
-   "caliz-urraca"
+   "caliz-urraca",
+   "flamel-leon"
   ],
   "u": "León"
  },
@@ -1802,5 +1803,108 @@
    "torre-hercules"
   ],
   "u": "A Coruña"
+ },
+ {
+  "id": "cartagena-puerto",
+  "t": "Cartagena, submarinos y banderas",
+  "ic": "rocket",
+  "dias": "Una mañana a pie",
+  "d": "Un cantón rebelde, una dama emparedada, un submarino abandonado, un tesoro devuelto y el oro que se fue a Moscú. La última parada queda lejos del centro: mejor en coche.",
+  "p": [
+   "canton-cartagena",
+   "dona-sol",
+   "submarino-peral",
+   "mercedes",
+   "oro-moscu"
+  ],
+  "u": "Cartagena"
+ },
+ {
+  "id": "almeria-pie",
+  "t": "Almería, terremotos y suspiros",
+  "ic": "castle",
+  "dias": "Una mañana a pie",
+  "d": "Una fuga con velos de seda, un terremoto, un Cristo que habla, un crimen en el teatro y un bombardeo por venganza.",
+  "p": [
+   "galiana-almeria",
+   "terremoto-1522",
+   "cristo-escucha",
+   "cervantes-almeria",
+   "bombardeo-almeria"
+  ],
+  "u": "Almería"
+ },
+ {
+  "id": "tarragona-pie",
+  "t": "Tarragona, santos y desconocidos",
+  "ic": "key-round",
+  "dias": "Un día a pie",
+  "d": "De la catedral a la parte baja: una santa que pega, un cazador de brujas, un reo sin nombre, un autor escondido y un sarcófago imposible.",
+  "p": [
+   "brazo-tecla",
+   "malet",
+   "heinz-chez",
+   "avellaneda",
+   "sarcofago-tarragona"
+  ],
+  "u": "Tarragona"
+ },
+ {
+  "id": "pontevedra-pie",
+  "t": "Pontevedra, de Troya a los piratas",
+  "ic": "feather",
+  "dias": "Una mañana a pie",
+  "d": "Un arquero griego, un loro con entierro, un Colón gallego, un pirata y una moura golosa.",
+  "p": [
+   "moura-gafos",
+   "teucro-pontevedra",
+   "loro-ravachol",
+   "garcia-riega",
+   "benito-soto"
+  ],
+  "u": "Pontevedra"
+ },
+ {
+  "id": "jaen-pie",
+  "t": "Jaén, el lagarto y la procesión",
+  "ic": "flame",
+  "dias": "Un día a pie",
+  "d": "Una procesión de medianoche, un rostro, un crimen en la catedral y el lagarto. El parador está en lo alto del cerro: mejor subir en coche.",
+  "p": [
+   "procesion-jaen-1430",
+   "condestable-iranzo",
+   "santo-rostro",
+   "lagarto-jaen",
+   "palacio-justicia-jaen"
+  ],
+  "u": "Jaén"
+ },
+ {
+  "id": "caceres-pie",
+  "t": "Cáceres, manos y maldiciones",
+  "ic": "castle",
+  "dias": "Una mañana a pie",
+  "d": "Tres paradas en la ciudad vieja y una cueva con manos pintadas a las afueras. La cueva está cerrada al público, pero al lado hay un centro de interpretación.",
+  "p": [
+   "torre-bujaco",
+   "cristo-negro-caceres",
+   "princesa-gallina",
+   "maltravieso"
+  ],
+  "u": "Cáceres"
+ },
+ {
+  "id": "laguna-pie",
+  "t": "La Laguna, monjas y corsarios",
+  "ic": "ghost",
+  "dias": "Una mañana a pie",
+  "d": "Un Cristo flamenco, un fantasma con nombre, una monja incorrupta y un corsario con tesoro.",
+  "p": [
+   "cristo-laguna",
+   "lercaro",
+   "siervita",
+   "amaro-pargo"
+  ],
+  "u": "La Laguna"
  }
 ]
