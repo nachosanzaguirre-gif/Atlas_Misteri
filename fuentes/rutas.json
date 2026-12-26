@@ -1724,5 +1724,83 @@
    "jardin-delicias"
   ],
   "u": "Madrid"
+ },
+ {
+  "id": "bilbao-ria",
+  "t": "Bilbao: sal, vino y bombas",
+  "ic": "flame",
+  "dias": "Una mañana a pie, con subida",
+  "d": "Del puente de las farolas a la basílica de Begoña. Las dos últimas paradas están arriba: se puede subir andando o en transporte público.",
+  "p": [
+   "sirenas-merced",
+   "pasadizo-yohn",
+   "rebelion-sal",
+   "zumalacarregui",
+   "atentado-begona"
+  ],
+  "u": "Bilbao"
+ },
+ {
+  "id": "murcia-catedral",
+  "t": "Murcia, veneno y conjuros",
+  "ic": "church",
+  "dias": "Una mañana a pie",
+  "d": "La catedral guarda una cadena con leyenda, una campana contra tormentas y las entrañas de un rey. Después, un duende, un patíbulo y una butaca vacía.",
+  "p": [
+   "riada-1879",
+   "corazon-alfonso-x",
+   "campana-mora",
+   "cadena-velez",
+   "la-perla-murcia",
+   "casa-duende-murcia",
+   "teatro-romea"
+  ],
+  "u": "Murcia"
+ },
+ {
+  "id": "gijon-cimavilla",
+  "t": "Gijón, de Pelayo al Simancas",
+  "ic": "landmark",
+  "dias": "Una mañana a pie",
+  "d": "Cimavilla y el centro: una boda legendaria, unos huesos sin descanso, un crimen sin juicio y un mensaje dudoso.",
+  "p": [
+   "rambal",
+   "munuza-gijon",
+   "huesos-jovellanos",
+   "banco-gijon-1923",
+   "simancas-gijon"
+  ],
+  "u": "Gijón"
+ },
+ {
+  "id": "vigo-puerto",
+  "t": "Vigo, el mar que devuelve cosas",
+  "ic": "compass",
+  "dias": "Una tarde a pie",
+  "d": "Verne, un Cristo que mandaba tormentas, un héroe que quizá no existió y un pergamino perdido.",
+  "p": [
+   "verne-vigo",
+   "hacha-gamboa",
+   "cristo-sal-vigo",
+   "olivo-vigo",
+   "pergamino-vindel"
+  ],
+  "u": "Vigo"
+ },
+ {
+  "id": "coruna-corazones",
+  "t": "A Coruña, corazones y fantasmas",
+  "ic": "ghost",
+  "dias": "Un día a pie",
+  "d": "Desde el castillo de San Antón hasta la Torre de Hércules, con una dama fantasma, un ahorcado y un corazón en una urna.",
+  "p": [
+   "malaspina-preso",
+   "hester-stanhope",
+   "maria-pita",
+   "porlier",
+   "corazon-mina",
+   "torre-hercules"
+  ],
+  "u": "A Coruña"
  }
 ]
