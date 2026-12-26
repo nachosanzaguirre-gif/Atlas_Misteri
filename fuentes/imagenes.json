@@ -37142,5 +37142,356 @@
 "l": "Public domain",
 "p": "George Villiers, I Duque de Buckingham, valido de Carlos I, retratado por Peter Paul Rubens (1625)."
 }
+],
+"mapa-juan-cosa": [
+{
+"f": "1500 map by Juan de la Cosa.jpg",
+"w": 1163,
+"h": 2127,
+"a": "Juan de la Cosa",
+"l": "Public domain",
+"p": "El Nuevo Mundo aparece en la parte superior (en verde) y el Viejo Mundo en la parte central e inferior (en blanco)."
+},
+{
+"f": "1500 map by Juan de la Cosa-Magi.jpg",
+"w": 1173,
+"h": 615,
+"a": "Mapa original: Juan de la Cosa",
+"l": "Public domain",
+"p": "Los Reyes Magos, personajes a la vez bíblicos y legendarios, en Asia."
+},
+{
+"f": "1500 map by Juan de la Cosa-Brazil.jpg",
+"w": 519,
+"h": 396,
+"a": "Juan de la Cosa (1450? - 1509) derivative work: Hispalois (talk)",
+"l": "Public domain",
+"p": "Detalle del extremo oriental de Sudamérica."
+},
+{
+"f": "1500 map by Juan de la Cosa-India.jpg",
+"w": 1287,
+"h": 1073,
+"a": "Juan de la Cosa",
+"l": "Public domain",
+"p": "Barcos portugueses llegando a la India."
+}
+],
+"poblet-viana": [
+{
+"f": "Panteons Poblet Parcerisa.jpg",
+"w": 600,
+"h": 385,
+"a": "Francisco Javier Parcerisa",
+"l": "Public domain",
+"p": "Sepulcros reales de Poblet en 1839, litografía de Francisco Javier Parcerisa para el libro Recuerdos y bellezas de España."
+},
+{
+"f": "Monestir de Poblet-PM 26269.jpg",
+"w": 1000,
+"h": 667,
+"a": "PMRMaeyaert",
+"l": "CC BY-SA 3.0",
+"p": "Spain. Catalunya, Tarragona. Vimbodí. Monestir de Poblet. Monastery (Monestir de Poblet). The church. Interior. The choir. The royal pantheons.",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"canibalismo-dolina": [
+{
+"f": "Gran Dolina-Atapuerca-Panoramica.jpg",
+"w": 4088,
+"h": 7104,
+"a": "Mario Modesto Mata",
+"l": "CC BY-SA 3.0",
+"p": "Excavación del yacimiento de Gran Dolina en Atapuerca (Burgos). El nivel TD6 es el que se está excavando bajo los andamios.",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Homo antecessor.jpg",
+"w": 1163,
+"h": 1211,
+"a": "José-Manuel Benito",
+"l": "Public domain",
+"p": "Homo antecessor, réplica del cráneo incompleto procedente de Gran Dolina (ATD6-15 y ATD6-69), del complejo cárstico de Atapuerca (Burgos, España)"
+},
+{
+"f": "Atapuerca map.jpg",
+"w": 718,
+"h": 716,
+"a": "UtaUtaNapishtim",
+"l": "Public domain",
+"p": "Mapa de los yacimientos de Atapuerca"
+}
+],
+"pi-tres-branques": [],
+"la-pasiega": [
+{
+"f": "Cueva de la Pasiega.jpg",
+"w": 1600,
+"h": 1200,
+"a": "Codigowiki",
+"l": "CC BY-SA 3.0 es",
+"p": "Entrada a la Cueva de La Pasiega. Posee interesantes pinturas de animales y signos.",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+},
+{
+"f": "La Pasiega-Galería A-1er Santuario.png",
+"w": 1732,
+"h": 3338,
+"a": "José-Manuel Benito Álvarez —> Locutus Borg",
+"l": "CC BY-SA 3.0",
+"p": "Plano y esquema de las imágenes rupestres de la Galería A, 1.er Santuario",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+},
+{
+"f": "La Pasiega-Plano (Cantabria).png",
+"w": 2362,
+"h": 1494,
+"a": "José-Manuel Benito Álvarez —> Locutus Borg",
+"l": "CC BY-SA 3.0",
+"p": "Plano general de la cueva de La Pasiega",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+},
+{
+"f": "Plano del Monte Castillo (cuevas).png",
+"w": 1460,
+"h": 1460,
+"a": "José-Manuel Benito Álvarez —> Locutus Borg",
+"l": "CC BY-SA 3.0",
+"p": "Plano de las cuevas del monte Castillo",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+}
+],
+"lagunas-canada-hoyo": [
+{
+"f": "Laguna gitana - Cuenca - Spain - panoramio.jpg",
+"w": 3648,
+"h": 2736,
+"a": "diego_cue",
+"l": "CC BY-SA 3.0",
+"p": "Laguna de la Gitana",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Lagunilla Tejo - Cuenca - Spain - panoramio.jpg",
+"w": 3648,
+"h": 2736,
+"a": "diego_cue",
+"l": "CC BY-SA 3.0",
+"p": "Lagunillo del Tejo",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Lagunas de Cañada del Hoyo, pan16 20101108 (5167346167).jpg",
+"w": 5936,
+"h": 2985,
+"a": "Dom Crossley",
+"l": "CC BY 2.0",
+"p": "Laguna del Tejo.",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+}
+],
+"otger-catalo": [
+{
+"f": "Otger cataló.png",
+"w": 767,
+"h": 943,
+"a": "Claudio Lorenzale",
+"l": "Public domain",
+"p": "Otger Cataló en una pintura de Claudio Lorenzale"
+}
+],
+"duquesa-alba-pie": [
+{
+"f": "Goya Alba1.jpg",
+"w": 3369,
+"h": 5132,
+"a": "Francisco de Goya",
+"l": "Public domain",
+"p": ""
+},
+{
+"f": "Volavérunt.jpg",
+"w": 509,
+"h": 742,
+"a": "Francisco de Goya",
+"l": "Public domain",
+"p": ""
+},
+{
+"f": "La duquesa de Alba y la Beata.jpg",
+"w": 2362,
+"h": 2868,
+"a": "Francisco de Goya",
+"l": "Public domain",
+"p": "La duquesa de Alba y su dueña o La Duquesa de Alba y \"la Beata\". Óleo sobre lienzo. 30,7 x 25,4 cm."
+}
+],
+"jardin-delicias": [
+{
+"f": "The Garden of Earthly Delights by Bosch High Resolution 2.jpg",
+"w": 19569,
+"h": 11035,
+"a": "Jerónimo Bosch",
+"l": "Public domain",
+"p": ""
+},
+{
+"f": "Hieronymus Bosch - The Garden of Earthly Delights - Hell.jpg",
+"w": 1778,
+"h": 4324,
+"a": "Jerónimo Bosch",
+"l": "Public domain",
+"p": ""
+},
+{
+"f": "The Garden of Earthly Delights (detail) by Hieronymus Bosch 022.jpg",
+"w": 2536,
+"h": 3064,
+"a": "Autor no indicado",
+"l": "Public domain",
+"p": "Detalle del Jardín del Edén, Dios y Eva."
+}
+],
+"raton-perez": [
+{
+"f": "Ratoncito placa.jpg",
+"w": 1024,
+"h": 707,
+"a": "Jlordovas",
+"l": "Public domain",
+"p": "Placa conmemorativa en el mismo lugar donde el padre Luis Coloma situó la vivienda del Ratoncito Pérez, en la Confitería Prast de la calle Arenal número 8 de Madrid."
+},
+{
+"f": "Raton Perez (Cuento) pg 1.jpg",
+"w": 375,
+"h": 559,
+"a": "Mariano Pedrero",
+"l": "Public domain",
+"p": "Edición de 1911 del cuento de Coloma, con portada de Mariano Pedrero."
+},
+{
+"f": "Casita raton perez.jpg",
+"w": 3024,
+"h": 4032,
+"a": "Florenciac",
+"l": "CC BY-SA 4.0",
+"p": "Casita ratón Pérez en Metro Banco de España de Madrid.",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Placa raton perez 2.jpg",
+"w": 643,
+"h": 362,
+"a": "Navarro17",
+"l": "CC BY-SA 4.0",
+"p": "Homenaje del Ayuntamiento de Madrid a Prast y al Ratón Pérez, en la fachada de Arenal, 8.",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"calle-abada": [
+{
+"f": "Calle de la Abada (Madrid) 01.jpg",
+"w": 2360,
+"h": 2360,
+"a": "Alfredo Ruiz de Luna González",
+"l": "CC BY-SA 4.0",
+"p": "Letrero de la Calle de la Abada de Madrid (España).",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Calle de la Abada.JPG",
+"w": 4288,
+"h": 3216,
+"a": "Asqueladd",
+"l": "CC BY-SA 3.0",
+"p": "Calle de la Abada, Madrid.",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"flamel-leon": [
+{
+"f": "Nicolas Flamel. Line engraving. Wellcome V0001935.jpg",
+"w": 2309,
+"h": 3744,
+"a": "Autor no indicado",
+"l": "CC BY 4.0",
+"p": "Nicolas Flamel. Line engraving. Iconographic Collections Keywords: portrait prints; Nicolas Flamel; engravings",
+"lu": "https://creativecommons.org/licenses/by/4.0"
+},
+{
+"f": "Flamel1.jpg",
+"w": 2000,
+"h": 3008,
+"a": "filip",
+"l": "CC BY-SA 3.0",
+"p": "Casa de Nicolas Flamel, una de las más antiguas de París, Francia.",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+},
+{
+"f": "Pierre tombale de Nicolas Flamel.jpeg",
+"w": 1000,
+"h": 1324,
+"a": "Autor no indicado",
+"l": "Public domain",
+"p": "Epitafio de Nicolas Flamel, conservado en el Museo Cluny de la Edad Media."
+}
+],
+"casanova-barcelona": [
+{
+"f": "Casanova ritratto.jpg",
+"w": 1111,
+"h": 1429,
+"a": "Francesco Casanova",
+"l": "Public domain",
+"p": ""
+},
+{
+"f": "Giacomo Casanova by Francesco Narici.jpg",
+"w": 1996,
+"h": 1681,
+"a": "Atribuido a Francesco Narice",
+"l": "Public domain",
+"p": "Retrato de Giacomo Casanova (1760), por Anton Raphael Mengs."
+},
+{
+"f": "Casanova Histoire de ma vie manuscript Vol X, Chap. II, p. 1.jpg",
+"w": 951,
+"h": 1565,
+"a": "Giacomo Casanova (1725-1798)",
+"l": "Public domain",
+"p": "Primera página del capítulo II, vol. X (más tarde publicado como vol. XII) del manuscrito de Giacomo Casanova Histoire de ma vie."
+}
+],
+"chopin-valldemossa": [
+{
+"f": "Cartuja1.JPG",
+"w": 719,
+"h": 569,
+"a": "Juan Costa",
+"l": "CC BY-SA 3.0",
+"p": "La Cartuja de Valldemosa",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+},
+{
+"f": "Cartuja kartäuserkloster2.JPG",
+"w": 551,
+"h": 769,
+"a": "Juan Costa",
+"l": "CC BY-SA 3.0",
+"p": "Vista de la torre del conjunto",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+}
+],
+"tarantismo-mancha": [
+{
+"f": "Tarantula.jpg",
+"w": 1200,
+"h": 1600,
+"a": "Danyel Maus",
+"l": "CC BY-SA 3.0",
+"p": "Lycosa tarentula",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+}
 ]
 }

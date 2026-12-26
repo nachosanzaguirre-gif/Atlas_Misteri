@@ -1,0 +1,89 @@
+# mapa-juan-cosa|El mapa de América que apareció en un puesto de viejo|simbolos|dis|1500|Fechado en 1500|Madrid|Madrid|40.41752,-3.69280,e|Mapa de Juan de la Cosa|cartografía,américa,museo,falsificación|https://armada.defensa.gob.es/archivo/mardigitalrevistas/cuadernosihcn/35cuaderno/04cap.pdf=Instituto de Historia y Cultura Naval, cuaderno 35
+H: Es el mapa más antiguo que se conserva en el que sale América. Durante más de tres siglos nadie habló de él.
+C: En 1500, Cuba aparece dibujada como una isla, cuando Colón defendía que era tierra firme. De ahí las sospechas: ¿se pintó o se retocó más tarde?
+S: El barón Walckenaer se lo compró en París a un trapero, y en 1832 se supo por fin qué era. España lo adquirió en 1853. Un investigador, Nunn, puso en duda la fecha en 1934 y otros autores le respondieron. En 1987 se estudió con rayos X e infrarrojos: los pigmentos encajan con el año 1500 y no se vieron repintes.
+P: Lleva escrito: «Juan de la Cosa la fizo en el puerto de Santa María en anno de 1500».
+
+# poblet-viana|Los reyes rotos de Poblet y la momia de tres personas|historia|exp|1835|Saqueo desde 1835|Vimbodí i Poblet|Tarragona|41.38083,1.08250,e|Sepulcros Reales del monasterio de Poblet|tumbas reales,saqueo,momia,forense|https://oa.upm.es/10585/2/sepulcrosreales2.pdf=Universidad Politécnica de Madrid, los sepulcros reales de Poblet;https://canal.ugr.es/prensa-y-comunicacion/medios-digitales/heraldo-de-soria/la-momia-conservada-en-poblet-no-corresponde-al-cadaver-del-principe-de-viana/=Universidad de Granada, la momia de Poblet no es la del príncipe de Viana
+H: Un cura recogió del suelo los huesos de los reyes de Aragón y los escondió bajo una escalera.
+C: Entre los restos había una momia. Se veneró como la de Carlos de Viana, el príncipe que hacía milagros.
+S: Los monjes se fueron en julio de 1835 y las tumbas reales fueron saqueadas. El rector de L'Espluga, Antonio Serret, reunió los huesos en 1837. El escultor Frederic Marès rehízo los sepulcros a partir de unos 500 fragmentos, y se inauguraron en 1952. En 2008, un estudio dirigido por Mariona Ibars concluyó que la momia está hecha con partes de tres personas, y que ninguna es el príncipe.
+P: La momia tenía cortes de sierra. Alguien la montó.
+
+# canibalismo-dolina|El niño que se comieron en Atapuerca|arqueologia|doc|1994|Hace unos 850.000 años|Atapuerca|Burgos|42.35250,-3.51833,e|Homo antecessor|canibalismo,prehistoria,niño,excavación|https://archaeologymag.com/2025/07/decapitation-of-a-child-850000-years-ago-atapuerca/=Archaeology Magazine, la vértebra infantil de Gran Dolina (2025)
+H: Una vértebra del cuello de un niño pequeño, con cortes limpios hechos con una piedra afilada.
+C: Los cortes hacen pensar en hambre, en una guerra entre grupos o en un rito.
+S: En la Gran Dolina hay decenas de huesos humanos con marcas de corte y golpes iguales a los de los animales que se comían allí. En julio de 2025 se anunció la vértebra, de un niño de entre dos y cuatro años. Los cortes están donde hay que hacerlos para separar la cabeza. El canibalismo está bien probado, el motivo no.
+P: Sus autores fueron «Homo antecessor», una especie que se describió por primera vez con los restos de este yacimiento.
+
+# pi-tres-branques|El pino muerto que sigue reuniendo gente|simbolos|doc|1888|Poema de 1888|Castellar del Riu|Barcelona|42.11053,1.78189,e||árbol,símbolo,poesía,trinidad|https://www.barcelona.cat/museu-etnologic-culturesmon/es/noticias/el-pi-de-les-tres-branques=Museu Etnològic i de Cultures del Món, el Pi de les Tres Branques;https://ca.wikipedia.org/wiki/Pi_de_les_Tres_Branques=Viquipèdia, Pi de les Tres Branques
+H: Lleva más de un siglo seco y cada mes de julio la gente sube a reunirse a sus pies.
+C: Jaime I durmió bajo este pino de tres troncos y soñó que reinaría en tres tierras.
+S: El sueño del rey lo escribió Verdaguer en un poema de 1888. Antes, en el siglo XVIII, la gente veía en los tres brazos a la Santísima Trinidad. El árbol murió hacia 1913 y ha sufrido hachazos y disparos. Es Árbol Monumental desde 1987.
+P: Cerca crece un sucesor, el Pi Jove, al que también atacaron en 2015.
+
+# la-pasiega|La Pasiega: ¿pintaron los neandertales?|arqueologia|dis|1911|Descubierta en 1911|Puente Viesgo|Cantabria|43.28890,-3.96580,e|Cueva de La Pasiega|neandertales,arte rupestre,datación,inscripción|https://dipot.ulb.ac.be/dspace/bitstream/2013/291840/3/Groenen-Still-no-archaeological-evidence.pdf=Journal of Human Evolution, réplica de 44 autores (2020)
+H: Una escalera roja en la pared. Si la fecha es buena, no la pintó nuestra especie.
+C: En 2018 se anunció que un signo de esta cueva tiene más de 64.000 años. Entonces en la península solo había neandertales.
+S: Lo que se fechó no fue la pintura, sino la costra de calcita que la cubre. En 2020, 44 investigadores publicaron una réplica: otra muestra del mismo signo daba unos 3.000 años, y el agua puede llevarse parte del uranio y falsear la edad. El debate sigue abierto.
+P: En otra sala hay unos signos que llaman «La Inscripción». El prehistoriador Breuil pensó que eran un mensaje, y nadie los ha descifrado.
+
+# lagunas-canada-hoyo|La laguna que se vuelve blanca en verano|naturaleza|exp|2018|Cada verano|Cañada del Hoyo|Cuenca|39.98611,-1.87222,e|Lagunas de Cañada del Hoyo|lagunas,colores,torcas,geología|https://www.eldebate.com/espana/castilla-la-mancha/20250830/mosaico-colores-incomparable-vive-aguas-lagunas-canada-hoyo_329685.html=El Debate, las lagunas de Cañada del Hoyo (2025)
+H: A finales de julio, una de estas lagunas parece llena de leche. Dura más o menos una semana.
+C: El agua cambia de color casi de golpe, como si alguien la hubiera teñido. A otra laguna del grupo le pasa algo todavía más raro: se pone rosa.
+S: El blanco de la laguna de la Gitana son carbonatos, que se forman por la actividad de algas microscópicas. La laguna de las Tortugas se vio rosa por primera vez en 2018, y otra vez en 2020 y 2022. Son siete lagunas en dolinas, tres públicas y cuatro en una finca privada.
+P: El blanco dura tan poco que hay que acertar con la semana.
+
+# otger-catalo|Otger Cataló, el héroe que dio nombre a Cataluña|leyendas|ley|1438|Primera mención en 1438|Gombrèn|Girona|42.24972,2.09194,m|Otger Cataló|héroe,fundación,perro,mito|https://www.eldebate.com/espana/cataluna/20240729/quien-otger-catalo-caballero-inventado-nacionalistas-dar-origen-mitico-cataluna_216165.html=El Debate, quién fue Otger Cataló (2024)
+H: Un caballero, nueve barones y un país con su apellido. Solo falta el caballero.
+C: Otger Cataló cruzó los Pirineos con nueve barones para echar a los musulmanes. Está enterrado en Montgrony, donde su galgo le lamía las heridas.
+S: Aparece por primera vez en la crónica de Pere Tomic, de 1438, siete siglos después de los hechos que cuenta. No hay ningún documento anterior que lo mencione. La Renaixença del siglo XIX lo volvió a poner de moda.
+P: Según una teoría antigua, Cataluña se llama así por su apellido.
+
+# duquesa-alba-pie|La duquesa de Alba y el pie que faltaba|historia|exp|1802|Muerte en 1802|Madrid|Madrid|40.40079,-3.72787,e|Cayetana (XIII duquesa de Alba)|goya,forense,veneno,cementerio|https://www.madridiario.es/462241/el-intermitente-descanso-eterno-de-la-duquesa-de-alba=Madridiario, el intermitente descanso eterno de la duquesa de Alba
+H: Abrieron la caja de la duquesa que protegió a Goya. Le habían serrado los tobillos y faltaba un pie.
+C: Murió con 40 años y Madrid habló de veneno. Se señaló a la reina María Luisa y a Godoy.
+S: Al trasladarla en 1842 se comprobó que la habían mutilado para que cupiera en el ataúd. En noviembre de 1945 la examinaron tres médicos, que atribuyeron la muerte a una meningoencefalitis de origen tuberculoso.
+P: Descansa en el cementerio de San Isidro, después de varios traslados.
+
+# jardin-delicias|La música escrita en un trasero del Bosco|simbolos|doc|1500|Hacia 1500|Madrid|Madrid|40.41389,-3.69222,e|El jardín de las delicias|bosco,prado,música,infierno|https://www.elespanol.com/cultura/arte/20160607/130737061_0.amp.html=El Español, la partitura del culo del Bosco (2016)
+H: En el infierno del Bosco, un condenado lleva una partitura en las nalgas. Alguien la tocó.
+C: Es la música del infierno, un mensaje oculto durante cinco siglos.
+S: En 2014 una estudiante de Oklahoma transcribió las notas y la grabación se hizo famosa en internet. No fue la primera: Gregorio Paniagua ya la había usado en 1978 en un disco con su Codex Glúteo. Los expertos no se ponen de acuerdo en qué quiso decir el pintor, si es que quiso decir algo.
+P: Felipe II se llevó el cuadro a El Escorial en 1593. Está en el Prado desde 1939.
+
+# raton-perez|El Ratón Pérez vive en la calle Arenal|leyendas|ley|1894|Cuento de 1894|Madrid|Madrid|40.41720,-3.70610,e|Ratoncito Pérez|cuento,niños,placa,realeza|https://historia.nationalgeographic.com.es/a/luis-coloma-y-el-ratoncito-perez-el-cuento-que-nacio-como-un-regalo-para-una-reina_14131=National Geographic Historia, Luis Coloma y el ratoncito Pérez
+H: Un ratón con domicilio, placa municipal y una puertecita en el metro.
+C: Vivía en una caja de galletas, en la confitería Prast. Una noche llevó al rey niño Buby a ver cómo vivían los pobres.
+S: Lo escribió el jesuita Luis Coloma para Alfonso XIII, al que se le había caído un diente. Buby era el apodo que le daba su madre. El ratón es anterior al cuento: Galdós ya lo nombra en «La de Bringas», de 1884.
+P: La puerta del ratón está en la estación de Banco de España. En 2021 hubo que repararla.
+
+# calle-abada|El rinoceronte de la calle de la Abada|leyendas|ley|1580|Siglo XVI|Madrid|Madrid|40.41931,-3.70428,e|Calle de la Abada|rinoceronte,calle,feria,niño|https://www.directoalpaladar.com/viajes/asesinatos-reyes-historia-detras-curiosa-calle-centro-madrid-rinoceronte-como-protagonista=Directo al Paladar, la calle de Madrid dedicada a un rinoceronte
+H: «Abada» es una palabra antigua para rinoceronte. Hay una calle con ese nombre junto a la Gran Vía.
+C: Unos feriantes portugueses cobraban por enseñar al animal. Un chico de una panadería le dio un bollo ardiendo, y el rinoceronte rompió la valla y lo mató. Pasó la noche suelto por Madrid y lo encontraron en Vicálvaro.
+S: Son relatos recogidos por cronistas muy posteriores, sin un documento que los pruebe. Otra versión dice que el animal fue un regalo a Felipe II y que él lo cedió al convento de San Martín. Pedro de Répide ya la consideraba absurda.
+P: Dicen que hubo una cruz de madera en recuerdo del muchacho.
+
+# flamel-leon|El alquimista que encontró la clave en León|simbolos|ley|1378|Viaje legendario del siglo XIV|León|León|42.59870,-5.56710,z|Nicolas Flamel|alquimia,camino de santiago,libro,judíos|https://xacopedia.com/Flamel_Nicol%C3%A1s=Xacopedia, Nicolás Flamel
+H: Llevaba veinte años con un libro que no entendía. Se lo explicaron en León.
+C: Nicolas Flamel, librero de París, peregrinó a Santiago en busca de ayuda. A la vuelta conoció en León al maestro Canches, un médico judío, que le enseñó a leer las figuras. En París fabricó oro.
+S: Flamel existió: fue copista y librero, y dejó dinero para obras piadosas. La historia sale de un libro impreso en 1612, unos dos siglos después de su muerte. Su fama de alquimista es posterior a él, y su fortuna fue modesta.
+P: Es el mismo Flamel de «Harry Potter y la piedra filosofal».
+
+# casanova-barcelona|Casanova, cuarenta y dos días preso en Barcelona|historia|doc|1768|1768|Barcelona|Barcelona|41.38800,2.18600,z|Giacomo Casanova|cárcel,memorias,seductor,ilustración|https://www.eldebate.com/historia/20260212/pobres-espanoles-juicio-casanova-sobre-espana-carlos-iii-ano-nefasto_384279.html=El Debate, el juicio de Casanova sobre España (2026)
+H: Vino a España a pedir trabajo. Lo metieron en la cárcel en Madrid y otra vez en Barcelona.
+C: Según sus memorias, el capitán general de Cataluña lo encerró en una torre por celos de una bailarina, Nina Bergonzi.
+S: Quería un cargo en la colonización de Sierra Morena y no lo consiguió. Pasó en la torre 42 días, y los aprovechó para escribir una obra que lo reconcilió con Venecia. El motivo de la prisión lo conocemos sobre todo por él, y no era un narrador imparcial.
+P: Su resumen del viaje: «¡Pobres españoles!».
+
+# chopin-valldemossa|El piano que Chopin nunca tocó|fraudes|fra|1838|Invierno de 1838 a 1839|Valldemossa|Baleares|39.71080,2.62250,e|Cartuja de Valldemossa|chopin,piano,pleito,cartuja|https://www.ultimahora.es/noticias/local/2011/10/19/53694/confirman-que-una-empresa-debe-retirar-la-publicidad-enganosa-sobre-la-estancia-de-chopin-en-la-cartuja.html=Última Hora, la Audiencia confirma la celda de Chopin (2011)
+H: Dos celdas vecinas aseguraban ser la de Chopin. Lo decidió un juez.
+C: Durante décadas, los visitantes contemplaron en la celda 2 el piano en el que había compuesto el músico.
+S: En 2011 la Audiencia Provincial confirmó que Chopin y George Sand se alojaron en la celda 4. El piano de la celda 2 se fabricó años después de su estancia, así que nunca pudo tocarlo. Pesaron los documentos sobre la numeración y un dibujo de Maurice Sand, el hijo de la escritora. Los propietarios discutían desde 1931.
+P: La celda 4 guarda documentos y recuerdos de aquel invierno, en el que Chopin trabajó en sus Preludios.
+
+# tarantismo-mancha|Bailar para no morir: la tarántula en La Mancha|naturaleza|exp|1782|Investigación oficial de 1782|Daimiel|Ciudad Real|39.07220,-3.61440,z|Tarantismo|araña,música,medicina,baile|https://nah.sen.es/vmfiles/abstract/NAHV4N3201699_108ES.pdf=Neurosciences and History, tarantismo en España en el siglo XVIII;https://wellcomecollection.org/works/wy8h9da3=Francisco Xavier Cid, Tarantismo observado en España (1787)
+H: Contra la picadura de la tarántula se recetaba una canción.
+C: El enfermo no podía estarse quieto al oír la tarantela. Bailaba horas hasta que sudaba el veneno.
+S: En 1782 una comisión investigó casos en Daimiel, Manzanares y Almagro. El médico Francisco Xavier Cid reunió 36 en un libro de 1787 y defendió la música como remedio. Hoy se cree que muchos eran picaduras de viuda negra, que causa contracturas y sudores. El baile se atribuye a la sugestión.
+P: En Fraga (Huesca) hubo casos hasta los años cuarenta del siglo XX. Allí se bailaba la jota.

@@ -1710,5 +1710,19 @@
    "virgen-mar-santander"
   ],
   "u": "Santander"
+ },
+ {
+  "id": "madrid-animales",
+  "t": "Madrid, del ratón al infierno del Bosco",
+  "ic": "paw-print",
+  "dias": "1 día",
+  "d": "Un ratón con placa, un rinoceronte suelto, un mapa rescatado de un trapero y una partitura en el sitio menos pensado. Las dos últimas paradas son museos.",
+  "p": [
+   "raton-perez",
+   "calle-abada",
+   "mapa-juan-cosa",
+   "jardin-delicias"
+  ],
+  "u": "Madrid"
  }
 ]
