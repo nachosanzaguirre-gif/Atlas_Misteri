@@ -64,7 +64,7 @@ C: Catalina de Aragón visitaba la catedral cuando el incensario se soltó y sal
 S: Los desprendimientos se dan por ciertos y no se conocen víctimas. Las fechas bailan: el primero se sitúa en 1499 o en 1501, y del de 1937 no se ha localizado ningún documento.
 P: Se dice que servía para tapar el mal olor de los peregrinos. Eso también se cuenta como tradición.
 
-# sombra-peregrino|El peregrino que solo sale de noche|leyendas|exp|1900|Leyenda sin fecha|Santiago de Compostela|A Coruña|42.8803,-8.5437,m||sombra,catedral,amor,monja|https://www.eldebate.com/espana/galicia/la-coruna/20241018/leyenda-enigmatico-peregrino-visita-cada-noche-plaza-quintana-santiago_233986.html=El Debate, La leyenda del peregrino de la Quintana;https://santiago.es/leyendas=Santiago.es, Leyendas de Santiago, lo que es verdad y lo que no
+# sombra-peregrino|El peregrino que solo sale de noche|leyendas|exp|1900|Leyenda sin fecha|Santiago de Compostela|A Coruña|42.8803,-8.5437,m||sombra,catedral,amor,monja,fuente-debil|https://www.eldebate.com/espana/galicia/la-coruna/20241018/leyenda-enigmatico-peregrino-visita-cada-noche-plaza-quintana-santiago_233986.html=El Debate, La leyenda del peregrino de la Quintana;https://santiago.es/leyendas=Santiago.es, Leyendas de Santiago, lo que es verdad y lo que no
 H: Cuando encienden las luces, un peregrino con sombrero y bastón aparece en la pared de la catedral.
 C: Un sacerdote y una monja del convento de San Pelayo se veían a escondidas por un pasadizo. Él le propuso huir y la esperó en la plaza de la Quintana vestido de peregrino. Ella no llegó, y su sombra sigue esperando.
 S: La sombra existe y se ve cada noche: la proyecta la iluminación de la catedral sobre un pilar de granito. La historia de los amantes no tiene ningún respaldo documental.
@@ -148,7 +148,7 @@ C: El agua que baja del macizo de la Maladeta cae en el Forau de Aigualluts y de
 S: Durante décadas los geólogos discutieron si era verdad, y alguno lo llamó leyenda. Norbert Casteret lo comprobó el 19 de julio de 1931: el agua salió en los Güells de Joeu, a unos cuatro kilómetros, y siguió verde 27 horas. De allí va al Garona y al Atlántico.
 P: Había dinero en juego: una empresa quería desviar esas aguas para producir electricidad.
 
-# torres-teruel|Omar, Abdalá y las dos torres|leyendas|ley|1316|Torres del siglo XIV|Teruel|Teruel|40.3436,-1.1072,m||mudéjar,amor,torres,arquitectos|https://www.aragonmudejar.com/teruel/pag/elsalvador5.htm=Aragón Mudéjar, la torre del Salvador;https://www.teruelenlared.com/leyenda-torres-mudejares=Teruel en la Red, La leyenda de las torres mudéjares
+# torres-teruel|Omar, Abdalá y las dos torres|leyendas|ley|1316|Torres del siglo XIV|Teruel|Teruel|40.3436,-1.1072,m||mudéjar,amor,torres,arquitectos,fuente-debil|https://www.aragonmudejar.com/teruel/pag/elsalvador5.htm=Aragón Mudéjar, la torre del Salvador;https://www.teruelenlared.com/leyenda-torres-mudejares=Teruel en la Red, La leyenda de las torres mudéjares
 H: El primero en terminar su torre se casaba con Zoraida. Omar quitó los andamios y la vio torcida.
 C: Dos amigos compitieron por la misma mujer, cada uno con una torre tapada para que el otro no la viera. Omar acabó antes la de San Martín, pero estaba inclinada, y se tiró desde lo alto. Abdalá terminó la del Salvador y se casó con ella.
 S: La torre de San Martín se fecha en 1315 y 1316, y la del Salvador es algo posterior, así que no se levantaron a la vez. La mayoría de los estudiosos cree que las hizo el mismo maestro.
