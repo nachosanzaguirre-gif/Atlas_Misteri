@@ -22,10 +22,10 @@ C: Las mujeres que quieren quedarse embarazadas se bañan de noche y dejan que n
 S: Es un rito vivo, pero cambia según quien lo cuente: unos lo sitúan en la noche de San Juan y otros en la romería de finales de agosto. Lo ha estudiado el antropólogo Rafael Quintía. No hay prueba de que venga de un culto pagano, aunque se diga a menudo, ni de que funcione.
 P: Junto a la ermita hay una roca con forma de cama, la «cuna de la santa».
 
-# franqueira|Los bueyes con los ojos vendados de A Franqueira|fe|ley|1900|Leyenda sin fecha|A Cañiza|Pontevedra|42.2130,-8.3300,z||virgen,bueyes,hallazgo,una-fuente|https://galiciaencantada.com/lenda.asp?cat=5&id=475=Galicia Encantada, A Franqueira (en gallego)
+# franqueira|Los bueyes con los ojos vendados de A Franqueira|fe|ley|1900|Leyenda sin fecha|A Cañiza|Pontevedra|42.2130,-8.3300,z||virgen,bueyes,hallazgo|https://galiciaencantada.com/lenda.asp?cat=5&id=475=Galicia Encantada, A Franqueira (en gallego);https://gl.wikipedia.org/wiki/Romaría_da_Franqueira=Galipedia: Romaría da Franqueira (en gallego)
 H: Dos pueblos se peleaban por una Virgen. Dejaron la decisión en manos de dos bueyes.
-C: Una mujer que cuidaba el ganado vio un resplandor entre las rocas y encontró una imagen de piedra. La habían escondido siglos antes, por miedo a los musulmanes. Cada pueblo la quería para sí. Uncieron un buey de cada uno, les taparon los ojos y los dejaron andar. Donde pararon se levantó la iglesia.
-S: La recoge Galicia Encantada como leyenda popular. No hemos encontrado un documento que cuente el hallazgo. El sorteo con animales que se paran solos aparece en muchos santuarios españoles.
+C: Una mujer que cuidaba el ganado vio un resplandor entre las rocas y encontró una imagen de piedra. La habían escondido siglos antes, por miedo a los musulmanes. Los vecinos de Luneda y los de A Franqueira la querían para sí. Uncieron un buey de cada uno, les taparon los ojos y los dejaron andar. Donde pararon se levantó la iglesia.
+S: La recoge Galicia Encantada como leyenda popular. No hemos encontrado un documento que cuente el hallazgo. En la romería de septiembre, la Virgen sale en un carro tirado por bueyes con los ojos vendados. El sorteo con animales que se paran solos aparece en muchos santuarios españoles.
 P: Los vecinos enseñan una hendidura en la piedra de la entrada. Dicen que es la rodada del carro.
 
 # moura-gafos|La moura que pidió una ternera|leyendas|ley|1900|Leyenda sin fecha|Pontevedra|Pontevedra|42.4130,-8.6400,z||moura,río,trato,una-fuente|https://ghafos.blogspot.com/2017/11/a-moura-do-rio-gafos.html=CEIP Campolongo, A moura do río Gafos, tomada de Galicia Encantada (en gallego)
@@ -88,10 +88,10 @@ C: Desde que probó lo que le dio el pobre, en la casa no paraba nada quieto. Er
 S: Lo recogió López de Guereñu en su estudio de 1963 sobre la montaña alavesa. Los enemiguillos salen también en las historias de Juanis, el cura brujo de Bargota: ellos le levantaron la casa. El relato no da nombres ni fechas.
 P: Muebles que se mueven solos alrededor de una chica joven: hoy lo llamaríamos poltergeist.
 
-# senoritas-apellaniz|La cueva de las Señoritas|leyendas|ley|1900|Relato publicado en 1963|Arraia-Maeztu|Álava|42.7300,-2.4600,z||cueva,lepra,estandarte,una-fuente|https://www.barandiaranfundazioa.eus/images/020027079r/020027079r.pdf=Gerardo López de Guereñu, Folklore de la montaña alavesa (1963, PDF)
+# senoritas-apellaniz|La cueva de las Señoritas|leyendas|ley|1900|Relato publicado en 1963|Arraia-Maeztu|Álava|42.7300,-2.4600,z||cueva,lepra,estandarte|https://www.barandiaranfundazioa.eus/images/020027079r/020027079r.pdf=Gerardo López de Guereñu, Folklore de la montaña alavesa (1963, PDF);https://rutas.arabakomendialdea.eus/wp-content/uploads/pdf/ag/ag_elcartero_es.pdf=Guía de la Montaña Alavesa, ruta del cartero (PDF)
 H: Las echaron del pueblo por leprosas. Dejaron un estandarte bordado.
-C: En Apellániz cuentan que unas mujeres enfermas de lepra fueron expulsadas y vivieron en una cueva cercana, que por eso se llama de las Señoritas.
-S: López de Guereñu publicó la tradición en 1963. Se conservaba un estandarte que los vecinos atribuían a ellas. No hemos encontrado documentos sobre aquellas mujeres ni una fecha.
+C: En Apellániz cuentan que unas mujeres enfermas de lepra fueron expulsadas y vivieron en una cueva cercana, que por eso se llama de las Señoritas. Los vecinos les dejaban comida a medio camino y ellas bordaron un estandarte para darles las gracias.
+S: López de Guereñu publicó la tradición en 1963. Una guía de la comarca la repite y dice que el estandarte se guarda en la iglesia del pueblo. No hemos encontrado documentos sobre aquellas mujeres ni una fecha.
 P: En la misma zona, otras vecinas acusadas de traer la peste hicieron rodar piedras contra la iglesia. San Bartolomé las paró con la mano.
 
 # santa-maria-vitoria|La catedral de los arcos del miedo|historia|doc|1994|Cerrada en 1994|Vitoria-Gasteiz|Álava|42.8508,-2.6725,e|Catedral de Santa María (Vitoria)|catedral,ruina,enterramientos,restauración|

@@ -214,10 +214,10 @@ C: Se aparecía a los caminantes en el cerro de San Isidro. Un labrador se conmo
 S: Está recogida de la tradición oral del Campo de Montiel. En esa versión no hay tesoro ni castigo, y tampoco se explica quién la encantó.
 P: Quizá el encanto se rompía con llegar a tiempo.
 
-# marauna|La Maraúña de los pozos|criaturas|ley|1900|Tradición oral|Castellar de Santiago|Ciudad Real|38.5353,-3.2833,z|Castellar de Santiago|pozo,niños,uñas,una-fuente|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
+# marauna|La Maraúña de los pozos|criaturas|ley|1900|Tradición oral|Castellar de Santiago|Ciudad Real|38.5353,-3.2833,z|Castellar de Santiago|pozo,niños,uñas|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore);https://mitosysupersticionesmanchegas.blogspot.com/2017/05/la-marauna-y-otros-cocos-femeninos.html=Marcel Félix, La Marauña y otros cocos femeninos (2017)
 H: No te asomes, que tiene las uñas muy largas.
 C: Vivía en el fondo de los pozos de Castellar de Santiago y arrastraba a los niños que se acercaban al borde.
-S: Era un miedo útil: los pozos de los corrales eran un peligro real. En Torre de Juan Abad hacía ese trabajo la Mano Negra, y en La Puebla del Príncipe, la Garduña. Las reunió Carlos Villar Esparza.
+S: Era un miedo útil: los pozos de los corrales eran un peligro real. En Torre de Juan Abad hacía ese trabajo la Mano Negra, y en La Puebla del Príncipe, la Garduña. Las reunió Carlos Villar Esparza. Marcel Félix recogió a la Maraúña también en La Solana, Puertollano y Almadén, donde una mujer la imaginaba como un pulpo.
 P: Con una tapa habría bastado, pero un monstruo sale más barato.
 
 # dios-reolid|El pastor que se hacía llamar Jesús|fe|dis|1900|Hacia 1900|Salobre|Albacete|38.6211,-2.5689,z|Reolid|curandero,profeta,visiones,una-fuente|https://www.cervantesvirtual.com/obra-visor/mitologia-popular-campo-de-montiel/html/=Carlos Villar Esparza, Mitología popular del Campo de Montiel (Revista de Folklore)
@@ -244,7 +244,7 @@ C: En la sima de Penyagolosa se oyen bramidos, burros y gallos. Es el Diablo. Ha
 S: Lo recogen varias recopilaciones que cita Alexandre Bataller. Las simas pueden echar vaho cuando el aire de dentro está más húmedo y más caliente que el de fuera, aunque en junio sería raro. Es una idea nuestra, sin medidas.
 P: Si una voz desconocida te pide que tires de la cuerda, ¿tiras?
 
-# cagots-morella|La cueva de la campana|historia|dis|1500|Fecha desconocida|Morella|Castellón|40.6192,-0.1006,z|Morella|lepra,campana,refugio,una-fuente|https://www.cuevascastellon.uji.es/articulos/paisatgeiconflictesocial_covescomarquescs.pdf=Alexandre Bataller, Llegendes i contalles a l’escola: les coves castellonenques (2019)
+# cagots-morella|La cueva de la campana|historia|dis|1500|Fecha desconocida|Morella|Castellón|40.6192,-0.1006,z|Morella|lepra,campana,refugio,una-fuente|https://www.cuevascastellon.uji.es/articulos/paisatgeiconflictesocial_covescomarquescs.pdf=Alexandre Bataller, Llegendes i contalles a l’escola: les coves castellonenques (2019);https://dialnet.unirioja.es/servlet/articulo?codigo=9420039=Manuel González Martí, La cova dels cagots de Morella (1945, referencia sin texto)
 H: Los enfermos vivían en la cueva y avisaban de su paso con una campana.
 C: La Cova dels Cagots de Morella sirvió de refugio a los leprosos.
 S: Lo escribió González Martí en 1945, según cita un estudio posterior. Obligar a los leprosos a anunciarse con un sonido fue una práctica conocida en la Europa medieval. No hemos encontrado un documento que confirme el uso de esta cueva. «Cagots» era también el nombre de una minoría marginada del Pirineo.

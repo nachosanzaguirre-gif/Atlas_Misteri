@@ -4,9 +4,9 @@ C: Unos dicen que un traidor avisó de que los vecinos iban en ayuda de Numancia
 S: Entre los dos sucesos hay más de once siglos, así que las versiones no pueden ser la misma historia. Las recoge un libro del Gobierno de La Rioja sobre las fuentes. No hemos encontrado pruebas de ninguna.
 P: Lo único fijo es el nombre. ¿Vino la traición antes que la fuente o al revés?
 
-# fuente-santos-ocon|El canto que salía de la tierra|fe|fe|1900|Tradición oral|Ocón|La Rioja|42.2975,-2.2454,z|Ocón|fuente,imágenes,pastora,una-fuente|https://www.larioja.org/medio-ambiente/en/agua/amigos-rios/programa-voluntariado/mitos-leyendas-habladurias-verdades-fuentes-rioja.files/628131-554482_Parte_3_LibroFuentes_La_Rioja.pdf=Mitos, leyendas y verdades de las fuentes de La Rioja, Gobierno de La Rioja
+# fuente-santos-ocon|El canto que salía de la tierra|fe|fe|1900|Tradición oral|Ocón|La Rioja|42.2975,-2.2454,z|Ocón|fuente,imágenes,pastora|https://www.larioja.org/medio-ambiente/en/agua/amigos-rios/programa-voluntariado/mitos-leyendas-habladurias-verdades-fuentes-rioja.files/628131-554482_Parte_3_LibroFuentes_La_Rioja.pdf=Mitos, leyendas y verdades de las fuentes de La Rioja, Gobierno de La Rioja;https://larioja.org/medio-ambiente/es/agua/inventario-fuentes-rioja/villa-ocon-fuente-santos-san-cosme-san-damian=Inventario de fuentes de La Rioja, Fuente de los Santos
 H: Una pastora oyó cantar en el arroyo y no había nadie.
-C: Los vecinos cavaron donde sonaba la música. Encontraron una cueva y, dentro, un arca de madera con las imágenes de san Cosme y san Damián.
+C: Los vecinos cavaron donde sonaba la música. Encontraron una cueva y, dentro, un arca de madera con las imágenes de san Cosme y san Damián. En otra versión, la pastora vio flotar en la fuente una arqueta con sus reliquias.
 S: Es la leyenda de la fuente de los Santos. Se parece a otras muchas historias de imágenes escondidas que alguien humilde encuentra. No lleva fecha.
 P: ¿A cuántas pastoras del atlas has oído ya?
 
@@ -22,10 +22,10 @@ C: La fuente de los Muertos de Clavijo brota, dura unos dos meses y deja de mana
 S: Hay fuentes intermitentes que dependen de la lluvia, y esta podría ser una de ellas. Es una suposición: la fuente que hemos consultado recoge lo que se dice, sin mediciones. Tampoco explica el nombre.
 P: Se podría resolver con una libreta y un año de paciencia.
 
-# fuente-felipe-ii|El rey que buscaba agua para la gota|historia|dis|1592|Reinado de Felipe II|San Asensio|La Rioja|42.5167,-2.7492,m|Santuario de Santa María de la Estrella|fuente,rey,gota,una-fuente|https://www.larioja.org/medio-ambiente/en/agua/amigos-rios/programa-voluntariado/mitos-leyendas-habladurias-verdades-fuentes-rioja.files/628131-554482_Parte_3_LibroFuentes_La_Rioja.pdf=Mitos, leyendas y verdades de las fuentes de La Rioja, Gobierno de La Rioja
+# fuente-felipe-ii|El rey que buscaba agua para la gota|historia|dis|1592|Reinado de Felipe II|San Asensio|La Rioja|42.5167,-2.7492,m|Santuario de Santa María de la Estrella|fuente,rey,gota|https://www.larioja.org/medio-ambiente/en/agua/amigos-rios/programa-voluntariado/mitos-leyendas-habladurias-verdades-fuentes-rioja.files/628131-554482_Parte_3_LibroFuentes_La_Rioja.pdf=Mitos, leyendas y verdades de las fuentes de La Rioja, Gobierno de La Rioja;https://www.ehu.eus/docarq/LDA/proyectos/Estrella/fichas/Lugares/fuente_de_felipe_ii_o_santa.htm=Universidad del País Vasco, Fuente de Felipe II o Santa
 H: Felipe II sufría de gota y le hablaron de un agua milagrosa.
 C: Pidió la de Valvanera o la del monasterio de La Estrella y mejoró. En agradecimiento, pagó el adorno de la fuente del monasterio.
-S: Que el rey tenía gota es cosa sabida. Lo demás lo cuenta un libro sobre las fuentes riojanas, que no aporta el documento del pago. Una mejoría tras beber agua no demuestra que el agua curase.
+S: Que el rey tenía gota es cosa sabida. Una ficha de la Universidad del País Vasco sitúa su estancia en La Estrella a finales de 1592 y repite lo de la mejoría y el donativo. Ni ella ni el libro sobre las fuentes riojanas aportan el documento del pago. Una mejoría tras beber agua no demuestra que el agua curase.
 P: ¿Quién se habría atrevido a decirle al rey que no funcionaba?
 
 # tres-fuentes-valganon|Los mulos que no quisieron seguir|fe|fe|1900|Tradición oral|Valgañón|La Rioja|42.3175,-3.0672,z|Valgañón|virgen,mulos,romería,una-fuente|https://www.larioja.org/medio-ambiente/en/agua/amigos-rios/programa-voluntariado/mitos-leyendas-habladurias-verdades-fuentes-rioja.files/628131-554482_Parte_3_LibroFuentes_La_Rioja.pdf=Mitos, leyendas y verdades de las fuentes de La Rioja, Gobierno de La Rioja
@@ -64,10 +64,10 @@ C: Quiere sangre de un gallo negro. Con ella recuperaría su aspecto normal.
 S: Lo menciona un estudio sobre la obra de Caro Baroja, sin decir quién era ni qué le había pasado. No hemos encontrado un relato más completo.
 P: ¿Se la llevarías? La leyenda no aclara si alguien lo hizo.
 
-# mora-cabeza-buey|La reina mora de la fuente de Velasco|leyendas|ley|1900|Noche de San Juan|Cabeza del Buey|Badajoz|38.7211,-5.2194,z|Cabeza del Buey|encantada,san juan,fuente,una-fuente|https://www.dip-badajoz.es/cultura/ceex/reex_digital/reex_LVIII/2002/T.%20LVIII%20n.%203%202002%20sept.-dic/RV11388.pdf=Juan Antonio Paniagua, Extremadura en la obra etnohistórica de Julio Caro Baroja
+# mora-cabeza-buey|La reina mora de la fuente de Velasco|leyendas|ley|1900|Noche de San Juan|Cabeza del Buey|Badajoz|38.7211,-5.2194,z|Cabeza del Buey|encantada,san juan,fuente|https://www.dip-badajoz.es/cultura/ceex/reex_digital/reex_LVIII/2002/T.%20LVIII%20n.%203%202002%20sept.-dic/RV11388.pdf=Juan Antonio Paniagua, Extremadura en la obra etnohistórica de Julio Caro Baroja;https://leyendasdelaserena.blogspot.com/2015/12/los-tres-encantos.html=Leyendas de La Serena, Los tres encantos (2015)
 H: Sale una vez al año, como casi todas las encantadas.
-C: Una reina mora se aparece la noche de San Juan en la fuente de Velasco.
-S: En Extremadura la noche de San Juan reunía muchas creencias sobre el agua. En Mérida y Valdecaballeros, por ejemplo, dejaban hierbas y flores a remojo para lavarse con ellas por la mañana y curar la piel. En los baños de Alange se hablaba de otra aparición esa misma noche.
+C: Una reina mora se aparece la noche de San Juan en la fuente de Velasco. En el pueblo se cuenta también con tres hermanas: su padre, un rey moro, las encantó en la fuente cuando huían con unos caballeros cristianos.
+S: La versión de las tres hermanas la publicó en 2015 la biblioteca del instituto de Cabeza del Buey, como adaptación literaria y sin citar de dónde sale. En Extremadura la noche de San Juan reunía muchas creencias sobre el agua. En Mérida y Valdecaballeros, por ejemplo, dejaban hierbas y flores a remojo para lavarse con ellas por la mañana y curar la piel.
 P: En la misma noche coinciden el agua, la salud y las apariciones. No parece casualidad.
 
 # pena-ronca|Pan y queso para que llueva|fe|ley|1900|Santa Catalina|Berlanga|Badajoz|38.2828,-5.8290,z|Berlanga (Badajoz)|lluvia,procesión,reparto,una-fuente|https://www.dip-badajoz.es/cultura/ceex/reex_digital/reex_LVIII/2002/T.%20LVIII%20n.%203%202002%20sept.-dic/RV11388.pdf=Juan Antonio Paniagua, Extremadura en la obra etnohistórica de Julio Caro Baroja
@@ -142,10 +142,10 @@ C: Un pobre pidió posada en una choza y vio a las mujeres untarse y echar a vol
 S: El cuento pasa en Guardo, pero se recogió en Riaño, en la provincia de León. La herida que delata a la bruja es un recurso muy repetido en estas historias.
 P: ¿Quién sale peor parado en el cuento, la bruja o el invitado?
 
-# pastores-ledesma|Los pastores de Belén, enterrados en Ledesma|fe|ley|1900|Tradición|Ledesma|Salamanca|41.0875,-6.0000,z|Ledesma (Salamanca)|navidad,reliquias,pastores,una-fuente|https://dialnet.unirioja.es/descarga/articulo/9244178.pdf=Miguel Hernández Paniagua, La influencia de la trashumancia en Salamanca
+# pastores-ledesma|Los pastores de Belén, enterrados en Ledesma|fe|ley|1900|Tradición|Ledesma|Salamanca|41.0875,-6.0000,z|Ledesma (Salamanca)|navidad,reliquias,pastores|https://dialnet.unirioja.es/descarga/articulo/9244178.pdf=Miguel Hernández Paniagua, La influencia de la trashumancia en Salamanca;https://www.condadodecastilla.es/leyendas/las-reliquias-de-los-pastores-de-ledesma-y-fernan-gonzalez-y-su-supuesta-cruzada-a-jerusalen/=Condado de Castilla, Las reliquias de los pastores de Ledesma
 H: Estuvieron en el portal de Belén y acabaron en Salamanca. Eso dicen en Ledesma.
-C: Los pastores que adoraron al Niño están enterrados en una iglesia de la villa.
-S: Un estudio sobre la trashumancia recoge la leyenda y la interpreta como una manera de hacer sagrado un lugar de pastores. No hay prueba de que los restos sean suyos, y los Evangelios no dicen qué fue de ellos.
+C: Los pastores que adoraron al Niño están enterrados en una iglesia de la villa. Se llamaban Isacio, Josef y Jacobo. Un caballero de Ledesma encontró sus huesos en Jerusalén, en un cofre con zurrones y tijeras de esquilar.
+S: Los restos tuvieron culto: había una cofradía en 1662, que duró hasta 1728, y en 1864 los trasladaron a la iglesia de San Pedro y San Fernando. No hay prueba de que sean de aquellos pastores. Un estudio sobre la trashumancia interpreta la leyenda como una manera de hacer sagrado un lugar de pastores. La versión que mete en la historia a Fernán González sale de una crónica falsa.
 P: Para un pueblo de pastores, ¿qué santos podía haber mejores?
 
 # ciervo-villar|El ciervo que guiaba a los perdidos|leyendas|ley|1900|Tradición|Villar de Ciervo|Salamanca|40.7336,-6.7333,z|Villar de Ciervo|ciervo,princesa,virgen,una-fuente|https://dialnet.unirioja.es/descarga/articulo/9244178.pdf=Miguel Hernández Paniagua, La influencia de la trashumancia en Salamanca

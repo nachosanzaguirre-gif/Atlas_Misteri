@@ -22,10 +22,10 @@ C: Alfonso VIII se encerró siete años con Raquel, una judía de Toledo, y se o
 S: Ningún documento de la época habla de esos amores. La primera noticia aparece un siglo después, en los consejos de Sancho IV a su hijo. Las versiones siguientes añadieron la hechicería, y Lope de Vega, el nombre de Raquel. Hubo en Toledo una Fermosa de carne y hueso, pero en 1182 vendía una viña por apuros de dinero.
 P: No la confundas con la Raquel del Pozo Amargo, que es otra leyenda.
 
-# puerta-sol-toledo|La cabeza en la bandeja de la Puerta del Sol|simbolos|exp|1224|Leyenda sobre Fernando III|Toledo|Toledo|39.8608,-4.0233,m|Puerta del Sol (Toledo)|fernando iii,sarcófago,justicia,una-fuente|https://www.realacademiatoledo.es/downloads/publicaciones_cont1/1615/algunas-leyendas-toledanas-y-su-base-historica.pdf=Julio Porres, Algunas leyendas toledanas y su base histórica (1984)
+# puerta-sol-toledo|La cabeza en la bandeja de la Puerta del Sol|simbolos|exp|1224|Leyenda sobre Fernando III|Toledo|Toledo|39.8608,-4.0233,m|Puerta del Sol (Toledo)|fernando iii,sarcófago,justicia|https://www.realacademiatoledo.es/downloads/publicaciones_cont1/1615/algunas-leyendas-toledanas-y-su-base-historica.pdf=Julio Porres, Algunas leyendas toledanas y su base histórica (1984);https://www.leyendasdetoledo.com/justicias-rey-santo-fernando-toledo/=Leyendas de Toledo, Las justicias del Rey Santo
 H: La piedra se leyó mal durante siglos.
 C: El señor de Yegros prometió matrimonio a dos toledanas a la vez. Las dos se quejaron a Fernando III, que lo mandó decapitar. El relieve de la puerta mostraría su cabeza servida en una bandeja.
-S: Es un trozo de sarcófago cristiano del siglo IV y representa la negación de san Pedro. Los Anales Toledanos sí cuentan que hubo ejecuciones cuando el rey visitó la ciudad en 1224.
+S: Es un trozo de sarcófago cristiano del siglo IV y representa la negación de san Pedro. Los Anales Toledanos sí cuentan que hubo ejecuciones cuando el rey visitó la ciudad en 1224. La leyenda ya aparece en las «Tradiciones de Toledo» de Olavarría, de 1880, y otras versiones la llevan a 1233.
 P: Otra versión del cuento habla de dos niños secuestrados y da nombre al callejón de los Niños Hermosos.
 
 # montalban-temple|El tesoro templario de Montalbán|tesoros|ley|1420|Castillo de los siglos XIV y XV|San Martín de Montalbán|Toledo|39.7530,-4.4238,e|Castillo de Montalbán|templarios,castillo,mesa de salomón,asedio|https://www.realacademiatoledo.es/downloads/lista_patrimonio/16/castillo-de-montalban.pdf=Castillo de Montalbán (Real Academia de Toledo)

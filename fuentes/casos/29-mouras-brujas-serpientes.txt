@@ -46,9 +46,9 @@ C: Un musulmán raptó a una mujer de Beseit y la hizo vivir en la cueva, donde 
 S: Se publicó en una recopilación de 2005. No aporta nombres ni fecha. Los relatos de raptos se contaron mucho en las tierras que fueron frontera.
 P: La leyenda no dice qué pasó con los hijos.
 
-# donzella-bot|El agujero de la Donzella|naturaleza|ley|1900|Tradición oral|Bot|Tarragona|41.0108,0.3858,z|Bot (España)|manantial,doncella,agua,una-fuente|https://raco.cat/index.php/ELOP/article/download/335583/426397=Sílvia Veà, El rol de les protagonistes dels relats etnopoètics de la Ribera d’Ebre, la Terra Alta i el Priorat (2017)
+# donzella-bot|El agujero de la Donzella|naturaleza|ley|1900|Tradición oral|Bot|Tarragona|41.0108,0.3858,z|Bot (España)|manantial,doncella,agua|https://raco.cat/index.php/ELOP/article/download/335583/426397=Sílvia Veà, El rol de les protagonistes dels relats etnopoètics de la Ribera d’Ebre, la Terra Alta i el Priorat (2017);https://veusimirades.wordpress.com/2013/05/=Veus i mirades, La llegenda de la donzella del forat (2013, en catalán)
 H: A veces mana y a veces no. Dicen que dentro se escondió una muchacha.
-C: Una doncella huía de los moros y se refugió en el Forat de la Donzella, en Bot.
+C: Una doncella huía de los moros y se refugió en el Forat de la Donzella, en Bot. En otra versión es una joven muy bella que se aparece a un pastor, y solo la ve quien ama de verdad la naturaleza.
 S: El agua sale de forma intermitente, algo que pasa en terrenos calizos cuando se llenan y vacían huecos interiores. La autora del estudio observa que el agujero es demasiado pequeño para esconderse en él, y cree que el nombre podría venir de su forma.
 P: Hay leyendas que nacen de un nombre que daba vergüenza explicar.
 
@@ -124,11 +124,11 @@ C: El agua de la Fonte das Tres Xuncas sale por tres juncos. Según del que beba
 S: Procede de un libro de Reigosa y Miranda de 2006 que cita Rafael Adalid. No hemos leído ese libro, solo el resumen. Tampoco se dice en qué lugar del municipio estaría la fuente.
 P: Un tercio de posibilidades de cada cosa. ¿Beberías?
 
-# castro-negros|La serpiente de Negros|criaturas|ley|1900|Tradición oral|Redondela|Pontevedra|42.2700,-8.6200,z|Redondela|castro,serpiente,prueba,una-fuente|https://funjdiaz.net/folklore/pdf/rf449.pdf=Marina Gurruchaga, La serpiente y el pastor (Revista de Folklore 449, 2019)
+# castro-negros|La serpiente de Negros|criaturas|ley|1900|Tradición oral|Redondela|Pontevedra|42.2700,-8.6200,z|Redondela|castro,serpiente,prueba|https://funjdiaz.net/folklore/pdf/rf449.pdf=Marina Gurruchaga, La serpiente y el pastor (Revista de Folklore 449, 2019);https://galiciaencantada.com/lenda.asp?cat=56&id=2345=Galicia Encantada, A moura-serpe do castro de Negros (en gallego)
 H: Tenías que dejar que la serpiente te tocara. Si te apartabas, caías al vacío.
-C: En el castro de Negros vivía una sierpe. Los jóvenes que no soportaban su contacto se despeñaban por la Caideira da Moura.
+C: Bajo el castro de Negros vive una moura que sale de noche convertida en serpiente, con una flor roja en la boca. El joven que la espera en la Cadeira da Moura tiene que quitarle la flor con los labios mientras ella se le enrosca. El que no aguanta cae al precipicio.
 S: La historiadora Marina Gurruchaga cree que puede conservar el recuerdo de un rito de paso, una prueba para hacerse adulto. Es una hipótesis: la leyenda no dice de cuándo viene.
-P: ¿Qué premio esperaba al que aguantaba?
+P: Quien supere la prueba se casa con ella y se queda sus tesoros.
 
 # pedra-castineiras|La piedra que no se puede romper|leyendas|ley|1900|Tradición oral|Redondela|Pontevedra|42.2830,-8.6000,z|Redondela|mouros,veneno,profecía,una-fuente|https://anuariobrigantino.betanzos.net/Ab2002PDF/2002%20039_062%20Marcial.pdf=Marcial Tenreiro, Os mouros: notas sobre a permanencia do mito no folclore (Anuario Brigantino, 2002)
 H: Tiene unas marcas para poner veneno, y una amenaza para quien la parta.
@@ -160,11 +160,11 @@ C: Los frailes se habían llevado a san Jorge al convento, pero la imagen volví
 S: Las mortajas y los brazos de cera eran exvotos, regalos de quienes creían haberse curado. La romería reunía a varios pueblos y se rompió por una pelea entre mozos por el orden de los pendones, a finales del siglo XIX o principios del XX.
 P: ¿Para qué quiere un ladrón una mortaja usada?
 
-# san-marcos-coomonte|El santo que bajó por el río|fe|fe|1900|Tradición oral|Coomonte|Zamora|42.1155,-5.8132,z|Coomonte|río,imagen,ermita,una-fuente|https://funjdiaz.net/folklore/pdf/rf480.pdf=José Luis de las Heras Alija, Leyendas y creencias de las comarcas bañezanas (Revista de Folklore 480, 2022)
+# san-marcos-coomonte|El santo que bajó por el río|fe|fe|1900|Tradición oral|Coomonte|Zamora|42.1155,-5.8132,z|Coomonte|río,imagen,ermita|https://funjdiaz.net/folklore/pdf/rf480.pdf=José Luis de las Heras Alija, Leyendas y creencias de las comarcas bañezanas (Revista de Folklore 480, 2022);https://mascastillayleon.com/2024/07/12/la-ermita-de-san-marcos-de-coomonte-zamora-amenaza-con-derrumbarse/=MásCyL, La ermita de San Marcos amenaza con derrumbarse (2024)
 H: Llegó flotando por el Órbigo y se quedó enganchado entre las ramas.
-C: Los vecinos de Coomonte sacaron del agua la imagen de san Marcos y levantaron la ermita en ese lugar.
-S: Las crecidas arrastraban de todo, y una imagen de madera flota. Nada demuestra que ocurriera, pero no exige un milagro. El autor que recogió la historia en 2021 avisa de que la ermita corre riesgo de arruinarse.
-P: ¿De qué pueblo de río arriba faltaría un santo?
+C: Los vecinos de Coomonte sacaron del agua la imagen de san Marcos y levantaron la ermita en ese lugar. Otra versión da culpables: en 1809 los franceses la robaron de una ermita de Arrabalde y la tiraron al Órbigo desde un carro.
+S: No hay testimonio escrito del origen de la ermita, que se cree del siglo XVIII. Si es así, ya estaba en pie en 1809 y la versión de los franceses no puede explicar su construcción. En 2024 el tejado amenazaba con caerse.
+P: ¿Llegó el santo antes que la ermita, o la ermita antes que el santo?
 
 # piedras-rayo|Las piedras que traía el rayo|naturaleza|exp|1900|Creencia popular|Quintana del Marco|León|42.2061,-5.8511,z|Quintana del Marco|rayo,amuleto,hachas|https://funjdiaz.net/folklore/pdf/rf480.pdf=José Luis de las Heras Alija, Leyendas y creencias de las comarcas bañezanas (Revista de Folklore 480, 2022)
 H: Las guardaban en casa porque un rayo no cae dos veces en el mismo sitio.
