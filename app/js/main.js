@@ -39,7 +39,7 @@ function pagina() {
   if (actual !== h) memoria.set(actual, panel.scrollTop);
   actual = h; callar(); J.salir(); borrarTrazo(); resaltar(null); cont.onclick = cont.onchange = null; document.body.classList.remove("de-noche"); cerrarFiltros();
   if (a === "azar") { const l = filtrar(); location.replace(`#/caso/${azar(l.length ? l : casos).id}`); return; }
-  const alto = { "": "baja", caso: "media", ruta: "media", cerca: "media" }[a || ""] || "alta";
+  const alto = { "": "baja", caso: "media", ruta: "media", rutas: "media", cerca: "media" }[a || ""] || "alta";
   const v = { casos: () => V.listado(cont), caso: () => pintarFicha(cont, b), rutas: () => V.listaRutas(cont), ruta: () => V.ruta(cont, b), tiempo: () => V.tiempo(cont), jugar: () => (b ? J.jugar(cont, b) : J.menu(cont)), cuaderno: () => V.cuadernoV(cont), noche: () => V.noche(cont), cerca: () => V.cerca(cont), acerca: () => V.acerca(cont) }[a] || (() => V.portada(cont));
   if (!(a === "jugar" && b === "donde")) hoja(alto);
   if (!detalle.listo && (a === "caso" || (a === "jugar" && b))) {
