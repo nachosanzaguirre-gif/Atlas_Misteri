@@ -1580,7 +1580,34 @@
 "p": "Alberca cerca del árbol Garoé"
 }
 ],
-"serrana": [],
+"serrana": [
+{
+"f": "Serrana de la Vera.jpg",
+"w": 2472,
+"h": 3296,
+"a": "Jörn Wendland",
+"l": "Public domain",
+"p": "La Serrana de la Vera"
+},
+{
+"f": "Garganta la Olla (32358).jpg",
+"w": 8192,
+"h": 3680,
+"a": "Plazadelcamino",
+"l": "CC BY-SA 4.0",
+"p": "Vista de Garganta la Olla en mayo de 2025",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Interno iglesia Garganta la Olla.JPG",
+"w": 3072,
+"h": 2304,
+"a": "Cruccone",
+"l": "CC BY 3.0",
+"p": "Iglesia de San Lorenzo, en Garganta la Olla",
+"lu": "https://creativecommons.org/licenses/by/3.0"
+}
+],
 "san-borondon": [
 {
 "f": "Guillaume Delisle North West Africa 1707.jpg",
@@ -2988,7 +3015,17 @@
 "p": "Iglesia de San Andrés de Teixido - Cedeira - La Coruña"
 }
 ],
-"ribarteme": [],
+"ribarteme": [
+{
+"f": "Panorámica do val de Ribarteme.JPG",
+"w": 3072,
+"h": 2304,
+"a": "Paradanta",
+"l": "CC BY-SA 3.0",
+"p": "Valle de Ribarteme, en As Neves",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
 "cristo-vega": [
 {
 "f": "WLM14ES - 10072005 170647 7840 - .jpg",
@@ -3126,7 +3163,26 @@
 "p": "La Celadilla."
 }
 ],
-"gador": [],
+"gador": [
+{
+"f": "Alm10GádorSüdansicht.jpg",
+"w": 3517,
+"h": 2313,
+"a": "Ziegler175",
+"l": "CC BY-SA 4.0",
+"p": "Vista de la villa de Gádor",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Ermita ánimas Gádor 01.jpg",
+"w": 2592,
+"h": 3888,
+"a": "Schumi4ever",
+"l": "CC BY-SA 4.0",
+"p": "Ermita de ánimas de Gádor.",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
 "garayo": [
 {
 "f": "Sacamantecas.jpg",
@@ -8645,7 +8701,17 @@
 "p": "Drago milenario, Icod de los Vinos, Tenerife, España"
 }
 ],
-"filek": [],
+"filek": [
+{
+"f": "Ayuntamiento de San Fernando de Henares, fachada de la Antigua Real Fábrica de Paños.jpg",
+"w": 2000,
+"h": 700,
+"a": "Luisangelzas",
+"l": "CC BY-SA 3.0",
+"p": "Fachada de la antigua Real Fábrica de Paños, en San Fernando de Henares",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
 "motor-agua": [
 {
 "f": "Water fuel cell capacitor.png",
@@ -10095,7 +10161,25 @@
 "lu": "https://creativecommons.org/licenses/by/2.0"
 }
 ],
-"jaun-zuria": [],
+"jaun-zuria": [
+{
+"f": "Image taken from page 469 of 'Revista pintoresca de las provincias Bascongadas. Edicion de lujo. Adornada con vistas ... por S. Lambla. Escrita por L. M. de E. y A. A. y H. Entrega 1-45'.jpg",
+"w": 2784,
+"h": 1840,
+"a": "British Library",
+"l": "Public domain",
+"p": "Arrigorriaga en un grabado antiguo"
+},
+{
+"f": "Arrigorriaga argala plaza.jpg",
+"w": 4160,
+"h": 3120,
+"a": "Gure Esku",
+"l": "CC BY-SA 2.0",
+"p": "Arrigorriaga hoy",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0"
+}
+],
 "santimamine": [
 {
 "f": "Santimamiñe.jpg",
@@ -10922,7 +11006,35 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"erik-belga": [],
+"erik-belga": [
+{
+"f": "RodaIsavena-catedralRoda-3346FUL.jpg",
+"w": 1782,
+"h": 2004,
+"a": "Amador",
+"l": "CC BY 3.0",
+"p": "Catedral de Roda de Isábena",
+"lu": "https://creativecommons.org/licenses/by/3.0"
+},
+{
+"f": "Cripta de la Catedral de Roda de Isábena.jpg",
+"w": 640,
+"h": 480,
+"a": "Amadís",
+"l": "CC BY-SA 4.0",
+"p": "Cripta de la catedral de Roda de Isábena",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Roda-de-isabena-claustro-2.jpg",
+"w": 5312,
+"h": 2988,
+"a": "Mmorell",
+"l": "CC BY-SA 4.0",
+"p": "Claustro de la catedral de Roda de Isábena",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
 "ali-bey": [
 {
 "f": "Ali-bey.jpg",
@@ -10992,8 +11104,46 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"siete-ninos-ecija": [],
-"tragabuches": [],
+"siete-ninos-ecija": [
+{
+"f": "Ecija 2.jpg",
+"w": 5100,
+"h": 3400,
+"a": "kallerna",
+"l": "CC BY-SA 4.0",
+"p": "Écija",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Puente de hierro Écija.jpg",
+"w": 4030,
+"h": 2080,
+"a": "Varpaijos",
+"l": "CC BY-SA 3.0",
+"p": "El río Genil a su paso por Écija y antiguo puente ferroviario",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"tragabuches": [
+{
+"f": "PlazaDeTorosDeRonda.jpg",
+"w": 5468,
+"h": 3571,
+"a": "Andreas Tille",
+"l": "CC BY-SA 3.0",
+"p": "Plaza de toros de Ronda",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Ronda 01.jpg",
+"w": 8203,
+"h": 1678,
+"a": "Mihael Grmek",
+"l": "CC BY-SA 3.0",
+"p": "Ronda",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
 "pasos-largos": [
 {
 "f": "Ruinas de la casa natal de Pasoslargos (3814450794).jpg",
@@ -11026,9 +11176,48 @@
 "lu": "https://creativecommons.org/licenses/by/2.0"
 }
 ],
-"cucaracha": [],
-"pepa-a-loba": [],
-"caracremada": [],
+"cucaracha": [
+{
+"f": "14-Lanaja.jpg",
+"w": 3352,
+"h": 2232,
+"a": "Rodrigum",
+"l": "CC BY-SA 4.0",
+"p": "Lanaja, en los Monegros",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Lanaja - Iglesia parroquial de la Asunción - Ábsides.jpg",
+"w": 2560,
+"h": 1920,
+"a": "ecelan",
+"l": "CC BY-SA 3.0",
+"p": "Ábsides de la iglesia parroquial de la Asunción",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"pepa-a-loba": [
+{
+"f": "Monterroso1.JPG",
+"w": 600,
+"h": 450,
+"a": "gl:User:Martinho12",
+"l": "CC BY-SA 3.0",
+"p": "Monterroso, en Lugo",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+}
+],
+"caracremada": [
+{
+"f": "Castellnou1.jpg",
+"w": 3888,
+"h": 2592,
+"a": "Joan",
+"l": "CC BY 3.0",
+"p": "Castellnou de Bages",
+"lu": "https://creativecommons.org/licenses/by/3.0"
+}
+],
 "mateo-morral": [
 {
 "f": "Mateu Morral.jpg",
@@ -11110,7 +11299,35 @@
 "p": "Juicio a Aurora Rodríguez Carballeira por el asesinato de su hija."
 }
 ],
-"virila": [],
+"virila": [
+{
+"f": "LEYRE 2.jpg",
+"w": 6224,
+"h": 4134,
+"a": "Pacodonderis",
+"l": "CC BY-SA 4.0",
+"p": "Monasterio de Leyre",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "WLM14ES - Cripta del monasterio de Leyre, Navarra - alepheli.jpg",
+"w": 2200,
+"h": 1596,
+"a": "Ángel M. Felicísimo",
+"l": "CC BY-SA 4.0",
+"p": "Cripta del monasterio",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Monasterio de Leyre, puerta lateral.JPG",
+"w": 1536,
+"h": 2048,
+"a": "Txo (discusión) Mi discusión en castellano 18:27, 29 October 2007 (UTC)",
+"l": "CC BY-SA 3.0",
+"p": "Puerta lateral de la iglesia, antiguo acceso al monasterio viejo",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+}
+],
 "roldan-salto": [
 {
 "f": "Salto de roldan.jpg",
@@ -11246,7 +11463,35 @@
 "lu": "https://creativecommons.org/licenses/by-sa/2.5"
 }
 ],
-"cien-doncellas": [],
+"cien-doncellas": [
+{
+"f": "Castillo Clavijo.jpg",
+"w": 2592,
+"h": 1944,
+"a": "Rverendo",
+"l": "CC BY-SA 4.0",
+"p": "Castillo de Clavijo desde el centro del pueblo",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Placa conmemorativa batalla de Clavijo.jpg",
+"w": 2807,
+"h": 1909,
+"a": "Antagonit",
+"l": "CC0",
+"p": "Placa conmemorativa del 1121 aniversario de la batalla de Clavijo",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+},
+{
+"f": "Real Basílica de Santiago en Clavijo.JPG",
+"w": 3180,
+"h": 2120,
+"a": "Juanje 2712",
+"l": "CC BY-SA 4.0",
+"p": "Real Basílica de Santiago.",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
 "guadalete": [
 {
 "f": "El rey Don Rodrigo arengando a sus tropas en la batalla de Guadalete (Museo del Prado).jpg",
@@ -11692,7 +11937,43 @@
 "lu": "https://creativecommons.org/licenses/by-sa/3.0"
 }
 ],
-"monte-medulio": [],
+"monte-medulio": [
+{
+"f": "Sierra de Peña Sagra con nieve.jpg",
+"w": 4607,
+"h": 2784,
+"a": "Teofrasto820",
+"l": "CC BY-SA 4.0",
+"p": "Sierra de Peña Sagra con nieve",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Museum of Prehistory and Archaeology of Cantabria 23 - Stele from San Vicente de Toranzo (Obverse).JPG",
+"w": 2816,
+"h": 2112,
+"a": "Valdavia",
+"l": "CC BY-SA 3.0",
+"p": "Jinete cántabro armado a caballo perteneciente a un fragmento de la estela de San Vicente de Toranzo descubierta en el castro de la Espina del Gallego.",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Eibe01w.jpg",
+"w": 600,
+"h": 476,
+"a": "No se ha podido leer automáticamente información sobre el autor; se asume que es Saxo (seg",
+"l": "Public domain",
+"p": "Hojas y arilos del tejo europeo. Por Silio Itálico, Floro, Plinio el Viejo y San Isidoro de Sevilla se sabe que los cántabros se suicidaban con veneno extraído de las hojas de este"
+},
+{
+"f": "Moneda de Publio Carisio de ceca Emerita Augusta.JPG",
+"w": 2048,
+"h": 1536,
+"a": "Caligatus",
+"l": "CC BY-SA 3.0",
+"p": "Denario emitido por Publio Carisio durante su mando en el frente astur en las guerras cántabras",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
 "numancia": [
 {
 "f": "Numancia (2).jpg",
@@ -12108,7 +12389,34 @@
 "p": "Disfraz de Joaldun infantil expuesto en una ikastola de Pamplona en 2008."
 }
 ],
-"machu-lanu": [],
+"machu-lanu": [
+{
+"f": "Meandro del Melero (14 de abril de 2017, Parque Natural de las Batuecas y Sierra de Francia) 01.jpg",
+"w": 3888,
+"h": 2592,
+"a": "Discasto",
+"l": "CC BY-SA 4.0",
+"p": "Meandro del Melero en el río Alagón, marcando el límite municipal entre Caminomorisco y Sotoserrano",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Grupo de jurdanos ante la cámara fotográfica, de Venancio Gombau.jpg",
+"w": 807,
+"h": 583,
+"a": "Venancio Gombau (1861-1929)",
+"l": "Public domain",
+"p": "Grupo de jurdanos fotografiado por Venancio Gombau (La Ilustración Española y Americana, 1908)"
+},
+{
+"f": "Petroglifos de Aceitunilla (Las Hurdes).JPG",
+"w": 4256,
+"h": 2832,
+"a": "Herrero Uceda",
+"l": "CC BY-SA 4.0",
+"p": "Petroglifos en Aceitunilla",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
 "caldas-reyes": [
 {
 "f": "Tesoro de Caldas de Reis (37624896942).jpg",
@@ -12514,7 +12822,26 @@
 "p": "Terremoto en Málaga de Enrique Simonet."
 }
 ],
-"meteorito-madrid": [],
+"meteorito-madrid": [
+{
+"f": "Museo Nacional de Ciencias Naturales en febrero de 2021 001.jpg",
+"w": 2448,
+"h": 3264,
+"a": "Emilio J. Rodríguez Posada",
+"l": "CC BY-SA 4.0",
+"p": "Museo Nacional de Ciencias Naturales, en Madrid",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Zona Geología, Sala 5, piso superior.jpg",
+"w": 3869,
+"h": 2903,
+"a": "ProyectowikiMNCN",
+"l": "CC BY-SA 4.0",
+"p": "Zona Geología, Sala 5 (piso superior) del MNCN",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
 "galerna-1878": [
 {
 "f": "Bermeo galerna.png",
@@ -18893,7 +19220,24 @@
 "p": "Celso García de la Riega (1844–1914) Nombres alternativos Celso Garcia de la Riega Descripción escritor y político español Fecha de nacimiento/muerte 26 de agosto de 1844 3 de febr"
 }
 ],
-"centon-epistolario": [],
+"centon-epistolario": [
+{
+"f": "Juan II de Castilla (Ayuntamiento de León).jpg",
+"w": 938,
+"h": 1612,
+"a": "José María Rodríguez de Losada",
+"l": "Public domain",
+"p": "Retrato imaginario de Juan II de Castilla, por Juan María Rodríguez de Losada (1892-1894); Ayuntamiento de León."
+},
+{
+"f": "Crónica de Juan II.jpeg",
+"w": 842,
+"h": 1100,
+"a": "Fernán Pérez de Guzmán",
+"l": "Public domain",
+"p": "Portada de la edición de la Crónica de Juan II (Sevilla, 1543)."
+}
+],
 "avellaneda": [
 {
 "f": "Title page first edition Don Quijote.jpg",
@@ -20620,7 +20964,26 @@
 "lu": "https://creativecommons.org/licenses/by/2.0"
 }
 ],
-"boton-balisa": [],
+"boton-balisa": [
+{
+"f": "Nuestra Señora de la Soterraña.jpg",
+"w": 2592,
+"h": 3872,
+"a": "Rastrojo (D•ES)",
+"l": "CC BY-SA 4.0",
+"p": "Claustro y torre de la iglesia-monasterio de Nuestra Señora de la Soterraña",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "SegSMRNieva3 23.8.2002.jpg",
+"w": 1024,
+"h": 1536,
+"a": "No se ha podido leer automáticamente información sobre el autor; se asume que es Pelayo2 (",
+"l": "CC BY-SA 3.0",
+"p": "Columnas del claustro con sus capiteles esculpidos con relieves",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+}
+],
 "casas-viejas": [
 {
 "f": "Sucesos casas viejas 90 despues.jpg",
@@ -24112,7 +24475,17 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"salinas-jaca": [],
+"salinas-jaca": [
+{
+"f": "2005.09.17 mallos de Riglos.jpg",
+"w": 2272,
+"h": 1704,
+"a": "Autor no indicado",
+"l": "CC BY-SA 3.0",
+"p": "Mallos de Riglos, en el mismo municipio",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+}
+],
 "basaran": [
 {
 "f": "057.Basarán.jpg",
@@ -25235,7 +25608,17 @@
 }
 ],
 "burgos-1970": [],
-"zubialde": [],
+"zubialde": [
+{
+"f": "ONDATEGI IMG 5379 QUINTAS (23819693779).jpg",
+"w": 3945,
+"h": 2630,
+"a": "AFA Hirigintza / DFA Urbanismo",
+"l": "CC BY 2.0",
+"p": "Ondategi, en el municipio de Zigoitia",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+}
+],
 "almonlligar": [
 {
 "f": "Hermanos Franco.jpg",
@@ -26358,7 +26741,17 @@
 "lu": "https://creativecommons.org/licenses/by-sa/3.0"
 }
 ],
-"san-alberte": [],
+"san-alberte": [
+{
+"f": "Guitiriz, Ruta da Auga.JPG",
+"w": 2408,
+"h": 3612,
+"a": "HombreDHojalata",
+"l": "CC BY-SA 3.0",
+"p": "Ruta del Agua, en Guitiriz",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
 "corona-fuego": [
 {
 "f": "Monforte vista san vicente.JPG",
@@ -26536,7 +26929,25 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"beata-piedrahita": [],
+"beata-piedrahita": [
+{
+"f": "Piedrahitacuesta.jpg",
+"w": 2048,
+"h": 1536,
+"a": "Autor no indicado",
+"l": "Public domain",
+"p": "Piedrahíta"
+},
+{
+"f": "Iglesia de la Asunción (s. XV).jpg",
+"w": 3568,
+"h": 2376,
+"a": "José Luis Filpo Cabana",
+"l": "CC BY-SA 4.0",
+"p": "Portada de la iglesia de Nuestra Señora de la Asunción",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
 "reina-arevalo": [
 {
 "f": "LaCartujaDeMiraflores20121007173603SAM 1599.jpg",
@@ -27413,7 +27824,26 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"duende-tolibia": [],
+"duende-tolibia": [
+{
+"f": "Puente del Ahorcado sobre el río Curueño. Valdelugueros-LE (6).jpg",
+"w": 2851,
+"h": 1808,
+"a": "LOBO QUIRCE",
+"l": "CC BY-SA 4.0",
+"p": "Puente del Ahorcado, en el municipio de Valdelugueros",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Puente de Lugueros.JPG",
+"w": 854,
+"h": 643,
+"a": "Leitzaran",
+"l": "CC BY-SA 4.0",
+"p": "Puente de Lugueros",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
 "animas-torteros": [
 {
 "f": "Polvoredo panoramica.JPG",
@@ -30091,7 +30521,26 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"tabarilla": [],
+"tabarilla": [
+{
+"f": "Castillo de Castrocalbón 03.jpg",
+"w": 5190,
+"h": 3460,
+"a": "Rodelar",
+"l": "CC BY-SA 4.0",
+"p": "Ruinas del castillo de Castrocalbón",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Vista de Castrocalbón.jpg",
+"w": 5472,
+"h": 3648,
+"a": "Rodelar",
+"l": "CC BY-SA 4.0",
+"p": "Castrocalbón, el municipio de Felechares",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
 "san-jorge-mortajas": [
 {
 "f": "Iglesia de San Esteban de Nogales, León, España (2007).jpg",
@@ -31987,7 +32436,25 @@
 "lu": "https://creativecommons.org/licenses/by-sa/3.0"
 }
 ],
-"minairons": [],
+"minairons": [
+{
+"f": "Sort-CastellComtesPallars.JPG",
+"w": 2592,
+"h": 1944,
+"a": "Bocachete",
+"l": "Public domain",
+"p": "Castillo de Sort"
+},
+{
+"f": "Vista de Sort, en Lérida (España).jpg",
+"w": 3238,
+"h": 1820,
+"a": "Gustau Erill i Pinyot",
+"l": "CC BY-SA 3.0",
+"p": "Vista panorámica",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
 "frescos-mur": [
 {
 "f": "Castell de Mur. Mur. Castell de Mur 12.JPG",
@@ -32815,7 +33282,17 @@
 "lu": "https://creativecommons.org/licenses/by-sa/3.0"
 }
 ],
-"prisciliano": [],
+"prisciliano": [
+{
+"f": "Santalla de Bóveda 11.jpg",
+"w": 1024,
+"h": 768,
+"a": "PePeEfe",
+"l": "CC BY-SA 4.0",
+"p": "Santa Eulalia de Bóveda, en Lugo",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
 "noche-toledana": [
 {
 "f": "1896-10-24, Blanco y Negro, Noche toledana, Navarro Gonzalvo, Mecachis.jpg",
@@ -32968,7 +33445,26 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"cristo-pasadizo": [],
+"cristo-pasadizo": [
+{
+"f": "Casas Colgadas (cropped).jpg",
+"w": 3502,
+"h": 3570,
+"a": "Fernando",
+"l": "CC BY-SA 4.0",
+"p": "Casas Colgadas de Cuenca",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "La hoz del Júcar.JPG",
+"w": 1200,
+"h": 804,
+"a": "AdriPozuelo",
+"l": "CC BY-SA 3.0 es",
+"p": "Vegetación en la hoz del Júcar",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+}
+],
 "perro-condesa": [
 {
 "f": "Ciudad encantada 2.JPG",
@@ -33027,7 +33523,26 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"cautivo-mezquita": [],
+"cautivo-mezquita": [
+{
+"f": "Mosque Cordoba edited.jpg",
+"w": 2592,
+"h": 1944,
+"a": "Timor Espallargas",
+"l": "CC BY-SA 2.5",
+"p": "Interior de la Mezquita de Córdoba",
+"lu": "https://creativecommons.org/licenses/by-sa/2.5"
+},
+{
+"f": "Puerta de San Esteban (Mezquita de Córdoba, España).jpg",
+"w": 2309,
+"h": 3078,
+"a": "José Luis Filpo",
+"l": "CC BY 2.0",
+"p": "La puerta de San Esteban, la más antigua del edificio, fue construida como puerta occidental de la primera mezquita[41]",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+}
+],
 "boabdil-lucena": [
 {
 "f": "Castillo del Moral, Lucena.jpg",
@@ -33780,7 +34295,17 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"camareta": [],
+"camareta": [
+{
+"f": "Tolmo de Minateda.jpg",
+"w": 800,
+"h": 600,
+"a": "Laclac",
+"l": "CC BY-SA 4.0",
+"p": "El Tolmo de Minateda, otro yacimiento de Hellín, visto desde el este",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
 "encantadas-paterna": [
 {
 "f": "Paterna del Madera, municipio de Albacete, en España.jpg",
@@ -33897,7 +34422,17 @@
 }
 ],
 "pina-tizon": [],
-"francisca-romero": [],
+"francisca-romero": [
+{
+"f": "San Pedro Huelva.jpg",
+"w": 1000,
+"h": 1500,
+"a": "El Sepi",
+"l": "CC BY-SA 4.0",
+"p": "Iglesia de San Pedro, en Huelva",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
 "coja-niebla": [
 {
 "f": "Niebla muralla y río Tinto.jpg",
@@ -33999,7 +34534,35 @@
 }
 ],
 "becho-cerdedo": [],
-"lagoa-traba": [],
+"lagoa-traba": [
+{
+"f": "Traba.jpg",
+"w": 4000,
+"h": 3000,
+"a": "Vanbasten 23",
+"l": "CC BY-SA 3.0",
+"p": "Traba, en Laxe",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Dunas en Traba, Laxe (5394662157).jpg",
+"w": 2640,
+"h": 1980,
+"a": "amaianos from Galicia",
+"l": "CC BY 2.0",
+"p": "Dunas de Traba, en Laxe",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+},
+{
+"f": "Costa da Morte Playa de Traba 01.jpg",
+"w": 4176,
+"h": 2366,
+"a": "Tanja Freibott",
+"l": "CC BY-SA 4.0",
+"p": "Playa de Traba",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
 "guzman-bueno": [
 {
 "f": "Guzmán el bueno de Martínez Cubells.jpg",
@@ -34114,7 +34677,26 @@
 "lu": "https://creativecommons.org/licenses/by-sa/3.0"
 }
 ],
-"eleno-cespedes": [],
+"eleno-cespedes": [
+{
+"f": "Yepes - Panorámica.JPG",
+"w": 2592,
+"h": 1944,
+"a": "Latinajo",
+"l": "CC BY-SA 3.0",
+"p": "Yepes",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Rollo jurisdiccional de Yepes 02.jpg",
+"w": 5352,
+"h": 3568,
+"a": "Rodelar",
+"l": "CC BY-SA 4.0",
+"p": "Rollo de justicia y puerta de Ocaña",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
 "argamasilla": [],
 "peludines": [
 {
@@ -34787,7 +35369,26 @@
 }
 ],
 "griffiths": [],
-"moriscos-camello": [],
+"moriscos-camello": [
+{
+"f": "Teguise.jpg",
+"w": 960,
+"h": 1280,
+"a": "de:Benutzer:Khero",
+"l": "CC BY-SA 3.0",
+"p": "Iglesia de Nuestra Señora de Guadalupe, en Teguise",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+},
+{
+"f": "Lanzarote Teguise R04.jpg",
+"w": 3612,
+"h": 2600,
+"a": "Marc Ryckaert (MJJR)",
+"l": "CC BY 3.0",
+"p": "Convento de San Francisco",
+"lu": "https://creativecommons.org/licenses/by/3.0"
+}
+],
 "casa-diablo-palmitos": [],
 "baluros": [
 {
@@ -34865,7 +35466,26 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"vacares": [],
+"vacares": [
+{
+"f": "Sierra Nevada (Spain) (3252078369).jpg",
+"w": 1024,
+"h": 768,
+"a": "Por los caminos de Málaga",
+"l": "CC BY 2.0",
+"p": "Rebaño de cabras montesas en las cumbres de Sierra Nevada.",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+},
+{
+"f": "Sierra Nevada desde Fuente Vaqueros (Granada) 4.jpg",
+"w": 4000,
+"h": 3000,
+"a": "Lopezsuarez",
+"l": "CC0",
+"p": "Atardecer en Sierra Nevada visto desde Fuente Vaqueros",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+}
+],
 "giribaile": [
 {
 "f": "Castillo de Giribaile K01.jpg",
@@ -34933,7 +35553,26 @@
 "lu": "https://creativecommons.org/licenses/by/2.0"
 }
 ],
-"perella": [],
+"perella": [
+{
+"f": "E04 Cala d'en Turqueta.JPG",
+"w": 2592,
+"h": 1944,
+"a": "Enfo",
+"l": "CC BY-SA 3.0",
+"p": "Cala en Turqueta, en Ciutadella",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Puerto de Ciudadela.jpg",
+"w": 800,
+"h": 600,
+"a": "Autor no indicado",
+"l": "CC BY-SA 3.0",
+"p": "Puerto de Ciudadela",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+}
+],
 "monte-toro": [
 {
 "f": "Monte Toro.JPG",
@@ -35286,8 +35925,36 @@
 "lu": "https://creativecommons.org/licenses/by-sa/3.0"
 }
 ],
-"franqueira": [],
-"moura-gafos": [],
+"franqueira": [
+{
+"f": "Mosteiro de Santa María da Franqueira - A Cañiza - Pontevedra.jpg",
+"w": 2048,
+"h": 1536,
+"a": "Jose Antonio Gil Martínez. FREECAT de Vigo",
+"l": "CC BY 2.0",
+"p": "Monasterio de Santa María, A Franqueira",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+}
+],
+"moura-gafos": [
+{
+"f": "Gafos.jpg",
+"w": 2000,
+"h": 3008,
+"a": "Adrián Estévez (User:Estevoaei)",
+"l": "Public domain",
+"p": "Río de los Gafos"
+},
+{
+"f": "Ponte da Condesa.jpg",
+"w": 2560,
+"h": 1920,
+"a": "Adrián Estévez (gl:User:Estevoaei)",
+"l": "CC BY-SA 4.0",
+"p": "Puente de la Condesa, sobre el río de los Gafos",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
 "masegoso": [
 {
 "f": "Masegoso - Vista.jpg",
@@ -35513,7 +36180,24 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"gato-azaceta": [],
+"gato-azaceta": [
+{
+"f": "Azaceta050522.jpg",
+"w": 1421,
+"h": 1069,
+"a": "Azaceta",
+"l": "Public domain",
+"p": "Azáceta"
+},
+{
+"f": "2009 Vista de la Iglesia.JPG",
+"w": 3648,
+"h": 2736,
+"a": "Berroci",
+"l": "Public domain",
+"p": "Vista de la iglesia de la Natividad de Nuestra Señora"
+}
+],
 "enemiguillos-oteo": [
 {
 "f": "Kanpezu 210311 3.jpg",
@@ -35534,7 +36218,26 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"senoritas-apellaniz": [],
+"senoritas-apellaniz": [
+{
+"f": "Apellániz 17.jpg",
+"w": 2039,
+"h": 1338,
+"a": "Zarateman",
+"l": "CC0",
+"p": "Apellániz",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+},
+{
+"f": "Apellániz - Iglesia de la Asunción de Nuestra Señora 02.jpg",
+"w": 1470,
+"h": 1623,
+"a": "Zarateman",
+"l": "CC0",
+"p": "Vista de la iglesia de la Asunción de Nuestra Señora",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+}
+],
 "santa-maria-vitoria": [
 {
 "f": "Gasteiz 2021 - main façade.jpg",
@@ -37223,7 +37926,33 @@
 "p": "Mapa de los yacimientos de Atapuerca"
 }
 ],
-"pi-tres-branques": [],
+"pi-tres-branques": [
+{
+"f": "Pi de les Tres Branques 1905.jpg",
+"w": 760,
+"h": 768,
+"a": "Cèsar August Torras",
+"l": "Public domain",
+"p": "El Pi de les Tres Branques en 1905"
+},
+{
+"f": "Pi de les Tres Branques 1915.jpg",
+"w": 550,
+"h": 875,
+"a": "Jaume Huch i Guixer (1880-1961)",
+"l": "Public domain",
+"p": "El pino, ya muerto, hacia 1915"
+},
+{
+"f": "Fons del Pi de les Tres Branques, juny 2015 (1).jpg",
+"w": 1500,
+"h": 1500,
+"a": "Rwxrwxrwx",
+"l": "CC BY-SA 4.0",
+"p": "El pino en junio de 2015",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
 "la-pasiega": [
 {
 "f": "Cueva de la Pasiega.jpg",
@@ -37505,8 +38234,45 @@
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
 }
 ],
-"sirenas-merced": [],
-"pasadizo-yohn": [],
+"sirenas-merced": [
+{
+"f": "Bilbao - Puente de la Merced.JPG",
+"w": 2048,
+"h": 1536,
+"a": "Zarateman",
+"l": "CC0",
+"p": "Puente de la Merced, en Bilbao",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+},
+{
+"f": "Bilbao Puente de la Merced 1891 (cortado).jpg",
+"w": 1912,
+"h": 1414,
+"a": "Hauser y Menet (Estudio fotográfico)",
+"l": "CC BY 4.0",
+"p": "Puente de Ernesto Hoffmeyer Zubeldia en 1891",
+"lu": "https://creativecommons.org/licenses/by/4.0"
+}
+],
+"pasadizo-yohn": [
+{
+"f": "Casco viejo.jpg",
+"w": 1000,
+"h": 623,
+"a": "Andrea Bocchino www.andreabocchino.it",
+"l": "CC BY-SA 3.0",
+"p": "Casco Viejo de Bilbao",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Bilboko irudi historikoa.jpg",
+"w": 1494,
+"h": 1674,
+"a": "DesconocidoUnknown author",
+"l": "Public domain",
+"p": "El Casco Viejo en el siglo XVIII"
+}
+],
 "zumalacarregui": [
 {
 "f": "Zumalacárregui herido-galeria.jpg",
@@ -37666,8 +38432,44 @@
 "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
 }
 ],
-"banco-gijon-1923": [],
-"simancas-gijon": [],
+"banco-gijon-1923": [
+{
+"f": "Buenaventura Durruti.jpg",
+"w": 750,
+"h": 1000,
+"a": "The photographer is not known.",
+"l": "Public domain",
+"p": "Durruti entre 1910-1930"
+},
+{
+"f": "Cimadevilla-261213.jpg",
+"w": 4624,
+"h": 1458,
+"a": "FDV",
+"l": "CC BY-SA 3.0",
+"p": "Cimadevilla, en Gijón",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"simancas-gijon": [
+{
+"f": "Iglesia de la Inmaculada, Gijón.jpg",
+"w": 2736,
+"h": 3648,
+"a": "Torres05",
+"l": "CC BY-SA 4.0",
+"p": "La iglesia neoclásica",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Colegio inmaculada gijon.jpg",
+"w": 2576,
+"h": 1932,
+"a": "No se ha podido leer automáticamente información sobre el autor; se asume que es Banderas ",
+"l": "Public domain",
+"p": "Colegio de la Inmaculada, que ocupaba el cuartel de Simancas"
+}
+],
 "teresa-prieto": [],
 "cristo-sal-vigo": [
 {
@@ -38264,9 +39066,66 @@
 "lu": "https://creativecommons.org/licenses/by-sa/3.0"
 }
 ],
-"infante-soria": [],
-"cristo-olvido": [],
-"templo-masonico-tenerife": [],
+"infante-soria": [
+{
+"f": "Ruinas del Castillo de Soria.jpg",
+"w": 2736,
+"h": 3648,
+"a": "Wikiseldon",
+"l": "CC BY-SA 3.0 es",
+"p": "Ruinas del castillo de Soria",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+}
+],
+"cristo-olvido": [
+{
+"f": "San Juan de Rabanera.Soria. (4726466487).jpg",
+"w": 3888,
+"h": 2592,
+"a": "Miguel Ángel García. from Ólvega., España",
+"l": "CC BY 2.0",
+"p": "San Juan de Rabanera, en Soria",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+},
+{
+"f": "Soria San Juan de Ravanera abside romanico lou.JPG",
+"w": 1944,
+"h": 2592,
+"a": "Lourdes Cardenal",
+"l": "CC BY 3.0",
+"p": "Ábside semicircular",
+"lu": "https://creativecommons.org/licenses/by/3.0"
+}
+],
+"templo-masonico-tenerife": [
+{
+"f": "Santacruzmasontemple03.jpg",
+"w": 600,
+"h": 800,
+"a": "Jose Mesa de island of Tenerife, Canary Islands, Spain",
+"l": "CC BY-SA 2.0",
+"p": "Templo masónico de Santa Cruz de Tenerife",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0"
+},
+{
+"f": "Templo masónico histórico, Santa Cruz de Tenerife, España, 2012-12-15, DD 02.jpg",
+"w": 5313,
+"h": 2961,
+"a": "Diego Delso",
+"l": "CC BY-SA 3.0",
+"p": "Templo masónico de Santa Cruz de Tenerife",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Templo masónico histórico, Santa Cruz de Tenerife, España, 2012-12-15, DD 06.jpg",
+"w": 4089,
+"h": 1988,
+"a": "Diego Delso",
+"l": "CC BY-SA 3.0",
+"p": "Templo masónico de Santa Cruz de Tenerife",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
 "cruz-tenerife": [
 {
 "f": "Concepción Santa Cruz 45.jpg",
@@ -38345,7 +39204,26 @@
 "lu": "https://creativecommons.org/licenses/by-sa/3.0"
 }
 ],
-"holandeses-1599": [],
+"holandeses-1599": [
+{
+"f": "Castillo de la Luz D81 5344 (27910263459).jpg",
+"w": 7360,
+"h": 4717,
+"a": "Bengt Nyman from Vaxholm, Sweden",
+"l": "CC BY 2.0",
+"p": "Castillo de la Luz, en Las Palmas",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+},
+{
+"f": "Castilo de La Luz-torreon Las-Palmas-Gran-Canaria.jpg",
+"w": 778,
+"h": 520,
+"a": "Manuel",
+"l": "CC BY 2.0",
+"p": "Castillo de La Luz, detalle torreón.",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+}
+],
 "corredera": [],
 "manquita": [
 {
@@ -38385,7 +39263,35 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"corpus-segovia": [],
+"corpus-segovia": [
+{
+"f": "Old main synagogue Segovia2.jpg",
+"w": 1516,
+"h": 1598,
+"a": "Gryffindor",
+"l": "CC BY-SA 3.0",
+"p": "Antigua sinagoga mayor de Segovia",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Segovia Calle de la Judería Vieja 267.jpg",
+"w": 4896,
+"h": 3264,
+"a": "GFreihalter",
+"l": "CC BY-SA 3.0",
+"p": "Calle de la Judería Vieja, en Segovia",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Cementerio judío de Segovia.jpg",
+"w": 3456,
+"h": 2304,
+"a": "MiguelAlanCS",
+"l": "CC BY-SA 4.0",
+"p": "Cementerio judío de Segovia",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
 "machete-vitoria": [
 {
 "f": "Plaza del Machete.jpg",
@@ -38445,7 +39351,26 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"casa-mono": [],
+"casa-mono": [
+{
+"f": "Cáceres old town 2011.jpg",
+"w": 3250,
+"h": 2583,
+"a": "Adbar",
+"l": "CC BY-SA 3.0",
+"p": "Ciudad antigua de Cáceres",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Adarve de la estrella.jpg",
+"w": 1536,
+"h": 2048,
+"a": "Elemaki",
+"l": "CC BY 3.0",
+"p": "El Adarve de la Estrella",
+"lu": "https://creativecommons.org/licenses/by/3.0"
+}
+],
 "pardal-sant-joan": [
 {
 "f": "Iglesia de los Juanes, Valencia, España, 2014-06-29, DD 19.JPG",
@@ -38498,6 +39423,558 @@
 "a": "Diego Delso",
 "l": "CC BY-SA 4.0",
 "p": "Vista del techo de la iglesia",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"peces-logrono": [
+{
+"f": "Logroño - Arco del Revellín - DSC 4458 W.JPG",
+"w": 2895,
+"h": 1860,
+"a": "Juanje 2712",
+"l": "CC BY-SA 3.0",
+"p": "Arco del Revellín, en Logroño",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Portada del Memorial por la Ciudad de Logroño de Fernando Albia de Castro (año 1633).jpg",
+"w": 1304,
+"h": 1816,
+"a": "Fernando Albia de Castro",
+"l": "Public domain",
+"p": "El Memorial de Albia de Castro es una de las principales fuentes de los mitos sobre el cerco de Logroño."
+}
+],
+"miguel-angel-logrono": [
+{
+"f": "Logroño, vista de la Calle del Mercado. - J. Laurent (crop).jpg",
+"w": 1796,
+"h": 2468,
+"a": "Juan Laurent",
+"l": "CC BY 4.0",
+"p": "La Redonda fotografiada por J. Laurent hacia 1870.",
+"lu": "https://creativecommons.org/licenses/by/4.0"
+},
+{
+"f": "Concatedral de Santa María de la Redonda (Logroño). Fachada meridional.jpg",
+"w": 2736,
+"h": 2736,
+"a": "Jose Luis Filpo Cabana",
+"l": "CC BY 3.0",
+"p": "Fachada sur de la iglesia",
+"lu": "https://creativecommons.org/licenses/by/3.0"
+},
+{
+"f": "Plaça de la catedral de Logronyo.jpeg",
+"w": 1024,
+"h": 434,
+"a": "Carles Fargas i Bonell",
+"l": "Public domain",
+"p": "Plaza de la catedral de Logroño. Carlos Fargas i Bonell (c. 1933)"
+}
+],
+"hoguera-logrono": [
+{
+"f": "Francisco de Goya y Lucientes - Witches Sabbath - Google Art Project.jpg",
+"w": 2801,
+"h": 4001,
+"a": "Francisco de Goya",
+"l": "Public domain",
+"p": "El Aquelarre, cuadro de Francisco de Goya (Museo Lázaro Galdiano, Madrid). \"El cuadro queda dominado por la figura de un gran buco bobalicón y cornudo, que bajo la luz de la luna a"
+},
+{
+"f": "Witch-scene2.JPG",
+"w": 1801,
+"h": 1134,
+"a": "Michael Herr (1650)",
+"l": "Public domain",
+"p": "Grabado alemán de 1626 que representa un aquelarre."
+},
+{
+"f": "Zugarramurdi cueva.jpg",
+"w": 801,
+"h": 534,
+"a": "JMSE",
+"l": "CC BY-SA 3.0",
+"p": "Cueva de Zugarramurdi (Sorginen Leizea) donde se reunían los brujos y las brujas para celebrar el aquelarre.",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+}
+],
+"carro-joya": [
+{
+"f": "TartessosES.jpg",
+"w": 4000,
+"h": 2320,
+"a": "Lanoyta",
+"l": "CC BY-SA 4.0",
+"p": "Extensión de los asentamientos tartésicos 1200 a. C.-500 a. C.",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"caldera-portugues": [
+{
+"f": "Elvas e muralhas.jpg",
+"w": 1600,
+"h": 1200,
+"a": "Dafema",
+"l": "CC BY-SA 3.0",
+"p": "Elvas, tras sus murallas",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Badajoz Cathedral 2024 - West Façade.jpg",
+"w": 9521,
+"h": 9521,
+"a": "Fernando",
+"l": "CC BY-SA 4.0",
+"p": "Catedral de Badajoz",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Porta do Castelo de Elvas.jpg",
+"w": 4752,
+"h": 3168,
+"a": "Nmmacedo",
+"l": "CC BY-SA 3.0",
+"p": "Puerta del castillo de Elvas.",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"polvorin-1685": [
+{
+"f": "Adarve alcazaba badajoz 1.JPG",
+"w": 2816,
+"h": 2112,
+"a": "Icorbacho",
+"l": "CC BY-SA 4.0",
+"p": "Adarve de la Alcazaba. Al fondo, la torre de Espantaperros",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Planta de las Fortificaciones de Badajoz, c. 1645.jpg",
+"w": 1991,
+"h": 1329,
+"a": "Archivo Militar de Estocolmo",
+"l": "Public domain",
+"p": "Plano de las fortificaciones de Badajoz, hacia 1645"
+},
+{
+"f": "Vista desde la Alcazaba de la Plaza Alta y la ciudad de Badajoz.JPG",
+"w": 8550,
+"h": 1865,
+"a": "Jag36",
+"l": "CC BY-SA 3.0",
+"p": "La plaza Alta, vista desde la Alcazaba",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"juana-leon": [
+{
+"f": "View of Ladysmith KwaZulu-Natal South Africa.jpg",
+"w": 6351,
+"h": 2434,
+"a": "Michael Gundelfinger",
+"l": "CC BY 3.0",
+"p": "Ladysmith, en Sudáfrica",
+"lu": "https://creativecommons.org/licenses/by/3.0"
+},
+{
+"f": "Ladysmith Town Hall 1900 - Project Gutenberg eText 15972.png",
+"w": 550,
+"h": 380,
+"a": "Autor no indicado",
+"l": "Public domain",
+"p": "Ayuntamiento de Ladysmith en 1900, durante el sitio de Ladysmith."
+}
+],
+"peu-romeu": [
+{
+"f": "Lleida-PM 16364.jpg",
+"w": 1000,
+"h": 666,
+"a": "PMRMaeyaert",
+"l": "CC BY-SA 3.0",
+"p": "Capilla de Sant Jaume, en Lleida",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Sant Jaume Carrer Cavallers.jpg",
+"w": 1006,
+"h": 1684,
+"a": "VittoriaSantarelli01",
+"l": "CC BY-SA 4.0",
+"p": "Fachada a la calle Cavallers",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Festa i Romeria dels Fanalets.jpg",
+"w": 2316,
+"h": 1466,
+"a": "VittoriaSantarelli01",
+"l": "CC BY-SA 4.0",
+"p": "Romería de los Fanalets",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"anatomia-lleida": [],
+"mitreo-lugo": [
+{
+"f": "Museo Universitario A Domus do Mitreo 09.jpg",
+"w": 3008,
+"h": 2000,
+"a": "Campus Terra",
+"l": "CC BY-SA 4.0",
+"p": "Interior de la Domus del Mitreo, en Lugo",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Museo Universitario A Domus do Mitreo 03.jpg",
+"w": 683,
+"h": 415,
+"a": "Campus Terra",
+"l": "CC BY-SA 4.0",
+"p": "Domus del Mitreo, en Lugo",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Mitra sacrificando un toro (17086039068).jpg",
+"w": 3000,
+"h": 2858,
+"a": "Ángel M. Felicísimo from Mérida, España",
+"l": "CC BY-SA 2.0",
+"p": "Mitra sacrificando al toro, hallado en Cabra (Córdoba)",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0"
+}
+],
+"santisimo-lugo": [
+{
+"f": "Lugo Cathedral 2023 - West Façade.jpg",
+"w": 3877,
+"h": 3877,
+"a": "Fernando Pascullo",
+"l": "CC BY-SA 4.0",
+"p": "Lugo Cathedral 2023 - West Façade",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Bóveda y crucero.JPG",
+"w": 899,
+"h": 1600,
+"a": "AdriPozuelo",
+"l": "CC BY-SA 3.0 es",
+"p": "Bóveda y crucero del interior",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+},
+{
+"f": "Lugo Cathedral 2023 - Apse and Tower.jpg",
+"w": 4619,
+"h": 3695,
+"a": "Fernando Pascullo",
+"l": "CC BY-SA 4.0",
+"p": "Ábside gótico y torre vieja",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"muralla-lugo": [
+{
+"f": "Lugo 060420.jpg",
+"w": 1600,
+"h": 1200,
+"a": "Luis Miguel Bugallo Sánchez (Lmbuga Commons)(Lmbuga Galipedia)",
+"l": "CC BY-SA 2.5 es",
+"p": "Vista del adarve, o paseo de ronda, y de una porción del muro.",
+"lu": "https://creativecommons.org/licenses/by-sa/2.5/es/deed.en"
+},
+{
+"f": "Muralla.Lugo.Galicia.jpg",
+"w": 3008,
+"h": 2000,
+"a": "Rosa Cabecinhas & Alcino Cunha (Rosino)",
+"l": "CC BY-SA 2.0",
+"p": "Lugo, Galicia, Spain [2006]'Muralla, Calicia [2006]'",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0"
+},
+{
+"f": "Muralla de Lugo, Porta de Santiago.jpg",
+"w": 2940,
+"h": 2352,
+"a": "HombreDHojalata",
+"l": "CC BY-SA 3.0 es",
+"p": "Interior de la porta de Santiago.",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en"
+}
+],
+"eufemia-ourense": [
+{
+"f": "Retablo de Santa Eufemia (Catedral Ourense).jpg",
+"w": 2420,
+"h": 1891,
+"a": "Enciclopedia1993",
+"l": "CC BY-SA 4.0",
+"p": "Altar de santa Eufemia, en la catedral de Ourense",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Sábana Santa Eufemia (Catedral Ourense).jpg",
+"w": 2499,
+"h": 1440,
+"a": "Enciclopedia1993",
+"l": "CC BY-SA 4.0",
+"p": "Sábana de santa Eufemia, en la catedral de Ourense",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Sepulcro primitivo de Santa Eufemia.jpg",
+"w": 1420,
+"h": 1896,
+"a": "Enciclopedia1993",
+"l": "CC BY-SA 4.0",
+"p": "Sepulcro primitivo de santa Eufemia",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Arqueta de Santa Eufemia (29738190975).jpg",
+"w": 2500,
+"h": 1410,
+"a": "Ángel M. Felicísimo from Mérida, España",
+"l": "CC BY 2.0",
+"p": "Arqueta de santa Eufemia",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+},
+{
+"f": "Ruta de Padrendo, Lobios.jpg",
+"w": 1600,
+"h": 1200,
+"a": "José Antonio Gil Martínez",
+"l": "CC BY 2.0",
+"p": "Sierra de Santa Eufemia, en Lobios",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+}
+],
+"ponte-ourense": [
+{
+"f": "Roman bridge, Ourense (Spain).jpg",
+"w": 3039,
+"h": 2014,
+"a": "Victor Hermida Prada",
+"l": "CC BY 2.0",
+"p": "Puente mayor, en la ciudad de Orense, Galicia, España",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+},
+{
+"f": "Ponte Maior de Ourense (a. 1867).jpg",
+"w": 575,
+"h": 397,
+"a": "Juan Laurent",
+"l": "Public domain",
+"p": "Fotografía del puente en el siglo XIX"
+},
+{
+"f": "Bridge, Ourense (Spain), Minho River.jpg",
+"w": 3039,
+"h": 2014,
+"a": "Victor Hermida Prada",
+"l": "CC BY 2.0",
+"p": "Bridge, Ourense (Spain), Minho River",
+"lu": "https://creativecommons.org/licenses/by/2.0"
+},
+{
+"f": "Ourense, ponte romana 03-03b.JPG",
+"w": 3088,
+"h": 2056,
+"a": "P.Lameiro",
+"l": "CC BY-SA 4.0",
+"p": "Ponte romana de Ourense. Notese a cuncha indicativa do Camiño de Santiago na parte inferior da fotografía.",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"cristo-milagros-huesca": [
+{
+"f": "Exterior of cathedral of Huesca 02.jpg",
+"w": 6858,
+"h": 5791,
+"a": "Kent Wang",
+"l": "CC BY-SA 4.0",
+"p": "Catedral de Huesca",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Main portal of the cathedral of Huesca 01.jpg",
+"w": 4035,
+"h": 5380,
+"a": "Kent Wang",
+"l": "CC BY-SA 4.0",
+"p": "Portada de la catedral de Huesca",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Main altar of the cathedral of Huesca 01.jpg",
+"w": 4015,
+"h": 5353,
+"a": "Kent Wang",
+"l": "CC BY-SA 4.0",
+"p": "Altar mayor (1520)",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"gigantes-huesca": [
+{
+"f": "Huesca - Ermita de San Jorge - 20200911183248.jpg",
+"w": 4032,
+"h": 3016,
+"a": "Lmjy",
+"l": "CC BY-SA 4.0",
+"p": "Ermita de San Jorge (Huesca) levantada sobre el lugar de la batalla para conmemorar la victoria.",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Creu-Alcoraz-1524-Jeronimo-Martinez-Retablo-San-Jorge.Salvador-Merce-Teruel.jpg",
+"w": 794,
+"h": 1068,
+"a": "Jeronimo Martínez",
+"l": "Public domain",
+"p": "Creu de Sant Jordi al Retaule de Sant Jordi de l'Església Sant Salvador de la Mercé, Teruel"
+}
+],
+"lorenzo-huesca": [
+{
+"f": "Martirio de San Lorenzo (Francisco de Goya).jpg",
+"w": 1290,
+"h": 1311,
+"a": "Francisco de Goya",
+"l": "Public domain",
+"p": "Martirio de San Lorenzo (11 cm de diámetro), obra juvenil de Goya."
+},
+{
+"f": "Interior of Chiesa dei Gesuiti (Venice) - left nave - The Martyrdom of St Lawrence - Titian.jpg",
+"w": 4101,
+"h": 5375,
+"a": "Didier Descouens",
+"l": "Public domain",
+"p": "El martirio de san Lorenzo (1558), por Tiziano."
+},
+{
+"f": "San Lorenzo Bartolome Esteban Murillo.jpg",
+"w": 493,
+"h": 640,
+"a": "Bartolomé Esteban Murillo",
+"l": "Public domain",
+"p": "San Lorenzo (83 × 63 cm), obra de Bartolomé Esteban Murillo."
+}
+],
+"mano-cortada": [
+{
+"f": "1923-03-01, Revista de Bellas Artes, Margarita Alcahali.jpg",
+"w": 971,
+"h": 1119,
+"a": "Not stated",
+"l": "Public domain",
+"p": "Margarita Alcahali."
+}
+],
+"llanos-albacete": [
+{
+"f": "Virgen de los Llanos. Patrona de Albacete. Catedral de Albacete.jpg",
+"w": 3648,
+"h": 2736,
+"a": "jacinta lluch valero",
+"l": "CC BY-SA 2.0",
+"p": "Situada en la capilla que lleva su nombre a la derecha del Altar de la Catedral de Albacete y que nunca abandona, en ella se encuentra el retablo renacentista con tablas del Maestr",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0"
+},
+{
+"f": "Virgen de Los Llanos en Novena en su honor en mayo de 2013.JPG",
+"w": 2448,
+"h": 3264,
+"a": "Mariamartinezlopez",
+"l": "CC BY-SA 3.0",
+"p": "La Virgen de los Llanos en la Catedral de Albacete, durante la celebración de su Novena",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+},
+{
+"f": "Traslado de la Virgen de los Llanos a la Catedral de Albacete tras terminar la Feria de Albacete.jpg",
+"w": 3888,
+"h": 2592,
+"a": "Angel Aroca Escámez",
+"l": "CC BY-SA 3.0",
+"p": "Traslado de la imagen de la Virgen de los Llanos que preside la Feria de Albacete desde la capilla de la Feria hasta la capilla del Ayuntamiento al término de la misma",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"carnicero-albacete": [
+{
+"f": "André Marty.jpg",
+"w": 1109,
+"h": 1360,
+"a": "DesconocidoUnknown author",
+"l": "Public domain",
+"p": "Photographie d'André Marty publiée dans le compte rendu sténographique du VIIIe Congrès national du parti communiste français (Lyon-Villeurbanne, 22-25 janvier 1936), Paris, Éditio"
+}
+],
+"lledo-castellon": [
+{
+"f": "Basílica de la Mare de Deu del Lledó, Castelló.JPG",
+"w": 3072,
+"h": 2304,
+"a": "Juan Emilio Prades Bel",
+"l": "CC BY-SA 4.0",
+"p": "Basílica de la Virgen de Lidón, Castellón",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Nave de la Basílica de la Mare de Deu del Lledó, Castelló.JPG",
+"w": 3072,
+"h": 2304,
+"a": "Juan Emilio Prades Bel",
+"l": "CC BY-SA 4.0",
+"p": "Interior",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Basílica de la Mare de Déu del Lledó (Castelló de la Plana).JPG",
+"w": 3072,
+"h": 2304,
+"a": "Juan Emilio Prades Bel",
+"l": "CC BY-SA 4.0",
+"p": "Vista general",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+}
+],
+"gaiata-castellon": [
+{
+"f": "Romeriacanyes20172.jpg",
+"w": 4640,
+"h": 3480,
+"a": "Castellónenred",
+"l": "CC BY-SA 4.0",
+"p": "Ambiente de la romería en el entorno de la ermita de Sant Roc",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Gaiatas720241.jpg",
+"w": 2249,
+"h": 2449,
+"a": "Castellónenred",
+"l": "CC BY-SA 4.0",
+"p": "Monumentos de la Gaiata 7 de 2024, ganadoras ambas del Concurso de gaiatas y por lo tanto «Gaiatas de la ciudad» para el año 2025",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "1Magdalena2016.jpg",
+"w": 2853,
+"h": 1678,
+"a": "Castellónenred",
+"l": "CC BY-SA 4.0",
+"p": "Ermita de Santa María Magdalena, y detrás las ruinas del Castell Vell",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"f": "Lestrescaigudes.jpg",
+"w": 2250,
+"h": 3170,
+"a": "Castellónenred",
+"l": "CC BY-SA 4.0",
+"p": "Niños que representaron Les Tres caigudes en el año 2024",
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ]

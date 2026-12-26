@@ -1987,5 +1987,119 @@
    "corredera"
   ],
   "u": "Las Palmas de Gran Canaria"
+ },
+ {
+  "id": "logrono-pie",
+  "t": "Logroño entre brujas y franceses",
+  "ic": "flame",
+  "dias": "Medio día a pie",
+  "d": "Del Revellín, donde se reparte el pez de San Bernabé, a la Redonda y su posible Miguel Ángel. Por el camino, una hoguera sin dirección, una ciega condenada y el inquisidor que no creía en brujas.",
+  "p": [
+   "peces-logrono",
+   "ciega-viana",
+   "salazar",
+   "hoguera-logrono",
+   "miguel-angel-logrono"
+  ],
+  "u": "Logroño"
+ },
+ {
+  "id": "huelva-pie",
+  "t": "Huelva, del carro tartésico a la cinta",
+  "ic": "compass",
+  "dias": "Medio día",
+  "d": "Un carro para un muerto sin nombre, una hechicera, unas espadas en el barro y el marinero que quizá se adelantó a Colón. El santuario de la Cinta queda a unos dos kilómetros del centro.",
+  "p": [
+   "carro-joya",
+   "francisca-romero",
+   "ria-huelva",
+   "prenauta",
+   "zapatero-cinta"
+  ],
+  "u": "Huelva"
+ },
+ {
+  "id": "badajoz-pie",
+  "t": "Badajoz, ciudad de frontera",
+  "ic": "castle",
+  "dias": "Medio día a pie",
+  "d": "Una bandera robada, dos desconocidos que apagan un incendio, una torre con mala fama y la niña que acabó dando nombre a una ciudad de Sudáfrica.",
+  "p": [
+   "espantaperros",
+   "polvorin-1685",
+   "caldera-portugues",
+   "juana-leon"
+  ],
+  "u": "Badajoz"
+ },
+ {
+  "id": "lleida-pie",
+  "t": "Lleida, de la Seu Vella al Peu del Romeu",
+  "ic": "moon-star",
+  "dias": "Medio día a pie",
+  "d": "Un pañal perdido, un condenado para la clase de anatomía, un dragón de dos toneladas y la espina que Santiago se sacó a la luz de los faroles.",
+  "p": [
+   "santo-panal",
+   "anatomia-lleida",
+   "marraco",
+   "peu-romeu"
+  ],
+  "u": "Lleida"
+ },
+ {
+  "id": "lugo-pie",
+  "t": "Lugo dentro de la muralla",
+  "ic": "shield-question-mark",
+  "dias": "Medio día a pie",
+  "d": "Un dios persa pegado a la catedral, una hostia siempre expuesta, un lobo cargado de libros y dos kilómetros de muralla con un trazado que nadie ha explicado del todo.",
+  "p": [
+   "mitreo-lugo",
+   "santisimo-lugo",
+   "froilan",
+   "muralla-lugo"
+  ],
+  "u": "Lugo"
+ },
+ {
+  "id": "ourense-pie",
+  "t": "Las tres cosas de Ourense",
+  "ic": "flame",
+  "dias": "Medio día a pie",
+  "d": "El dicho habla del Santo Cristo, el puente y las Burgas hirviendo. Añadimos una santa que llegó en carro de bueyes.",
+  "p": [
+   "burgas",
+   "santo-cristo-ourense",
+   "eufemia-ourense",
+   "ponte-ourense"
+  ],
+  "u": "Ourense"
+ },
+ {
+  "id": "huesca-pie",
+  "t": "Huesca de reyes, santos y gigantes",
+  "ic": "church",
+  "dias": "Medio día a pie",
+  "d": "De la sala de las cabezas cortadas al Cristo que sudó, y de san Lorenzo al cerro donde aparecieron los huesos del gigante.",
+  "p": [
+   "campana-huesca",
+   "cristo-milagros-huesca",
+   "lorenzo-huesca",
+   "gigantes-huesca"
+  ],
+  "u": "Huesca"
+ },
+ {
+  "id": "albacete-pie",
+  "t": "Los secretos de Albacete",
+  "ic": "key-round",
+  "dias": "Un paseo por el centro",
+  "d": "Una Virgen con un papel escondido, un cura que cavó en su propia casa, una marquesa ante el juez y una frase que quizá nadie dijo.",
+  "p": [
+   "llanos-albacete",
+   "tesoro-carrasco",
+   "mano-cortada",
+   "carnicero-albacete"
+  ],
+  "u": "Albacete"
  }
 ]
