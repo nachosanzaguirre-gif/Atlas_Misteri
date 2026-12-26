@@ -1100,5 +1100,46 @@
    "brujas-tinajas",
    "beata-villar"
   ]
+ },
+ {
+  "id": "tesoros-albacete",
+  "t": "Buscadores de tesoros de Albacete",
+  "ic": "gem",
+  "dias": "4 días",
+  "d": "Un cura estafado, un zahorí ciego y vecinos que cavaban de noche. Casi nadie encontró nada.",
+  "p": [
+   "cerro-san-jorge",
+   "tesoro-carrasco",
+   "pena-bermeja",
+   "ciego-alcaraz",
+   "celina-taibilla"
+  ]
+ },
+ {
+  "id": "encantadas-sanjuan",
+  "t": "Las encantadas de San Juan",
+  "ic": "moon-star",
+  "dias": "4 días",
+  "d": "Damas con peine de oro que esperan una buena respuesta desde hace siglos. Una ruta por el sureste.",
+  "p": [
+   "encantadas-paterna",
+   "encantadas-yeste",
+   "camareta",
+   "ordelinda",
+   "pina-tizon",
+   "encantada"
+  ]
+ },
+ {
+  "id": "huelva-hechiceras",
+  "t": "Huelva, tierra de hechiceras",
+  "ic": "flame",
+  "dias": "1 día",
+  "d": "Tres procesos de la Inquisición entre Niebla, Moguer y Huelva.",
+  "p": [
+   "coja-niebla",
+   "aquelarre-moguer",
+   "francisca-romero"
+  ]
  }
 ]

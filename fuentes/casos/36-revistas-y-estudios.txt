@@ -1,0 +1,143 @@
+# tesoro-carrasco|El cura que cavó hasta quedarse sin casa|fraudes|doc|1738|1738-1755|Albacete|Albacete|38.9956,-1.8558,z||tesoro,inquisición,timo,una-fuente|https://web.dipualba.es/wp-content/uploads/2023/06/zahora-58.pdf=Valero y Jaén, Buscadores de tesoros en la provincia de Albacete (Zahora, n.º 58)
+H: Buscaba un tesoro bajo su suelo. Le vaciaron la casa.
+C: Un alférez entregó al presbítero Pedro Carrasco una hoja de un libro árabe que hablaba de tesoros. Un supuesto moro le aseguró que uno de ellos estaba en su propia casa. Carrasco y su hermano se pusieron a cavar.
+S: No hubo tesoro: mientras cavaban, les robaron. La Inquisición le echó una reprimenda en 1738. En un segundo proceso, en 1754 y 1755, le quitaron la mitad de los bienes y lo desterraron ocho años. Tenía libros de magia, entre ellos La clavícula de Salomón.
+P: El engaño sigue vivo: primero te prometen una fortuna y después te piden que confíes.
+
+# ciego-alcaraz|El zahorí ciego de Alcaraz|fraudes|doc|1653|1653|Alcaraz|Albacete|38.6660,-2.4905,z|Alcaraz|tesoro,inquisición,zahorí,una-fuente|https://web.dipualba.es/wp-content/uploads/2023/06/zahora-58.pdf=Valero y Jaén, Buscadores de tesoros en la provincia de Albacete (Zahora, n.º 58)
+H: No veía nada, pero decía que veía el oro bajo tierra.
+C: Miguel Meseguer, un anciano ciego, aseguraba que sus varas encontraban tesoros. Vendía fórmulas y velas para desencantarlos. Señaló uno en los Pizarros de Valdeinfierno, y los vecinos estuvieron cavando una noche entera.
+S: No apareció nada. Lo detuvieron por estafador y lo condenaron a doscientos azotes y reclusión perpetua.
+P: En Alcaraz sí hubo hallazgos de verdad: en 1947 salieron 132 monedas de plata califales en la Canalejuela.
+
+# pena-bermeja|El tesoro de la viña de la viuda|tesoros|abi|1581|1581|Liétor|Albacete|38.5423,-1.9558,z|Liétor|zahorí,pleito,viña,una-fuente|https://web.dipualba.es/wp-content/uploads/2023/06/zahora-58.pdf=Valero y Jaén, Buscadores de tesoros en la provincia de Albacete (Zahora, n.º 58)
+H: Unos hombres cavaron de noche en una viña. ¿Encontraron algo?
+C: El zahorí Alonso González señaló un tesoro en Peña Bermeja, en la viña de Florentina de Belmar. Un grupo fue a cavar a escondidas. Pronto corrió el rumor de que se habían llevado más de treinta mil ducados.
+S: La viuda los denunció en 1581. Ellos juraron que no habían encontrado nada y que el zahorí se había burlado de ellos. Hubo una multa por estropear una parra y el pleito llegó a la Chancillería de Granada. El expediente está incompleto y no se sabe cómo acabó.
+P: Liétor tiene otra ficha en el atlas: la de sus momias.
+
+# cerro-san-jorge|La palabra que desmayó a José Ibáñez|tesoros|exp|1776|1776|Madrigueras|Albacete|39.2371,-1.8001,z|Madrigueras|tesoro,moro,inquisición,una-fuente|https://web.dipualba.es/wp-content/uploads/2023/06/zahora-58.pdf=Valero y Jaén, Buscadores de tesoros en la provincia de Albacete (Zahora, n.º 58)
+H: Dijo la palabra mágica y cayó redondo.
+C: José Ibáñez contó que un joven moro le había revelado un tesoro encantado bajo el cerro de San Jorge. Para sacarlo tenía que decir una palabra. La dijo y se desmayó. Los vecinos fueron a cavar.
+S: No encontraron nada. La Inquisición lo investigó y concluyó que era «una persona enferma y medio tonta», así que lo dejó en una regañina. Padecía una lesión de corazón.
+P: Abundan los cuentos en los que un moro lejano revela dónde está el tesoro. En el mismo pueblo hay otro, el del Cabezo de los Hilos.
+
+# camareta|La cueva donde escribieron durante siglos|arqueologia|doc|900|Inscripciones árabes de los siglos IX al XV|Hellín|Albacete|38.3621,-1.6389,e||cueva,inscripciones,encantada,ermitaño|https://revistas.um.es/ayc/article/download/395481/271131=Las inscripciones árabes de la cueva de la Camareta (Antigüedad y Cristianismo, 1993);https://revistas.um.es/rmu/article/download/240851/183141/841671=Juan Francisco Jordán, Las encantadas de Murcia (Revista Murciana de Antropología, 2015)
+H: Pregunta a los que pasan qué prefieren, el peine o a ella. Siempre fallan.
+C: En la madrugada de San Juan, una dama encantada se peina con un peine de oro junto a la cueva de la Camareta. A quien pasa le pregunta qué es más hermoso, ella o el peine. Todos eligen el peine y ella sigue encantada. La gente llamaba también a la cueva «cementerio de moros».
+S: Es una cueva excavada en la roca con las paredes llenas de letreros. Los árabes se fechan entre los siglos IX y XV. La mayoría son oraciones o nombres de personas que «entraron en esta cámara». Uno se ha leído como «Yusuf el ermitaño» y otro podría ser una súplica por un parto difícil. No se han encontrado tumbas.
+P: Está cerca de Agramón. No toques las paredes: las letras están arañadas con un punzón.
+
+# encantadas-paterna|Las cuatro encantadas de Paterna|leyendas|ley|1900|Tradición oral|Paterna del Madera|Albacete|38.5972,-2.3458,z|Paterna del Madera|encantada,san juan,peine,río|https://revistas.um.es/rmu/article/download/240851/183141/841671=Juan Francisco Jordán, Las encantadas de Murcia (Revista Murciana de Antropología, 2015)
+H: Un pueblo pequeño y cuatro encantadas.
+C: Una canta, y los hombres que la siguen desaparecen. Otra se aparece como lavandera. La tercera pasea un perrito las noches de luna llena. La cuarta se peina en el castillo con un peine de plata.
+S: Las recoge el investigador Juan Francisco Jordán Montés, que ha estudiado estos relatos en Murcia y Albacete. Los relaciona con el agua y con la noche de San Juan. La cueva de la Encantada de Paterna figura también en otros repertorios de la leyenda.
+P: ¿Con cuál te arriesgarías a hablar?
+
+# encantadas-yeste|El peine o yo|leyendas|ley|1900|Tradición oral|Yeste|Albacete|38.4033,-2.4356,m|Yeste|encantada,peine,san juan,una-fuente|https://revistas.um.es/rmu/article/download/240851/183141/841671=Juan Francisco Jordán, Las encantadas de Murcia (Revista Murciana de Antropología, 2015)
+H: Una pregunta y cien años de castigo para quien la hace.
+C: En Tus y en el Llano de la Torre, las encantadas preguntan a los jóvenes qué prefieren: el peine o a ellas. Si eligen el peine, ellas quedan presas otros cien años.
+S: Es uno de los cuentos de encantadas más repetidos del sureste, con versiones en Hellín o Puerto Lumbreras. Lo recoge Juan Francisco Jordán Montés en un estudio de 2015.
+P: Si te lo preguntan, ya sabes la respuesta.
+
+# celina-taibilla|Celina y el castillo de Taibilla|leyendas|ley|1200|Leyenda situada en la Edad Media|Nerpio|Albacete|38.1399,-2.3744,e|Castillo de Taibilla|castillo,encantada,tesoro|https://revistas.um.es/rmu/article/download/240851/183141/841671=Juan Francisco Jordán, Las encantadas de Murcia (Revista Murciana de Antropología, 2015);https://web.dipualba.es/wp-content/uploads/2023/06/zahora-58.pdf=Valero y Jaén, Buscadores de tesoros en la provincia de Albacete (Zahora, n.º 58)
+H: Una hija de molineros, un conde y un castillo en un barranco.
+C: Un conde pretendía a Celina, hija de unos molineros. Taybali mató al conde, y ella murió asesinada. Desde entonces vive encantada en el castillo. También se dice que allí hay un tesoro.
+S: El castillo es real y aparece en textos del siglo XII como Tayviella. En los años cincuenta se cavó en busca del tesoro, con la Guardia Civil vigilando los trabajos. En otro lugar de Nerpio, las Cañadas, sí aparecieron 67 monedas romanas de plata en 1941.
+P: En Nerpio hay además pinturas prehistóricas: varias decenas de abrigos.
+
+# ordelinda|La doncella que solo sale una noche al año|leyendas|ley|1915|Publicada en 1915|Moratalla|Murcia|38.1864,-1.8906,m|Leyenda de la Encantada|encantada,collar,perlas,san juan|https://moratallanoticias.com/cultura/2021-04-la-doncella-de-moratalla-o-el-penon-de-la-encantada/=José Jesús Sánchez, La doncella de Moratalla (2021);https://revistas.um.es/rmu/article/download/240851/183141/841671=Juan Francisco Jordán, Las encantadas de Murcia (Revista Murciana de Antropología, 2015)
+H: Un collar de perlas, un guardián muerto y un hombre sin una sola herida.
+C: Ordelinda juró casarse con Sigiberto y se casó con otro. Murió la misma noche de bodas, un amanecer de San Juan, y su espíritu quedó encerrado en un peñasco del camino de Benámor. Siglos después, doña Castellana Fajardo le pidió a Pedro López que le trajera el collar de la encantada. A la mañana siguiente lo encontraron muerto.
+S: La publicó Alfredo Rubio en Cosas de Moratalla, en 1915. El cronista de la villa, José Jesús Sánchez, lamenta que no haya ningún cartel en el lugar. Los nombres cambian según la versión, y las fechas, el año 600 para la boda o 1400 para el caballero, son del relato.
+P: La encantada sale solo la noche de San Juan.
+
+# princesa-rusa|La princesa rusa del Mar Menor|casas|ley|1878|Finales del siglo XIX|San Javier|Murcia|37.6960,-0.7704,e|Isla Mayor (Murcia)|isla,barón,fantasma,duelo|https://www.rcmagazine.es/la-isla-mayor-del-mar-menor-y-el-baron-de-benifayo/=La isla Mayor y el barón de Benifayó (RC Magazine);https://cartagenaantigua.wordpress.com/2013/07/06/la-isla-mayor-o-del-baron/=La isla Mayor o del Barón (Cartagena Antigua, 2013);https://murciaplaza.com/murciaplaza/murcia/el-fantasma-de-la-rusa-de-la-isla-del-baron-se-aparece-en-un-mural-de-goyo-203-en-san-pedro-del-pinatar=El fantasma de la Rusa (Murcia Plaza, 2026);https://revistas.um.es/rmu/article/download/240851/183141/841671=Juan Francisco Jordán, Las encantadas de Murcia (Revista Murciana de Antropología, 2015)
+H: Del barón se sabe hasta el día en que nació. De la princesa, ni el nombre.
+C: El barón de Benifayó se casó con una princesa rusa arruinada y se la llevó a su isla. Ella no lo quería y él la mató. Los pescadores la ven desnuda sobre el agua.
+S: El barón existió: Julio Falcó d'Adda (1834-1899). Mató a Diego de Castañeda en un duelo por defender a la reina María Victoria, y cumplió condena en la isla, que era una prisión militar. Quedó libre en 1878, compró la isla y levantó allí un palacete. No hay pruebas de la princesa. Su casa de San Pedro del Pinatar se llama «Casa de la Rusa» porque una rusa vivió allí unos años.
+P: La isla es privada. La casa de San Pedro del Pinatar es hoy un museo.
+
+# pina-tizon|El beso de la Piñá del Tizón|leyendas|ley|1900|Tradición oral|Murcia|Murcia|37.9382,-1.1674,z||encantada,tesoro,beso,una-fuente|http://cangilon.regmurcia.com/revista/N24/N24-02.pdf=José Emilio Iniesta, sobre hadas y encantadas (Cangilón, n.º 24)
+H: Le dio un beso a una vieja y lo tuvo todo. Hasta que abrió la boca.
+C: Pepurro encontró en El Palmar una fuente que no conocía y a una anciana que le pidió un beso. Se lo dio y ella se convirtió en una mora joven. Le propuso desenterrar un tesoro e irse juntos a un palacio en Marruecos. «¡Jesús, María y José!», exclamó él. Desaparecieron la mora, el tesoro y la fuente.
+S: La recogió Pedro Díaz Cassou, gran recopilador de tradiciones murcianas, y la comenta José Emilio Iniesta. Es un cuento popular con un final muy repetido: nombrar a Dios rompe el encantamiento.
+P: El relato se sitúa cerca del castillo de la Asomada.
+
+# francisca-romero|Francisca Romero, la última hechicera de Huelva|brujeria|doc|1808|Principios del siglo XIX|Huelva|Huelva|37.2570,-6.9500,z||inquisición,curandera,aracena|https://www.huelvahoy.com/cultura/la-ultima-bruja-de-huelva/20150816234727170041.html=La última bruja de Huelva (Huelva Hoy, 2015);https://huelvabuenasnoticias.com/2018/04/06/jose-luis-gozalvez-escobar-la-inquisicion-en-huelva-judeoconversos-libertarios-y-hechiceras/=José Luis Gozálvez, La Inquisición en Huelva (Huelva Buenas Noticias, 2018);https://www.diariodehuelva.es/area-metropolitana/una-tesis-revela-la-existencia-brujas-huelva-los-siglos-xviii-xix/20180108203740166424.html=La tesis de Rocío Alamillos sobre hechicería (Diario de Huelva, 2018)
+H: Napoleón invadía España y la Inquisición seguía a lo suyo.
+C: Venía gente de muy lejos para que Francisca les quitara el mal de ojo. Daba masajes en la espalda, hacía encantamientos y vendía unos polvos que servían para enamorar.
+S: La Inquisición de Sevilla la procesó por superstición y hechicería. Una clienta contó que los polvos eran sal y romero. Las fuentes no coinciden en las fechas: unas llevan el caso de 1804 a 1807, otras de 1808 a 1814, y otra dice que se reabrió en 1818. No he encontrado la sentencia.
+P: La Inquisición no desapareció del todo hasta 1834.
+
+# coja-niebla|La Coja que se hacía invisible|brujeria|doc|1750|Hacia 1750|Niebla|Huelva|37.3614,-6.6779,z|Niebla (España)|inquisición,curandera,mal de ojo|https://www.diariodehuelva.es/area-metropolitana/una-tesis-revela-la-existencia-brujas-huelva-los-siglos-xviii-xix/20180108203740166424.html=La tesis de Rocío Alamillos sobre hechicería (Diario de Huelva, 2018);https://huelvabuenasnoticias.com/2018/04/06/jose-luis-gozalvez-escobar-la-inquisicion-en-huelva-judeoconversos-libertarios-y-hechiceras/=José Luis Gozálvez, La Inquisición en Huelva (Huelva Buenas Noticias, 2018)
+H: Curaba el mal de ojo y, según decían, desaparecía cuando quería.
+C: María Ramírez, a la que llamaban la Coja, quitaba el mal de ojo en Niebla. Sus vecinos contaban que sabía volverse invisible.
+S: La Inquisición le abrió proceso a mediados del siglo XVIII por superstición. El caso aparece en la tesis de Rocío Alamillos sobre la hechicería andaluza. El historiador José Luis Gozálvez opina que salió peor parada que Francisca Romero, la otra hechicera célebre de la provincia.
+P: Niebla conserva su muralla casi entera. Era un mal sitio para esconderse sin saber hacerse invisible.
+
+# aquelarre-moguer|El aquelarre de Moguer|brujeria|doc|1740|Hacia 1740|Moguer|Huelva|37.2747,-6.8386,z|Moguer|inquisición,aquelarre,mujeres,una-fuente|https://www.diariodehuelva.es/area-metropolitana/una-tesis-revela-la-existencia-brujas-huelva-los-siglos-xviii-xix/20180108203740166424.html=La tesis de Rocío Alamillos sobre hechicería (Diario de Huelva, 2018)
+H: Al menos cinco mujeres y una cabecilla llamada Isabel.
+C: En Moguer se decía que al menos cinco mujeres se juntaban para hacer brujerías.
+S: El grupo aparece en la tesis de Rocío Alamillos sobre hechicería en la Andalucía del siglo XVIII, según el resumen que publicó Diario de Huelva. Que las acusaran no demuestra que hicieran lo que se les atribuía. En la misma comarca hubo procesos en Niebla y en Villarrasa.
+P: Es el pueblo donde nació Juan Ramón Jiménez.
+
+# cobijada-vejer|La mujer de un solo ojo|simbolos|exp|1936|Prohibida en 1936|Vejer de la Frontera|Cádiz|36.2522,-5.9633,z|Cobijada|manto,traje,mujer,anonimato|https://www.cultura.gob.es/dam/jcr:d822b4fc-a1c7-4358-be92-26f43513895c/cobijadas-ireneseco.pdf=Irene Seco, Las cobijadas de Vejer en el Museo del Traje (PDF)
+H: Iban tapadas de negro de la cabeza a los pies. Solo asomaba un ojo.
+C: El traje de las cobijadas de Vejer sería un resto del velo de las moriscas, conservado durante siglos.
+S: La conservadora Irene Seco recuerda que el manto y la saya se llevaban en toda la península, sobre todo en el siglo XVII, y que el parentesco musulmán está hoy en duda. Hubo muchas normas contra las prendas que escondían la identidad. La última, en 1936, acabó con su uso diario. Después de la guerra, muchos trajes se deshicieron para aprovechar la tela.
+P: Desde 1976, Vejer elige cada año a su Cobijada Mayor.
+
+# carteia|Carteia, la Tartessos de los griegos|arqueologia|exp|-350|Fundada hacia el siglo IV a. C.|San Roque|Cádiz|36.1840,-5.4110,m|Carteia|tartessos,hércules,schulten,bahía|https://institutoecg.es/wp-content/uploads/2020/12/01-carteia_tartessos.pdf=Salvador Bravo, Carteia, Tartessos a graecis dicta (Almoraima, 2020)
+H: Varios autores antiguos dijeron que Tartessos era esta ciudad. ¿Y si se equivocaban?
+C: Junto a la bahía de Algeciras estaría la capital perdida de Tartessos, fundada por el mismísimo Hércules.
+S: Estrabón, Mela y Plinio recogieron la idea, pero como algo que decían otros. Salvador Bravo cree que era una tradición griega que se fue copiando. Una fundación norteamericana excavó aquí entre 1965 y 1967 con la esperanza de confirmarla. En 1968 quedó descartada: Carteia es de mediados del siglo IV a. C., demasiado reciente. Cerca, en el Cerro del Prado, hubo un asentamiento más antiguo.
+P: Schulten también buscó Tartessos en Doñana. Esa historia tiene su ficha.
+
+# trona-serpe|La serpiente que murió por comerse un ovillo|criaturas|ley|1900|Leyenda sobre un castro de la Edad del Hierro|Ponteareas|Pontevedra|42.2138,-8.4894,e|Castro de Troña|serpiente,castro,petroglifo,galicia|https://galiciaencantada.com/lenda.asp?cat=7&id=32=O castro de Troña (Galicia Encantada), en gallego
+H: La leyenda habla de una serpiente. En 1927 la encontraron grabada en la roca.
+C: Una serpiente enorme vivía en el castro de Troña y cada día se comía un animal de los vecinos. Para matarla le echaron un ovillo de lana atado a una cuerda. Cuando lo mordió, tiraron de ella y la remataron a golpes. Está enterrada junto a la capilla, bajo una cruz.
+S: En las excavaciones de 1927 a 1930, dirigidas por Luis Pericot y Florentino López Cuevillas, apareció un petroglifo con forma de serpiente. No se sabe si la leyenda nació de aquella piedra o si la coincidencia es casual.
+P: La piedra grabada se conoce como Pedra da Serpe.
+
+# becho-cerdedo|El dragón de los siete candados|criaturas|ley|1900|Tradición oral|Cerdedo-Cotobade|Pontevedra|42.5336,-8.3898,z||dragón,san miguel,san juan,una-fuente|https://galiciaencantada.com/lenda.asp?cat=20&id=2528=Os dragóns da Terra do Medio (Galicia Encantada), en gallego
+H: Hay siete llaves escondidas en siete lugares. Mejor no juntarlas.
+C: En el monte del Sangal vive el Becho, un dragón que dormía casi todo el año y al despertar pedía una moza o un ternero. San Juan lo encerró en su cueva y le dejó una grieta para respirar. En la capilla de Arén, san Miguel encerró a otro, de siete cabezas, con siete candados.
+S: Lo cuenta en Galicia Encantada un autor de la zona, que dice basarse en la tradición oral de Cerdedo pero no nombra a sus informantes. La lista de los siete escondites procede de un libro suyo de 2005. En Arén hay un relieve sobre la historia.
+P: El dragón avisó: «El mundo volverá a saber de mí».
+
+# lagoa-traba|La villa bajo la laguna de Traba|leyendas|ley|1900|Leyenda sin fecha|Laxe|A Coruña|43.1944,-9.0386,m||laguna,ciudad hundida,campanas,santiago|https://historiadegalicia.gal/2020/03/a-lenda-da-lagoa-de-traba-e-das-cidades-asolagadas-de-galicia/=A lenda da lagoa de Traba (Historia de Galicia, 2020), en gallego;https://galiciaencantada.com/lenda.asp?cat=25&id=2758=As lendas da Torre da Moa (Galicia Encantada), en gallego
+H: No mires atrás, le dijo el mendigo. Detrás se estaba hundiendo un pueblo.
+C: Santiago llegó disfrazado de mendigo a una villa rica, Valverde, y nadie quiso acogerlo. Solo una anciana pobre le dejó su cama. A la mañana siguiente la llevó hacia el pico de la Moa, y a su espalda el agua cubrió el pueblo. Cuando hay tormenta se oyen las campanas.
+S: Es una de las muchas villas hundidas del folclore gallego: hay otras en Cospeito, en Duio o en Baldaio. Quienes la han estudiado la leen como una lección de caridad. En otras versiones el visitante es Carlomagno, o las que castigan al pueblo son tres vírgenes.
+P: La Moa es uno de los picos de los Penedos de Traba, un monte de rocas con formas extrañas.
+
+# guzman-bueno|El cuchillo que cayó desde la muralla|historia|doc|1294|1294|Tarifa|Cádiz|36.0110,-5.6030,m|Guzmán el Bueno|castillo,asedio,hijo,sancho iv|https://dialnet.unirioja.es/descarga/libro/497465.pdf=Wenceslao Segura, Guzmán el Bueno y la defensa de Tarifa (2009)
+H: Tenían a su hijo. Él les tiró el cuchillo.
+C: El infante don Juan sitiaba Tarifa y tenía preso a un hijo de Alonso Pérez de Guzmán. Si no entregaba la plaza, lo mataría. Guzmán arrojó su propio cuchillo desde la muralla para que lo hicieran con él.
+S: Parece una escena inventada, y durante un tiempo se dudó de ella. Pero la cuentan la crónica de Sancho IV y un privilegio real de 1297: «él mismo lanzó su cuchillo a los moros con que matasen a su hijo». El investigador Wenceslao Segura la da por cierta. Los detalles más novelescos son de Pedro Barrantes Maldonado, del siglo XVI.
+P: El castillo de Tarifa lleva hoy su nombre.
+
+# cristo-limpias|El Cristo que movía los ojos|fe|fe|1919|30 de marzo de 1919|Limpias|Cantabria|43.3700,-3.4180,m|Cristo de Limpias|crucifijo,visiones,peregrinos|https://muse.jhu.edu/book/34235=William A. Christian, Moving Crucifixes in Modern Spain (Princeton), en inglés;https://www.espaciomisterio.com/creencias/el-enigma-del-cristo-de-limpias_32194=El enigma del Cristo de Limpias (Espacio Misterio)
+H: Unos veían que los miraba. Otros, a su lado, no veían nada.
+C: Durante una misión, varios fieles aseguraron que el crucifijo de la iglesia movía los ojos y sudaba. Se repitió durante meses. Llegaron peregrinos en masa, y Alfonso XIII lo visitó en julio.
+S: Las visiones colectivas están documentadas, y el historiador William Christian les dedicó un libro. Una comisión revisó la talla para descartar un mecanismo oculto. Las cifras de entre 80.000 y 100.000 peregrinos en seis meses circulan en la prensa de misterio y conviene tomarlas con cautela. Una de las explicaciones propuestas es la sugestión colectiva.
+P: La talla es del siglo XVIII y sigue en el altar.
+
+# ezkioga|Las visiones de Ezkioga|fe|exp|1931|Desde el 30 de junio de 1931|Ezkio-Itsaso|Guipúzcoa|43.0840,-2.2600,m|Ezquioga|virgen,videntes,república,peregrinos|https://www.euskonews.eus/0648zbk/I.pdf=Ezkioga y la Iglesia (Euskonews);https://publishing.cdlib.org/ucpressebooks/public/book/visionaries-the-spanish-republic-and-the-reign-of-christ.html=William A. Christian, Visionaries (University of California Press), en inglés
+H: Dos hermanos vieron a la Virgen. En pocos meses, los videntes eran cientos.
+C: El 30 de junio de 1931, Antonia y Andrés Bereciartúa dijeron haber visto a la Virgen en una ladera. Llegaron multitudes y nuevos videntes. En octubre, Ramona Olazábal enseñó unas heridas en las manos y dijo que se las había hecho la Virgen.
+S: La diócesis de Vitoria investigó y atribuyó las heridas a un instrumento cortante, como una hoja de afeitar. El obispo Mateo Múgica condenó las apariciones en 1933 y el Santo Oficio lo respaldó en 1934. Se habla de 70.000 personas en un solo día y de unos 250 videntes. La Segunda República acababa de empezar y las visiones se discutieron también en las Cortes.
+P: El historiador William Christian contó esta historia en un libro.
+
+# garduna|La Garduña, la mafia que nadie vio|fraudes|fra|1845|Difundida en 1845|Sevilla|Sevilla|37.3891,-5.9845,z|La Garduña|sociedad secreta,inquisición,novela,crimen|https://www.libertaddigital.com/cultura/historia/2017-11-21/pedro-de-tena-razones-para-apoyar-que-la-garduna-de-espana-es-una-ficcion-83234/=Pedro de Tena, Razones para pensar que la Garduña es una ficción (2017);https://en.wikipedia.org/wiki/Gardu%C3%B1a=Garduña (Wikipedia), en inglés
+H: Cuatro siglos de crímenes y ni un solo documento.
+C: Una sociedad secreta nacida en el siglo XV robaba y mataba por encargo de la Inquisición. Tenía ritos, jefes y contraseñas. Cayó en Sevilla en 1821, cuando ahorcaron a su último gran maestre, Francisco Cortina.
+S: Todo sale de Misterios de la Inquisición, un libro novelado que firmaron V. de Féréal y Manuel de Cuendias. Julio Caro Baroja llamó falsos a los papeles de la Garduña. Ni la prensa, ni el Congreso, ni los historiadores de Sevilla mencionaron aquel proceso. La banda se parece mucho a la de Monipodio que inventó Cervantes.
+P: Todavía hay quien dice que de ella nacieron las mafias italianas. Tampoco hay pruebas.
+
+# manara|Miguel Mañara, que nunca fue don Juan|leyendas|exp|1679|1627-1679|Sevilla|Sevilla|37.3833,-5.9953,m|Miguel Mañara|don juan,entierro,caridad,calle del ataúd|https://institucional.us.es/revistas/rasbl/29/art_11.pdf=Olivier Piveteau, Del Mañara histórico al Mañara literario (Academia Sevillana de Buenas Letras)
+H: Se cruzó con un entierro y preguntó quién era el muerto. Era él.
+C: Mañara fue el don Juan de Sevilla, un seductor sin escrúpulos. Una noche vio pasar su propio entierro, se asustó y dedicó el resto de su vida a los pobres.
+S: El burlador de Sevilla se estrenó antes de que él naciera. Según el estudioso Olivier Piveteau, la mezcla de los dos empieza con un cuento de Prosper Mérimée en 1834, y de sus locuras de juventud no hay pruebas sólidas. Su primer biógrafo sí cuenta que una noche lo golpearon y oyó una voz que pedía un ataúd. El encuentro con su entierro aparece en testimonios del siglo XVIII.
+P: Pidió este epitafio: «Aquí yace el peor hombre que fue en el mundo». Está en el Hospital de la Caridad.
