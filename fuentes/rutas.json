@@ -1673,12 +1673,13 @@
   "t": "Palencia, reyes y prodigios de ciudad",
   "ic": "scroll-text",
   "dias": "Medio día",
-  "d": "Un jabalí en una cripta, un Cristo inquietante, una teja que mató a un rey y un caballo que hizo un santo.",
+  "d": "Un jabalí en una cripta, un Cristo inquietante, una teja que mató a un rey y un caballo que hizo un santo. El Cristo del Otero queda en un cerro a las afueras.",
   "p": [
    "antolin",
    "teja-enrique",
    "caballo-san-telmo",
-   "cristo-claras"
+   "cristo-claras",
+   "cristo-otero"
   ],
   "u": "Palencia"
  },
