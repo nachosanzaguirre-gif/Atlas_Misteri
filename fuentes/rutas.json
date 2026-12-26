@@ -1351,6 +1351,7 @@
   "p": [
    "maese-perez",
    "cabeza-pedro",
+   "duro-sevillano",
    "nodo-sevilla",
    "cachorro"
   ],
@@ -1734,6 +1735,26 @@
   "u": "Madrid"
  },
  {
+  "id": "madrid-austrias",
+  "t": "Madrid, de hechizos y crímenes de corte",
+  "ic": "flame",
+  "dias": "Un paseo por el centro",
+  "d": "Monjas endemoniadas, sangre que se licúa, un rey hechizado, un pintor sin tumba, un secretario asesinado y el bandido más famoso de la ciudad.",
+  "p": [
+   "san-placido",
+   "pantaleon",
+   "carlos-ii",
+   "tumba-velazquez",
+   "mateo-morral",
+   "escobedo",
+   "villena",
+   "esquilache",
+   "galeote",
+   "luis-candelas"
+  ],
+  "u": "Madrid"
+ },
+ {
   "id": "bilbao-ria",
   "t": "Bilbao: sal, vino y bombas",
   "ic": "flame",
@@ -1911,7 +1932,8 @@
    "cristo-laguna",
    "lercaro",
    "siervita",
-   "amaro-pargo"
+   "amaro-pargo",
+   "evangelista-sudor"
   ],
   "u": "La Laguna"
  },
@@ -1925,6 +1947,7 @@
    "ciudadela-nieve",
    "loyola-pamplona",
    "san-fermin",
+   "pozo-cernin",
    "robo-catedral-pamplona"
   ],
   "u": "Pamplona"
@@ -1939,7 +1962,8 @@
    "eulalia-merida",
    "obispo-paulo",
    "ataecina-merida",
-   "siete-sillas"
+   "siete-sillas",
+   "mosaico-cosmologico"
   ],
   "u": "Mérida"
  },
@@ -1969,7 +1993,8 @@
    "canon-tigre",
    "cruz-tenerife",
    "momias-guanches",
-   "templo-masonico-tenerife"
+   "templo-masonico-tenerife",
+   "gonsalvus"
   ],
   "u": "Santa Cruz de Tenerife"
  },
@@ -2026,6 +2051,7 @@
   "d": "Una bandera robada, dos desconocidos que apagan un incendio, una torre con mala fama y la niña que acabó dando nombre a una ciudad de Sudáfrica.",
   "p": [
    "espantaperros",
+   "ibn-marwan",
    "polvorin-1685",
    "caldera-portugues",
    "juana-leon"
@@ -2040,6 +2066,7 @@
   "d": "Un pañal perdido, un condenado para la clase de anatomía, un dragón de dos toneladas y la espina que Santiago se sacó a la luz de los faroles.",
   "p": [
    "santo-panal",
+   "campanas-lleida",
    "anatomia-lleida",
    "marraco",
    "peu-romeu"
@@ -2055,6 +2082,7 @@
   "p": [
    "mitreo-lugo",
    "santisimo-lugo",
+   "ollos-grandes",
    "froilan",
    "muralla-lugo"
   ],
@@ -2082,6 +2110,7 @@
   "d": "De la sala de las cabezas cortadas al Cristo que sudó, y de san Lorenzo al cerro donde aparecieron los huesos del gigante.",
   "p": [
    "campana-huesca",
+   "sertorio-cierva",
    "cristo-milagros-huesca",
    "lorenzo-huesca",
    "gigantes-huesca"
@@ -2101,5 +2130,34 @@
    "carnicero-albacete"
   ],
   "u": "Albacete"
+ },
+ {
+  "id": "ubeda-pie",
+  "t": "Úbeda bajo tierra y entre leones",
+  "ic": "key-round",
+  "dias": "Un paseo por el casco antiguo",
+  "d": "Una sinagoga dudosa bajo las casas, doce leones, el cuerpo robado de un santo, una mujer emparedada y un capitán que se perdió.",
+  "p": [
+   "emparedada-ubeda",
+   "sinagoga-agua",
+   "leones-ubeda",
+   "cuerpo-juan-cruz",
+   "cerros-ubeda"
+  ],
+  "u": "Úbeda"
+ },
+ {
+  "id": "castellon-bici",
+  "t": "Castellón, del campanario a la Magdalena",
+  "ic": "mountain",
+  "dias": "Mejor en bici o en coche",
+  "d": "Una celda sin preso conocido, un gigante hijo de dos montañas, una Virgen de seis centímetros y el cerro donde empezó la ciudad.",
+  "p": [
+   "fadri-castellon",
+   "tombatossals",
+   "lledo-castellon",
+   "gaiata-castellon"
+  ],
+  "u": "Castellón"
  }
 ]
