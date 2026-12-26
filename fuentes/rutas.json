@@ -1234,5 +1234,32 @@
    "acueducto-diablo",
    "casa-diablo-palmitos"
   ]
+ },
+ {
+  "id": "becquer-soria",
+  "t": "Bécquer en Soria",
+  "ic": "scroll-text",
+  "dias": "2 días",
+  "d": "Una dama de luz, una mano con anillo, una corza que se ríe y un monte lleno de ánimas.",
+  "p": [
+   "monte-animas",
+   "rayo-luna",
+   "promesa-gomara",
+   "corza-blanca"
+  ]
+ },
+ {
+  "id": "rias-pontevedra",
+  "t": "Pontevedra, piratas y prodigios",
+  "ic": "compass",
+  "dias": "2 días",
+  "d": "Un pirata ahorcado, un loro con capilla ardiente, una moura engañada y un monje que perdió tres siglos.",
+  "p": [
+   "loro-ravachol",
+   "benito-soto",
+   "moura-gafos",
+   "ero-armenteira",
+   "lanzada"
+  ]
  }
 ]
