@@ -1141,5 +1141,44 @@
    "aquelarre-moguer",
    "francisca-romero"
   ]
+ },
+ {
+  "id": "submarinos",
+  "t": "Submarinos con mala suerte",
+  "ic": "compass",
+  "dias": "6 días",
+  "d": "De los inventores que se arruinaron a las tripulaciones que no volvieron, de Barcelona a Asturias.",
+  "p": [
+   "ictineo",
+   "c4-submarino",
+   "cosme-garcia",
+   "submarino-b5",
+   "submarino-c3",
+   "submarino-c5"
+  ]
+ },
+ {
+  "id": "procesados-ilustres",
+  "t": "Procesados por la Inquisición",
+  "ic": "scroll-text",
+  "dias": "3 días",
+  "d": "Una soñadora, un cirujano y un político ilustrado ante el mismo tribunal.",
+  "p": [
+   "lucrecia",
+   "eleno-cespedes",
+   "olavide"
+  ]
+ },
+ {
+  "id": "virgenes-negras",
+  "t": "Vírgenes halladas y reliquias viajeras",
+  "ic": "church",
+  "dias": "4 días",
+  "d": "Tres santuarios nacidos de un hallazgo o de una huida por mar.",
+  "p": [
+   "guadalupe",
+   "moreneta",
+   "sant-pere-rodes"
+  ]
  }
 ]
