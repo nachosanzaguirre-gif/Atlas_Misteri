@@ -59,6 +59,50 @@
           "limite": "No afirmarlo como hecho; mantener la distinción entre observación, interpretación y evidencia material."
         }
       ]
+    },
+    {
+      "id": "ummo",
+      "caso": "Ummo, las cartas del espacio",
+      "nota": "La revisión distingue la existencia histórica de las cartas, la confesión de autoría y las interpretaciones sobre la autoría colectiva o las motivaciones. La confesión de Jordán Peña es un documento relevante, pero no resuelve por sí sola todas las preguntas sobre colaboradores y alcance del fraude.",
+      "afirmaciones": [
+        {
+          "id": "ummo-a1",
+          "texto": "Desde mediados de los años sesenta circularon en España cartas y documentos atribuidos a supuestos comunicantes del planeta Ummo.",
+          "tipo": "hecho_documentado",
+          "estado": "documentacion_historica_catalogada",
+          "base": "El catálogo documental UMMOCAT reúne registros de cartas, fechas, destinatarios y procedencia; el dossier histórico de Cuadernos de Ufología reconstruye la circulación de los informes.",
+          "fuentes": [
+            "https://ignaciodarnaude.es/wp-content/uploads/2022/05/UmmoCat-22R-3.240-5.178P-1.301-1.412.pdf",
+            "https://www.ovniteca.net/bibliografia/terremoto-en-ummo-los-hilos-del-montaje"
+          ],
+          "limite": "La existencia y circulación de documentos no acredita que procedieran de una civilización extraterrestre ni que su contenido fuese auténtico."
+        },
+        {
+          "id": "ummo-a2",
+          "texto": "José Luis Jordán Peña reconoció públicamente en 1993 haber creado el engaño de Ummo y asumió la autoría de los informes.",
+          "tipo": "testimonio_y_documentacion",
+          "estado": "confesion_publicada_y_documentada",
+          "base": "La confesión apareció en la revista escéptica La Alternativa Racional en 1993; se conservan y reproducen cartas dirigidas a Rafael Farriols en abril de ese año. El diario El País recoge además la confesión posterior a Manuel Carballal.",
+          "fuentes": [
+            "https://ummo-ciencias.org/historia.html",
+            "https://www.ummo-sciences.org/fr/pdf/E50.pdf",
+            "https://elpais.com/elpais/2019/08/29/icon/1567087063_903049.html"
+          ],
+          "limite": "La confesión acredita lo que Jordán Peña declaró y la existencia de documentos publicados; no demuestra por sí sola que actuara sin colaboradores ni aclara completamente todas las motivaciones."
+        },
+        {
+          "id": "ummo-a3",
+          "texto": "Las fotografías de supuestos objetos de Ummo tomadas en San José de Valderas fueron denunciadas como montajes y posteriormente recreadas mediante una maqueta para mostrar cómo podían producirse.",
+          "tipo": "hecho_documentado",
+          "estado": "fraude_fotografico_sustentado_por_investigacion_publicada",
+          "base": "La reconstrucción periodística de El País recoge la recreación realizada por Manuel Carballal en 1997 con una maqueta y una caña de pescar, y la confesión atribuida a Jordán Peña.",
+          "fuentes": [
+            "https://elpais.com/elpais/2019/08/29/icon/1567087063_903049.html",
+            "https://www.ovniteca.net/bibliografia/terremoto-en-ummo-los-hilos-del-montaje"
+          ],
+          "limite": "La reconstrucción cuestiona la autenticidad de las fotografías conocidas; no debe extenderse sin prueba a cada documento o a cada persona que participó en la difusión del caso."
+        }
+      ]
     }
   ]
 }

@@ -66,3 +66,10 @@ Las rutas están en `fuentes/rutas.json` (las que llevan `"u"` son de una ciudad
 - Imágenes: Wikimedia Commons. Autor y licencia de cada una, en su ficha y en `fuentes/imagenes.json`. Las miniaturas de `app/fotos/` son versiones reducidas de esas imágenes y conservan su licencia.
 - Mapas: Instituto Geográfico Nacional (CC BY 4.0) y OpenStreetMap (ODbL). Contornos provinciales: [es-atlas](https://github.com/martgnz/es-atlas), con datos del IGN.
 - [Leaflet](https://leafletjs.com), [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster), iconos [Lucide](https://lucide.dev), tipografías Barlow y JetBrains Mono (OFL).
+
+
+### Segunda tanda de revisión individual
+
+Se incorporan tres nuevas revisiones por afirmaciones en `fuentes/revision_documental.json` (registro editorial maestro) y `data/revision_documental.json` (copia servida por la aplicación):
+- Ummo, las cartas del espacio — 3 afirmaciones.
+- Los estados reflejan el alcance de las fuentes consultadas; las revisiones no modifican automáticamente los datos del inventario.
