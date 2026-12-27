@@ -59,24 +59,49 @@ export function limpiarFiltros() {
 
 /* ---- Cuaderno (solo en este dispositivo) ---- */
 const CLAVE = "atlas-misterio";
-const VACIO = { fav: {}, leido: {}, visto: {}, nota: {}, voto: {}, puntos: {}, fondo: "auto", tema: "claro" };
+const VACIO =  { fav: {}, leido: {}, visto: {}, nota: {}, voto: {}, puntos: {}, fondo: "auto", tema: "claro" };
+const MAPAS = ["fav", "leido", "visto", "nota", "voto", "puntos"];
+const esObjeto = (v) => !!v && typeof v === "object" && !Array.isArray(v);
 const validar = (d) => {
   const r = structuredClone(VACIO);
-  for (const k in r) if (d && typeof d[k] === typeof r[k] && d[k] !== null) r[k] = d[k];
+  if (!esObjeto(d)) return r;
+  for (const k of MAPAS) if (esObjeto(d[k])) r[k] = d[k];
+  if (typeof d.fondo === "string" && ["auto", "ign", "foto", "osm"].includes(d.fondo)) r.fondo = d.fondo;
+  if (d.tema === "claro" || d.tema === "oscuro") r.tema = d.tema;
+  
   return r;
 };
 export let cuaderno = validar(null);
 try { cuaderno = validar(JSON.parse(localStorage.getItem(CLAVE))); } catch { /* sin almacenamiento: se usa en memoria */ }
-export function guardar() { try { localStorage.setItem(CLAVE, JSON.stringify(cuaderno)); } catch { /* sin espacio o bloqueado */ } }
+export function guardar() { try { localStorage.setItem(CLAVE, JSON.stringify(cuaderno)); return true; } catch { return false; } }
 /** Aplica el modo claro u oscuro. index.html hace lo mismo antes de pintar, para que no parpadee. */
 export function ponerTema() {
   document.documentElement.dataset.tema = cuaderno.tema;
-  document.querySelector("meta[name=theme-color]").content = cuaderno.tema === "oscuro" ? "#020617" : "#ffffff";
+  const meta = document.querySelector("meta[name=theme-color]");
+  if (meta) meta.content = cuaderno.tema === "oscuro" ? "#020617" : "#ffffff";
 }
-export function importar(texto) {
-  const d = JSON.parse(texto);
-  if (!d || typeof d !== "object" || !d.fav || !d.leido) throw new Error("formato");
-  cuaderno = validar(d); guardar(); ponerTema();
+export function exportarCuaderno() {
+  return { formato: "atlas-cuaderno", atlas: CLAVE, version: 1, creado: new Date().toISOString(), datos: structuredClone(cuaderno) };
+}
+/** Acepta copias nuevas y cuadernos antiguos sin envoltorio. Por defecto une datos sin borrar. */
+export function importar(texto, modo = "unir") {
+  const archivo = typeof texto === "string" ? JSON.parse(texto) : texto;
+  const d = archivo?.formato === "atlas-cuaderno" ? archivo.datos : archivo; // compatibilidad con copias antiguas
+  if (archivo?.formato === "atlas-cuaderno" && (archivo.atlas !== CLAVE || archivo.version !== 1)) throw new Error("La copia pertenece a otro atlas o tiene una versión incompatible.");
+  if (!esObjeto(d) || !MAPAS.some(k => esObjeto(d[k]))) throw new Error("El archivo no contiene un cuaderno válido.");
+  const entrante = validar(d);
+  if (modo === "reemplazar") cuaderno = entrante;
+  else {
+    const unido = validar(cuaderno);
+    for (const k of MAPAS) unido[k] = { ...unido[k], ...entrante[k] };
+    unido.fondo = entrante.fondo || unido.fondo;
+    unido.tema = entrante.tema || unido.tema;
+    
+    cuaderno = unido;
+  }
+  if (!guardar()) throw new Error("No hay espacio disponible para guardar la copia. No cierres la aplicación; libera espacio y vuelve a intentarlo.");
+  ponerTema();
+  return { favoritos: Object.keys(cuaderno.fav).length, leidos: Object.keys(cuaderno.leido).length, visitados: Object.keys(cuaderno.visto).length, notas: Object.keys(cuaderno.nota).length };
 }
 
 /* ---- Utilidades ---- */
