@@ -34,7 +34,7 @@ export async function iniciarMapa(alElegir) {
     iconCreateFunction: (c) => { const n = c.getChildCount(), d = n < 10 ? 34 : n < 40 ? 42 : 50; return L.divIcon({ html: `<div>${n}</div>`, className: "cluster", iconSize: [d, d] }); },
   }).addTo(mapa);
   for (const c of porId.values()) {
-    const m = L.marker([c.lat, c.lon], { title: c.t, alt: `${c.t}, ${CATS[c.c][0]}`, icon: L.divIcon({ className: `pin ${VERS[c.v][1]}`, html: ic(CATS[c.c][1]), iconSize: [32, 32] }) });
+    const m = L.marker([c.lat, c.lon], { title: c.t, alt: `${c.t}, ${CATS[c.c][0]}, ${c.pr === "e" ? "ubicación exacta o casi exacta" : c.pr === "m" ? "ubicación aproximada dentro del municipio" : "ubicación orientativa de zona amplia"}`, icon: L.divIcon({ className: `pin ${VERS[c.v][1]} precision-${c.pr || "z"}`, html: ic(CATS[c.c][1]), iconSize: [32, 32] }) });
     m.on("click", () => alElegir(c.id));
     if (matchMedia("(hover: hover)").matches) m.bindTooltip(`<b>${esc(c.t)}</b><br>${esc(c.f)}`, { direction: "top", offset: [0, -16], className: "globo" });
     marcas.set(c.id, m);

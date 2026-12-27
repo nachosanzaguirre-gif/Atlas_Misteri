@@ -25,6 +25,7 @@ export function portada(r) {
 /** «Acerca de»: autor, contacto y qué es el atlas. */
 const AUTOR = "Nacho Sanz", CORREO = "nachosanzaguirre@gmail.com";
 export function acerca(r) {
+  const precision = { e: casos.filter(c => c.pr === "e").length, m: casos.filter(c => c.pr === "m").length, z: casos.filter(c => c.pr !== "e" && c.pr !== "m").length };
   r.innerHTML = `<a class="volver" href="#/">${ic("chevron-left")}Inicio</a><h1>Acerca de</h1>
   <section class="autor"><img src="/icons/misterio.svg" width="320" height="240" alt="Una persona con un farol camina de noche hacia un castillo en ruinas">
   <div><h2>${esc(AUTOR)}</h2><p>Autor del Atlas del misterio en España</p>
@@ -32,6 +33,8 @@ export function acerca(r) {
   <p class="correo"><a href="mailto:${CORREO}">${CORREO}</a></p></div></section>
   <p>El atlas reúne <b class="mono">${casos.length}</b> casos de toda España. Cada ficha separa lo que se cuenta de lo que se sabe.</p>
   <p>¿Has visto un error o conoces un caso que falta? Escribe al correo de arriba y, si puedes, añade la fuente.</p>
+  <h2>Precisión geográfica</h2><p>Las ubicaciones tienen distintos grados de precisión: <b class="mono">${precision.e}</b> exactas o casi exactas, <b class="mono">${precision.m}</b> aproximadas dentro del municipio y <b class="mono">${precision.z}</b> orientativas de una zona más amplia. En el mapa, el borde continuo indica ubicación exacta o casi exacta, el discontinuo aproximación municipal y el punteado una zona orientativa. La ficha de cada caso ofrece la explicación correspondiente. Un marcador no debe interpretarse como confirmación del punto exacto del suceso.</p>
+  <h2>Lectura de las fuentes</h2><p>El número de enlaces no mide por sí solo la solidez de una afirmación. Distingue entre documentos contemporáneos, fuentes institucionales, investigación académica, prensa, obras divulgativas y tradición oral. Una leyenda puede estar bien documentada como tradición sin que eso demuestre que el fenómeno narrado ocurriera literalmente.</p>
   <p class="pie">La ilustración es original y está hecha para este atlas. Las fotos son de Wikimedia Commons, con su autor y su licencia en cada ficha.</p>`;
 }
 
