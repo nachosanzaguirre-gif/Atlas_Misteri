@@ -73,3 +73,8 @@ Las rutas están en `fuentes/rutas.json` (las que llevan `"u"` son de una ciudad
 Se incorpora una nueva ficha de revisión individual, con sus afirmaciones, en `fuentes/revision_documental.json` (registro editorial maestro) y `data/revision_documental.json` (copia servida por la aplicación):
 - Ummo, las cartas del espacio — 3 afirmaciones.
 - Los estados reflejan el alcance de las fuentes consultadas; las revisiones no modifican automáticamente los datos del inventario.
+
+
+### Identificación del expediente primario de Manises
+
+La revisión del caso Manises incorpora el registro concreto de la Biblioteca Virtual de Defensa: expediente 791111/791117/791128, de 147 páginas, que agrupa incidentes de Valencia, Motril y Madrid de noviembre de 1979. La identificación del expediente no implica que todas las afirmaciones del relato estén verificadas: cada detalle debe vincularse a las páginas correspondientes.
