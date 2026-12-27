@@ -22,6 +22,17 @@ Las fichas incorporan una sección de lectura documental que muestra el número 
 
 El número de enlaces no es una puntuación de fiabilidad. Varias páginas pueden repetir una misma fuente y una referencia puede respaldar solo una parte del relato. Hay que distinguir entre documentar que alguien hizo un testimonio, documentar la existencia de una tradición y demostrar el fenómeno que se interpreta a partir de ellos. El dictamen general del caso tampoco implica que todos sus detalles tengan idéntico grado de certeza.
 
+### Tipos de afirmación que deben distinguirse
+
+Al revisar un expediente, clasifica afirmaciones concretas —no el caso entero— como:
+- **Hecho documentado:** respaldado por documentos contemporáneos, archivos o registros institucionales consultables.
+- **Testimonio:** lo que una persona dijo haber visto, oído o vivido. Documentar la declaración no demuestra por sí solo la interpretación del testigo.
+- **Interpretación:** explicación propuesta por autores, investigadores o divulgadores.
+- **Hipótesis alternativa:** explicación posible que debe contrastarse con evidencias.
+- **Pendiente o no explicado:** cuestión para la que las fuentes consultadas no ofrecen una respuesta suficiente.
+
+Que exista documentación sobre un suceso o una declaración no demuestra automáticamente un fenómeno extraordinario. No se asignarán estas categorías por inferencia automática ni por el mero número de referencias.
+
 ## Añadir casos
 
 1. Escribe la ficha en `fuentes/casos/*.txt`:
