@@ -149,7 +149,11 @@ export function cuadernoV(r) {
   reemplazar.onclick = () => restaurar("reemplazar");
   function restaurar(modo) {
     if (!archivo) return;
-    if (modo === "reemplazar" && !confirm("Vas a sustituir todos los datos personales actuales de este Atlas. Antes descarga una copia actual. ¿Quieres continuar?")) return;
+    if (modo === "reemplazar") {
+      if (!confirm("Vas a sustituir todos los datos personales actuales. Se descargará automáticamente una copia del estado actual antes de continuar. ¿Quieres seguir?")) return;
+      try { descarga(exportarCuaderno(), "atlas-misterio-antes-de-restaurar-" + new Date().toISOString().slice(0,10) + ".json"); }
+      catch (e) { info.textContent = "No se pudo crear la copia preventiva; no se ha modificado el cuaderno. " + e.message; return; }
+    }
     try {
       const resumen = importar(archivo, modo);
       info.textContent = (modo === "unir" ? "Copia unida. " : "Cuaderno reemplazado. ") + resumen.favoritos + " favoritos · " + resumen.leidos + " lecturas · " + resumen.visitados + " visitas · " + resumen.notas + " notas.";
