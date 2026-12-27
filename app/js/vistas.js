@@ -48,8 +48,14 @@ export function listado(r, mantener) {
 
 /* ---- Rutas ---- */
 const largo = (p) => p.reduce((s, c, i) => s + (i ? km(p[i - 1], c) : 0), 0);
-/** Google Maps admite un origen, un destino y hasta 9 paradas intermedias; la ruta más larga tiene 9 paradas en total. */
-const enMaps = (p) => `https://www.google.com/maps/dir/?api=1&origin=${p[0].lat},${p[0].lon}&destination=${p.at(-1).lat},${p.at(-1).lon}${p.length > 2 ? `&waypoints=${p.slice(1, -1).slice(0, 9).map((c) => `${c.lat},${c.lon}`).join("%7C")}` : ""}`;
+/** Google Maps admite hasta 11 puntos por tramo: origen, 9 intermedios y destino. */
+const enMaps = (p) => "https://www.google.com/maps/dir/?api=1&origin=" + p[0].lat + "," + p[0].lon + "&destination=" + p[p.length-1].lat + "," + p[p.length-1].lon + (p.length > 2 ? "&waypoints=" + p.slice(1,-1).map(c => c.lat + "," + c.lon).join("%7C") : "");
+const tramos = (p, max = 11) => { const r = []; for (let i=0; i<p.length-1; i+=max-1) r.push(p.slice(i,i+max)); return r; };
+function gpx(x,p) {
+  const e = s => esc(s).replace(/&#39;/g,"&apos;");
+  const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="Atlas del misterio" xmlns="http://www.topografix.com/GPX/1/1"><rte><name>' + e(x.t) + "</name>" + p.map(c => '<rtept lat="' + c.lat + '" lon="' + c.lon + '"><name>' + e(c.t) + "</name><desc>" + e(c.l || c.m || "") + "</desc></rtept>").join("") + "</rte></gpx>";
+  const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([xml],{type:"application/gpx+xml"})); a.download=x.id.replace(/[^\p{L}\d]+/gu,"-")+".gpx"; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+}
 let modoR = "todas";
 const norm = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 export function listaRutas(r) {
@@ -81,11 +87,12 @@ export function ruta(r, id) {
   if (p.length < 2) { location.replace("#/rutas"); return; }
   r.innerHTML = `<a class="volver" href="#/rutas">${ic("chevron-left")}Rutas</a><h1>${esc(x.t)}</h1><p class="gancho">${esc(x.d)}</p>
   <div class="cifras"><div><b class="mono">${p.length}</b>paradas</div><div><b class="mono">${num(largo(p))}</b>km en línea recta</div><div><b class="mono">${x.dias}</b>orientativo</div></div>
-  <div class="acciones"><button type="button" class="acc" data-ver-ruta>${ic("map")}<span>Ver en el mapa</span></button>${p.length <= 11 ? `<a class="acc" href="${enMaps(p)}" target="_blank" rel="noopener">${ic("navigation")}<span>Abrir en Google Maps</span></a>` : ""}</div>
+  <div class="acciones"><button type="button" class="acc" data-ver-ruta>${ic("map")}<span>Ver en el mapa</span></button>${tramos(p).map((t,i) => '<a class="acc" href="' + enMaps(t) + '" target="_blank" rel="noopener">' + ic("navigation") + "<span>" + (tramos(p).length>1 ? "Google Maps · tramo " + (i+1) + "/" + tramos(p).length : "Abrir en Google Maps") + "</span></a>").join("")}<button type="button" class="acc" data-gpx>${ic("download")}<span>Descargar GPX</span></button></div>
   <ol class="paradas">${p.map((c, i) => `<li><i class="mono">${i + 1}</i>${fila(c, i ? ` · <span class="mono">+${num(km(p[i - 1], c))} km</span>` : "")}<label class="hecho"><input type="checkbox" data-visto="${c.id}"${cuaderno.visto[c.id] ? " checked" : ""}> Estuve aquí</label></li>`).join("")}</ol>
   <p class="pie">Antes de salir, comprueba horarios y accesos. Varias paradas son ruinas o fincas privadas y se ven solo desde fuera.</p>`;
   const ver2 = () => trazar({ l: [{ p: p.map((c) => [c.lat, c.lon]), n: x.t, c: "ambar" }], m: p.map((c) => [c.lat, c.lon, c.t, c.id]) }, true);
   ver2();
+  r.querySelector("[data-gpx]").onclick = () => gpx(x,p);
   r.querySelector("[data-ver-ruta]").onclick = () => { ver2(); document.dispatchEvent(new CustomEvent("hoja", { detail: "baja" })); };
   r.onchange = (e) => { const i = e.target.dataset.visto; if (!i) return; if (e.target.checked) cuaderno.visto[i] = Date.now(); else delete cuaderno.visto[i]; guardar(); };
 }
