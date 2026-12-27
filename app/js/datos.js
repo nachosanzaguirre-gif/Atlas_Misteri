@@ -90,16 +90,18 @@ export function importar(texto, modo = "unir") {
   if (archivo?.formato === "atlas-cuaderno" && (archivo.atlas !== CLAVE || archivo.version !== 1)) throw new Error("La copia pertenece a otro atlas o tiene una versión incompatible.");
   if (!esObjeto(d) || !MAPAS.some(k => esObjeto(d[k]))) throw new Error("El archivo no contiene un cuaderno válido.");
   const entrante = validar(d);
-  if (modo === "reemplazar") cuaderno = entrante;
+  let siguiente;
+  if (modo === "reemplazar") siguiente = entrante;
   else {
-    const unido = validar(cuaderno);
-    for (const k of MAPAS) unido[k] = { ...unido[k], ...entrante[k] };
-    unido.fondo = entrante.fondo || unido.fondo;
-    unido.tema = entrante.tema || unido.tema;
+    siguiente = validar(cuaderno);
+    for (const k of MAPAS) siguiente[k] = { ...siguiente[k], ...entrante[k] };
+    siguiente.fondo = entrante.fondo || siguiente.fondo;
+    siguiente.tema = entrante.tema || siguiente.tema;
     
-    cuaderno = unido;
   }
-  if (!guardar()) throw new Error("No hay espacio disponible para guardar la copia. No cierres la aplicación; libera espacio y vuelve a intentarlo.");
+  try { localStorage.setItem(CLAVE, JSON.stringify(siguiente)); }
+  catch { throw new Error("No hay espacio disponible para guardar la copia. No se ha sustituido el cuaderno actual."); }
+  cuaderno = siguiente;
   ponerTema();
   return { favoritos: Object.keys(cuaderno.fav).length, leidos: Object.keys(cuaderno.leido).length, visitados: Object.keys(cuaderno.visto).length, notas: Object.keys(cuaderno.nota).length };
 }
