@@ -20,12 +20,13 @@
           "id": "manises-a1",
           "texto": "Existe un expediente oficial del Ejército del Aire sobre el incidente, posteriormente desclasificado.",
           "tipo": "hecho_documentado",
-          "estado": "documentacion_referenciada_pendiente_de_cotejo",
-          "base": "La ficha enlaza la Biblioteca Virtual de Defensa como repositorio de expedientes OVNI.",
+          "estado": "expediente_primario_identificado",
+          "base": "Se ha localizado el registro concreto de la Biblioteca Virtual de Defensa: expediente 791111/791117/791128, titulado «Avistamiento de fenómenos extraños en Valencia, Motril y Madrid: 11, 17 y 28 de noviembre de 1979», con 147 páginas. El registro archivístico permite identificar y consultar el documento original desclasificado.",
           "fuentes": [
-            "https://bibliotecavirtual.defensa.gob.es/"
+            "https://bibliotecavirtual.defensa.gob.es/BVMDefensa/exp_ovni/es/consulta/registro.do?id=38287",
+            "https://declassifieduap.org/r/es-ea-054-valencia-motril-y-madrid-11-17-y-28-de-noviembre-de-1979/"
           ],
-          "limite": "Localizar y citar el expediente concreto, su signatura, fecha y contenido antes de dar por cotejados todos los detalles."
+          "limite": "El expediente agrupa tres episodios (Valencia, Motril y Madrid). Para atribuir una afirmación concreta al incidente de Manises hay que citar las páginas pertinentes; la mera existencia del expediente no confirma la naturaleza de las luces ni una explicación extraordinaria."
         },
         {
           "id": "manises-a2",
