@@ -157,3 +157,33 @@ blockquote{margin:0 0 12px 80px;color:var(--t2);white-space:pre-wrap}
 .revision-limite{font-size:13px;color:var(--t2,var(--apag))}
 .revision-fuentes{font-size:13px}
 .revision-fuentes a{display:inline-block;margin-right:8px}
+
+
+/* ===== Optimización de escritorio: panel editorial y mapa con más aire ===== */
+@media (min-width: 1100px) {
+  :root { --desk-panel: clamp(440px, 32vw, 510px); }
+  #barra { width: calc(84px + var(--desk-panel)); gap: 10px; }
+  #panel, #filtros { width: var(--desk-panel); }
+  #contenido { padding: 24px 26px 52px; max-width: 760px; margin-inline: auto; }
+  #filtros { padding: 0 26px 32px; }
+  #nav { width: 84px; padding: 10px 8px; gap: 6px; }
+  #nav a { min-height: 58px; padding: 11px 3px; }
+  #flotantes { right: 18px; top: 18px; gap: 10px; }
+  #capas { right: 62px; top: 116px; }
+  .rejilla { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .tarjeta .mini { aspect-ratio: 5 / 3; }
+  .tarjeta .txt { padding: 12px; }
+  .tarjeta b { font-size: 19px; }
+  .dia { height: 290px; }
+  .ruta { height: 178px; }
+  .galeria button { height: clamp(280px, 34vh, 420px); }
+  .ficha { max-width: 720px; margin-inline: auto; }
+  .ficha .foto { max-height: 460px; }
+  .texto, .estadisticas { max-width: 760px; margin-inline: auto; }
+}
+@media (min-width: 1600px) {
+  :root { --desk-panel: 510px; }
+  #contenido { padding-left: 30px; padding-right: 30px; }
+  .rejilla { gap: 16px; }
+  .dia { height: 320px; }
+}
