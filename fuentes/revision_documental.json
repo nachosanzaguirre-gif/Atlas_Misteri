@@ -1,0 +1,64 @@
+{
+  "schema": "atlas-claim-review",
+  "version": 1,
+  "atlas": "atlas-misterio",
+  "estado": "piloto_editorial",
+  "nota": "Las categorías se aplican a afirmaciones concretas. Documentar un expediente o un testimonio no demuestra la interpretación extraordinaria. Este piloto no altera los dictámenes generales.",
+  "categorias": [
+    "hecho_documentado",
+    "testimonio",
+    "interpretacion",
+    "hipotesis_alternativa",
+    "pendiente"
+  ],
+  "revisiones": [
+    {
+      "id": "manises",
+      "caso": "El caso Manises",
+      "afirmaciones": [
+        {
+          "id": "manises-a1",
+          "texto": "Existe un expediente oficial del Ejército del Aire sobre el incidente, posteriormente desclasificado.",
+          "tipo": "hecho_documentado",
+          "estado": "documentacion_referenciada_pendiente_de_cotejo",
+          "base": "La ficha enlaza la Biblioteca Virtual de Defensa como repositorio de expedientes OVNI.",
+          "fuentes": [
+            "https://bibliotecavirtual.defensa.gob.es/"
+          ],
+          "limite": "Localizar y citar el expediente concreto, su signatura, fecha y contenido antes de dar por cotejados todos los detalles."
+        },
+        {
+          "id": "manises-a2",
+          "texto": "La tripulación describió luces y el comandante decidió desviarse a Manises.",
+          "tipo": "testimonio",
+          "estado": "relato_testimonial",
+          "base": "Resumen narrativo del caso en la ficha.",
+          "fuentes": [
+            "https://bibliotecavirtual.defensa.gob.es/"
+          ],
+          "limite": "El testimonio acredita lo declarado por sus autores, no la naturaleza ni el origen de las luces."
+        },
+        {
+          "id": "manises-a3",
+          "texto": "Las luces pudieron corresponder a fenómenos astronómicos, reflejos u otras causas convencionales.",
+          "tipo": "hipotesis_alternativa",
+          "estado": "hipotesis_a_contrastar",
+          "base": "La ficha resume explicaciones propuestas por investigadores escépticos.",
+          "fuentes": [
+            "https://bibliotecavirtual.defensa.gob.es/"
+          ],
+          "limite": "No presentar estas explicaciones como conclusión oficial sin documentación técnica."
+        },
+        {
+          "id": "manises-a4",
+          "texto": "El incidente demuestra la presencia de una nave extraterrestre.",
+          "tipo": "interpretacion",
+          "estado": "sin_evidencia_material_publicada_en_el_registro",
+          "base": "La ficha indica que no se aporta dato físico.",
+          "fuentes": [],
+          "limite": "No afirmarlo como hecho; mantener la distinción entre observación, interpretación y evidencia material."
+        }
+      ]
+    }
+  ]
+}
