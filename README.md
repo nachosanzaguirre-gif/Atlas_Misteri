@@ -16,6 +16,10 @@ Importa el repositorio en <https://vercel.com/new> y deja las opciones como est�
 
 El cuaderno se guarda en el almacenamiento local del navegador. Desde «Cuaderno de campo» se puede descargar una copia JSON completa (favoritos, lecturas, visitas, notas, puntuaciones y preferencias). La restauración permite unir los datos con los existentes o reemplazarlos; el formato nuevo identifica el atlas y su versión, y sigue admitiendo los archivos antiguos. Antes de reemplazar se recomienda descargar la copia actual. El archivo debe guardarse fuera del navegador (por ejemplo, en el ordenador o una nube personal) para poder recuperarlo si se borran los datos del sitio.
 
+## Registro de revisión por afirmaciones
+
+`fuentes/revision_documental.json` recoge revisiones individualizadas. Cada afirmación se clasifica como hecho documentado, testimonio, interpretación, hipótesis alternativa o pendiente, con sus fuentes y límites. La existencia de un expediente oficial acredita la existencia de documentación, no necesariamente la explicación de un fenómeno. Este registro no modifica automáticamente el dictamen general de los casos.
+
 ## Criterios de lectura documental
 
 Las fichas incorporan una sección de lectura documental que muestra el número de referencias enlazadas y las alertas editoriales registradas: pendiente de cotejo con el original, contraste pendiente para determinados datos, fuente única localizada o referencias principalmente divulgativas. La ausencia de alertas no significa que todas las afirmaciones hayan sido verificadas de forma independiente.
