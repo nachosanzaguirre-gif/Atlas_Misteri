@@ -144,3 +144,16 @@ blockquote{margin:0 0 12px 80px;color:var(--t2);white-space:pre-wrap}
 .alertas-doc{padding-left:20px;margin:8px 0;color:var(--avi);line-height:1.5}
 .alertas-doc li{margin:5px 0}
 .estado-doc{color:var(--verde)}
+
+/* Revisión individual por afirmaciones: tipo, estado, fundamento y límites. */
+.revision-documental{margin:18px 0;padding:14px;border:1px solid var(--bo,var(--b));border-radius:12px;background:var(--f2,var(--bg3))}
+.revision-documental h2{margin:0 0 8px}
+.revision-nota{font-size:13px;line-height:1.5;color:var(--t2,var(--apag))}
+.revision-afirmacion{padding:11px 0;border-top:1px solid var(--bo,var(--b))}
+.revision-meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:12px;text-transform:uppercase;letter-spacing:.035em;color:var(--t2,var(--apag))}
+.revision-meta b{font-weight:700;color:var(--avi,var(--o))}
+.revision-texto{font-weight:600;line-height:1.45}
+.revision-afirmacion p{margin:6px 0;line-height:1.5}
+.revision-limite{font-size:13px;color:var(--t2,var(--apag))}
+.revision-fuentes{font-size:13px}
+.revision-fuentes a{display:inline-block;margin-right:8px}
