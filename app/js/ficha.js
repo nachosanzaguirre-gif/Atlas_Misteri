@@ -8,6 +8,32 @@ const VOTOS = [["creo", "Hay algo más"], ["dudo", "No lo tengo claro"], ["no", 
 export const nav = (c) => `https://www.google.com/maps/dir/?api=1&destination=${c.lat},${c.lon}`;
 
 /** Resume las alertas de revisión existentes sin convertir el número de enlaces en una nota de fiabilidad. */
+// Revisión individual por afirmaciones: se carga aparte y no bloquea la ficha si falta el JSON.
+let revisionesCache;
+function cargarRevisiones() {
+  if (!revisionesCache) revisionesCache = fetch("/data/revision_documental.json?rev=1").then(r => r.ok ? r.json() : null)
+    .then(d => new Map((d?.revisiones || []).map(x => [String(x.id), x])))
+    .catch(() => new Map());
+  return revisionesCache;
+}
+const TIPOS_REVISION = { hecho_documentado: "Hecho documentado", testimonio: "Testimonio", testimonio_y_actuacion_judicial: "Testimonio y actuación judicial", actuacion_judicial: "Actuación judicial", atribucion: "Atribución", datacion: "Datación", localizacion: "Localización", interpretacion: "Interpretación", hipotesis_alternativa: "Hipótesis alternativa", pendiente: "Pendiente" };
+function htmlRevision(r) {
+  if (!r?.afirmaciones?.length) return "";
+  const filas = r.afirmaciones.map(a => {
+    const tipo = TIPOS_REVISION[a.tipo] || String(a.tipo || "Afirmación").replaceAll("_", " ");
+    const estado = String(a.estado || "pendiente").replaceAll("_", " ");
+    const fuentes = (a.fuentes || []).filter(u => /^https?:\/\//i.test(u)).map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noopener">Fuente ${i + 1}</a>`).join(" · ");
+    return `<article class="revision-afirmacion"><div class="revision-meta"><span>${esc(tipo)}</span><b>${esc(estado)}</b></div><p class="revision-texto">${esc(a.texto)}</p>${a.base ? `<p><b>Base de la revisión:</b> ${esc(a.base)}</p>` : ""}${a.limite ? `<p class="revision-limite"><b>Límite:</b> ${esc(a.limite)}</p>` : ""}${fuentes ? `<p class="revision-fuentes">${fuentes}</p>` : `<p class="revision-fuentes">Sin fuente enlazada en esta afirmación.</p>`}</article>`;
+  }).join("");
+  return `<section class="revision-documental"><h2>Revisión individual de afirmaciones</h2><p class="revision-nota">${esc(r.nota || "Revisión editorial específica. No sustituye la consulta de las fuentes ni convierte automáticamente una afirmación en hecho probado.")}</p>${filas}</section>`;
+}
+function conectarRevision(root, id) {
+  cargarRevisiones().then(m => {
+    const slot = [...root.querySelectorAll("[data-revision-slot]")].find(x => x.dataset.revisionSlot === String(id));
+    if (slot) slot.outerHTML = htmlRevision(m.get(String(id)));
+  });
+}
+
 function lecturaDocumental(c) {
   const alertas = [];
   if (c.sc) alertas.push("Pendiente de cotejo: el resumen aún no se ha comparado con el documento original.");
@@ -55,10 +81,12 @@ export function pintarFicha(raiz, id) {
   <li><a href="https://commons.wikimedia.org/w/index.php?search=${encodeURIComponent(c.w || c.t)}" target="_blank" rel="noopener">Más imágenes en Commons${ic("external-link")}</a></li></ul>
   <p class="pie">${PREC[c.pr]}. <span class="mono">${c.lat.toFixed(4)}, ${c.lon.toFixed(4)}</span></p></section>
   ${lecturaDocumental(c)}
+        <div data-revision-slot="${esc(id)}"></div>
   ${enRutas.length ? `<section><h2>En ruta</h2>${enRutas.map((r) => `<a class="chip" href="#/ruta/${r.id}">${ic(r.ic)}${esc(r.t)}</a>`).join("")}</section>` : ""}
   <section><h2>Expedientes parecidos</h2>${c.r.map((x) => fila(porId.get(x))).join("")}</section>
   <section><h2>Cerca de aquí</h2>${cerca.map(([d, o]) => fila(o, ` · <span class="mono">${d < 1 ? "menos de 1" : num(d)} km</span>`)).join("")}</section>
   </article>`;
+  conectarRevision(raiz, id);
   raiz.onclick = (ev) => clic(ev, c, raiz);
   raiz.querySelector("textarea").onchange = (ev) => { const t = ev.target.value.trim(); if (t) cuaderno.nota[id] = t; else delete cuaderno.nota[id]; guardar(); aviso("Nota guardada"); };
   const g = raiz.querySelector(".galeria");
