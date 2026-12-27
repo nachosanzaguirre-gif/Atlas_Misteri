@@ -1,5 +1,5 @@
 // Portada, listado, rutas, línea del tiempo, cuaderno y noche de historias.
-import { CATS, VERS, EPOCAS, casos, rutas, porId, cuaderno, guardar, importar, filtro, filtrar, nFiltros, casoDelDia, esc, ic, ver, foto, propia, fila, mini, km, num, barajar, aviso } from "./datos.js";
+import { CATS, VERS, EPOCAS, casos, rutas, porId, cuaderno, guardar, importar, exportarCuaderno, filtro, filtrar, nFiltros, casoDelDia, esc, ic, ver, foto, propia, fila, mini, km, num, barajar, aviso } from "./datos.js";
 import { trazar, posicion } from "./mapa.js";
 import { leer, callar } from "./ficha.js";
 
@@ -122,9 +122,44 @@ export function cuadernoV(r) {
   <h2>Guardados <span class="mono">${favs.length}</span></h2>${favs.map((c) => fila(c)).join("") || `<p class="pie">Toca el corazón de una ficha para guardarla aquí.</p>`}
   <h2>Lugares visitados <span class="mono">${vistos.length}</span></h2>${vistos.map((c) => fila(c)).join("") || `<p class="pie">Marca «Estuve aquí» cuando pises el sitio.</p>`}
   ${de("nota").length ? `<h2>Mis notas</h2>${de("nota").map((c) => `${fila(c)}<blockquote>${esc(cuaderno.nota[c.id])}</blockquote>`).join("")}` : ""}
-  <h2>Copia de seguridad</h2><div class="acciones"><button type="button" class="acc" id="exp"><span>Descargar cuaderno</span></button><label class="acc"><span>Recuperar una copia</span><input type="file" id="imp" accept="application/json" hidden></label></div>`;
-  r.querySelector("#exp").onclick = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(cuaderno)], { type: "application/json" })); a.download = "cuaderno-misterio.json"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1e3); };
-  r.querySelector("#imp").onchange = async (e) => { try { importar(await e.target.files[0].text()); aviso("Cuaderno recuperado"); cuadernoV(r); } catch { aviso("Ese archivo no es una copia del cuaderno."); } };
+  <h2>Copia de seguridad</h2>
+  <p class="pie">La copia incluye favoritos, lecturas, visitas, notas, puntuaciones y preferencias. Se guarda en un archivo de tu dispositivo; no se envía a ningún servidor.</p>
+  <div class="acciones"><button type="button" class="acc" id="exp"><span>Descargar copia completa</span></button><label class="acc"><span>Seleccionar copia para restaurar<input type="file" id="imp" accept=".json,application/json" hidden></span></label></div>
+  <p id="copia-info" class="pie" aria-live="polite">La restauración une los datos de la copia con los que ya existen. No borra el cuaderno actual.</p>
+  <div class="acciones"><button type="button" class="acc" id="unir" disabled>Unir copia</button><button type="button" class="acc" id="reemplazar" disabled>Reemplazar cuaderno</button></div>`;
+  const descarga = (obj, nombre) => { const a = document.createElement("a"), u = URL.createObjectURL(new Blob([JSON.stringify(obj, null, 2)], { type: "application/json" })); a.href = u; a.download = nombre; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 4000); };
+  let archivo = null;
+  r.querySelector("#exp").onclick = () => { descarga(exportarCuaderno(), "atlas-misterio-copia-" + new Date().toISOString().slice(0,10) + ".json"); aviso("Copia descargada"); };
+  const inp = r.querySelector("#imp"), info = r.querySelector("#copia-info"), unir = r.querySelector("#unir"), reemplazar = r.querySelector("#reemplazar");
+  inp.onchange = async () => {
+    archivo = null; unir.disabled = reemplazar.disabled = true;
+    if (!inp.files[0]) return;
+    try {
+      const texto = await inp.files[0].text(), d = JSON.parse(texto);
+      if (!d || typeof d !== "object" || Array.isArray(d)) throw new Error("No es un JSON de copia válido.");
+      if (d.formato === "atlas-cuaderno" && (d.atlas !== "atlas-misterio" || d.version !== 1)) throw new Error("La copia no pertenece a este Atlas o tiene una versión incompatible.");
+      const datos = d.formato === "atlas-cuaderno" ? d.datos : d;
+      if (!datos || typeof datos !== "object" || !["fav","leido","visto","nota","voto","puntos"].some(k => datos[k] && typeof datos[k] === "object" && !Array.isArray(datos[k]))) throw new Error("El archivo no contiene datos de cuaderno reconocibles.");
+      archivo = texto; unir.disabled = reemplazar.disabled = false;
+      const n = ["fav","leido","visto","nota","voto","puntos"].reduce((a,k)=>a+Object.keys(datos[k]||{}).length,0);
+      info.textContent = "Copia válida · " + n + " registros personales detectados" + (d.creado ? " · creada " + new Date(d.creado).toLocaleString("es-ES") : " · formato antiguo");
+    } catch (e) { info.textContent = "No se puede restaurar: " + e.message; }
+  };
+  unir.onclick = () => restaurar("unir");
+  reemplazar.onclick = () => restaurar("reemplazar");
+  function restaurar(modo) {
+    if (!archivo) return;
+    if (modo === "reemplazar") {
+      if (!confirm("Vas a sustituir todos los datos personales actuales. Se descargará automáticamente una copia del estado actual antes de continuar. ¿Quieres seguir?")) return;
+      try { descarga(exportarCuaderno(), "atlas-misterio-antes-de-restaurar-" + new Date().toISOString().slice(0,10) + ".json"); }
+      catch (e) { info.textContent = "No se pudo crear la copia preventiva; no se ha modificado el cuaderno. " + e.message; return; }
+    }
+    try {
+      const resumen = importar(archivo, modo);
+      info.textContent = (modo === "unir" ? "Copia unida. " : "Cuaderno reemplazado. ") + resumen.favoritos + " favoritos · " + resumen.leidos + " lecturas · " + resumen.visitados + " visitas · " + resumen.notas + " notas.";
+      aviso("Cuaderno restaurado"); cuadernoV(r);
+    } catch (e) { info.textContent = "No se ha podido restaurar: " + e.message; }
+  }
 }
 
 /* ---- Cerca de mí ---- */

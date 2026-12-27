@@ -12,6 +12,10 @@ Importa el repositorio en <https://vercel.com/new> y deja las opciones como est�
 
     python scripts/servir.py        # http://localhost:8080
 
+## Copias de seguridad del cuaderno
+
+El cuaderno se guarda en el almacenamiento local del navegador. Desde «Cuaderno de campo» se puede descargar una copia JSON completa (favoritos, lecturas, visitas, notas, puntuaciones y preferencias). La restauración permite unir los datos con los existentes o reemplazarlos; el formato nuevo identifica el atlas y su versión, y sigue admitiendo los archivos antiguos. Antes de reemplazar se recomienda descargar la copia actual. El archivo debe guardarse fuera del navegador (por ejemplo, en el ordenador o una nube personal) para poder recuperarlo si se borran los datos del sitio.
+
 ## Añadir casos
 
 1. Escribe la ficha en `fuentes/casos/*.txt`:
