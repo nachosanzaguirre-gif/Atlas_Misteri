@@ -56,8 +56,7 @@ const enMaps = (p) => "https://www.google.com/maps/dir/?api=1&origin=" + p[0].la
 const tramos = (p, max = 11) => { const r = []; for (let i=0; i<p.length-1; i+=max-1) r.push(p.slice(i,i+max)); return r; };
 function gpx(x,p) {
   const e = s => esc(s).replace(/&#39;/g,"&apos;");
-  const xml = '<?xml version="1.0" encoding="UTF-8"?>
-<gpx version="1.1" creator="Atlas del misterio" xmlns="http://www.topografix.com/GPX/1/1"><rte><name>' + e(x.t) + "</name>" + p.map(c => '<rtept lat="' + c.lat + '" lon="' + c.lon + '"><name>' + e(c.t) + "</name><desc>" + e(c.l || c.m || "") + "</desc></rtept>").join("") + "</rte></gpx>";
+  const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="Atlas del misterio" xmlns="http://www.topografix.com/GPX/1/1"><rte><name>' + e(x.t) + "</name>" + p.map(c => '<rtept lat="' + c.lat + '" lon="' + c.lon + '"><name>' + e(c.t) + "</name><desc>" + e(c.l || c.m || "") + "</desc></rtept>").join("") + "</rte></gpx>";
   const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([xml],{type:"application/gpx+xml"})); a.download=x.id.replace(/[^\p{L}\d]+/gu,"-")+".gpx"; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),1000);
 }
 let modoR = "todas";
