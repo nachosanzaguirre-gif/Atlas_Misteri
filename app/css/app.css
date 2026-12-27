@@ -132,3 +132,6 @@ blockquote{margin:0 0 12px 80px;color:var(--t2);white-space:pre-wrap}
 #contenido:has(.paradas) .acciones .acc{flex:1 1 145px;min-width:0}
 #contenido:has(.paradas) .paradas li{padding:10px 0;border-bottom:1px solid var(--bo)}
 @media(max-width:860px){body[data-vista=ruta] #panel{overflow-y:auto;transform:translateY(calc(100% - 58dvh))}body[data-vista=ruta] #panel #contenido{padding-bottom:calc(90px + var(--sb))}}
+
+/* Precisión geográfica: el borde no altera el color del dictamen editorial. */
+.pin.precision-m{border-style:dashed}.pin.precision-z{border-style:dotted;opacity:.88}.pin.precision-e{border-style:solid}
