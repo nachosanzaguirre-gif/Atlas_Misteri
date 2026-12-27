@@ -25,13 +25,16 @@ export function portada(r) {
 /** «Acerca de»: autor, contacto y qué es el atlas. */
 const AUTOR = "Nacho Sanz", CORREO = "nachosanzaguirre@gmail.com";
 export function acerca(r) {
+  const precision = { e: casos.filter(c => c.pr === "e").length, m: casos.filter(c => c.pr === "m").length, z: casos.filter(c => c.pr !== "e" && c.pr !== "m").length };
   r.innerHTML = `<a class="volver" href="#/">${ic("chevron-left")}Inicio</a><h1>Acerca de</h1>
   <section class="autor"><img src="/icons/misterio.svg" width="320" height="240" alt="Una persona con un farol camina de noche hacia un castillo en ruinas">
   <div><h2>${esc(AUTOR)}</h2><p>Autor del Atlas del misterio en España</p>
   <a class="btn" href="mailto:${CORREO}?subject=${encodeURIComponent("Atlas del misterio")}">Escribir un correo</a>
   <p class="correo"><a href="mailto:${CORREO}">${CORREO}</a></p></div></section>
   <p>El atlas reúne <b class="mono">${casos.length}</b> casos de toda España. Cada ficha separa lo que se cuenta de lo que se sabe.</p>
-  <p>¿Has visto un error o conoces un caso que falta? Escribe al correo de arriba y, si puedes, añade la fuente.</p>\n  <h2>Precisión geográfica</h2><p>Las ubicaciones tienen distintos grados de precisión: <b class="mono">${precision.e}</b> exactas o casi exactas, <b class="mono">${precision.m}</b> aproximadas dentro del municipio y <b class="mono">${precision.z}</b> orientativas de una zona más amplia. En el mapa, el borde continuo indica ubicación exacta o casi exacta, el discontinuo aproximación municipal y el punteado una zona orientativa. La ficha de cada caso ofrece la explicación correspondiente. Un marcador no debe interpretarse como confirmación del punto exacto del suceso.</p>\n  <h2>Lectura de las fuentes</h2><p>El número de enlaces no mide por sí solo la solidez de una afirmación. Distingue entre documentos contemporáneos, fuentes institucionales, investigación académica, prensa, obras divulgativas y tradición oral. Una leyenda puede estar bien documentada como tradición sin que eso demuestre que el fenómeno narrado ocurriera literalmente.</p>
+  <p>¿Has visto un error o conoces un caso que falta? Escribe al correo de arriba y, si puedes, añade la fuente.</p>
+  <h2>Precisión geográfica</h2><p>Las ubicaciones tienen distintos grados de precisión: <b class="mono">${precision.e}</b> exactas o casi exactas, <b class="mono">${precision.m}</b> aproximadas dentro del municipio y <b class="mono">${precision.z}</b> orientativas de una zona más amplia. En el mapa, el borde continuo indica ubicación exacta o casi exacta, el discontinuo aproximación municipal y el punteado una zona orientativa. La ficha de cada caso ofrece la explicación correspondiente. Un marcador no debe interpretarse como confirmación del punto exacto del suceso.</p>
+  <h2>Lectura de las fuentes</h2><p>El número de enlaces no mide por sí solo la solidez de una afirmación. Distingue entre documentos contemporáneos, fuentes institucionales, investigación académica, prensa, obras divulgativas y tradición oral. Una leyenda puede estar bien documentada como tradición sin que eso demuestre que el fenómeno narrado ocurriera literalmente.</p>
   <p class="pie">La ilustración es original y está hecha para este atlas. Las fotos son de Wikimedia Commons, con su autor y su licencia en cada ficha.</p>`;
 }
 
@@ -53,7 +56,8 @@ const enMaps = (p) => "https://www.google.com/maps/dir/?api=1&origin=" + p[0].la
 const tramos = (p, max = 11) => { const r = []; for (let i=0; i<p.length-1; i+=max-1) r.push(p.slice(i,i+max)); return r; };
 function gpx(x,p) {
   const e = s => esc(s).replace(/&#39;/g,"&apos;");
-  const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="Atlas del misterio" xmlns="http://www.topografix.com/GPX/1/1"><rte><name>' + e(x.t) + "</name>" + p.map(c => '<rtept lat="' + c.lat + '" lon="' + c.lon + '"><name>' + e(c.t) + "</name><desc>" + e(c.l || c.m || "") + "</desc></rtept>").join("") + "</rte></gpx>";
+  const xml = '<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Atlas del misterio" xmlns="http://www.topografix.com/GPX/1/1"><rte><name>' + e(x.t) + "</name>" + p.map(c => '<rtept lat="' + c.lat + '" lon="' + c.lon + '"><name>' + e(c.t) + "</name><desc>" + e(c.l || c.m || "") + "</desc></rtept>").join("") + "</rte></gpx>";
   const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([xml],{type:"application/gpx+xml"})); a.download=x.id.replace(/[^\p{L}\d]+/gu,"-")+".gpx"; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),1000);
 }
 let modoR = "todas";
