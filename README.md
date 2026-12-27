@@ -16,6 +16,12 @@ Importa el repositorio en <https://vercel.com/new> y deja las opciones como est�
 
 El cuaderno se guarda en el almacenamiento local del navegador. Desde «Cuaderno de campo» se puede descargar una copia JSON completa (favoritos, lecturas, visitas, notas, puntuaciones y preferencias). La restauración permite unir los datos con los existentes o reemplazarlos; el formato nuevo identifica el atlas y su versión, y sigue admitiendo los archivos antiguos. Antes de reemplazar se recomienda descargar la copia actual. El archivo debe guardarse fuera del navegador (por ejemplo, en el ordenador o una nube personal) para poder recuperarlo si se borran los datos del sitio.
 
+## Criterios de lectura documental
+
+Las fichas incorporan una sección de lectura documental que muestra el número de referencias enlazadas y las alertas editoriales registradas: pendiente de cotejo con el original, contraste pendiente para determinados datos, fuente única localizada o referencias principalmente divulgativas. La ausencia de alertas no significa que todas las afirmaciones hayan sido verificadas de forma independiente.
+
+El número de enlaces no es una puntuación de fiabilidad. Varias páginas pueden repetir una misma fuente y una referencia puede respaldar solo una parte del relato. Hay que distinguir entre documentar que alguien hizo un testimonio, documentar la existencia de una tradición y demostrar el fenómeno que se interpreta a partir de ellos. El dictamen general del caso tampoco implica que todos sus detalles tengan idéntico grado de certeza.
+
 ## Añadir casos
 
 1. Escribe la ficha en `fuentes/casos/*.txt`:
