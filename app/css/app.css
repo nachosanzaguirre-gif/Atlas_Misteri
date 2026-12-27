@@ -135,3 +135,12 @@ blockquote{margin:0 0 12px 80px;color:var(--t2);white-space:pre-wrap}
 
 /* Precisión geográfica: el borde no altera el color del dictamen editorial. */
 .pin.precision-m{border-style:dashed}.pin.precision-z{border-style:dotted;opacity:.88}.pin.precision-e{border-style:solid}
+
+
+/* Lectura documental: alertas de revisión y límites de las referencias. */
+.lectura-doc{border:1px solid var(--bo);background:var(--f2);border-radius:12px;padding:14px 16px;margin:18px 0}
+.lectura-doc h2{margin-top:0}
+.lectura-doc>p{line-height:1.55}
+.alertas-doc{padding-left:20px;margin:8px 0;color:var(--avi);line-height:1.5}
+.alertas-doc li{margin:5px 0}
+.estado-doc{color:var(--verde)}
