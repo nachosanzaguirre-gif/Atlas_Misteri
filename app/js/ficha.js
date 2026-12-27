@@ -7,6 +7,20 @@ const PREC = { e: "Punto exacto o casi exacto", m: "Punto aproximado dentro del 
 const VOTOS = [["creo", "Hay algo más"], ["dudo", "No lo tengo claro"], ["no", "Tiene explicación"]];
 export const nav = (c) => `https://www.google.com/maps/dir/?api=1&destination=${c.lat},${c.lon}`;
 
+/** Resume las alertas de revisión existentes sin convertir el número de enlaces en una nota de fiabilidad. */
+function lecturaDocumental(c) {
+  const alertas = [];
+  if (c.sc) alertas.push("Pendiente de cotejo: el resumen aún no se ha comparado con el documento original.");
+  if (c.rv) alertas.push("Contraste pendiente: algunas cifras del texto no aparecen en la referencia de Wikipedia enlazada.");
+  if (c.uf) alertas.push("Fuente única localizada: conviene buscar otras investigaciones o documentos independientes.");
+  if (c.fd) alertas.push("Fuentes por reforzar: la información localizada procede de prensa, turismo o páginas divulgativas.");
+  const n = (c.w ? 1 : 0) + (c.e?.length || 0);
+  return `<section class="lectura-doc"><h2>Lectura documental</h2>
+  <p><b>${n} ${n === 1 ? "referencia enlazada" : "referencias enlazadas"}</b> en esta ficha (${c.w ? "incluye Wikipedia" : "sin enlace a Wikipedia"}${c.e?.length ? `; ${c.e.length} adicional${c.e.length === 1 ? "" : "es"}` : ""}).</p>
+  ${alertas.length ? `<ul class="alertas-doc">${alertas.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="estado-doc">No constan alertas automáticas de revisión para esta ficha. Esto no equivale a una verificación independiente de todas sus afirmaciones.</p>`}
+  <p class="pie">Los enlaces indican dónde ampliar la información, no que las fuentes sean independientes ni que respalden por igual todos los detalles. El apartado «Lo que se sabe» resume el contraste editorial; los testimonios, hipótesis e interpretaciones deben leerse según lo que expresamente se indica en el texto.</p></section>`;
+}
+
 function galeria(c) {
   if (!c.i.length) return `<div class="portada vacia">${ic(CATS[c.c][1])}<span>${c.s ? "Sin imágenes, por respeto a las víctimas" : "No hemos encontrado una imagen libre"}</span></div>`;
   return `${c.i.length > 1 ? `<div class="puntos"><span class="mono" id="n-foto">1/${c.i.length}</span></div>` : ""}<div class="galeria" tabindex="0" aria-label="Imágenes">${c.i.map((i, n) => `<figure><button type="button" data-foto="${n}" aria-label="Ampliar imagen ${n + 1}"><img data-f="${n ? "" : propia(c)}" src="${esc(foto(i, 500))}" alt="${esc(i.p || c.t)}" ${n ? 'loading="lazy"' : ""} decoding="async"></button><figcaption>${i.ctx ? "<b>Contexto.</b> " : ""}${esc(i.p)}<small>${esc(i.a)} · ${esc(i.l)}</small></figcaption></figure>`).join("")}</div>`;
@@ -39,11 +53,8 @@ export function pintarFicha(raiz, id) {
   ${c.w ? `<li><a href="https://es.wikipedia.org/wiki/${encodeURIComponent(c.w.replace(/ /g, "_"))}" target="_blank" rel="noopener">Wikipedia: ${esc(c.w)}${ic("external-link")}</a></li>` : ""}
   ${c.e.map((x) => `<li><a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}${ic("external-link")}</a></li>`).join("")}
   <li><a href="https://commons.wikimedia.org/w/index.php?search=${encodeURIComponent(c.w || c.t)}" target="_blank" rel="noopener">Más imágenes en Commons${ic("external-link")}</a></li></ul>
-  ${c.rv ? `<p class="pie aviso-rv">${ic("triangle-alert")}Pendiente de una segunda fuente. Estas cifras del texto no aparecen en el artículo de Wikipedia enlazado: <span class="mono">${c.rv.map(esc).join(", ")}</span></p>` : ""}
-  ${c.sc ? `<p class="pie aviso-rv">${ic("triangle-alert")}Pendiente de cotejar. Esta ficha se basa en un resumen automático del expediente militar y todavía no la hemos comparado con el documento original.</p>` : ""}
-  ${c.uf ? `<p class="pie aviso-rv">${ic("triangle-alert")}Una sola fuente. Solo hemos encontrado este relato en el trabajo enlazado, así que puede haber otras versiones.</p>` : ""}
-  ${c.fd ? `<p class="pie aviso-rv">${ic("triangle-alert")}Fuentes por reforzar. Este relato solo lo hemos encontrado en prensa, webs de turismo u otras páginas divulgativas, no en un estudio ni en el documento original.</p>` : ""}
   <p class="pie">${PREC[c.pr]}. <span class="mono">${c.lat.toFixed(4)}, ${c.lon.toFixed(4)}</span></p></section>
+  ${lecturaDocumental(c)}
   ${enRutas.length ? `<section><h2>En ruta</h2>${enRutas.map((r) => `<a class="chip" href="#/ruta/${r.id}">${ic(r.ic)}${esc(r.t)}</a>`).join("")}</section>` : ""}
   <section><h2>Expedientes parecidos</h2>${c.r.map((x) => fila(porId.get(x))).join("")}</section>
   <section><h2>Cerca de aquí</h2>${cerca.map(([d, o]) => fila(o, ` · <span class="mono">${d < 1 ? "menos de 1" : num(d)} km</span>`)).join("")}</section>
