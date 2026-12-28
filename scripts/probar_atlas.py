@@ -38,6 +38,10 @@ def probar(nav, movil):
         while p.locator(".capa [data-cerrar]").count(): p.locator(".capa [data-cerrar]").first.click(); p.wait_for_timeout(200)
 
     ir()
+    p.locator("#marca").focus(); p.keyboard.press("Tab")
+    foco = p.evaluate("() => { const e = document.activeElement; const s = e && getComputedStyle(e); return e?.id === 'busqueda' && s?.outlineStyle !== 'none' && parseFloat(s?.outlineWidth) >= 2; }")
+    ok(f"{donde}: foco visible en el buscador con teclado", foco, p.evaluate("document.activeElement?.id"))
+    p.keyboard.press("Escape")
     A = p.evaluate("import('/atlas/atlas.js').then(m => JSON.parse(JSON.stringify(m.ATLAS)))")
     D = p.evaluate("import('/js/store.js').then(m => ({ n: m.estado.datos.elementos.length, r: m.estado.datos.rutas.length, foto: m.estado.datos.elementos.find((e) => e.f && !e.nj)?.i, sin: m.estado.datos.elementos.find((e) => !e.f)?.i }))")
     foto("portada")
