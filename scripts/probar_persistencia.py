@@ -20,6 +20,31 @@ with sync_playwright() as pw:
     page.wait_for_selector("#cargando", state="detached", timeout=30000)
     resultado = page.evaluate("""async () => {
       const db = await import('/js/db.js');
+      const store = await import('/js/store.js');
+      const marcaFallo = '__ci_marca_fallo_indexeddb__';
+      await db.borrar('marcas', marcaFallo);
+      store.estado.marcas.delete(marcaFallo);
+      const putOriginal = IDBObjectStore.prototype.put;
+      let fallarPut = true;
+      IDBObjectStore.prototype.put = function(...args) {
+        if (this.name === 'marcas' && fallarPut) { fallarPut = false; throw new DOMException('Fallo CI put marcas', 'QuotaExceededError'); }
+        return putOriginal.apply(this, args);
+      };
+      let putRechazado = false;
+      try { await db.marcar(marcaFallo, 'fav', true); } catch { putRechazado = true; }
+      const marcaPutOk = putRechazado && !store.estado.marcas.has(marcaFallo) && !(await db.leer('marcas', marcaFallo));
+      await db.marcar(marcaFallo, 'fav', true);
+      const deleteOriginal = IDBObjectStore.prototype.delete;
+      let fallarDelete = true;
+      IDBObjectStore.prototype.delete = function(...args) {
+        if (this.name === 'marcas' && fallarDelete) { fallarDelete = false; throw new DOMException('Fallo CI delete marcas', 'QuotaExceededError'); }
+        return deleteOriginal.apply(this, args);
+      };
+      let deleteRechazado = false;
+      try { await db.marcar(marcaFallo, 'fav', false); } catch { deleteRechazado = true; }
+      const marcaDeleteOk = deleteRechazado && store.estado.marcas.get(marcaFallo)?.fav === true && (await db.leer('marcas', marcaFallo))?.fav === true;
+      await db.marcar(marcaFallo, 'fav', false);
+      const marcaDeleteCompleto = !store.estado.marcas.has(marcaFallo) && !(await db.leer('marcas', marcaFallo));
       const marca = '__ci_persistencia_marca__';
       const ruta = '__ci_persistencia_ruta__';
       const diario = '__ci_persistencia_diario__';
@@ -77,8 +102,11 @@ with sync_playwright() as pw:
       for (const [a,id] of [['marcas',marca],['marcas',extra],['rutas',ruta],['diario',diario],['fotos',foto]]) {
         await db.borrar(a,id);
       }
-      return {exportOk,restoreOk,invalidAtomic,referenciasAtomic,mergeOk,mergePreservaRecientes};
+      return {marcaPutOk,marcaDeleteOk,marcaDeleteCompleto,exportOk,restoreOk,invalidAtomic,referenciasAtomic,mergeOk,mergePreservaRecientes};
     }""")
+    comprobar(resultado["marcaPutOk"], "fallo al guardar marca no altera el estado en memoria")
+    comprobar(resultado["marcaDeleteOk"], "fallo al borrar marca conserva el estado persistido y en memoria")
+    comprobar(resultado["marcaDeleteCompleto"], "reintento de borrado de marca completa la operación")
     comprobar(resultado["exportOk"], "exportación completa de los cuatro almacenes y foto")
     comprobar(resultado["restoreOk"], "restauración de marcas, rutas, diario y Blob fotográfico")
     comprobar(resultado["invalidAtomic"], "rechazo de copia inválida sin alterar los datos existentes")
