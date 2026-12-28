@@ -81,6 +81,23 @@ def probar(nav, movil):
         p.locator('#rutas .tarjeta-ruta[open] [data-a="ver"]').click(); p.wait_for_timeout(900); foto("ruta")
         ok(f"{donde}: la ruta se dibuja", p.locator("#tarjeta-ruta").is_visible())
     cerrar()
+    # Al quitar la última parada, la ruta persistida debe borrarse y no reaparecer.
+    ruta_prueba = "__ci_ruta_vaciada__"
+    # Sustituir el elemento de prueba por un identificador válido del catálogo.
+    p.evaluate("""async id => {
+      const db = await import('/js/db.js');
+      const st = await import('/js/store.js');
+      await db.guardar('rutas', {id, nombre:'Ruta CI para vaciar', items:[st.estado.datos.elementos[0].i], cambio:Date.now()});
+    }""", ruta_prueba)
+    accion("mis-rutas")
+    p.locator('#mi-ruta [data-quita="0"]').click()
+    p.wait_for_timeout(250)
+    ruta_borrada = p.evaluate("""async id => !(await (await import('/js/db.js')).leer('rutas', id))""", ruta_prueba)
+    ok(f"{donde}: vaciar última parada borra la ruta persistida", ruta_borrada)
+    cerrar(); accion("mis-rutas")
+    ruta_no_reaparece = p.locator(f'#mi-ruta [data-sel] option[value="{ruta_prueba}"]').count() == 0
+    ok(f"{donde}: ruta vaciada no reaparece al reabrir", ruta_no_reaparece)
+    cerrar()
     if "tiempo" not in A["ocultar"]:
         ir(); accion("tiempo"); ok(f"{donde}: línea del tiempo", p.locator(".histo button").count() >= 2 and p.locator(".hito-t").count() > 0); foto("tiempo"); cerrar()
     accion("estadisticas"); ok(f"{donde}: estadísticas", p.locator("#estadisticas .barra").count() > 0); foto("datos"); cerrar()
