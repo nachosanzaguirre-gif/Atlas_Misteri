@@ -198,6 +198,7 @@ export function iniciarUI() {
     const b = ev.target.closest("button[data-accion]");
     if (!b) return;
     menu.classList.add("oculto");
+    bMenu.setAttribute("aria-expanded", "false");
     emit("accion", b.dataset.accion);
   };
   document.getElementById("b-capas").onclick = () => {
