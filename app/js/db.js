@@ -126,7 +126,14 @@ export async function importarTodo(copia, modo = "unir") {
           const anterior = porId.get(f.id);
           const fotos = [...new Set([...(anterior?.fotos || []), ...(f.fotos || [])])];
           porId.set(f.id, { ...anterior, ...f, ...(fotos.length ? { fotos } : {}) });
-        } else porId.set(f.id, f);
+        } else if (a === "rutas" || a === "diario") {
+          const anterior = porId.get(f.id);
+          // En una unión, conservar la versión local si es igual o más reciente.
+          if (!anterior || (Number(f.cambio) || 0) > (Number(anterior.cambio) || 0)) porId.set(f.id, f);
+        } else if (!porId.has(f.id)) {
+          // Las fotos son inmutables por ID; no sustituir una foto local en caso de colisión.
+          porId.set(f.id, f);
+        }
       }
       preparados[a] = [...porId.values()];
     }
