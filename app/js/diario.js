@@ -39,7 +39,7 @@ async function urlFoto(id) {
 const aDataURL = (blob) => new Promise((ok) => { const r = new FileReader(); r.onload = () => ok(r.result); r.readAsDataURL(blob); });
 
 async function abrirDiario(nueva = false) {
-  const { capa, cuerpo } = abrirCapa("diario", "Diario de viaje");
+  const { capa, cuerpo, cerrar } = abrirCapa("diario", "Diario de viaje");
   new MutationObserver((_, o) => { if (!document.body.contains(capa)) { for (const u of urls.values()) URL.revokeObjectURL(u); urls.clear(); o.disconnect(); } })
     .observe(document.body, { childList: true });
   const E = estado.datos.elementos, porId = new Map(E.map((e) => [e.i, e]));
@@ -160,7 +160,7 @@ async function abrirDiario(nueva = false) {
 
   cuerpo.onclick = async (ev) => {
     const b = ev.target.closest("button"); if (!b || b.closest("form")) return;
-    if (b.dataset.i) { capa.remove(); emit("seleccion", { i: +b.dataset.i, origen: "diario" }); }
+    if (b.dataset.i) { cerrar(); emit("seleccion", { i: +b.dataset.i, origen: "diario" }); }
     else if (b.dataset.a === "nueva") editar();
     else if (b.dataset.a === "editar") editar(await leer("diario", b.closest("[data-id]").dataset.id));
     else if (b.dataset.a === "pdf") pdf();
