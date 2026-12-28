@@ -84,7 +84,7 @@ export function abrirCapa(id, titulo, { clara = true } = {}) {
   document.addEventListener("focusin", vigilarFoco, true);
   observador = new MutationObserver(() => { if (!capa.isConnected) limpiar(); });
   observador.observe(document.body, { childList: true });
-  capa.querySelector("[data-cerrar]").addEventListener("click", cerrar);
+  capa.querySelector("[data-cerrar]").onclick = cerrar;
   capa.querySelector("[data-cerrar]").focus();
   return { capa, cuerpo: capa.querySelector(".capa-cuerpo"), cerrar };
 }
