@@ -56,8 +56,8 @@ def probar(nav, movil):
       if (original === undefined) delete root.dataset.tema; else root.dataset.tema = original;
       return {oscuro,claro};
     }""")
-    ok(f"{donde}: contraste de texto secundario en tema oscuro", contraste.oscuro >= 4.5, contraste.oscuro)
-    ok(f"{donde}: contraste de texto secundario en tema claro", contraste.claro >= 4.5, contraste.claro)
+    ok(f"{donde}: contraste de texto secundario en tema oscuro", contraste["oscuro"] >= 4.5, contraste.oscuro)
+    ok(f"{donde}: contraste de texto secundario en tema claro", contraste["claro"] >= 4.5, contraste.claro)
 
     foto("portada")
     ok(f"{donde}: carga {D['n']} fichas", D["n"] > 0)
