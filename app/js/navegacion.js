@@ -3,7 +3,7 @@
 import { emit } from "./store.js";
 import { estadoPanel, mostrarPestana, pestana, esMovil } from "./ui.js";
 import { icono } from "./iconos.js";
-import { iniciarMovil, irAInicio, menuAbierto, abrirMenu } from "./movil.js";
+import { iniciarMovil, irAInicio, menuAbierto, abrirMenu, cerrarHerramientasMapa } from "./movil.js";
 import { ATLAS } from "../atlas/atlas.js";
 
 /** Acción del menú -> id de la capa que abre, cuando no se llaman igual. */
@@ -27,6 +27,8 @@ export function iniciarNavegacion() {
   barra.onclick = (ev) => {
     const s = ev.target.closest("[data-seccion]")?.dataset.seccion;
     if (!s) return;
+    // Abrir «Más» no cambia de sección; las herramientas se cierran al elegir una opción del menú.
+    if (s !== "menu") cerrarHerramientasMapa();
     if (puesta === ATLAS.barraMovil) {
       ev.stopPropagation();   // el clic no debe cerrar el menú que se acaba de abrir
       const abierto = menuAbierto();

@@ -4,6 +4,7 @@ import { estadoPanel, mostrarPestana, pestana, volver, esMovil } from "./ui.js";
 import { actualizarHash, limpiar, numActivos, F } from "./filtros.js";
 import { icono } from "./iconos.js";
 import { ATLAS } from "../atlas/atlas.js";
+import { parar as pararViaje } from "./viaje.js";
 
 const $ = (id) => document.getElementById(id);
 const capas = () => [...document.querySelectorAll(".capa")];
@@ -16,6 +17,11 @@ export function abrirMenu(ver) {
 /** Cajas de herramientas del mapa (calor, capas históricas): se cierran con su propio botón. */
 const cajas = () => ["calor-ctl", "historia"].map($).filter(Boolean);
 const cerrarCajas = () => cajas().forEach((c) => c.querySelector('[data-cerrar-calor], [data-k="cerrar"], [data-a="cerrar"]')?.click());
+/** Cierra los paneles independientes del mapa y detiene cualquier seguimiento GPS activo. */
+export function cerrarHerramientasMapa() {
+  cerrarCajas();
+  if ($("viaje")) pararViaje();
+}
 const EN_MAPA = new Set(["calor", "historia", "expansion", "viaje"]);
 
 /** Portada a la vista, desde arriba. */
@@ -32,7 +38,7 @@ const enInicio = () => pestana() === "inicio" && estadoPanel() !== "minimo";
 /** Pasos que hay desde el inicio hasta lo que se ve. */
 function hondura() {
   const v = pestana();
-  return (enInicio() ? 0 : 1) + (v === "ficha" || v === "filtros" ? 1 : 0) + capas().length + (menuAbierto() ? 1 : 0) + (cajas().length ? 1 : 0);
+  return (enInicio() ? 0 : 1) + (v === "ficha" || v === "filtros" ? 1 : 0) + capas().length + (menuAbierto() ? 1 : 0) + (cajas().length ? 1 : 0) + ($("viaje") ? 1 : 0);
 }
 /** Deshace un paso. */
 function paso() {
@@ -47,6 +53,7 @@ function paso() {
     if (estadoPanel() === "minimo") estadoPanel("medio"); else volver();
     return;
   }
+  if ($("viaje")) { pararViaje(); return; }
   if (cajas().length) return cerrarCajas();
   if (!enInicio()) irAInicio();
 }
@@ -105,7 +112,16 @@ export function iniciarMovil() {
   if (!ATLAS.barraMovil) return;
   document.documentElement.classList.add("nav-movil");
   // Las herramientas del mapa se abren con el mapa a la vista y de una en una
-  on("accion", (a) => { if (esMovil() && EN_MAPA.has(a)) { cerrarCajas(); if (pestana() !== "lista") mostrarPestana("inicio"); estadoPanel("minimo"); } });
+  on("accion", (a) => {
+    if (!EN_MAPA.has(a)) cerrarHerramientasMapa();
+    if (esMovil() && EN_MAPA.has(a) && a !== "viaje") {
+      if (pestana() !== "lista") mostrarPestana("inicio");
+      estadoPanel("minimo");
+    }
+  });
+  $("menu").addEventListener("click", (ev) => {
+    if (ev.target.closest("button[data-accion]")) cerrarHerramientasMapa();
+  }, true);
   prepararMenu(); iniciarAviso(); iniciarAtras();
   if (esMovil() && !estado.hashInicial) {   // se abre con el mapa y la portada a medias
     estadoPanel("medio"); emit("vistaInicial");
