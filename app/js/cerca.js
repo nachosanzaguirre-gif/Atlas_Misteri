@@ -29,6 +29,16 @@ export function cercanos(la, lo, n = 8, sin = -1, filtro = () => true) {
   return r.map((x) => ({ ...x, g: rumbo(la, lo, E[x.i].la, E[x.i].lo) }));
 }
 
+/** Cuenta todos los elementos dentro de un radio, sin truncar el resultado a un número máximo de candidatos. */
+export function contarEnRadio(la, lo, radio = 25, sin = -1, filtro = () => true) {
+  let total = 0;
+  for (const e of estado.datos.elementos) {
+    if (e._i === sin || !filtro(e)) continue;
+    if (km(la, lo, e.la, e.lo) <= radio) total++;
+  }
+  return total;
+}
+
 /** Relacionados: misma subcategoría y siglo, preferentemente cerca; y los de su misma ruta. */
 export function relacionados(i, n = 8) {
   const E = estado.datos.elementos, e = E[i];
@@ -99,7 +109,7 @@ function abrirMiPueblo() {
     const E = estado.datos.elementos;
     const propios = p !== undefined ? E.filter((e) => e.m === nombre && e.p === p).map((e) => e._i) : [];
     const cerca = cercanos(la, lo, 24, -1, (e) => !(e.m === nombre && e.p === p)).filter((x) => x.d < 40);
-    const radio = cercanos(la, lo, 4000).filter((x) => x.d <= 25).length;
+    const radio = contarEnRadio(la, lo, 25);
     res.innerHTML = `<h2>${esc(nombre)}</h2>
       <div class="cifras4"><div><b class="num grande">${propios.length}</b><span>en el municipio</span></div>
         <div><b class="num grande">${radio}</b><span>a menos de 25 km</span></div>
