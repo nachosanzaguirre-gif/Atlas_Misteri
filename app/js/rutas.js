@@ -226,12 +226,21 @@ async function abrirMiRuta() {
         ${idx.length > 1 ? tramosMaps(idx).map((u, k, t) => `<a class="btn chico plano" href="${esc(u)}" target="_blank" rel="noopener">${t.length > 1 ? `Google Maps ${k + 1}/${t.length}` : "Abrir en Google Maps"}</a>`).join("") : ""}
         <button class="btn chico plano peligro" data-a="borrar">Borrar ruta</button>
       </div><div class="extra-ruta"></div>`;
-    ed.querySelector("[data-nombre]").onchange = (ev) => { mia.nombre = ev.target.value.trim() || "Mi ruta"; guardarMia(); };
+    ed.querySelector("[data-nombre]").onchange = async (ev) => {
+      const anterior = copiaMia();
+      mia.nombre = ev.target.value.trim() || "Mi ruta";
+      if (!await guardarMia(anterior)) { ev.target.value = anterior.nombre; pintar(); }
+    };
     arrastre(ed.querySelector("[data-lista]"));
     lineaPropia(idx.map((i) => [E[i].la, E[i].lo]), { ajustar: false, nombre: mia.nombre, km: distancia(idx) });
   };
 
-  const mover = (de, a) => { const [x] = mia.items.splice(de, 1); mia.items.splice(a, 0, x); guardarMia(); pintar(); };
+  const mover = async (de, a) => {
+    const anterior = copiaMia(), [x] = mia.items.splice(de, 1);
+    mia.items.splice(a, 0, x);
+    if (await guardarMia(anterior)) pintar();
+    else pintar();
+  };
   // Arrastrar para ordenar (ratón y dedo) con el asa ⠿
   function arrastre(ol) {
     let arr = null, y0 = 0, alto = 0, k0 = 0;
@@ -255,14 +264,25 @@ async function abrirMiRuta() {
     const b = ev.target.closest("button"); if (!b) return;
     if (b.dataset.sube) { const k = +b.dataset.sube; if (k > 0) mover(k, k - 1); return; }
     if (b.dataset.baja) { const k = +b.dataset.baja; if (k < mia.items.length - 1) mover(k, k + 1); return; }
-    if (b.dataset.quita) { mia.items.splice(+b.dataset.quita, 1); guardarMia(); pintar(); return; }
+    if (b.dataset.quita) {
+      const anterior = copiaMia();
+      mia.items.splice(+b.dataset.quita, 1);
+      await guardarMia(anterior);
+      pintar();
+      return;
+    }
     const a = b.dataset.a, idx = indices(), extra = ed.querySelector(".extra-ruta");
     if (a === "nueva") {
       mia = { id: nuevoId(), nombre: "Ruta " + new Date().toLocaleDateString("es"), items: [] };
       const sel = cuerpo.querySelector("[data-sel]"); sel.insertAdjacentHTML("beforeend", `<option value="${mia.id}" selected>${esc(mia.nombre)} (nueva)</option>`);
       pintar();
     } else if (a === "mapa") { cerrar(); lineaPropia(idx.map((i) => [E[i].la, E[i].lo]), { nombre: mia.nombre, km: distancia(idx) }); }
-    else if (a === "optimizar") { mia.items = optimizar(idx).map((i) => E[i].i); guardarMia(); pintar(); aviso("Orden optimizado"); }
+    else if (a === "optimizar") {
+      const anterior = copiaMia();
+      mia.items = optimizar(idx).map((i) => E[i].i);
+      if (await guardarMia(anterior)) { pintar(); aviso("Orden optimizado"); }
+      else pintar();
+    }
     else if (a === "pase") { cerrar(); emit("pase", { lista: idx }); }
     else if (a === "audio") { cerrar(); lineaPropia(idx.map((i) => [E[i].la, E[i].lo]), { nombre: mia.nombre, km: distancia(idx) }); emit("audioguiaLista", { lista: idx, titulo: mia.nombre }); }
     else if (a === "gpx") gpx(idx, mia.nombre, true);
@@ -274,7 +294,13 @@ async function abrirMiRuta() {
       try { if (navigator.share) await navigator.share({ title: mia.nombre, url }); else { await navigator.clipboard.writeText(url); aviso("Enlace copiado"); } } catch { /* cancelado */ }
     } else if (a === "borrar") {
       if (!confirm(`¿Borrar la ruta «${mia.nombre}»?`)) return;
-      await borrar("rutas", mia.id); mia = null; lineaPropia(null); cerrar(); abrirMiRuta();
+      try {
+        await borrar("rutas", mia.id);
+        mia = null; lineaPropia(null); cerrar(); abrirMiRuta();
+      } catch (e) {
+        console.warn("No se pudo borrar la ruta propia:", e);
+        aviso("No se pudo borrar la ruta. Sigue guardada en este navegador.", 6000);
+      }
     }
   };
   pintar();
