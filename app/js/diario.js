@@ -67,7 +67,7 @@ async function abrirDiario(nueva = false) {
   const editar = async (d) => {
     d = d || { id: nuevoId(), fecha: new Date().toISOString().slice(0, 10), titulo: "", texto: "", elems: pendienteElem ? [pendienteElem] : [], fotos: [] };
     pendienteElem = null;
-    const fotosNuevas = [], fotosOriginales = [...(d.fotos || [])];
+    const fotosNuevas = []; let fotosOriginales = [...(d.fotos || [])];
     cuerpo.innerHTML = `<form class="texto form-diario">
       <p><label>Fecha <input type="date" class="campo" name="fecha" value="${esc(d.fecha)}" required></label></p>
       <p><label>Título <input class="campo" name="titulo" value="${esc(d.titulo)}" placeholder="Por el ${ATLAS.tema} de…"></label></p>
@@ -103,7 +103,20 @@ async function abrirDiario(nueva = false) {
       else if (b.dataset.a === "cancelar") listar();
       else if (b.dataset.a === "borrar") {
         if (!confirm("¿Borrar esta entrada y sus fotos?")) return;
-        Promise.all([borrar("diario", d.id), ...d.fotos.map((id) => borrar("fotos", id))]).then(listar);
+        (async () => {
+          try {
+            await borrar("diario", d.id);
+          } catch (e) {
+            console.warn("No se pudo borrar la entrada del diario:", e);
+            aviso("No se pudo borrar la entrada. Sus fotos se han conservado.", 6000);
+            return;
+          }
+          const limpieza = await Promise.allSettled(d.fotos.map((id) => borrar("fotos", id)));
+          const fallidas = limpieza.filter((r) => r.status === "rejected").length;
+          for (const x of fotosNuevas) URL.revokeObjectURL(x.url);
+          if (fallidas) aviso("La entrada se borró, pero no se pudieron eliminar " + fallidas + " foto(s).", 6000);
+          listar();
+        })();
       }
     };
     f.onsubmit = async (ev) => {
@@ -111,23 +124,35 @@ async function abrirDiario(nueva = false) {
       const fd = new FormData(f), fotosGuardadas = [];
       try {
         for (const x of fotosNuevas) {
-          const id = nuevoId();
-          await guardar("fotos", { id, blob: x.blob, ancho: x.ancho, alto: x.alto });
-          fotosGuardadas.push(id); d.fotos.push(id);
+          if (!x.id) {
+            x.id = nuevoId();
+            await guardar("fotos", { id: x.id, blob: x.blob, ancho: x.ancho, alto: x.alto });
+          }
+          if (!d.fotos.includes(x.id)) d.fotos.push(x.id);
+          fotosGuardadas.push(x.id);
         }
         Object.assign(d, { fecha: fd.get("fecha"), titulo: fd.get("titulo").trim(), texto: fd.get("texto").trim(), cambio: Date.now() });
         await guardar("diario", d);
       } catch (e) {
-        // Si falla la entrada, no dejamos fotos nuevas huérfanas en IndexedDB.
-        await Promise.allSettled(fotosGuardadas.map((id) => borrar("fotos", id)));
+        // Si falla la entrada, limpiamos solo las fotos nuevas. Si alguna limpieza falla,
+        // conservamos su ID para que el siguiente intento reutilice el Blob existente.
+        const limpieza = await Promise.allSettled(fotosGuardadas.map((id) => borrar("fotos", id)));
+        const fallidas = new Set(limpieza.flatMap((r, i) => r.status === "rejected" ? [fotosGuardadas[i]] : []));
+        for (const x of fotosNuevas) if (x.id && !fallidas.has(x.id)) x.id = null;
+        d.fotos = d.fotos.filter((id) => !fotosGuardadas.includes(id) || fallidas.has(id));
         console.warn("No se pudo guardar la entrada del diario:", e);
-        aviso("No se pudo guardar la entrada. No se han conservado los cambios.", 6000);
+        if (fallidas.size) aviso("No se guardó la entrada. Una foto nueva no pudo limpiarse; se conservará para el siguiente intento.", 7000);
+        else aviso("No se pudo guardar la entrada. Los cambios siguen en el editor para que puedas reintentarlo.", 6000);
+        await pintarFotos();
         return;
       }
       // Las fotos retiradas solo se borran después de confirmar el guardado de la entrada.
       const retiradas = fotosOriginales.filter((id) => !d.fotos.includes(id));
       const limpieza = await Promise.allSettled(retiradas.map((id) => borrar("fotos", id)));
-      emit("datosUsuario"); aviso("Entrada guardada"); listar();
+      fotosOriginales = [...d.fotos];
+      for (const x of fotosNuevas) URL.revokeObjectURL(x.url);
+      fotosNuevas.length = 0;
+      emit("datosUsuario"); aviso("Entrada guardada"); await listar();
       if (limpieza.some((r) => r.status === "rejected")) aviso("La entrada se guardó, pero alguna foto retirada no pudo eliminarse.", 6000);
     };
   };
