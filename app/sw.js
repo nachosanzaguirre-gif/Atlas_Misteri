@@ -2,7 +2,7 @@
 // - Código y datos: precargados al instalar ("app shell") y servidos con «red primero»: con conexión siempre llega
 //   la versión nueva (nunca código viejo de la caché) y sin conexión se usa la copia guardada.
 // - Fotos de Wikimedia y teselas de los mapas: stale-while-revalidate con límite de entradas.
-const VERSION = "2026.12.28-2";
+const VERSION = "2026.12.28-3";
 const SHELL = `atlas-shell-${VERSION}`;
 const FOTOS = "atlas-fotos";
 const TESELAS = "atlas-teselas";
@@ -11,7 +11,7 @@ const PROVINCIA = "atlas-provincia";   // fotos (y teselas IGN) descargadas a pr
 
 const ARCHIVOS = [
   "./", "index.html", "manifest.webmanifest", "css/app.css", "css/relatos.css",
-  "js/main.js", "js/store.js", "js/data.js", "js/usuario.js", "js/ui.js", "js/navegacion.js", "js/portada.js", "js/personalizar.js", "js/iconos.js", "js/mapa.js", "js/filtros.js", "js/lista.js",
+  "js/main.js", "js/store.js", "js/data.js", "js/usuario.js", "js/ui.js", "js/navegacion.js", "js/movil.js", "js/portada.js", "js/personalizar.js", "js/iconos.js", "js/mapa.js", "js/filtros.js", "js/lista.js",
   "js/ficha.js", "js/visor.js", "js/pase.js", "js/galeria.js", "js/extras.js", "js/buscador.js",
   "js/config.js", "js/db.js", "js/mis.js", "js/rutas.js", "js/perfil.js", "js/imprimir.js", "js/exportar.js", "js/diario.js",
   "js/comparador.js", "js/stats.js", "js/tarjeta.js", "js/planificador.js",

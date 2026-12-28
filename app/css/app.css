@@ -1041,3 +1041,38 @@ body.ruta-seleccionada #leyenda-rutas { opacity: 0; visibility: hidden; pointer-
 @media (min-width: 900px) { #b-actualizar .etq { display: none; } }
 @media (min-width: 900px) and (max-width: 1599px) { #t-filtros .etq { display: none; } }
 .tarjeta-ruta b > .ic, #calor-ctl b > .ic, #calor-ctl .ic + b { margin-right: 6px; }
+
+/* ---------- navegación del móvil con ATLAS.barraMovil (js/movil.js) ---------- */
+.menu-secciones, #menu .solo-movil, #aviso-filtros { display: none; }
+@media (max-width: 899px) {
+  .nav-movil #b-actualizar, .nav-movil #b-menu { display: none; }
+  .nav-movil #sugerencias { right: -53px; }
+  /* «Más»: a toda la pantalla, por encima del mapa y con la barra a la vista */
+  .nav-movil #menu { position: fixed; inset: 0 0 var(--barra); width: auto; max-height: none; border: 0; border-radius: 0; box-shadow: none; padding: calc(12px + env(safe-area-inset-top)) 12px 16px;
+    grid-template-columns: 1fr 1fr; gap: 8px; align-content: start; overscroll-behavior: contain; }
+  .nav-movil #menu:not(.oculto) { display: grid; }
+  .nav-movil #menu > :is(.menu-grupo, .menu-secciones, .menu-version) { grid-column: 1 / -1; }
+  .nav-movil #menu .menu-grupo { margin: 10px 4px 0; }
+  .nav-movil #menu button { min-height: 52px; padding: 8px 10px; border: 1px solid var(--b); border-radius: 12px; background: var(--bg3); font-size: 15px; line-height: 1.2; }
+  .nav-movil #menu svg { flex: none; width: 20px; height: 20px; }
+  .nav-movil #menu .solo-movil { display: flex; } .nav-movil #menu .oculto { display: none; }
+  .nav-movil .menu-secciones { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; }
+  .nav-movil #menu .menu-secciones button { flex-direction: column; justify-content: center; gap: 6px; min-height: 84px; background: var(--act); color: var(--a); border-color: transparent; font-weight: 600; }
+  .nav-movil #menu .menu-secciones svg { width: 26px; height: 26px; color: inherit; }
+  /* Volver, siempre arriba a la izquierda */
+  .nav-movil .capa > .capa-top [data-cerrar] { order: -1; font-size: 0; gap: 4px; padding: 0 12px 0 6px; }
+  .nav-movil .capa > .capa-top [data-cerrar]::before { content: ""; width: 9px; height: 9px; margin: 0 2px 0 6px; border: solid currentColor; border-width: 0 0 2.4px 2.4px; transform: rotate(45deg); }
+  .nav-movil .capa > .capa-top [data-cerrar]::after { content: "Volver"; font-size: 15px; }
+  .nav-movil .capa > .capa-top h2 { font-size: 21px; }
+  .nav-movil #aviso-filtros:not([hidden]) { position: fixed; z-index: 940; top: 68px; left: 10px; display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 0 14px; border: 1px solid var(--a); border-radius: 20px;
+    background: var(--bg2); color: var(--t); font-size: 14.5px; box-shadow: var(--shadow); cursor: pointer; }
+  .nav-movil #aviso-filtros u { color: var(--a); font-weight: 600; text-underline-offset: 3px; }
+  /* Herramientas del mapa: solo con el mapa a la vista y sin taparse unas a otras */
+  .nav-movil:not([data-hoja="minimo"]) :is(#calor-ctl, #historia), .nav-movil body:has(#calor-ctl) #viaje, .nav-movil body:has(#historia) #viaje { display: none; }
+  .nav-movil[data-hoja="lleno"] #aviso-filtros, .nav-movil body:is(.en-audio, .en-tour, .quiosco) #aviso-filtros { display: none; }
+}
+
+/* ---------- línea del tiempo: cada época empieza con unas pocas fichas y la gráfica queda a mano ---------- */
+.epoca > h2 { position: sticky; top: 0; z-index: 2; margin-top: 0; padding: 10px 0 6px; background: var(--bg2); }
+.epoca .mas-epoca { margin: 2px 0 18px; }
+.tiempo-subir { position: sticky; bottom: 12px; float: right; z-index: 3; box-shadow: var(--shadow); }

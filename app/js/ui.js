@@ -1,15 +1,16 @@
 // Infraestructura de interfaz: panel deslizable, pestañas, menú, tema, avisos breves y capas a pantalla completa.
 import { emit, on } from "./store.js";
 import { usuario } from "./usuario.js";
+import { ATLAS } from "../atlas/atlas.js";
 
 const panel = () => document.getElementById("panel");
 
 /** Cambia la vista del panel ("inicio" | "lista" | "filtros" | "ficha"). */
-let anterior = "lista";
+let anterior = "lista", hojaAnterior = "";
 export function mostrarPestana(nombre) {
   if (nombre === "filtros") import("./filtros.js").then((m) => m.panelAlDia());
   const ahora = pestana();
-  if (ahora !== nombre && ahora !== "ficha" && ahora !== "filtros") anterior = ahora;
+  if (ahora !== nombre && ahora !== "ficha" && ahora !== "filtros") { anterior = ahora; hojaAnterior = estadoPanel(); }
   for (const t of VISTAS) document.getElementById("v-" + t).classList.toggle("activa", t === nombre);
   document.getElementById("t-filtros").setAttribute("aria-selected", nombre === "filtros");
 }
@@ -17,7 +18,7 @@ const VISTAS = ["inicio", "lista", "filtros", "ficha"];
 /** Vista abierta ahora en el panel. */
 export const pestana = () => VISTAS.find((t) => document.getElementById("v-" + t).classList.contains("activa"));
 /** Vuelve de la ficha o de los filtros a la vista de la que se venía. */
-export const volver = () => mostrarPestana(anterior);
+export const volver = () => { mostrarPestana(anterior); if (hojaAnterior && esMovil() && ATLAS.barraMovil) estadoPanel(hojaAnterior); };
 
 /** Posición de la persiana inferior en el móvil: "minimo" | "medio" | "lleno". */
 export function estadoPanel(e) {

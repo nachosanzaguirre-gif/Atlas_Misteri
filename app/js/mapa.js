@@ -105,7 +105,7 @@ export function limitesAtlas() {
 
 /** Ancho que tapan la barra lateral y el panel en el escritorio. */
 export const IZQ = 508;
-const margenes = () => (esMovil() ? { paddingTopLeft: [16, 80], paddingBottomRight: [62, 118 + altoBarra() + 20] } : { paddingTopLeft: [IZQ + 20, 90], paddingBottomRight: [80, 30] });
+const margenes = () => (esMovil() ? { paddingTopLeft: [16, 80], paddingBottomRight: [62, tapado() + 20] } : { paddingTopLeft: [IZQ + 20, 90], paddingBottomRight: [80, 30] });
 
 /** Contornos de las provincias: el fondo del mapa del atlas, que se ve también sin conexión. */
 function provincias() {

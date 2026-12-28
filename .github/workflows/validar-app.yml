@@ -69,6 +69,9 @@ jobs:
       - name: Pruebas funcionales en móvil y escritorio
         run: python -X utf8 scripts/probar_atlas.py http://127.0.0.1:8080/
 
+      - name: Navegación del móvil
+        run: python -X utf8 scripts/probar_navegacion.py http://127.0.0.1:8080/
+
       - name: Pruebas PWA y funcionamiento sin conexión
         run: python -X utf8 scripts/probar_pwa.py http://127.0.0.1:8080/ fotos/aben-cotba.webp
 

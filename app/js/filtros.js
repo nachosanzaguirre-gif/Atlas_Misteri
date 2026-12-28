@@ -205,7 +205,7 @@ function escribirHash() {
   if (F.cr !== "") p.set("cr", F.cr);
   if (estado.seleccion !== null) p.set("e", E[estado.seleccion].i);
   hashActual = p.toString();
-  history.replaceState(null, "", hashActual ? "#" + hashActual : location.pathname + location.search);
+  history.replaceState(history.state, "", hashActual ? "#" + hashActual : location.pathname + location.search);
 }
 export const actualizarHash = escribirHash;
 

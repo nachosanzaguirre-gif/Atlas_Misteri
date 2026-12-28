@@ -1,0 +1,67 @@
+# -*- coding: utf-8 -*-
+"""Prueba la navegación del móvil (ATLAS.barraMovil): barra, menú «Más», aviso de filtros y botón atrás del teléfono.
+Uso, con el servidor en marcha: python scripts/probar_navegacion.py http://localhost:8080/ [carpeta de capturas]"""
+import os, sys
+from playwright.sync_api import sync_playwright
+URL, FOTOS = (sys.argv + ["http://localhost:8080/"])[1], sys.argv[2] if len(sys.argv) > 2 else ""
+bien = mal = 0
+
+
+def ok(que, si, nota=""):
+    global bien, mal
+    bien, mal = bien + bool(si), mal + (not si)
+    print("OK   " if si else "FALLO", que, "" if si else nota)
+
+
+with sync_playwright() as pw:
+    nav = pw.chromium.launch()
+    p = nav.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True, reduced_motion="reduce").new_page()
+    errores = []
+    p.on("pageerror", lambda e: errores.append(str(e)))
+
+    def ir(h=""):
+        p.goto("about:blank"); p.goto(URL + h); p.wait_for_selector("#cargando", state="detached", timeout=30000); p.wait_for_timeout(700)
+
+    def ver():
+        """Dónde se está: vista, posición de la persiana, capa abierta, menú y botón marcado."""
+        return p.evaluate("""() => [document.querySelector('.vista.activa').id.slice(2), document.getElementById('panel').dataset.estado, [...document.querySelectorAll('.capa')].map((c) => c.id).join(),
+            !document.getElementById('menu').classList.contains('oculto'), document.querySelector('#barra [aria-current]')?.dataset.seccion].join(' ')""")
+
+    def barra(s): p.locator(f'#barra [data-seccion="{s}"]').tap(); p.wait_for_timeout(450)
+    def atras(): p.evaluate("setTimeout(() => history.back(), 0)"); p.wait_for_timeout(500)
+    def foto(n):
+        if FOTOS: os.makedirs(FOTOS, exist_ok=True); p.wait_for_timeout(1200); p.screenshot(path=os.path.join(FOTOS, n + ".png"))
+    def comprobar(que, esperado): v = ver(); ok(que, v == esperado, f"{v} en vez de {esperado}")
+
+    ir()
+    FICHA = p.evaluate("import('/js/store.js').then((m) => m.estado.datos.elementos.find((e) => e.f && !e.nj).i)")
+    comprobar("se abre con la portada a medias", "inicio medio  false inicio"); foto("n-abrir")
+    barra("mapa"); comprobar("Mapa", "inicio minimo  false mapa"); foto("n-mapa")
+    barra("inicio"); comprobar("Inicio enseña la portada entera", "inicio lleno  false inicio"); foto("n-inicio")
+    p.locator("#v-inicio [data-cat]").first.tap(); p.wait_for_timeout(600)
+    ok("una categoría abre la lista", ver().startswith("lista")); barra("mapa")
+    ok("aviso de filtros en el mapa", p.locator("#aviso-filtros").is_visible()); foto("n-filtro")
+    p.locator("#aviso-filtros").tap(); p.wait_for_timeout(400); ok("el aviso quita los filtros", not p.locator("#aviso-filtros").is_visible())
+    barra("lista"); p.locator(".fila").first.tap(); p.wait_for_timeout(600); ok("ficha desde la lista", ver().startswith("ficha")); foto("n-ficha")
+    atras(); comprobar("atrás: de la ficha a la lista", "lista lleno  false lista")
+    atras(); comprobar("atrás: de la lista al inicio", "inicio lleno  false inicio")
+    barra("menu"); comprobar("Más abre el menú", "inicio lleno  true menu"); foto("n-mas")
+    atras(); comprobar("atrás: cierra el menú", "inicio lleno  false inicio")
+    barra("menu"); p.locator("#menu .menu-secciones button").first.tap(); p.wait_for_timeout(1200)
+    ok("Más abre una sección", len(ver().split()) == 5 and ver().endswith("false menu"), ver()); foto("n-seccion")
+    atras(); comprobar("atrás: cierra la sección", "inicio lleno  false inicio")
+    p.evaluate("import('/js/store.js').then((m) => m.emit('accion', 'calor'))"); p.wait_for_timeout(700)
+    ok("el mapa de calor se abre con el mapa a la vista", " minimo " in ver() and p.locator("#calor-ctl").is_visible(), ver()); foto("n-calor")
+    atras(); ok("atrás: cierra el mapa de calor", p.locator("#calor-ctl").count() == 0)
+    atras(); comprobar("atrás: y vuelve al inicio", "inicio lleno  false inicio")
+    barra("rutas"); ok("Paseos", " rutas " in ver() and ver().endswith("rutas"), ver()); foto("n-paseos")
+    barra("inicio"); comprobar("Inicio cierra lo que haya abierto", "inicio lleno  false inicio")
+    barra("mapa"); p.evaluate("import('/js/store.js').then((m) => m.emit('seleccion', { i: 0, origen: 'mapa' }))"); p.wait_for_timeout(500)
+    atras(); comprobar("atrás: de una ficha abierta en el mapa, al mapa", "inicio minimo  false mapa")
+    atras(); comprobar("atrás: del mapa al inicio", "inicio lleno  false inicio")
+    p.evaluate("setTimeout(() => history.back(), 0)"); p.wait_for_timeout(700); ok("atrás desde el inicio sale de la aplicación", p.url == "about:blank", p.url)
+    ir("#e=" + FICHA); ok("enlace directo a una ficha", ver().startswith("ficha"), ver())
+    atras(); ok("atrás desde un enlace directo sigue en el atlas", p.url.startswith(URL), p.url)
+    ok("sin errores de JavaScript", not errores, errores)
+    nav.close()
+print(f"{bien} de {bien + mal} correctas"); sys.exit(1 if mal else 0)

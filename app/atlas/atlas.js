@@ -30,6 +30,8 @@ export const ATLAS = {
     ["tiempo", "Tiempo", "tiempo"],
     ["quiz", "Jugar", "jugar"], ["mis", "Cuaderno", "cuaderno"],
   ],
+  // En el móvil: cinco botones; «inicio» abre la portada y «menu», todo lo demás
+  barraMovil: [["inicio", "Inicio", "inicio"], ["mapa", "Mapa", "mapa"], ["lista", "Casos", "lista"], ["rutas", "Rutas", "rutas"], ["menu", "Más", "menu"]],
   menu: { quiz: "Juegos", mis: "Cuaderno de campo", estadisticas: "El atlas en datos", cronicas: "Noche de historias", "foto-dia": "Expediente del día" },
   ocultar: ["historia", "advocaciones", "glosario", "expansion"],
   localidades: false,

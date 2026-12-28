@@ -53,6 +53,8 @@ Los ficheros propios que deben funcionar sin conexión se apuntan en `archivos`,
 - `vista`: lo que enseña el mapa al abrir, esquinas suroeste y noreste.
 - `barra`: hasta seis botones, `[acción, texto, icono]`. Las acciones son las `data-accion` del menú, más `mapa` y `lista`.
   Los iconos están en `app/js/iconos.js`. El cuarto botón es el propio de cada atlas.
+- `barraMovil`: otra barra para el móvil, donde también valen `inicio` (la portada) y `menu` (todas las secciones). Activa además el botón atrás
+  del teléfono y el aviso de filtros (`app/js/movil.js`).
 - `ocultar`: entradas del menú que el atlas no usa.
 - `epoca`: `una` y `varias` son las palabras («siglo», «año»). Los valores de los datos pueden ser siglos en romanos o años.
 - `visitables`: categorías que entran en las rutas guiadas.
