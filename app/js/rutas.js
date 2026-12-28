@@ -166,7 +166,16 @@ function anadir(i) {
   guardarMia();
   aviso(`Añadido a «${mia.nombre}» (${mia.items.length} paradas) · Menú › Mis rutas`, 3200);
 }
-const guardarMia = () => mia && mia.items.length && guardar("rutas", { ...mia, cambio: Date.now() }).then(() => emit("datosUsuario"));
+const guardarMia = () => {
+  if (!mia || !mia.items.length) return;
+  return guardar("rutas", { ...mia, cambio: Date.now() })
+    .then(() => { emit("datosUsuario"); return true; })
+    .catch((e) => {
+      console.warn("No se pudo guardar la ruta propia:", e);
+      aviso("No se pudo guardar la ruta. Comprueba el espacio disponible en este navegador.", 6000);
+      return false;
+    });
+};
 
 async function abrirMiRuta() {
   const { cuerpo, cerrar } = abrirCapa("mi-ruta", "Mis rutas");
