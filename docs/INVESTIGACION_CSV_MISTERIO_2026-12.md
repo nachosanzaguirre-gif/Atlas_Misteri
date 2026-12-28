@@ -51,3 +51,28 @@ Este documento conserva los candidatos de los CSV que no se incorporan en esta t
 4. No asignar coordenadas exactas cuando solo se conoce un área amplia; usar precisión municipal o zonal.
 5. No crear nuevas categorías por estos CSV. Las quince categorías actuales cubren los candidatos; usar etiquetas temáticas para psicofonías, leyendas de carretera, criptozoología y lugares encantados.
 6. No integrar en producción sin validación expresa.
+
+
+## Segunda tanda de investigación — 28 de diciembre de 2026
+
+### Incorporaciones y ampliaciones preparadas
+
+- **Barranco de Badajoz / Chamoco (Tenerife):** no se crea una ficha duplicada. Se amplía la ficha existente «La niña de las peras» con la fuente del Ministerio de Agricultura y la información histórica y geográfica del Ayuntamiento de Güímar. Se separa la leyenda de la historia real de las galerías de agua y del patrimonio guanche.
+- **Monstruo de la laguna de El Portil (Huelva):** nueva ficha. La prensa sitúa el rumor en 1994; las tortugas exóticas son una explicación posible. La versión de que fue una campaña turística procede de un testimonio en un foro de 2009 y no está demostrada. Se conserva como relato moderno, no como fraude probado.
+- **El Sanatorio de los Muertos (Sevilla):** nueva ficha, identificada como el antiguo Complejo Hospitalario de San Pablo junto al aeropuerto. Se corrige una posible confusión con el Hospital Militar Vigil de Quiñones, que es otro edificio y otra ubicación. Los relatos paranormales se atribuyen a testimonios y publicaciones, no a hechos comprobados.
+
+### Candidatos que siguen pendientes
+
+- **Lagarto de Zeberio (Bizkaia):** las búsquedas realizadas no han localizado todavía una fuente local o documental que permita identificar el relato con precisión. Se conserva pendiente; no se descarta.
+- **Tesoro de Escamilla:** se ha localizado una tradición de un personaje llamado Escamilla que encuentra oro en una grieta y pierde a su hijo por avaricia, recogida en fuentes folklóricas del Campo de Montiel. La documentación consultada la vincula a Villanueva de los Infantes, Torre de Juan Abad y parajes próximos a Cabeza del Buey, no al municipio de Escamilla (Guadalajara). No se crea ficha hasta resolver la discrepancia geográfica y comprobar si los CSV se referían a esta misma leyenda.
+- **Antiguo Hospital Militar de Sevilla:** queda aclarado que la pista paranormal de los CSV parece corresponder al Complejo Hospitalario de San Pablo, conocido como Sanatorio de los Muertos, y no al Hospital Militar Vigil de Quiñones.
+
+### Fuentes nuevas revisadas
+
+- Ministerio de Agricultura y Ayuntamiento de Güímar: relato y contexto geográfico del Barranco de Badajoz.
+- Huelva Información (2025) y Criptozoología en España (2010): reconstrucción del monstruo de El Portil y límites de la documentación de 1994.
+- Junta de Andalucía y MITECO: inventarios oficiales de la Laguna de El Portil y coordenadas del humedal.
+- Guía de Sevilla, Sevilla Actualidad y Diario de Sevilla: historia del Complejo Hospitalario de San Pablo y evolución de su leyenda.
+- Fundación Joaquín Díaz / Revista de Folklore y Biblioteca Virtual Miguel de Cervantes: variantes del relato de Escamilla en el Campo de Montiel.
+
+Se mantienen todos los candidatos no resueltos en estado pendiente. No se crean categorías nuevas ni se integran cambios en producción sin validación expresa.
