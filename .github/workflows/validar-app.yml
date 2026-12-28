@@ -66,5 +66,8 @@ jobs:
       - name: Pruebas funcionales en móvil y escritorio
         run: python -X utf8 scripts/probar_atlas.py http://127.0.0.1:8080/
 
+      - name: Pruebas PWA y funcionamiento sin conexión
+        run: python -X utf8 scripts/probar_pwa.py http://127.0.0.1:8080/
+
       - name: Pruebas de persistencia y copias de seguridad
         run: python -X utf8 scripts/probar_persistencia.py http://127.0.0.1:8080/
