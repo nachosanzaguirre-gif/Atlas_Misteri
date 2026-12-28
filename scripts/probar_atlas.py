@@ -46,6 +46,33 @@ def probar(nav, movil):
     ok(f"{donde}: una entrada por categoría", p.locator("#v-inicio .cats button").count() >= 1)
     ok(f"{donde}: barra con {len(A['barra'])} secciones", p.locator("#barra button").count() == len(A["barra"]))
     ok(f"{donde}: selector de capas con semántica de grupo", p.locator("#capas").get_attribute("role") == "group")
+    # Diálogos: aria-modal, foco inicial, ciclo de teclado, anidamiento y retorno del foco.
+    dialogo = p.evaluate("""async () => {
+      const ui = await import('/js/ui.js');
+      const trigger = document.createElement('button');
+      trigger.id = 'ci-dialog-trigger'; trigger.textContent = 'Abrir'; document.body.append(trigger); trigger.focus();
+      const { capa } = ui.abrirCapa('ci-dialogo', 'Diálogo de prueba');
+      const primero = document.createElement('button'); primero.id = 'ci-dialog-first'; primero.textContent = 'Primero';
+      const ultimo = document.createElement('button'); ultimo.id = 'ci-dialog-last'; ultimo.textContent = 'Último';
+      capa.querySelector('.capa-cuerpo').append(primero, ultimo);
+      return { role:capa.getAttribute('role'), modal:capa.getAttribute('aria-modal'), foco:document.activeElement.hasAttribute('data-cerrar') };
+    }""")
+    ok(f"{donde}: diálogo con nombre, aria-modal y foco inicial", dialogo == {"role":"dialog","modal":"true","foco":True}, dialogo)
+    p.keyboard.press("Shift+Tab")
+    ok(f"{donde}: Shift+Tab permanece dentro del diálogo", p.evaluate("document.activeElement.id") == "ci-dialog-last")
+    p.keyboard.press("Tab")
+    ok(f"{donde}: Tab vuelve al botón de cierre", p.evaluate("document.activeElement.hasAttribute('data-cerrar')"))
+    p.locator("#ci-dialog-first").focus()
+    p.evaluate("""async () => {
+      const ui = await import('/js/ui.js');
+      const { capa } = ui.abrirCapa('ci-dialogo-anidado', 'Diálogo anidado');
+      const b = document.createElement('button'); b.id = 'ci-dialog-nested-button'; b.textContent = 'Acción'; capa.querySelector('.capa-cuerpo').append(b);
+    }""")
+    p.keyboard.press("Escape")
+    ok(f"{donde}: Escape cierra solo el diálogo superior y restaura foco", p.locator("#ci-dialogo-anidado").count() == 0 and p.evaluate("document.activeElement.id") == "ci-dialog-first")
+    p.keyboard.press("Escape")
+    ok(f"{donde}: cierre final devuelve foco al elemento original", p.locator("#ci-dialogo").count() == 0 and p.evaluate("document.activeElement.id") == "ci-dialog-trigger")
+    p.locator("#ci-dialog-trigger").evaluate("e => e.remove()")
     if movil: ok(f"{donde}: sin desplazamiento lateral", p.evaluate("document.documentElement.scrollWidth <= innerWidth"))
     F = A.get("facetas") or []
     for f in F:
