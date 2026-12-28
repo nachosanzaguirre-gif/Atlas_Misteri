@@ -40,6 +40,25 @@ def probar(nav, movil):
     ir()
     A = p.evaluate("import('/atlas/atlas.js').then(m => JSON.parse(JSON.stringify(m.ATLAS)))")
     D = p.evaluate("import('/js/store.js').then(m => ({ n: m.estado.datos.elementos.length, r: m.estado.datos.rutas.length, foto: m.estado.datos.elementos.find((e) => e.f && !e.nj)?.i, sin: m.estado.datos.elementos.find((e) => !e.f)?.i }))")
+    contraste = p.evaluate("""() => {
+      const root = document.documentElement, original = root.dataset.tema;
+      const ratio = (a,b) => {
+        const rgb = h => h.match(/[0-9a-f]{2}/gi).map(x => parseInt(x,16)/255).map(x => x <= .04045 ? x/12.92 : ((x+.055)/1.055)**2.4);
+        const L = h => { const [r,g,bl] = rgb(h); return .2126*r + .7152*g + .0722*bl; };
+        const x=L(a), y=L(b); return (Math.max(x,y)+.05)/(Math.min(x,y)+.05);
+      };
+      const medir = () => {
+        const css = getComputedStyle(root);
+        return ratio(css.getPropertyValue('--apag').trim(), css.getPropertyValue('--bg').trim());
+      };
+      root.dataset.tema = 'oscuro'; const oscuro = medir();
+      root.dataset.tema = 'claro'; const claro = medir();
+      if (original === undefined) delete root.dataset.tema; else root.dataset.tema = original;
+      return {oscuro,claro};
+    }""")
+    ok(f"{donde}: contraste de texto secundario en tema oscuro", contraste.oscuro >= 4.5, contraste.oscuro)
+    ok(f"{donde}: contraste de texto secundario en tema claro", contraste.claro >= 4.5, contraste.claro)
+
     foto("portada")
     ok(f"{donde}: carga {D['n']} fichas", D["n"] > 0)
     ok(f"{donde}: elemento del día", p.locator("#v-inicio .dia").count() == 1)
