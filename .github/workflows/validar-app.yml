@@ -1,0 +1,43 @@
+# Comprobaciones estáticas comunes de la aplicación.
+name: Validar aplicación
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "app/index.html"
+      - "app/manifest.webmanifest"
+      - "app/sw.js"
+      - "app/js/**"
+      - "app/atlas/**"
+      - "data/**"
+      - ".github/workflows/validar-app.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Comprobar sintaxis JavaScript
+        run: |
+          find app/js app/atlas -name '*.js' -print0 | xargs -0 -n1 node --check
+      - name: Comprobar archivos JSON
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          archivos = sorted(Path("data").rglob("*.json"))
+          if not archivos:
+              raise SystemExit("No se encontraron archivos JSON en data/")
+          for archivo in archivos:
+              with archivo.open(encoding="utf-8") as f:
+                  json.load(f)
+          print(f"JSON correcto: {len(archivos)} archivos")
+          PY
