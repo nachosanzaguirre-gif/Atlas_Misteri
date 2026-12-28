@@ -27,7 +27,7 @@ export const ATLAS = {
   // ---------- secciones ----------
   barra: [
     ["mapa", "Mapa", "mapa"], ["lista", "Casos", "lista"], ["rutas", "Rutas", "rutas"],
-    ["tiempo", "Tiempo", "tiempo"],
+    ["lectura", "Leer", "libro"], ["tiempo", "Tiempo", "tiempo"],
     ["quiz", "Jugar", "jugar"], ["mis", "Cuaderno", "cuaderno"],
   ],
   // En el móvil: cinco botones; «inicio» abre la portada y «menu», todo lo demás
@@ -80,6 +80,11 @@ export const ATLAS = {
   // ---------- mapa ----------
   vista: [[36, -9.4], [43.8, 3.3]],
   zonas: [["Península", [[36, -9.4], [43.8, 3.3]], []], ["Canarias", [[27.6, -18.2], [29.3, -13.4]], ["Canarias"]], ["Baleares", [[38.6, 1.1], [40.1, 4.4]], ["Baleares"]]],
+
+  lectura: {                                // modo de lectura: los casos seguidos, por capítulos (js/lectura.js)
+    clases: [["temas", "Temas"], ["epocas", "Épocas"], ["lugares", "Lugares"], ["paseos", "Rutas"]],
+    una: "caso", varias: "casos", leida: ["leído", "leídos", "leído entero"], lema: "Los misterios seguidos, como un libro",
+  },
 
   // ---------- época ----------
   epoca: {

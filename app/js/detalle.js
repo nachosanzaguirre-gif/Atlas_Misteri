@@ -12,7 +12,7 @@ import { ATLAS } from "../atlas/atlas.js";
 import { propio } from "../atlas/propio.js";
 
 /** Imágenes de la galería como las espera el visor: { n, f, h, w, a, lic, licu, p }. */
-const imagenes = (e, d) => (d.im || []).map((m, k) => ({ ...m, n: m.p || e.n, lic: m.l, licu: m.lu, i: e.i, mi: k === 0 && e.mi }));
+export const imagenes = (e, d) => (d.im || []).map((m, k) => ({ ...m, n: m.p || e.n, lic: m.l, licu: m.lu, i: e.i, mi: k === 0 && e.mi }));
 
 function htmlGaleria(e, L2) {
   return `${L2.length > 1 ? `<div class="puntos"><span class="num" data-n-foto>1/${L2.length}</span></div>` : ""}
@@ -35,7 +35,7 @@ function relacionados(ids, t) {
   const L2 = (ids || []).map((id) => E.find((x) => x.i === id)).filter(Boolean);
   return seccion(t, L2.length ? `<div class="mini-lista">${L2.map((x) => `<button type="button" class="mini-fila" data-ir="${x._i}">${x.f ? `<img loading="lazy" crossorigin="anonymous" src="${urlImagen(x, 250)}" alt="">` : '<span class="sin"></span>'}<span><b>${esc(x.n)}</b><small>${esc(lugar(x, T))} · ${esc(fechaCorta(x, T))}</small></span></button>`).join("")}</div>` : "");
 }
-const piezas = { esc, icono, seccion, parrafo, cronologia, esquema, botonMapa, fuentes, relacionados };
+export const piezas = { esc, icono, seccion, parrafo, cronologia, esquema, botonMapa, fuentes, relacionados };
 
 function voto(e) {
   if (!ATLAS.voto) return "";

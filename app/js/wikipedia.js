@@ -3,7 +3,7 @@
 import { estado, on } from "./store.js";
 import { esc } from "./data.js";
 
-const IDIOMAS = { es: "", ca: " en catalán", gl: " en gallego", eu: " en euskera" };
+export const IDIOMAS = { es: "", ca: " en catalán", gl: " en gallego", eu: " en euskera" };
 const LARGO_FICHA = 1500;
 const intros = new Map();            // url del artículo -> introducción ("" si no tiene)
 

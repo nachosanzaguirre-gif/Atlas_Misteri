@@ -68,7 +68,7 @@ export function pieCompleto(e) {
 }
 
 /** Texto con las direcciones web convertidas en enlaces cortos. */
-const conEnlaces = (t) => esc(t).replace(/(?:: )?(https?:\/\/[^\s<]+[^\s<.,;)])/g, (_, u) => ` <a href="${u}" target="_blank" rel="noopener">(ver)</a>`);
+export const conEnlaces = (t) => esc(t).replace(/(?:: )?(https?:\/\/[^\s<]+[^\s<.,;)])/g, (_, u) => ` <a href="${u}" target="_blank" rel="noopener">(ver)</a>`);
 
 /** Lectura de procedencia: describe lo que aporta el registro sin convertir enlaces en prueba de autenticidad. */
 // Revisión individual por afirmaciones: se carga aparte y no bloquea la ficha si falta el JSON.
