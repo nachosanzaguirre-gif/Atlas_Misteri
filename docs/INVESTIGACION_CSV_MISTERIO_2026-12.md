@@ -76,3 +76,32 @@ Este documento conserva los candidatos de los CSV que no se incorporan en esta t
 - Fundación Joaquín Díaz / Revista de Folklore y Biblioteca Virtual Miguel de Cervantes: variantes del relato de Escamilla en el Campo de Montiel.
 
 Se mantienen todos los candidatos no resueltos en estado pendiente. No se crean categorías nuevas ni se integran cambios en producción sin validación expresa.
+
+
+## Tercera tanda de investigación — Castronuño y Serranía de Ronda
+
+### Castronuño: la referencia genérica se ha desglosado en testimonios concretos
+
+- **Los Hombres Chopo (1985):** el testimonio de César Gómez Cea está recogido por Cuatro / Cuarto Milenio (2019), revisitado en entrevista de campo (2024) y documentado en una crónica de 2026. Se crea ficha propia, clasificada como testimonio no verificado.
+- **Seguimiento de la luz a Venancio Álvarez (14-09-1983):** el testimonio del matrimonio y el recorrido hacia Pollos y Tordesillas se describen con fecha en la crónica de 2026. Se crea ficha separada.
+- **Seguimiento de Castronuño a Villabuena (agosto de 1993):** la crónica de 2026 recoge el testimonio de un matrimonio, sin identificar sus nombres ni aportar documento contemporáneo. Se crea ficha con esa limitación explícita.
+- **Otros episodios de la comarca:** la misma crónica menciona un caso de 1976 en la Cañada de Siete Iglesias (seis ocupantes de una furgoneta) y otro relato del propio Venancio con pérdida de memoria. Se conservan como pistas pendientes de localizar en fuentes primarias; no se mezclan con el seguimiento de septiembre de 1983.
+
+### Serranía de Ronda: leyenda concreta identificada
+
+- **Algotisa, la princesa de Ronda (Algatocín):** se individualiza la leyenda de la princesa a la que se atribuye el origen del topónimo. La tradición sitúa su palacio donde hoy está la iglesia de Nuestra Señora del Rosario. Las fuentes señalan que la etimología bereber Al-Atusiyin es históricamente más plausible. Se crea ficha como leyenda, no como personaje histórico probado.
+
+### Candidatos que siguen pendientes
+
+- **Lagarto de Zeberio (Bizkaia):** no se ha localizado todavía una fuente local o documental suficiente para identificar el relato con precisión.
+- **La Lancha (Jaén):** se ha localizado investigación patrimonial sobre el poblado construido para las obras del Salto del Jándula. Su historia como asentamiento está documentada, pero no se ha encontrado fuente fiable para las psicofonías citadas en los CSV. Se mantiene pendiente la pista paranormal, separada de la historia del poblado.
+- **Chupacabras de Calañas (Huelva):** no se han localizado todavía denuncias, informes veterinarios o fuentes independientes que permitan describir un episodio concreto.
+- **Tesoro de Escamilla:** persiste la discrepancia geográfica: la tradición de Escamilla hallada en fuentes folklóricas se sitúa en el Campo de Montiel, no en el municipio de Escamilla (Guadalajara). Se mantiene pendiente de identificar qué relato aparece en los CSV.
+
+### Fuentes adicionales
+
+- Cuatro / Cuarto Milenio (2019), Comunidad Ufológica (2024 y 2026) y Turismo de Castronuño: testimonios, fechas y contexto geográfico.
+- Andalucía Legendaria, Junta de Andalucía, Málaga Hoy y Guía Serranía de Ronda: tradición de Algotisa y contexto toponímico.
+- Instituto Andaluz del Patrimonio Histórico (IAPH): estudio arquitectónico e histórico del poblado de La Lancha en el Jándula.
+
+Los testimonios ufológicos se describen como relatos de testigos, sin afirmar que los objetos o seres fueran extraterrestres. Se mantienen los candidatos sin respaldo suficiente en estado pendiente.
