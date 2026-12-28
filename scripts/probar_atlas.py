@@ -40,6 +40,16 @@ def probar(nav, movil):
     ir()
     A = p.evaluate("import('/atlas/atlas.js').then(m => JSON.parse(JSON.stringify(m.ATLAS)))")
     D = p.evaluate("import('/js/store.js').then(m => ({ n: m.estado.datos.elementos.length, r: m.estado.datos.rutas.length, foto: m.estado.datos.elementos.find((e) => e.f && !e.nj)?.i, sin: m.estado.datos.elementos.find((e) => !e.f)?.i }))")
+    radio = p.evaluate("""async () => {
+      const store = await import('/js/store.js');
+      const cerca = await import('/js/cerca.js');
+      const anterior = store.estado.datos.elementos;
+      store.estado.datos.elementos = Array.from({length: 4001}, (_, i) => ({_i:i,la:0,lo:0}));
+      const total = cerca.contarEnRadio(0, 0, 25);
+      store.estado.datos.elementos = anterior;
+      return total;
+    }""")
+    ok(f"{donde}: recuento de proximidad sin límite de resultados", radio == 4001, radio)
     foto("portada")
     ok(f"{donde}: carga {D['n']} fichas", D["n"] > 0)
     ok(f"{donde}: elemento del día", p.locator("#v-inicio .dia").count() == 1)
