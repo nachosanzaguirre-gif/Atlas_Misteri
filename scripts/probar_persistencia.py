@@ -26,9 +26,9 @@ with sync_playwright() as pw:
       const foto = '__ci_persistencia_foto__';
       const extra = '__ci_persistencia_extra__';
       const bytes = new Uint8Array([137,80,78,71,13,10,26,10,0,0,0,0]);
-      await db.guardar('marcas', {id: marca, fav: true, nota: 'nota de prueba'});
+      await db.guardar('marcas', {id: marca, fav: true, nota: 'nota de prueba', fotos: [foto]});
       await db.guardar('rutas', {id: ruta, nombre: 'Ruta de prueba', puntos: []});
-      await db.guardar('diario', {id: diario, texto: 'Entrada de prueba'});
+      await db.guardar('diario', {id: diario, texto: 'Entrada de prueba', fotos: [foto]});
       await db.guardar('fotos', {id: foto, blob: new Blob([bytes], {type:'image/png'}), nombre:'prueba.png'});
       const copia = await db.exportarTodo();
       const exportOk = copia.version === 2 &&
@@ -59,16 +59,24 @@ with sync_playwright() as pw:
       try { await db.importarTodo(copiaMala, 'reemplazar'); }
       catch { rechazada = true; }
       const invalidAtomic = rechazada && !!(await db.leer('marcas', extra));
+      const copiaRota = structuredClone(copia);
+      copiaRota.almacenes.fotos = [];
+      let referenciasRechazadas = false;
+      try { await db.importarTodo(copiaRota, 'reemplazar'); }
+      catch (e) { referenciasRechazadas = /fotografías inexistentes/.test(e.message); }
+      const referenciasAtomic = referenciasRechazadas &&
+        !!(await db.leer('marcas', marca)) && !!(await db.leer('fotos', foto));
       await db.importarTodo(copia, 'unir');
       const mergeOk = !!(await db.leer('marcas', extra)) && !!(await db.leer('marcas', marca));
       for (const [a,id] of [['marcas',marca],['marcas',extra],['rutas',ruta],['diario',diario],['fotos',foto]]) {
         await db.borrar(a,id);
       }
-      return {exportOk,restoreOk,invalidAtomic,mergeOk};
+      return {exportOk,restoreOk,invalidAtomic,referenciasAtomic,mergeOk};
     }""")
     comprobar(resultado["exportOk"], "exportación completa de los cuatro almacenes y foto")
     comprobar(resultado["restoreOk"], "restauración de marcas, rutas, diario y Blob fotográfico")
     comprobar(resultado["invalidAtomic"], "rechazo de copia inválida sin alterar los datos existentes")
+    comprobar(resultado["referenciasAtomic"], "rechazo de fotos ausentes referenciadas sin alterar IndexedDB")
     comprobar(resultado["mergeOk"], "unión de copia sin borrar registros locales")
     ctx.close()
     browser.close()

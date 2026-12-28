@@ -131,6 +131,17 @@ export async function importarTodo(copia, modo = "unir") {
       preparados[a] = [...porId.values()];
     }
   }
+  // No se aceptan copias que dejen entradas o marcas apuntando a fotos inexistentes.
+  // Se valida el estado final (también en modo unir) antes de abrir la transacción.
+  const idsFotos = new Set(preparados.fotos.map(f => f.id));
+  for (const [almacen, filas] of [["marcas", preparados.marcas], ["diario", preparados.diario]]) {
+    for (const fila of filas) {
+      if (fila.fotos === undefined) continue;
+      if (!Array.isArray(fila.fotos) || fila.fotos.some(id => typeof id !== "string" || !idsFotos.has(id))) {
+        throw new Error(`La copia contiene referencias a fotografías inexistentes en «${almacen}».`);
+      }
+    }
+  }
   const d = await abrir();
   await new Promise((ok, mal) => {
     const tx = d.transaction(ALMACENES, "readwrite");
