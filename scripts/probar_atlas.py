@@ -100,6 +100,22 @@ def probar(nav, movil):
     ruta_no_reaparece = p.locator(f'#mi-ruta [data-sel] option[value="{ruta_prueba}"]').count() == 0
     ok(f"{donde}: ruta vaciada no reaparece al reabrir", ruta_no_reaparece)
     cerrar()
+    # Ruta propia: vaciar la última parada debe borrar el registro persistido y no reaparecer al reabrir.
+    ruta_ci = "__ci_ruta_ultima_parada__"
+    p.evaluate("""async ({id, elemento}) => {
+      const db = await import('/js/db.js');
+      await db.borrar('rutas', id);
+      await db.guardar('rutas', {id, nombre:'__CI ruta vaciar__', items:[elemento], cambio:Date.now()});
+    }""", {"id":ruta_ci,"elemento":D["foto"]})
+    accion("mis-rutas")
+    p.locator('#mi-ruta [data-sel]').select_option(value=ruta_ci)
+    p.locator('#mi-ruta [data-quita="0"]').click()
+    p.wait_for_function("""async id => !(await (await import('/js/db.js')).leer('rutas', id))""", arg=ruta_ci)
+    ok(f"{donde}: vaciar última parada elimina ruta guardada", p.evaluate("""async id => !(await (await import('/js/db.js')).leer('rutas', id))""", ruta_ci))
+    cerrar(); accion("mis-rutas")
+    ok(f"{donde}: ruta vaciada no reaparece al reabrir", p.locator(f'#mi-ruta [data-sel] option[value="{ruta_ci}"]').count() == 0)
+    p.evaluate("""async id => (await import('/js/db.js')).borrar('rutas', id)""", ruta_ci)
+    cerrar()
     if "tiempo" not in A["ocultar"]:
         ir(); accion("tiempo"); ok(f"{donde}: línea del tiempo", p.locator(".histo button").count() >= 2 and p.locator(".hito-t").count() > 0); foto("tiempo"); cerrar()
     accion("estadisticas"); ok(f"{donde}: estadísticas", p.locator("#estadisticas .barra").count() > 0); foto("datos"); cerrar()
