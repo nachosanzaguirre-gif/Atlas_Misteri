@@ -45,6 +45,7 @@ import { iniciarLugares } from "./lugares.js";
 import { iniciarDetalle } from "./detalle.js";
 import { iniciarTiempo } from "./tiempo.js";
 import { iniciarCronicas } from "./cronicas.js";
+import { iniciarLectura } from "./lectura.js";
 import { traducir, irA, heredarCuaderno } from "./enlaces.js";
 import { cargarDetalle, repuesto } from "./data.js";
 
@@ -113,6 +114,7 @@ async function arrancar() {
   iniciarDetalle();
   iniciarTiempo();
   iniciarCronicas();
+  iniciarLectura();
   await cederTurno();
   iniciarFiltros();       // aplica los filtros de la URL y pinta mapa y lista
   iniciarBuscador();

@@ -37,7 +37,7 @@ acciones = set(re.findall(r'data-accion="([^"]+)"', html))
 for s, _, _ in A["barra"]:
     if s not in ("mapa", "lista") and (s not in acciones or s in A["ocultar"]):
         errores.append(f"la barra lleva a «{s}», que no está en el menú")
-if len(A["barra"]) > 6:
+if len(A.get("barraMovil") or A["barra"]) > 6:      # con barraMovil, la otra solo sale en el escritorio, en vertical
     errores.append("la barra tiene más de seis botones: no caben en un móvil estrecho")
 for s in A["ocultar"]:
     if s not in acciones:

@@ -44,6 +44,16 @@ export const propio = {
       `<p class="pie">${PRECISION[e.pc]}. <span class="num">${e.la.toFixed(4)}, ${e.lo.toFixed(4)}</span></p>`) + relacionados(d.r, "Expedientes parecidos");
   },
   alPintar: (raiz) => activarCuadrado(raiz),
+  /** Modo de lectura: el cuerpo de cada caso. */
+  leer: (e, d, { esc, parrafo, esquema }) => [
+    e.se && `<p class="l-calle">Este caso tiene víctimas reales.</p>`,
+    parrafo(d.C),
+    d.S && `<h3>Lo que se sabe</h3>${parrafo(d.S)}`,
+    d.P && `<p class="l-calle"><b>Para seguir pensando.</b> ${esc(d.P)}</p>`,
+    esquema(ESQUEMAS[e.i]),
+  ].filter(Boolean).join(""),
+  notasLectura: (e, d) => [d.sc && "El resumen aún no se ha comparado con el documento original.", d.rv && "Algunas cifras del texto no aparecen en la referencia de Wikipedia enlazada.",
+    e.uf && "Fuente única localizada: conviene buscar otras.", d.fd && "Fuentes por reforzar: proceden de prensa, turismo o páginas divulgativas."],
   voz: (e, d) => [e.d, "Lo que se cuenta.", d.C, "Lo que se sabe.", d.S, d.P],
 
   // ---------- juego «¿Verdad o cuento?» ----------

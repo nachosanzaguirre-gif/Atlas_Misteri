@@ -2,7 +2,7 @@
 // - Código y datos: precargados al instalar ("app shell") y servidos con «red primero»: con conexión siempre llega
 //   la versión nueva (nunca código viejo de la caché) y sin conexión se usa la copia guardada.
 // - Fotos de Wikimedia y teselas de los mapas: stale-while-revalidate con límite de entradas.
-const VERSION = "2026.12.28-3";
+const VERSION = "2026.12.28-4";
 const SHELL = `atlas-shell-${VERSION}`;
 const FOTOS = "atlas-fotos";
 const TESELAS = "atlas-teselas";
@@ -15,7 +15,7 @@ const ARCHIVOS = [
   "js/ficha.js", "js/visor.js", "js/pase.js", "js/galeria.js", "js/extras.js", "js/buscador.js",
   "js/config.js", "js/db.js", "js/mis.js", "js/rutas.js", "js/perfil.js", "js/imprimir.js", "js/exportar.js", "js/diario.js",
   "js/comparador.js", "js/stats.js", "js/tarjeta.js", "js/planificador.js",
-  "js/rutasmapa.js", "js/historia.js", "data/wikidata_extra.json", "js/clima.js", "js/vista3d.js", "js/viaje.js", "js/accesibilidad.js", "js/advocacion.js", "data/advocacion.json", "js/quiz.js", "atlas/atlas.js", "atlas/textos.js", "atlas/glosario.js", "js/calor.js", "js/tour.js", "js/cerca.js", "js/localidades.js", "js/fotos.js", "js/misfotos.js", "js/lugares.js", "js/audioguia.js", "js/guiada.js", "js/detalle.js", "js/juegos.js", "js/tiempo.js", "js/cronicas.js", "js/calorceldas.js", "js/enlaces.js", "atlas/propio.js", "atlas/esquemas.js", "icons/misterio.svg", "data/detalle.json", "data/revision_documental.json", "js/wikipedia.js", "lib/qrcode/qrcode.js", "lib/heat/leaflet-heat.js", "data/cobertura.json",
+  "js/rutasmapa.js", "js/historia.js", "data/wikidata_extra.json", "js/clima.js", "js/vista3d.js", "js/viaje.js", "js/accesibilidad.js", "js/advocacion.js", "data/advocacion.json", "js/quiz.js", "atlas/atlas.js", "atlas/textos.js", "atlas/glosario.js", "js/calor.js", "js/tour.js", "js/cerca.js", "js/localidades.js", "js/fotos.js", "js/misfotos.js", "js/lugares.js", "js/audioguia.js", "js/guiada.js", "js/detalle.js", "js/juegos.js", "js/tiempo.js", "js/cronicas.js", "js/lectura.js", "js/calorceldas.js", "js/enlaces.js", "atlas/propio.js", "atlas/esquemas.js", "icons/misterio.svg", "data/detalle.json", "data/revision_documental.json", "js/wikipedia.js", "lib/qrcode/qrcode.js", "lib/heat/leaflet-heat.js", "data/cobertura.json",
   "lib/leaflet/leaflet.js", "lib/leaflet/leaflet.css", "lib/markercluster/leaflet.markercluster.js",
   "data/elementos.json", "data/provincias.json", "data/rutas.json", "data/localidades.json", "data/galeria.json",
   "fonts/barlow-condensed-latin-600-normal.woff2", "fonts/barlow-condensed-latin-700-normal.woff2", "fonts/barlow-latin-400-normal.woff2", "fonts/barlow-latin-500-normal.woff2", "fonts/barlow-latin-600-normal.woff2", "fonts/jetbrains-mono-latin-400-normal.woff2", "fonts/jetbrains-mono-latin-700-normal.woff2",

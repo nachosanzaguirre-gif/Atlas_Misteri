@@ -67,6 +67,7 @@ Son opcionales. Sin ellas, la aplicación se comporta como en el románico.
 
 - `detalle: true`: la segunda parte de cada ficha está en `data/detalle.json` y se carga después.
 - `entradilla: true`: la descripción es una frase de presentación y va destacada.
+- `lectura`: modo de lectura (`js/lectura.js`): las fichas enteras y seguidas, por capítulos. `true` o un objeto con lo que cambie de `OPC` (clases de capítulos, palabras, tamaño de las partes, avisos).
 - `facetas`: clasificaciones con color, además de la categoría. Cada una lleva `id`, `titulo`, `portada`, `explica` y
   `valores`: `[clave, nombre, [color claro, color oscuro], explicación, relleno]`. La que tiene `marcador: true` da color al mapa;
   `orden: true` permite ordenar la lista por ella.
@@ -98,6 +99,9 @@ Exporta `propio`. Todas las funciones son opcionales; `e` es la ficha de `elemen
 | `escenarios(e, d)` | `{ l, m, unir }`: líneas y puntos de «Ver en el mapa» |
 | `alPintar(raiz, e, d)` | se llama con la ficha ya en pantalla |
 | `voz(e, d)` | lo que lee «Escuchar», por partes |
+| `leer(e, d, piezas)` | el cuerpo de cada historia en el modo de lectura; sin él, la descripción y la introducción de Wikipedia |
+| `enLectura(e)` | qué fichas entran en los capítulos del modo de lectura |
+| `notasLectura(e, d)` | avisos junto a las fuentes en el modo de lectura |
 | `veredicto` | juego de clasificar: grupos, reparto, opciones, relato y solución |
 | `relato(e, d)`, `enRelatos(e)` | relatos en voz alta: texto y qué fichas entran |
 | `calor` | modos, colores y recuento del mapa de calor |
