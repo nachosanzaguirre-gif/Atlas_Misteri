@@ -45,6 +45,7 @@ def probar(nav, movil):
     ok(f"{donde}: elemento del día", p.locator("#v-inicio .dia").count() == 1)
     ok(f"{donde}: una entrada por categoría", p.locator("#v-inicio .cats button").count() >= 1)
     ok(f"{donde}: barra con {len(A['barra'])} secciones", p.locator("#barra button").count() == len(A["barra"]))
+    ok(f"{donde}: selector de capas con semántica de grupo", p.locator("#capas").get_attribute("role") == "group")
     if movil: ok(f"{donde}: sin desplazamiento lateral", p.evaluate("document.documentElement.scrollWidth <= innerWidth"))
     F = A.get("facetas") or []
     for f in F:
