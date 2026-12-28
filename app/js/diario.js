@@ -125,8 +125,9 @@ async function abrirDiario(nueva = false) {
       try {
         for (const x of fotosNuevas) {
           if (!x.id) {
-            x.id = nuevoId();
-            await guardar("fotos", { id: x.id, blob: x.blob, ancho: x.ancho, alto: x.alto });
+            const id = nuevoId();
+            await guardar("fotos", { id, blob: x.blob, ancho: x.ancho, alto: x.alto });
+            x.id = id;
           }
           if (!d.fotos.includes(x.id)) d.fotos.push(x.id);
           fotosGuardadas.push(x.id);
