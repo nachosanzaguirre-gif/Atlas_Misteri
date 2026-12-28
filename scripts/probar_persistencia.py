@@ -27,7 +27,7 @@ with sync_playwright() as pw:
       const extra = '__ci_persistencia_extra__';
       const bytes = new Uint8Array([137,80,78,71,13,10,26,10,0,0,0,0]);
       await db.guardar('marcas', {id: marca, fav: true, nota: 'nota de prueba'});
-      await db.guardar('rutas', {id: ruta, nombre: 'Ruta de prueba', puntos: []});
+      await db.guardar('rutas', {id: ruta, nombre: 'Ruta de prueba', puntos: [], cambio: 100});
       await db.guardar('diario', {id: diario, texto: 'Entrada de prueba'});
       await db.guardar('fotos', {id: foto, blob: new Blob([bytes], {type:'image/png'}), nombre:'prueba.png'});
       const copia = await db.exportarTodo();
@@ -59,8 +59,14 @@ with sync_playwright() as pw:
       try { await db.importarTodo(copiaMala, 'reemplazar'); }
       catch { rechazada = true; }
       const invalidAtomic = rechazada && !!(await db.leer('marcas', extra));
+      await db.guardar('diario', {id: diario, texto: 'Entrada local más reciente', fotos: [foto], cambio: 300});
+      await db.guardar('rutas', {id: ruta, nombre: 'Ruta local más reciente', puntos: [], cambio: 300});
       await db.importarTodo(copia, 'unir');
       const mergeOk = !!(await db.leer('marcas', extra)) && !!(await db.leer('marcas', marca));
+      const diarioFusionado = await db.leer('diario', diario);
+      const rutaFusionada = await db.leer('rutas', ruta);
+      const mergePreservaRecientes = diarioFusionado?.texto === 'Entrada local más reciente' &&
+        rutaFusionada?.nombre === 'Ruta local más reciente';
       for (const [a,id] of [['marcas',marca],['marcas',extra],['rutas',ruta],['diario',diario],['fotos',foto]]) {
         await db.borrar(a,id);
       }
@@ -70,5 +76,6 @@ with sync_playwright() as pw:
     comprobar(resultado["restoreOk"], "restauración de marcas, rutas, diario y Blob fotográfico")
     comprobar(resultado["invalidAtomic"], "rechazo de copia inválida sin alterar los datos existentes")
     comprobar(resultado["mergeOk"], "unión de copia sin borrar registros locales")
+    comprobar(resultado["mergePreservaRecientes"], "unión conserva diario y rutas locales más recientes")
     ctx.close()
     browser.close()
