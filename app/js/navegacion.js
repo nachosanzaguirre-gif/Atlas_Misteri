@@ -27,8 +27,8 @@ export function iniciarNavegacion() {
   barra.onclick = (ev) => {
     const s = ev.target.closest("[data-seccion]")?.dataset.seccion;
     if (!s) return;
-    // Al cambiar de sección se cierran las herramientas flotantes y cualquier seguimiento GPS.
-    cerrarHerramientasMapa();
+    // Abrir «Más» no cambia de sección; las herramientas se cierran al elegir una opción del menú.
+    if (s !== "menu") cerrarHerramientasMapa();
     if (puesta === ATLAS.barraMovil) {
       ev.stopPropagation();   // el clic no debe cerrar el menú que se acaba de abrir
       const abierto = menuAbierto();
