@@ -1,0 +1,74 @@
+# -*- coding: utf-8 -*-
+"""Prueba de persistencia IndexedDB y copia de seguridad completa del Atlas."""
+import sys
+from playwright.sync_api import sync_playwright
+
+URL = sys.argv[1] if len(sys.argv) > 1 else "http://127.0.0.1:8080/"
+
+
+def comprobar(condicion, mensaje):
+    print(("OK   " if condicion else "FALLO ") + mensaje, flush=True)
+    if not condicion:
+        raise AssertionError(mensaje)
+
+
+with sync_playwright() as pw:
+    browser = pw.chromium.launch()
+    ctx = browser.new_context(service_workers="block", locale="es-ES")
+    page = ctx.new_page()
+    page.goto(URL)
+    page.wait_for_selector("#cargando", state="detached", timeout=30000)
+    resultado = page.evaluate("""async () => {
+      const db = await import('/js/db.js');
+      const marca = '__ci_persistencia_marca__';
+      const ruta = '__ci_persistencia_ruta__';
+      const diario = '__ci_persistencia_diario__';
+      const foto = '__ci_persistencia_foto__';
+      const extra = '__ci_persistencia_extra__';
+      const bytes = new Uint8Array([137,80,78,71,13,10,26,10,0,0,0,0]);
+      await db.guardar('marcas', {id: marca, fav: true, nota: 'nota de prueba'});
+      await db.guardar('rutas', {id: ruta, nombre: 'Ruta de prueba', puntos: []});
+      await db.guardar('diario', {id: diario, texto: 'Entrada de prueba'});
+      await db.guardar('fotos', {id: foto, blob: new Blob([bytes], {type:'image/png'}), nombre:'prueba.png'});
+      const copia = await db.exportarTodo();
+      const exportOk = copia.version === 2 &&
+        copia.almacenes.marcas.some(x => x.id === marca) &&
+        copia.almacenes.rutas.some(x => x.id === ruta) &&
+        copia.almacenes.diario.some(x => x.id === diario) &&
+        typeof copia.almacenes.fotos.find(x => x.id === foto)?.blob === 'string' &&
+        copia.almacenes.fotos.find(x => x.id === foto).blob.startsWith('data:image/png;base64,');
+      await db.borrar('marcas', marca);
+      await db.borrar('rutas', ruta);
+      await db.borrar('diario', diario);
+      await db.borrar('fotos', foto);
+      await db.importarTodo(copia, 'reemplazar');
+      const marcaRestaurada = await db.leer('marcas', marca);
+      const rutaRestaurada = await db.leer('rutas', ruta);
+      const diarioRestaurado = await db.leer('diario', diario);
+      const fotoRestaurada = await db.leer('fotos', foto);
+      const restoreOk = !!marcaRestaurada?.fav &&
+        rutaRestaurada?.nombre === 'Ruta de prueba' &&
+        diarioRestaurado?.texto === 'Entrada de prueba' &&
+        fotoRestaurada?.blob instanceof Blob &&
+        fotoRestaurada.blob.size === bytes.length &&
+        fotoRestaurada.blob.type === 'image/png';
+      await db.guardar('marcas', {id: extra, fav: true});
+      const copiaMala = structuredClone(copia);
+      copiaMala.almacenes.marcas.push({...copiaMala.almacenes.marcas[0]});
+      let rechazada = false;
+      try { await db.importarTodo(copiaMala, 'reemplazar'); }
+      catch { rechazada = true; }
+      const invalidAtomic = rechazada && !!(await db.leer('marcas', extra));
+      await db.importarTodo(copia, 'unir');
+      const mergeOk = !!(await db.leer('marcas', extra)) && !!(await db.leer('marcas', marca));
+      for (const [a,id] of [['marcas',marca],['marcas',extra],['rutas',ruta],['diario',diario],['fotos',foto]]) {
+        await db.borrar(a,id);
+      }
+      return {exportOk,restoreOk,invalidAtomic,mergeOk};
+    }""")
+    comprobar(resultado["exportOk"], "exportación completa de los cuatro almacenes y foto")
+    comprobar(resultado["restoreOk"], "restauración de marcas, rutas, diario y Blob fotográfico")
+    comprobar(resultado["invalidAtomic"], "rechazo de copia inválida sin alterar los datos existentes")
+    comprobar(resultado["mergeOk"], "unión de copia sin borrar registros locales")
+    ctx.close()
+    browser.close()
