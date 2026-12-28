@@ -15,7 +15,9 @@ def ok(que, si, nota=""):
 
 with sync_playwright() as pw:
     nav = pw.chromium.launch()
-    p = nav.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True, reduced_motion="reduce").new_page()
+    contexto = nav.new_context(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True, reduced_motion="reduce",
+                               geolocation={"latitude": 40.4168, "longitude": -3.7038}, permissions=["geolocation"])
+    p = contexto.new_page()
     errores = []
     p.on("pageerror", lambda e: errores.append(str(e)))
 
@@ -49,11 +51,22 @@ with sync_playwright() as pw:
     atras(); comprobar("atrás: cierra el menú", "inicio lleno  false inicio")
     barra("menu"); p.locator("#menu .menu-secciones button").first.tap(); p.wait_for_timeout(1200)
     ok("Más abre una sección", len(ver().split()) == 5 and ver().endswith("false menu"), ver()); foto("n-seccion")
+    ok("el menú comunica que está cerrado", p.locator("#b-menu").get_attribute("aria-expanded") == "false")
     atras(); comprobar("atrás: cierra la sección", "inicio lleno  false inicio")
     p.evaluate("import('/js/store.js').then((m) => m.emit('accion', 'calor'))"); p.wait_for_timeout(700)
     ok("el mapa de calor se abre con el mapa a la vista", " minimo " in ver() and p.locator("#calor-ctl").is_visible(), ver()); foto("n-calor")
     atras(); ok("atrás: cierra el mapa de calor", p.locator("#calor-ctl").count() == 0)
     atras(); comprobar("atrás: y vuelve al inicio", "inicio lleno  false inicio")
+    p.evaluate("import('/js/store.js').then((m) => m.emit('accion', 'viaje'))"); p.wait_for_selector("#viaje", timeout=5000)
+    ok("el modo viaje inicia el seguimiento", p.locator("#viaje").is_visible() and "en-viaje" in p.locator("body").get_attribute("class"))
+    atras(); p.wait_for_timeout(300)
+    ok("atrás cierra el modo viaje y detiene su estado visual", p.locator("#viaje").count() == 0 and "en-viaje" not in p.locator("body").get_attribute("class"))
+    p.evaluate("import('/js/store.js').then((m) => m.emit('accion', 'viaje'))"); p.wait_for_selector("#viaje", timeout=5000)
+    barra("lista")
+    ok("cambiar de sección cierra el modo viaje", p.locator("#viaje").count() == 0 and "en-viaje" not in p.locator("body").get_attribute("class"))
+    p.evaluate("import('/js/store.js').then((m) => m.emit('accion', 'calor'))"); p.wait_for_selector("#calor-ctl", timeout=5000)
+    barra("lista")
+    ok("cambiar de sección cierra las herramientas independientes del mapa", p.locator("#calor-ctl").count() == 0)
     barra("rutas"); ok("Paseos", " rutas " in ver() and ver().endswith("rutas"), ver()); foto("n-paseos")
     barra("inicio"); comprobar("Inicio cierra lo que haya abierto", "inicio lleno  false inicio")
     barra("mapa"); p.evaluate("import('/js/store.js').then((m) => m.emit('seleccion', { i: 0, origen: 'mapa' }))"); p.wait_for_timeout(500)
