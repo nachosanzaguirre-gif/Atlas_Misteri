@@ -44,12 +44,18 @@ async function recortar(nombre) {
 async function swr(ev, nombre) {
   const c = await caches.open(nombre);
   const guardada = await c.match(ev.request);
-  const red = fetch(ev.request).then((r) => {
-    if (r.ok) c.put(ev.request, r.clone()).then(() => recortar(nombre));
-    return r;
-  }).catch(() => guardada);
-  if (guardada) { ev.waitUntil(red); return guardada; }
-  return red;
+  const red = fetch(ev.request);
+  // La actualización de caché forma parte de la vida del evento: no se deja
+  // una escritura ni el recorte ejecutándose como promesas desligadas.
+  const actualizacion = red.then(async (r) => {
+    if (r.ok) {
+      await c.put(ev.request, r.clone());
+      await recortar(nombre);
+    }
+  }).catch((e) => console.warn("No se pudo actualizar la caché", nombre, e));
+  ev.waitUntil(actualizacion);
+  if (guardada) return guardada;
+  return red.catch(() => Response.error());
 }
 
 /** Lo descargado para usar sin conexión tiene prioridad; si no está, stale-while-revalidate normal. */
