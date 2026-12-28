@@ -54,11 +54,21 @@ Que exista documentación sobre un suceso o una declaración no demuestra autom�
    - La etiqueta `fuente-debil` muestra en la ficha el aviso «Fuentes por reforzar»: relatos que solo aparecen en prensa, turismo o páginas divulgativas.
 2. `python scripts/imagenes.py` busca fotos con licencia libre y avisa de las cifras que no salen en el artículo enlazado. Revisa el resultado a ojo.
 3. `python scripts/miniaturas.py` guarda las miniaturas.
-4. `python scripts/construir.py` valida todo y genera `data/` y `app/caso/`.
-   `data/casos.json` lleva lo que necesitan el mapa, el listado y el buscador. `data/detalle.json` lleva el resto de cada ficha y se carga después.
-5. Si cambia el código de `app/`, sube el número de `VERSION` en `app/sw.js`.
+4. `python scripts/construir.py` valida todo y genera `data/` y `app/caso/`. Va después de las miniaturas, para que la aplicación las use.
+   `data/elementos.json` lleva lo que necesitan el mapa y el listado. `data/detalle.json` lleva el resto de cada ficha y se carga después.
+5. `python scripts/validar_atlas.py` comprueba la coherencia y, con el servidor en marcha, `python scripts/probar_atlas.py http://localhost:8080/` prueba la aplicación (necesita Playwright).
+6. Sube la versión en `app/js/config.js` y en `app/sw.js`. Tienen que coincidir.
 
-Las rutas están en `fuentes/rutas.json` (las que llevan `"u"` son de una ciudad y salen en «Por ciudades»), los recorridos sobre el mapa en `fuentes/trazos.json` y los esquemas en `app/js/esquemas.js`.
+Las rutas están en `fuentes/rutas.json` (las que llevan `"u"` son de una ciudad y salen en «Por ciudades»), los recorridos sobre el mapa en `fuentes/trazos.json` y los esquemas en `app/atlas/esquemas.js`.
+
+## Plantilla común
+
+Este atlas comparte el código con el del románico (`atlas-romanico`) y con el del crimen. Lo propio del misterio está en:
+
+- `app/atlas/`: nombre, colores, categorías y dictámenes (`atlas.js`), textos (`textos.js`), esquemas y las partes de la ficha que solo tiene este atlas (`propio.js`).
+- `fuentes/`, `scripts/construir.py` y los datos que genera.
+
+El resto de `app/` es común. No lo cambies aquí: haz el cambio en `atlas-romanico` y tráelo con `python3 scripts/nuevo_atlas.py --plantilla RUTA_A_ESTE_REPOSITORIO`, que se ejecuta desde `atlas-romanico`. La guía está en `docs/PLANTILLA.md` de ese repositorio.
 
 ## Créditos
 

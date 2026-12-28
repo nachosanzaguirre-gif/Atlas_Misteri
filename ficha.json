@@ -1,0 +1,10 @@
+{
+  "nombre": "Atlas del misterio",
+  "nombreLargo": "Atlas del misterio en España",
+  "corto": "Misterio",
+  "tema": "misterio",
+  "uno": "caso",
+  "varios": "casos",
+  "descripcion": "Casos, leyendas y enigmas de España sobre el mapa, con lo que se cuenta y lo que se sabe.",
+  "archivos": ["atlas/esquemas.js", "icons/misterio.svg", "data/detalle.json", "data/revision_documental.json"]
+}

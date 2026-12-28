@@ -1,63 +1,145 @@
-<!doctype html>
-<html lang="es">
+<!DOCTYPE html>
+<html lang="es" data-tema="claro">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Atlas del misterio en España</title>
-<meta name="description" content="Casos, leyendas, crímenes y enigmas de España sobre el mapa. Qué se cuenta, qué se sabe y qué sigue abierto.">
-<meta name="theme-color" content="#ffffff">
-<script>try { if (JSON.parse(localStorage.getItem("atlas-misterio")).tema === "oscuro") { document.documentElement.dataset.tema = "oscuro"; document.querySelector("meta[name=theme-color]").content = "#020617"; } } catch { /* primera visita: claro */ }</script>
-<meta property="og:title" content="Atlas del misterio en España">
-<meta property="og:description" content="Qué se cuenta, qué se sabe y qué sigue abierto.">
-<link rel="manifest" href="/manifest.webmanifest">
-<link rel="icon" href="/icons/icono.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/icons/icono-192.png">
-<link rel="stylesheet" href="/lib/leaflet/leaflet.css">
-<link rel="stylesheet" href="/lib/markercluster/MarkerCluster.css">
-<link rel="stylesheet" href="/css/app.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Atlas del misterio en España</title>
+  <meta name="description" content="Casos, leyendas y enigmas de España sobre el mapa, con lo que se cuenta y lo que se sabe.">
+  <meta name="theme-color" content="#f8fafc">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icono.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://upload.wikimedia.org" crossorigin>
+  <link rel="preconnect" href="https://www.ign.es" crossorigin>
+  <link rel="stylesheet" href="lib/leaflet/leaflet.css">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/relatos.css">
 </head>
 <body>
-<a class="salto" href="#panel">Ir al contenido</a>
-<div id="mapa" aria-label="Mapa de casos"></div>
+  <!-- Pantalla de carga -->
+  <div id="cargando" role="status"><div class="rueda"></div><span>Cargando el atlas…</span></div>
 
-<header id="barra">
-  <button id="marca" type="button" aria-label="Atlas del misterio, inicio"><img src="/icons/icono.svg" alt="" width="34" height="34"><span>Atlas del<br><b>misterio</b></span></button>
-  <label class="buscar"><svg class="ic"><use href="/icons/sprite.svg#search"/></svg><input id="q" type="search" placeholder="Busca un caso, un pueblo, un ser…" autocomplete="off" aria-label="Buscar"></label>
-  <button id="b-actualizar" class="bot" type="button" title="Comprobar actualizaciones" aria-label="Comprobar actualizaciones"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.6 9a7 7 0 0 1 11.6-2L20 12M4 12l2.8 5a7 7 0 0 0 11.6-2"/></svg><span class="solo-pc">Actualizar</span></button>
-  <button id="b-filtros" class="bot" type="button" aria-expanded="false" aria-controls="filtros"><svg class="ic"><use href="/icons/sprite.svg#sliders-horizontal"/></svg><span class="solo-pc">Filtros</span><b id="n-filtros" hidden></b></button>
-</header>
+  <!-- Mapa a pantalla completa -->
+  <main id="mapa" aria-label="Mapa"></main>
 
-<nav id="nav" aria-label="Secciones">
-  <a href="#/" data-v="mapa"><svg class="ic"><use href="/icons/sprite.svg#map"/></svg>Mapa</a>
-  <a href="#/casos" data-v="casos"><svg class="ic"><use href="/icons/sprite.svg#list"/></svg>Casos</a>
-  <a href="#/rutas" data-v="rutas"><svg class="ic"><use href="/icons/sprite.svg#signpost"/></svg>Rutas</a>
-  <a href="#/tiempo" data-v="tiempo"><svg class="ic"><use href="/icons/sprite.svg#clock"/></svg>Tiempo</a>
-  <a href="#/jugar" data-v="jugar"><svg class="ic"><use href="/icons/sprite.svg#dices"/></svg>Jugar</a>
-  <a href="#/cuaderno" data-v="cuaderno"><svg class="ic"><use href="/icons/sprite.svg#notebook-pen"/></svg>Cuaderno</a>
-</nav>
+  <!-- Barra superior: buscador y acciones -->
+  <header id="top">
+    <button class="marca" id="marca" type="button" aria-label="Inicio"><img src="icons/icono.svg" alt="" width="46" height="46"><span><small id="nombre-antes"></small><b id="nombre-atlas"></b></span></button>
+    <div class="buscador" role="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <label class="sr" for="busqueda">Buscar</label>
+      <input id="busqueda" type="search" autocomplete="off" enterkeyhint="search" aria-controls="sugerencias" aria-autocomplete="list">
+      <div id="sugerencias" class="oculto" role="listbox" aria-label="Sugerencias"></div>
+    </div>
+    <button class="btn" id="t-filtros" type="button" aria-controls="v-filtros" aria-selected="false" title="Filtros"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 5H3"/><path d="M12 19H3"/><path d="M14 3v4"/><path d="M16 17v4"/><path d="M21 12h-9"/><path d="M21 19h-5"/><path d="M21 5h-7"/><path d="M8 10v4"/><path d="M8 12H3"/></svg><span class="etq">Filtros</span><span class="num" id="n-fil"></span></button>
+    <button class="btn" id="b-actualizar" type="button" title="Comprobar actualizaciones" aria-label="Comprobar actualizaciones"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.6 9a7 7 0 0 1 11.6-2L20 12M4 12l2.8 5a7 7 0 0 0 11.6-2"/></svg><span class="etq">Actualizar</span></button>
+  <button class="btn" id="b-menu" aria-haspopup="true" aria-expanded="false" title="Menú"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><span class="sr">Menú</span></button>
+    <nav id="menu" class="oculto" aria-label="Menú">
+      <h4 class="menu-grupo">Explorar</h4>
+      <button data-accion="galeria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>Galería de fotos</button>
+      <button data-accion="pase"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>Pase de fotos</button>
+      <button data-accion="cerca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>Cerca de mí</button>
+      <button data-accion="azar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/><circle cx="16" cy="16" r="1.5" fill="currentColor"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>Sorpréndeme</button>
+      <button data-accion="mi-pueblo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V10l7-5 7 5v11M10 21v-5h4v5"/></svg>Mi pueblo</button>
+      <button data-accion="foto-dia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="m21 17-5-5-9 7"/></svg>Foto del día</button>
+      <button data-accion="cronicas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a9 9 0 0 1 0 12"/></svg>Crónicas en voz alta</button>
+      <button data-accion="tour"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>Tour automático</button>
+      <h4 class="menu-grupo">Rutas y viaje</h4>
+      <button data-accion="rutas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 19a3 3 0 1 0 0-.01M18 5a3 3 0 1 0 0-.01M9 19h6a4 4 0 0 0 0-8H9a4 4 0 0 1 0-8h6"/></svg>Rutas</button>
+      <button data-accion="guiada"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4M5 4h11l-2.5 4L16 12H5"/></svg>Ruta guiada</button>
+      <button data-accion="rutas-ciudades"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l4-3 4 3v11M13 21v-8h6v8M9 21v-4M16 17h.01"/></svg>Rutas por ciudades</button>
+      <button data-accion="mis-rutas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>Mis rutas</button>
+      <button data-accion="escapada"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Escapada de un día</button>
+      <button data-accion="viaje"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>Modo viaje</button>
+      <button data-accion="audioguia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1"/><rect x="17" y="14" width="4" height="6" rx="1"/></svg>Audioguía</button>
+      <button data-accion="sin-conexion"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>Usar sin conexión</button>
+      <h4 class="menu-grupo">Mapas</h4>
+      <button data-accion="vista3d"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 20 6-11 4 6 3-4 5 9z"/></svg>Vista 3D con relieve</button>
+      <button data-accion="historia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 21V9l3-2 3 2v-3l2-2 2 2v3l3-2 3 2v12z"/><path d="M10 21v-4h4v4"/></svg>Capas históricas</button>
+      <button data-accion="calor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3c3 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-5 3-7 1 2 3 3 3 3"/></svg>Mapa de calor</button>
+      <button data-accion="expansion"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="7" stroke-dasharray="3 3"/><circle cx="12" cy="12" r="10.5" stroke-dasharray="2 4"/></svg>Expansión</button>
+      <button data-accion="quiosco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="1"/><path d="M8 20h8M12 16v4"/></svg>Modo quiosco</button>
+      <h4 class="menu-grupo">Saber más</h4>
+      <button data-accion="quiz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5v.5"/></svg>Quiz</button>
+      <button data-accion="tiempo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Línea del tiempo</button>
+      <button data-accion="glosario"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h12a4 4 0 0 1 4 4v12H8a4 4 0 0 1-4-4z"/><path d="M8 8h8M8 12h6"/></svg>Glosario ilustrado</button>
+      <button data-accion="advocaciones"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v6M9 5h6"/><path d="M5 22V12l7-4 7 4v10"/><path d="M10 22v-5h4v5"/></svg>Advocaciones</button>
+      <button data-accion="comparar-zonas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3v18M16 3v18M3 8h5M16 16h5"/></svg>Comparar zonas</button>
+      <button data-accion="estadisticas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Estadísticas</button>
+      <button data-accion="cobertura"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9v9z"/></svg>Cobertura</button>
+      <h4 class="menu-grupo">Lo mío</h4>
+      <button data-accion="mis"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>Mi atlas y pasaporte</button>
+      <button data-accion="diario"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg>Diario de viaje</button>
+      <button data-accion="exportar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg>Exportar (Excel, CSV, GPX)</button>
+      <h4 class="menu-grupo">Ajustes</h4>
+      <button data-accion="accesibilidad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="4.5" r="2"/><path d="M4 8.5l8 1.5 8-1.5M12 10v5l-3 6M12 15l3 6"/></svg>Accesibilidad</button>
+      <button data-accion="tema"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span id="txt-tema">Modo oscuro</span></button>
+      <button data-accion="acerca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Acerca de</button>
+      <button data-accion="creditos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>Créditos y licencias</button>
+      <button data-accion="instalar" class="oculto" id="b-instalar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg>Instalar la aplicación</button>
+      <p class="menu-version">Versión <span class="num" id="version-app"></span></p>
+    </nav>
+  </header>
 
-<div id="flotantes">
-  <button type="button" id="b-azar" title="Sorpréndeme" aria-label="Sorpréndeme con un caso"><svg class="ic"><use href="/icons/sprite.svg#shuffle"/></svg></button>
-  <button type="button" id="b-cerca" title="Cerca de mí" aria-label="Casos cerca de mí"><svg class="ic"><use href="/icons/sprite.svg#locate-fixed"/></svg></button>
-  <button type="button" id="b-capas" title="Mapa y aspecto" aria-label="Cambiar el mapa de fondo o el modo oscuro" aria-expanded="false"><svg class="ic"><use href="/icons/sprite.svg#layers"/></svg></button>
-  <div id="capas" hidden></div>
-  <a class="bot-mapa" href="#/acerca" title="Acerca de" aria-label="Acerca de este atlas y su autor"><svg class="ic"><use href="/icons/sprite.svg#info"/></svg></a>
-  <button type="button" class="isla" data-z="peninsula" title="Península">PEN</button>
-  <button type="button" class="isla" data-z="canarias" title="Canarias">CAN</button>
-  <button type="button" class="isla" data-z="baleares" title="Baleares">BAL</button>
-</div>
+  <!-- Botones del mapa -->
+  <div class="mapa-btns">
+    <button class="btn" id="b-inicio" title="Vista inicial (tecla H)" aria-label="Volver a la vista inicial del mapa"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></button>
+    <button class="btn" id="b-capas" title="Capas del mapa" aria-expanded="false"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg><span class="sr">Capas</span></button>
+    <button class="btn" id="b-cerca" title="Cerca de mí"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="2" x2="5" y1="12" y2="12"/><line x1="19" x2="22" y1="12" y2="12"/><line x1="12" x2="12" y1="2" y2="5"/><line x1="12" x2="12" y1="19" y2="22"/><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="3"/></svg><span class="sr">Cerca de mí</span></button>
+    <button class="btn" id="b-azar" title="Sorpréndeme"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 14 4 4-4 4"/><path d="m18 2 4 4-4 4"/><path d="M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22"/><path d="M2 6h1.972a4 4 0 0 1 3.6 2.2"/><path d="M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45"/></svg><span class="sr">Sorpréndeme</span></button>
+  </div>
+  <div id="capas" class="oculto" role="dialog" aria-label="Capas del mapa">
+    <div id="capas-base"></div>
+    <hr style="border:0;border-top:1px solid var(--b)">
+    <label><input type="checkbox" id="c-sinfoto" checked> Fichas sin foto</label>
+    <label><input type="checkbox" id="c-rutas"> Todas las rutas</label>
+    <label><input type="checkbox" id="c-localidades"> <span id="nombre-localidades"></span> <span class="pt-loc" aria-hidden="true"></span> <small class="estado-loc" aria-live="polite"></small></label>
+    <label><input type="checkbox" id="c-leyenda"> Leyenda</label>
+    <label class="aspecto"><input type="checkbox" id="c-oscuro"> Modo oscuro</label>
+  </div>
+  <div id="leyenda" class="oculto" aria-label="Leyenda"></div>
 
-<div id="filtros" role="dialog" aria-label="Filtros" hidden></div>
+  <!-- Panel: resultados, filtros y ficha -->
+  <section id="panel" data-estado="minimo" aria-label="Panel">
+    <div id="hoja-cab"><button id="b-hoja" type="button" aria-label="Subir el panel" aria-expanded="false" aria-controls="panel"><i></i></button></div>
+    <div class="contenido">
+      <div class="vista activa" id="v-inicio"></div>
+      <div class="vista" id="v-lista">
+        <h1><span class="num" id="n-res"></span> <span id="r-varios"></span></h1>
+        <div id="lugar-activo" class="oculto"></div>
+        <div class="resumen">
+          <span><span class="num" id="r-total"></span> de <span class="num" id="r-todos"></span></span>
+          <select id="orden" aria-label="Orden de la lista">
+            <option value="nombre">Nombre</option><option value="provincia">Provincia</option><option value="siglo">Siglo</option>
+            <option value="distancia">Distancia</option><option value="ruta">Orden en ruta</option>
+          </select>
+          <div class="acciones">
+            <button class="btn chico plano" id="b-galeria2" title="Galería">Galería</button>
+            <button class="btn chico plano" id="b-pase2" title="Pase de fotos">▶ Pase</button>
+          </div>
+        </div>
+        <div id="lista" tabindex="0" aria-label="Resultados"><div class="relleno"></div></div>
+      </div>
+      <div class="vista" id="v-filtros"></div>
+      <div class="vista" id="v-ficha"><div class="vacio">Elige un elemento en el mapa o en la lista.</div></div>
+    </div>
+  </section>
 
-<main id="panel" tabindex="-1">
-  <button id="asa" type="button" aria-label="Ampliar o reducir el panel"><i></i></button>
-  <div id="contenido" aria-live="polite"><p class="cargando">Abriendo los expedientes…</p></div>
-</main>
+  <!-- Secciones principales: barra inferior en el móvil y lateral en el escritorio (navegacion.js) -->
+  <nav id="barra" aria-label="Secciones"></nav>
 
-<div id="visor" role="dialog" aria-label="Imagen ampliada" hidden></div>
-<div id="aviso" role="status"></div>
-<script src="/lib/leaflet/leaflet.js"></script>
-<script src="/lib/markercluster/leaflet.markercluster.js"></script>
-<script type="module" src="/js/main.js"></script>
+  <script>
+    // Si falla la descarga de algún fichero imprescindible, se avisa en vez de dejar la rueda girando
+    function falloCarga() {
+      const c = document.getElementById("cargando");
+      if (c) c.innerHTML = '<span>No se ha podido cargar el atlas. Comprueba la conexión.</span><button class="btn" onclick="location.reload()">Reintentar</button>';
+    }
+  </script>
+  <script src="lib/leaflet/leaflet.js" defer onerror="falloCarga()"></script>
+  <script src="lib/markercluster/leaflet.markercluster.js" defer onerror="falloCarga()"></script>
+  <script src="lib/qrcode/qrcode.js" defer></script>
+  <script src="lib/heat/leaflet-heat.js" defer></script>
+  <script type="module" src="js/main.js" onerror="falloCarga()"></script>
+  <noscript>Esta aplicación necesita JavaScript.</noscript>
 </body>
 </html>

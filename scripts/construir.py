@@ -1,14 +1,23 @@
 # -*- coding: utf-8 -*-
-"""Genera data/casos.json, data/detalle.json, data/rutas.json y app/caso/*.html a partir de fuentes/.
+"""Genera data/elementos.json, data/detalle.json, data/rutas.json y app/caso/*.html a partir de fuentes/.
 
 Uso:  python scripts/construir.py
 Comprueba el formato de las fichas, que cada punto caiga en su provincia y que las rutas citen casos existentes.
 Si algo falla, termina con error y no escribe nada."""
-import collections, glob, hashlib, html, json, math, os, re, sys, urllib.parse
+import collections, datetime, glob, hashlib, html, json, math, os, re, sys, urllib.parse
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATEGORIAS = ["ovni", "casas", "criaturas", "brujeria", "fe", "crimen", "desapariciones", "tesoros", "arqueologia",
               "historia", "simbolos", "leyendas", "pueblos", "naturaleza", "fraudes"]
+# Nombre de cada categoría en la aplicación: los mismos que en app/atlas/atlas.js
+NOMBRE_CAT = dict(zip(CATEGORIAS, [
+    "Ovnis", "Casas y fantasmas", "Criaturas y mitos", "Brujería e Inquisición", "Milagros y reliquias", "Crímenes", "Desapariciones", "Tesoros", "Arqueología",
+    "Enigmas de la historia", "Símbolos y templarios", "Leyendas", "Pueblos perdidos", "Naturaleza insólita", "Fraudes célebres"]))
+EPOCAS = [("Prehistoria", -1200), ("Antigüedad", 500), ("Edad Media", 1492), ("Siglos XVI y XVII", 1700), ("Siglo XVIII", 1800), ("Siglo XIX", 1900), ("Siglo XX", 2000), ("Siglo XXI", 99999)]
+FUERA_DE_JUEGOS = ("crimen", "desapariciones")                              # además de los casos con víctimas
+DE_NOCHE = ("leyendas", "criaturas", "casas", "brujeria", "tesoros")        # categorías de la noche de historias
+WEB = "https://es.wikipedia.org/wiki/"
+LICENCIAS = {"CC0": "https://creativecommons.org/publicdomain/zero/1.0/", "Public domain": "https://creativecommons.org/publicdomain/mark/1.0/"}
 VEREDICTOS = ["doc", "exp", "fra", "ley", "abi", "dis", "fe"]
 CCAA = {
     "Andalucía": "Almería Cádiz Córdoba Granada Huelva Jaén Málaga Sevilla", "Aragón": "Huesca Teruel Zaragoza",
@@ -121,6 +130,58 @@ def url_commons(f, ancho):
     return f"https://thumb.wikimedia.org/wikipedia/commons/thumb/{h[0]}/{h[:2]}/{q}/{ancho}px-{q}"
 
 
+def imagen(i):
+    """Una imagen de Commons como la espera la plantilla: f fichero, h carpeta, w ancho, a autor, l licencia, lu su enlace, p pie, ctx es del lugar."""
+    o = dict(f=i["f"].replace(" ", "_"), h=f"{i['u'][0]}/{i['u']}", w=i["w"], a=i["a"], l=i["l"])
+    lu = i.get("lu") or LICENCIAS.get(i["l"])
+    if lu: o["lu"] = lu
+    if i.get("p"): o["p"] = i["p"]
+    if i.get("ctx"): o["ctx"] = 1
+    return o
+
+
+def elementos(casos):
+    """data/elementos.json: los campos están explicados en docs/PLANTILLA.md."""
+    T = {k: [] for k in ("cat", "sub", "ccaa", "prov", "zona", "siglo", "lic", "licurl", "fuente", "licf")}
+    T["siglo"] = [n for n, _ in EPOCAS]
+    T["fuente"] = ["Elaboración propia a partir de las fuentes enlazadas"]
+
+    def ref(t, v):
+        if v not in T[t]: T[t].append(v)
+        return T[t].index(v)
+    E = []
+    for c in casos:
+        cat = NOMBRE_CAT[c["c"]]
+        e = dict(i=c["id"], n=c["t"], la=c["lat"], lo=c["lon"], c=ref("cat", cat), s=ref("sub", cat), ca=ref("ccaa", c["ca"]), p=ref("prov", c["p"]), fu=0,
+                 si=next(k for k, (_, hasta) in enumerate(EPOCAS) if c["y"] < hasta), m=c["m"], d=c["H"], y=c["y"], fe=c["f"], pc=c["pr"], x=dict(v=c["v"]))
+        if c["tags"]: e["tg"] = c["tags"]
+        if c.get("s"): e["se"] = 1                                        # tiene víctimas reales
+        if c.get("s") or c["c"] in FUERA_DE_JUEGOS: e["nj"] = 1           # no sale en juegos, relatos ni selecciones automáticas
+        if c["c"] in DE_NOCHE: e["hn"] = 1
+        if c.get("uf"): e["uf"] = 1
+        if c["i"]:
+            i = imagen(c["i"][0])
+            e.update(f=i["f"], h=i["h"], w=i["w"], a=i["a"], l=ref("lic", i["l"]))
+            if e["l"] == len(T["licurl"]): T["licurl"].append(i.get("lu", ""))
+            if i.get("ctx"): e["cx"] = 1
+            if os.path.exists(os.path.join(RAIZ, "app", "fotos", c["id"] + ".webp")): e["mi"] = 1    # hay miniatura propia
+        else: e["sf"] = 1
+        E.append(e)
+    return dict(version="fuentes/casos", generado=datetime.date.today().isoformat(), tablas=T, elementos=E)
+
+
+def detalle(c):
+    d = {k: c[k] for k in ("C", "S", "P", "e", "r", "z", "rv", "fd", "sc") if c.get(k)}
+    if c["i"]: d["im"] = [imagen(i) for i in c["i"]]
+    return d
+
+
+def rutas_app(rutas):
+    """Las que llevan «u» se recorren dentro de una ciudad."""
+    dias = lambda d: d if isinstance(d, str) else f"{d} {'día' if d == 1 else 'días'}"
+    return [dict(id=r["id"], z=z, n=r["t"], ic=r["ic"].replace("-", "_"), dias=dias(r["dias"]), txt=r["d"], p=r["p"], **({"u": r["u"]} if r.get("u") else {})) for z, r in enumerate(rutas)]
+
+
 def main():
     casos, errores = leer_casos()
     avisos = validar(casos, errores)
@@ -142,19 +203,20 @@ def main():
         if "fuente-debil" in c["tags"]: c["fd"] = 1; c["tags"].remove("fuente-debil")
         if "una-fuente" in c["tags"]: c["uf"] = 1; c["tags"].remove("una-fuente")
         if "sin-cotejar" in c["tags"]: c["sc"] = 1; c["tags"].remove("sin-cotejar")
+        if c["w"]: c["e"].insert(0, dict(u=WEB + urllib.parse.quote(c["w"].replace(" ", "_"), safe="(),'"), t="Wikipedia: " + c["w"]))
         del c["donde"]
     def escribir(ruta, datos):
         with open(os.path.join(RAIZ, ruta), "w", encoding="utf8") as f:
             json.dump(datos, f, ensure_ascii=False, separators=(",", ":"))
-    # casos.json lleva lo que piden el mapa, el listado y el buscador; detalle.json, el resto de cada ficha
-    detalle = {}
-    for c in casos:
-        detalle[c["id"]] = {k: c[k] for k in ("S", "P", "e", "r", "i", "rv", "z", "uf") if k in c}
-    escribir("data/detalle.json", detalle)
-    escribir("data/casos.json", [
-        {**{k: v for k, v in c.items() if k not in ("S", "P", "e", "r", "rv", "z", "uf")},
-         "i": [{k: i[k] for k in ("f", "u", "w", "ctx") if k in i} for i in c["i"][:1]]} for c in casos])
-    escribir("data/rutas.json", rutas)
+    # elementos.json lleva lo que piden el mapa, el listado y los filtros; detalle.json, el resto de cada ficha
+    J, R = elementos(casos), rutas_app(rutas)
+    J["tablas"]["zona"] = [r["n"] for r in R]
+    escribir("data/elementos.json", J)
+    escribir("data/detalle.json", {c["id"]: detalle(c) for c in casos})
+    escribir("data/rutas.json", R)
+    # La plantilla espera estos ficheros aunque este atlas no los use
+    for f, v in {"advocacion": None, "wikidata_extra": None, "galeria": {"e": {}}, "localidades": {"prov": [], "l": []}, "cobertura": {"provincias": []}}.items():
+        escribir(f"data/{f}.json", v)
     carpeta = os.path.join(RAIZ, "app", "caso")
     os.makedirs(carpeta, exist_ok=True)
     for viejo in glob.glob(os.path.join(carpeta, "*.html")): os.remove(viejo)

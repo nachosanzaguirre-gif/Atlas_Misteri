@@ -1,13 +1,71 @@
-// Ficha de un caso: galería, relato, hechos, esquema, recorrido, fuentes y cuaderno personal.
-import { CATS, VERS, casos, cuaderno, guardar, porId, rutas, esc, ic, ver, foto, propia, enlaceFoto, km, num, fila, aviso } from "./datos.js";
-import { trazar, irA } from "./mapa.js";
-import { ESQUEMAS, activarCuadrado } from "./esquemas.js";
+// Ficha de un elemento: foto, datos, pie completo, aviso, enlaces, anterior/siguiente y compartir.
+import { estado, emit, on } from "./store.js";
+import { esc, urlImagen, urlCommons, sitioFoto, lugar, conSiglo, mayuscula, FACETAS, MARCA, valorFaceta } from "./data.js";
+import { mostrarPestana, estadoPanel, aviso, volver } from "./ui.js";
+import { icono } from "./iconos.js";
+import { usuario } from "./usuario.js";
+import { verSolo } from "./portada.js";
+import { actualizarHash, F } from "./filtros.js";
+import { completarFicha } from "./detalle.js";
+import { marcar } from "./db.js";
+import { abrirVisor } from "./visor.js";
+import { ATLAS } from "../atlas/atlas.js";
+import { propio } from "../atlas/propio.js";
 
-const PREC = { e: "Punto exacto o casi exacto", m: "Punto aproximado dentro del municipio", z: "Punto orientativo: la zona es amplia o el lugar exacto no se conoce" };
-const VOTOS = [["creo", "Hay algo más"], ["dudo", "No lo tengo claro"], ["no", "Tiene explicación"]];
-export const nav = (c) => `https://www.google.com/maps/dir/?api=1&destination=${c.lat},${c.lon}`;
+let cont;
 
-/** Resume las alertas de revisión existentes sin convertir el número de enlaces en una nota de fiabilidad. */
+export function iniciarFicha() {
+  cont = document.getElementById("v-ficha");
+  on("seleccion", ({ i, quedarEnLista }) => {
+    estado.seleccion = i;
+    pintar(i);
+    actualizarHash();
+    if (ATLAS.niveles && !quedarEnLista && !estado.marcas?.get(estado.datos.elementos[i].i)?.leido) marcar(estado.datos.elementos[i].i, "leido", Date.now());
+    if (!quedarEnLista) {
+      mostrarPestana("ficha");
+      if (estadoPanel() === "minimo") estadoPanel("medio");
+    }
+  });
+  // Teclado global: ← → recorren los resultados cuando la ficha está abierta
+  document.addEventListener("keydown", (ev) => {
+    if (ev.target.closest("input, select, textarea") || document.querySelector(".capa")) return;
+    if (!document.getElementById("v-ficha").classList.contains("activa")) return;
+    if (ev.key === "ArrowRight") mover(1);
+    else if (ev.key === "ArrowLeft") mover(-1);
+  });
+}
+
+/** Abre el anterior (-1) o el siguiente (+1) dentro de los resultados. */
+export function mover(paso) {
+  const L = estado.filtrados;
+  if (!L.length) return;
+  let pos = L.indexOf(estado.seleccion);
+  pos = pos < 0 ? 0 : (pos + paso + L.length) % L.length;
+  emit("seleccion", { i: L[pos], origen: "ficha" });
+}
+
+/** Texto del pie completo (igual que el .txt del atlas). */
+export function pieCompleto(e) {
+  const T = estado.datos.tablas;
+  const l = [e.n, `Localización: ${lugar(e, T)}`, `Coordenadas: ${e.la.toFixed(5)}, ${e.lo.toFixed(5)}`,
+    `Categoría: ${T.cat[e.c]}${T.sub[e.s] === T.cat[e.c] ? "" : " > " + T.sub[e.s]}`,
+    ...FACETAS.map((x) => `${x.titulo}: ${valorFaceta(x, e.x[x.id])?.[1]}`)];
+  if (e.ce) l.push(`Conservado en: ${e.ce}`);
+  if (e.fe) l.push(`Fecha: ${e.fe}`);
+  else if (T.siglo[e.si] !== "Sin fecha") l.push(`${mayuscula(ATLAS.epoca.una)}: ${T.siglo[e.si]}` + (e.y ? ` (año de inicio en Wikidata: ${e.y})` : ""));
+  if (e.d) l.push(`Descripción: ${e.d}`);
+  if (e.f) l.push(`Foto: ${e.a} · ${T.lic[e.l]} · ${sitioFoto(e)} (${e.f.replace(/_/g, " ")})`);
+  else l.push("Foto: sin foto libre disponible");
+  if (e.u) l.push(`Fuente: ${e.u}` + (e.lf !== undefined ? ` (licencia de los datos: ${T.licf[e.lf]})` : ""));
+  if (/^Q\d+$/.test(e.i)) l.push(`Wikidata: https://www.wikidata.org/wiki/${e.i}`);
+  if (e.av) l.push(`Aviso: ${e.av}`);
+  return l.join("\n");
+}
+
+/** Texto con las direcciones web convertidas en enlaces cortos. */
+const conEnlaces = (t) => esc(t).replace(/(?:: )?(https?:\/\/[^\s<]+[^\s<.,;)])/g, (_, u) => ` <a href="${u}" target="_blank" rel="noopener">(ver)</a>`);
+
+/** Lectura de procedencia: describe lo que aporta el registro sin convertir enlaces en prueba de autenticidad. */
 // Revisión individual por afirmaciones: se carga aparte y no bloquea la ficha si falta el JSON.
 let revisionesCache;
 function cargarRevisiones() {
@@ -16,7 +74,7 @@ function cargarRevisiones() {
     .catch(() => new Map());
   return revisionesCache;
 }
-const TIPOS_REVISION = { hecho_documentado: "Hecho documentado", testimonio: "Testimonio", testimonio_y_actuacion_judicial: "Testimonio y actuación judicial", actuacion_judicial: "Actuación judicial", atribucion: "Atribución", datacion: "Datación", localizacion: "Localización", interpretacion: "Interpretación", hipotesis_alternativa: "Hipótesis alternativa", pendiente: "Pendiente" };
+const TIPOS_REVISION = { hecho_documentado: "Hecho documentado", testimonio: "Testimonio", testimonio_y_actuacion_judicial: "Testimonio y actuación judicial", actuacion_judicial: "Actuación judicial", atribucion: "Atribución", datacion: "Datación", localizacion: "Localización", identificacion_y_localizacion: "Identificación y localización", interpretacion: "Interpretación", hipotesis_alternativa: "Hipótesis alternativa", pendiente: "Pendiente" };
 function htmlRevision(r) {
   if (!r?.afirmaciones?.length) return "";
   const filas = r.afirmaciones.map(a => {
@@ -34,132 +92,124 @@ function conectarRevision(root, id) {
   });
 }
 
-function lecturaDocumental(c) {
-  const alertas = [];
-  if (c.sc) alertas.push("Pendiente de cotejo: el resumen aún no se ha comparado con el documento original.");
-  if (c.rv) alertas.push("Contraste pendiente: algunas cifras del texto no aparecen en la referencia de Wikipedia enlazada.");
-  if (c.uf) alertas.push("Fuente única localizada: conviene buscar otras investigaciones o documentos independientes.");
-  if (c.fd) alertas.push("Fuentes por reforzar: la información localizada procede de prensa, turismo o páginas divulgativas.");
-  const n = (c.w ? 1 : 0) + (c.e?.length || 0);
-  return `<section class="lectura-doc"><h2>Lectura documental</h2>
-  <p><b>${n} ${n === 1 ? "referencia enlazada" : "referencias enlazadas"}</b> en esta ficha (${c.w ? "incluye Wikipedia" : "sin enlace a Wikipedia"}${c.e?.length ? `; ${c.e.length} adicional${c.e.length === 1 ? "" : "es"}` : ""}).</p>
-  ${alertas.length ? `<ul class="alertas-doc">${alertas.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="estado-doc">No constan alertas automáticas de revisión para esta ficha. Esto no equivale a una verificación independiente de todas sus afirmaciones.</p>`}
-  <p class="pie">Los enlaces indican dónde ampliar la información, no que las fuentes sean independientes ni que respalden por igual todos los detalles. El apartado «Lo que se sabe» resume el contraste editorial; los testimonios, hipótesis e interpretaciones deben leerse según lo que expresamente se indica en el texto.</p></section>`;
+function lecturaDocumental(e, T) {
+  const fuentes = [e.wp, e.u].filter((u, i, a) => u && a.indexOf(u) === i);
+  const origen = T.fuente[e.fu] || "Origen no especificado";
+  const avisos = (e.av || "").trim();
+  return `<section class="lectura-doc"><h3>Lectura documental</h3>
+    <p><b>${esc(origen)}</b>. ${fuentes.length} enlace${fuentes.length === 1 ? "" : "s"} externo${fuentes.length === 1 ? "" : "s"} asociado${fuentes.length === 1 ? "" : "s"} a la ficha.</p>
+    ${e.wp ? "<p>Incluye enlace a Wikipedia; es una vía de consulta, no una validación independiente del dato.</p>" : ""}
+    ${e.u ? "<p>Se conserva además la referencia externa indicada en el registro. Comprueba qué información respalda realmente.</p>" : ""}
+    ${avisos ? `<p class="alertas-doc"><b>Advertencias del registro:</b> ${esc(avisos)}</p>` : "<p class='estado-doc'>No constan advertencias editoriales en este registro. Eso no equivale a una verificación independiente.</p>"}
+    <p class="pie">La procedencia de los datos, la fiabilidad de una afirmación, la datación y la localización son aspectos distintos. Los enlaces pueden repetir una misma fuente y no necesariamente respaldan todos los detalles de la ficha.</p>
+  </section>`;
 }
 
-function galeria(c) {
-  if (!c.i.length) return `<div class="portada vacia">${ic(CATS[c.c][1])}<span>${c.s ? "Sin imágenes, por respeto a las víctimas" : "No hemos encontrado una imagen libre"}</span></div>`;
-  return `${c.i.length > 1 ? `<div class="puntos"><span class="mono" id="n-foto">1/${c.i.length}</span></div>` : ""}<div class="galeria" tabindex="0" aria-label="Imágenes">${c.i.map((i, n) => `<figure><button type="button" data-foto="${n}" aria-label="Ampliar imagen ${n + 1}"><img data-f="${n ? "" : propia(c)}" src="${esc(foto(i, 500))}" alt="${esc(i.p || c.t)}" ${n ? 'loading="lazy"' : ""} decoding="async"></button><figcaption>${i.ctx ? "<b>Contexto.</b> " : ""}${esc(i.p)}<small>${esc(i.a)} · ${esc(i.l)}</small></figcaption></figure>`).join("")}</div>`;
-}
-
-export function pintarFicha(raiz, id) {
-  const c = porId.get(id);
-  if (!c) { raiz.innerHTML = `<p class="cargando">Ese expediente no existe. <a href="#/casos">Ver todos los casos</a></p>`; return; }
-  if (!cuaderno.leido[id]) { cuaderno.leido[id] = Date.now(); guardar(); }
-  const cerca = casos.filter((o) => o !== c).map((o) => [km(c, o), o]).sort((a, b) => a[0] - b[0]).slice(0, 4);
-  const enRutas = rutas.filter((r) => r.p.includes(id)), e = ESQUEMAS[id], v = VERS[c.v];
-  const b = (k, i, t, on) => `<button type="button" data-a="${k}" class="acc${on ? " on" : ""}" aria-pressed="${!!on}">${ic(i)}<span>${t}</span></button>`;
-  raiz.innerHTML = `<article class="ficha" data-id="${id}">
-  <div class="cab"><button type="button" class="volver" data-a="volver">${ic("chevron-left")}Volver</button><a class="cat" href="#/casos" data-cat="${c.c}">${ic(CATS[c.c][1])}${CATS[c.c][0]}</a></div>
-  <h1>${esc(c.t)}</h1>
-  <p class="meta">${ic("map-pin")}${esc(c.m)}${c.m === c.p ? "" : `, ${esc(c.p)}`} <span class="mono">${esc(c.f)}</span></p>
-  ${galeria(c)}
-  <p class="gancho">${esc(c.H)}</p>
-  <div class="dictamen ${v[1]}"><b>${v[0]}</b><span>${v[2]}</span></div>
-  ${c.s ? `<p class="nota-s">${ic("info")}Este caso tiene víctimas reales. No aparece en los juegos ni en la noche de historias.</p>` : ""}
-  <div class="acciones">${b("fav", "heart", "Guardar", cuaderno.fav[id])}${b("visto", "footprints", "Estuve aquí", cuaderno.visto[id])}${b("oir", "volume-2", "Escuchar")}${b("compartir", "share-2", "Compartir")}<a class="acc" href="${nav(c)}" target="_blank" rel="noopener">${ic("navigation")}<span>Cómo llegar</span></a></div>
-  <section><h2>Lo que se cuenta</h2><p>${esc(c.C)}</p></section>
-  <section class="hechos"><h2>Lo que se sabe</h2><p>${esc(c.S)}</p></section>
-  <section class="abierto"><h2>Para seguir pensando</h2><p>${esc(c.P)}</p></section>
-  ${e ? `<section class="esquema"><h2>Esquema: ${e[0]}</h2>${e[1]}${e[2] ? `<p class="pie">${e[2]}</p>` : ""}<p class="pie">Dibujo propio del atlas, sin escala.</p></section>` : ""}
-  ${c.z ? `<section class="trazo"><h2>${esc(c.z.t)}</h2><button type="button" class="btn" data-a="trazo">${ic("route")}Ver en el mapa</button>${c.z.n ? `<p class="pie">${esc(c.z.n)}</p>` : ""}</section>` : ""}
-  <section><h2>¿Tú qué piensas?</h2><div class="votos">${VOTOS.map(([k, t]) => `<button type="button" data-voto="${k}" aria-pressed="${cuaderno.voto[id] === k}">${t}</button>`).join("")}</div>
-  <label class="nota">Tus notas<textarea rows="2" placeholder="Solo se guardan en este dispositivo">${esc(cuaderno.nota[id])}</textarea></label></section>
-  <section><h2>Fuentes y enlaces</h2><ul class="fuentes">
-  ${c.w ? `<li><a href="https://es.wikipedia.org/wiki/${encodeURIComponent(c.w.replace(/ /g, "_"))}" target="_blank" rel="noopener">Wikipedia: ${esc(c.w)}${ic("external-link")}</a></li>` : ""}
-  ${c.e.map((x) => `<li><a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}${ic("external-link")}</a></li>`).join("")}
-  <li><a href="https://commons.wikimedia.org/w/index.php?search=${encodeURIComponent(c.w || c.t)}" target="_blank" rel="noopener">Más imágenes en Commons${ic("external-link")}</a></li></ul>
-  <p class="pie">${PREC[c.pr]}. <span class="mono">${c.lat.toFixed(4)}, ${c.lon.toFixed(4)}</span></p></section>
-  ${lecturaDocumental(c)}
-        <div data-revision-slot="${esc(id)}"></div>
-  ${enRutas.length ? `<section><h2>En ruta</h2>${enRutas.map((r) => `<a class="chip" href="#/ruta/${r.id}">${ic(r.ic)}${esc(r.t)}</a>`).join("")}</section>` : ""}
-  <section><h2>Expedientes parecidos</h2>${c.r.map((x) => fila(porId.get(x))).join("")}</section>
-  <section><h2>Cerca de aquí</h2>${cerca.map(([d, o]) => fila(o, ` · <span class="mono">${d < 1 ? "menos de 1" : num(d)} km</span>`)).join("")}</section>
-  </article>`;
-  conectarRevision(raiz, id);
-  raiz.onclick = (ev) => clic(ev, c, raiz);
-  raiz.querySelector("textarea").onchange = (ev) => { const t = ev.target.value.trim(); if (t) cuaderno.nota[id] = t; else delete cuaderno.nota[id]; guardar(); aviso("Nota guardada"); };
-  const g = raiz.querySelector(".galeria");
-  if (g) g.onscroll = () => { const n = raiz.querySelector("#n-foto"); if (n) n.textContent = `${Math.round(g.scrollLeft / g.clientWidth) + 1}/${c.i.length}`; };
-  activarCuadrado(raiz);
-  irA(id);
-}
-
-async function clic(ev, c, raiz) {
-  const f = ev.target.closest("[data-foto]"); if (f) return abrirVisor(c, +f.dataset.foto);
-  const vo = ev.target.closest("[data-voto]");
-  if (vo) {
-    if (cuaderno.voto[c.id] === vo.dataset.voto) delete cuaderno.voto[c.id]; else cuaderno.voto[c.id] = vo.dataset.voto;
-    guardar(); raiz.querySelectorAll("[data-voto]").forEach((b) => b.setAttribute("aria-pressed", cuaderno.voto[c.id] === b.dataset.voto)); return;
+function pintar(i) {
+  const E = estado.datos.elementos, T = estado.datos.tablas, e = E[i];
+  const L = estado.filtrados, pos = L.indexOf(i);
+  const gmaps = `https://www.google.com/maps/search/?api=1&query=${e.la},${e.lo}`;
+  // Enlace universal: en el móvil abre la aplicación de Google Maps con la ruta; sin ella, la web
+  const llegar = `https://www.google.com/maps/dir/?api=1&destination=${e.la},${e.lo}`;
+  const foto = e.f
+    ? `<div class="foto" role="button" tabindex="0" aria-label="Ampliar la foto"><img src="${urlImagen(e, 960)}" srcset="${urlImagen(e, 500)} 500w, ${urlImagen(e, 960)} 960w, ${urlImagen(e, 1280)} 1280w"
+        sizes="(min-width:900px) 420px, 100vw" alt="${esc(e.n)}" crossorigin="anonymous" decoding="async"></div>
+       <div class="credito">Foto: ${esc(e.a)} · <a href="${T.licurl[e.l] || "#"}" target="_blank" rel="noopener license">${esc(T.lic[e.l])}</a> · <a href="${urlCommons(e)}" target="_blank" rel="noopener">${sitioFoto(e)}</a></div>`
+    : `<div class="sinfoto">${icono(ATLAS.iconos?.[T.cat[e.c]])}<span>${esc(propio.sinFoto?.(e) || "No hemos encontrado una foto libre")}</span></div>`;
+  const siglo = T.siglo[e.si] === "Sin fecha" ? "Sin fecha" : mayuscula(conSiglo(T.siglo[e.si]));
+  // La primera frase, si dice algo propio de este elemento, va destacada; el resto, debajo
+  const texto = (e.d || "").trim(), corte = /^(.{25,170}?[.])(\s+(?=[A-ZÁÉÍÓÚÑ¿¡«])|$)/.exec(texto);
+  const gancho = ATLAS.entradilla ? texto : corte && !ATLAS.sobraEnTexto?.test(corte[1] + " ") ? corte[1] : "", resto = ATLAS.entradilla ? "" : gancho ? texto.slice(corte[0].length) : texto;
+  const filas = [
+    ["Categoría", esc(T.cat[e.c]) + (T.sub[e.s] === T.cat[e.c] ? "" : ` › ${esc(T.sub[e.s])}`)],
+    ["Lugar", (e.lu ? esc(e.lu) + ". " : "") + esc(lugar(e, T))],
+    e.ce && ["Conservado en", esc(e.ce)],
+    ["Época", esc(siglo) + (e.fe ? ` · <span class="num">${esc(e.fe)}</span>` : e.y ? ` · <span class="num">${e.y}</span>` : "")],
+    e._z.length && [e._z.length > 1 ? "En ruta" : "Ruta o zona", e._z.map((z) => `<a href="#" data-ruta="${z}">${esc(T.zona[z])}</a>`).join("<br>") + (e.o ? ` · parada <span class="num">${e.o}</span>` : "")],
+    e.t && ["Tipo (Wikidata)", esc(e.t)],
+    ["Coordenadas", `<span class="num">${e.la.toFixed(5)}, ${e.lo.toFixed(5)}</span>`],
+    ["Fuente", esc(T.fuente[e.fu]) + (e.lf !== undefined ? ` · datos: ${esc(T.licf[e.lf])}` : "")],
+    ["Identificador", `<span class="num">${esc(e.i)}</span>`],
+  ].filter(Boolean);
+  const enlaces = [
+    `<a class="btn chico plano" href="${gmaps}" target="_blank" rel="noopener">Google Maps</a>`,
+    /^Q\d+$/.test(e.i) && `<a class="btn chico plano" href="https://www.wikidata.org/wiki/${e.i}" target="_blank" rel="noopener">Wikidata</a>`,
+    e.wp && `<a class="btn chico plano" href="${esc(e.wp)}" target="_blank" rel="noopener">Wikipedia</a>`,
+    e.u && e.u !== e.wp && `<a class="btn chico plano" href="${esc(e.u)}" target="_blank" rel="noopener">Fuente</a>`,
+    e.f && `<a class="btn chico plano" href="${urlCommons(e)}" target="_blank" rel="noopener">${sitioFoto(e).replace("Wikimedia ", "")}</a>`,
+  ].filter(Boolean).join("");
+  cont.innerHTML = `
+    <div class="ficha">
+      <div class="navficha">
+        <button class="volver" data-volver>${icono("volver")}Volver</button>
+        <span class="pos num">${pos >= 0 ? `${(pos + 1).toLocaleString("es")} / ${L.length.toLocaleString("es")}` : "fuera de los filtros"}</span>
+        <button class="btn chico" data-paso="-1" aria-label="Anterior">‹</button><button class="btn chico" data-paso="1" aria-label="Siguiente">›</button>
+      </div>
+      <div class="titulo"><span class="cat">${icono(ATLAS.iconos?.[T.cat[e.c]])}${esc(T.cat[e.c])}</span><h2>${esc(e.n)}</h2><div class="lugar">${icono("lugar")}${e.lu ? esc(e.lu) + ". " : ""}${esc(lugar(e, T))}${e.fe ? ` · <span class="num">${esc(e.fe)}</span>` : ""}</div></div>
+      ${foto}
+      <div class="cuerpo">
+        ${gancho ? `<p class="gancho">${esc(gancho)}</p>` : ""}
+        ${FACETAS.length ? tablero(e) : `<div class="dictamen"><div><small>${mayuscula(ATLAS.epoca.una)}</small><b>${esc(T.siglo[e.si])}</b></div><div style="--c:${e._col}"><small>Tipo</small><b>${esc(T.sub[e.s])}</b></div></div>`}
+        ${propio.nota?.(e) ? `<p class="aviso">${esc(propio.nota(e))}</p>` : ""}
+        <div class="acciones"><div class="mis-marcas" role="group" aria-label="Mis marcas"></div>
+          <button class="btn acc" data-accion="compartir">${icono("compartir")}Compartir</button>
+          <a class="btn acc llegar" href="${llegar}" target="_blank" rel="noopener"${e.ce ? ' title="Ruta al lugar donde se conserva"' : ""}>${icono("llegar")}Cómo llegar</a></div>
+        ${resto ? `<p class="texto-ficha">${conEnlaces(resto)}</p>` : ""}
+        ${e.av ? `<p class="aviso"><b>Aviso:</b> ${esc(e.av)}</p>` : ""}
+        ${ATLAS.detalle ? '<div class="ficha-detalle"><p class="nota-peq">Cargando la ficha…</p></div>' : ""}
+        <div class="ficha-wiki"></div>
+        ${lecturaDocumental(e, T)}
+        <div data-revision-slot="${esc(e.i)}"></div>
+        ${ATLAS.detalle ? '<div class="ficha-cola"></div>' : ""}
+        <div class="enlaces">${enlaces}</div>
+        <div class="ficha-misfotos"></div>
+        <details class="mas-op"${usuario.leer("fichaMas", false) ? " open" : ""}><summary>Más opciones</summary>
+          ${e.f ? `<button class="btn chico" data-accion="pase-desde">${icono("pase")}Pase desde aquí</button>` : ""}
+          <div class="ficha-extra"></div></details>
+        <div class="ficha-despues"></div>
+        <dl class="datos">${filas.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>
+        <details><summary>Pie completo</summary><div class="pie-completo">${esc(pieCompleto(e))}</div></details>
+      </div>
+    </div>`;
+  conectarRevision(cont, e.i);
+  completarFicha(e, cont);
+  const tb = cont.querySelector(".tablero");
+  if (tb) tb.onclick = (ev) => { const b = ev.target.closest("[data-fx]"); if (b) verSolo(() => F.fx[b.dataset.fx].add(b.dataset.v)); };
+  cont.scrollTop = 0;
+  cont.parentElement.scrollTop = 0;
+  cont.querySelector("[data-volver]").onclick = volver;
+  const mas = cont.querySelector(".mas-op"); mas.ontoggle = () => usuario.guardar("fichaMas", mas.open);
+  cont.querySelectorAll("[data-paso]").forEach((b) => (b.onclick = () => mover(+b.dataset.paso)));
+  const f = cont.querySelector(".foto");
+  if (f) {
+    f.onclick = () => abrirVisor(e);
+    f.onkeydown = (ev) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); abrirVisor(e); } };
   }
-  const b = ev.target.closest("[data-a]"); if (!b) return;
-  const a = b.dataset.a;
-  if (a === "volver") { if (history.length > 1) history.back(); else location.hash = "#/"; }
-  if (a === "fav" || a === "visto") {
-    if (cuaderno[a][c.id]) delete cuaderno[a][c.id]; else cuaderno[a][c.id] = Date.now();
-    const on = !!cuaderno[a][c.id]; guardar(); b.classList.toggle("on", on); b.setAttribute("aria-pressed", on);
-    aviso(a === "fav" ? (on ? "Guardado en tu cuaderno" : "Quitado del cuaderno") : on ? "Sello conseguido" : "Sello retirado");
-  }
-  if (a === "trazo") { trazar(c.z); document.dispatchEvent(new CustomEvent("hoja", { detail: "baja" })); }
-  if (a === "compartir") {
-    const url = `${location.origin}/caso/${c.id}.html`;
-    if (navigator.share) { try { await navigator.share({ title: c.t, text: c.H, url }); } catch { /* cancelado */ } }
-    else { try { await navigator.clipboard.writeText(url); aviso("Enlace copiado"); } catch { prompt("Copia el enlace:", url); } }
-  }
-  if (a === "oir") {
-    const sonando = leyendo();
-    callar(); b.classList.toggle("on", !sonando); b.querySelector("span").textContent = sonando ? "Escuchar" : "Parar";
-    if (!sonando) leer(textoVoz(c), () => { b.classList.remove("on"); b.querySelector("span").textContent = "Escuchar"; });
-  }
+  cont.querySelector('[data-accion="compartir"]').onclick = () => compartir(e);
+  const pd = cont.querySelector('[data-accion="pase-desde"]');
+  if (pd) pd.onclick = () => emit("pase", { desde: i });
+  // Las funciones de la fase 2 (marcas, mi ruta, comparar, tarjeta, imprimir…) se enganchan aquí
+  emit("fichaPintada", { i, cont: cont.querySelector(".ficha-extra") });
+  cont.querySelectorAll("[data-ruta]").forEach((r) => (r.onclick = (ev) => { ev.preventDefault(); emit("elegirRuta", +r.dataset.ruta); }));
 }
 
-/* ---- Voz del propio dispositivo ---- */
-let turno = 0, activo = false;
-export const textoVoz = (c) => [c.t + ".", c.H, "Lo que se cuenta.", c.C, "Lo que se sabe.", c.S, c.P];
-export const leyendo = () => activo;
-export function callar() { turno++; activo = false; window.speechSynthesis?.cancel(); }
-export function leer(partes, fin) {
-  if (!("speechSynthesis" in window)) { aviso("Este navegador no puede leer en voz alta."); fin?.(); return; }
-  const mio = ++turno, voz = speechSynthesis.getVoices().filter((v) => v.lang.startsWith("es")).sort((a, b) => (b.lang === "es-ES") - (a.lang === "es-ES"))[0];
-  // Frase a frase: algunos móviles cortan los textos largos
-  const frases = partes.flatMap((p) => p.match(/[^.!?…]+[.!?…»]*\s*/g) || [p]);
-  activo = true;
-  const sigue = (n) => {
-    if (mio !== turno) return;
-    if (n >= frases.length) { activo = false; fin?.(); return; }
-    const u = new SpeechSynthesisUtterance(frases[n]); u.lang = "es-ES"; u.rate = .95; if (voz) u.voice = voz;
-    u.onend = () => sigue(n + 1); u.onerror = (e) => { if (mio === turno) { activo = false; if (e.error !== "canceled" && e.error !== "interrupted") aviso("No se ha podido leer en voz alta."); fin?.(); } };
-    speechSynthesis.speak(u);
-  };
-  sigue(0);
+/** Las facetas del atlas (gravedad, justicia…): tocar una enseña las fichas con el mismo valor. */
+function tablero(e) {
+  return `<div class="tablero">${FACETAS.map((x) => {
+    const k = e.x[x.id], v = valorFaceta(x, k), n = x.valores.findIndex((y) => y === v);
+    return `<button type="button" data-fx="${x.id}" data-v="${esc(k)}" style="--c:var(--fx-${x.id}-${k})"${x === MARCA ? ' class="marca"' : ""}><small>${esc(x.titulo)}</small>
+      <b>${x.orden ? `<span class="num">${n + 1}<i>/${x.valores.length}</i></span>` : esc(v?.[1])}</b>${x.orden ? `<span class="grados" aria-hidden="true">${x.valores.map((_, j) => `<i${j <= n ? ' class="on"' : ""}></i>`).join("")}</span>` : ""}<span>${esc(x.orden ? v?.[1] : v?.[3] || "")}</span></button>`;
+  }).join("")}</div>`;
 }
 
-/* ---- Visor a pantalla completa ---- */
-function abrirVisor(c, n) {
-  const v = document.getElementById("visor"), previo = document.activeElement;
-  const cerrar = () => { v.hidden = true; document.removeEventListener("keydown", tecla); previo?.focus(); };
-  const pon = (k) => {
-    n = (k + c.i.length) % c.i.length; const i = c.i[n];
-    v.innerHTML = `<button type="button" class="x" aria-label="Cerrar">${ic("x")}</button><img data-f src="${esc(foto(i, 1280))}" alt="${esc(i.p || c.t)}">
-    ${c.i.length > 1 ? `<button type="button" class="ant" aria-label="Anterior">${ic("chevron-left")}</button><button type="button" class="sig" aria-label="Siguiente">${ic("chevron-right")}</button>` : ""}
-    <p>${esc(i.p)}<small>${esc(i.a)} · ${i.lu ? `<a href="${esc(i.lu)}" target="_blank" rel="noopener">${esc(i.l)}</a>` : esc(i.l)} · <a href="${enlaceFoto(i)}" target="_blank" rel="noopener">Original en Wikimedia Commons</a></small></p>`;
-    v.querySelector(".x").onclick = cerrar;
-    if (c.i.length > 1) { v.querySelector(".ant").onclick = () => pon(n - 1); v.querySelector(".sig").onclick = () => pon(n + 1); }
-  };
-  const tecla = (e) => { if (e.key === "Escape") { e.stopImmediatePropagation(); cerrar(); } if (e.key === "ArrowLeft") pon(n - 1); if (e.key === "ArrowRight") pon(n + 1); };
-  let x0 = null;
-  v.ontouchstart = (e) => { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; };
-  v.ontouchend = (e) => { if (x0 === null) return; const d = e.changedTouches[0].clientX - x0; if (Math.abs(d) > 50) pon(n + (d < 0 ? 1 : -1)); };
-  v.onclick = (e) => { if (e.target === v) cerrar(); };
-  pon(n); v.hidden = false; v.querySelector(".x").focus(); document.addEventListener("keydown", tecla);
+async function compartir(e) {
+  const url = ATLAS.paginas ? `${location.origin}/${ATLAS.paginas}/${encodeURIComponent(e.i)}.html` : location.origin + location.pathname + "#e=" + encodeURIComponent(e.i);
+  const datos = { title: e.n, text: ATLAS.entradilla ? e.d : `${e.n} — ${ATLAS.nombreLargo}`, url };
+  try {
+    if (navigator.share) { await navigator.share(datos); return; }
+    await navigator.clipboard.writeText(url);
+    aviso("Enlace copiado");
+  } catch (err) {
+    if (err?.name !== "AbortError") prompt("Copia el enlace:", url);
+  }
 }
