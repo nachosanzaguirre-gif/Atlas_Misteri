@@ -94,6 +94,8 @@ def probar(nav, movil):
     p.wait_for_timeout(250)
     ruta_borrada = p.evaluate("""async id => !(await (await import('/js/db.js')).leer('rutas', id))""", ruta_prueba)
     ok(f"{donde}: vaciar última parada borra la ruta persistida", ruta_borrada)
+    ruta_sale_selector = p.locator(f'#mi-ruta [data-sel] option[value="{ruta_prueba}"]').count() == 0
+    ok(f"{donde}: ruta vaciada desaparece del selector abierto", ruta_sale_selector)
     cerrar(); accion("mis-rutas")
     ruta_no_reaparece = p.locator(f'#mi-ruta [data-sel] option[value="{ruta_prueba}"]').count() == 0
     ok(f"{donde}: ruta vaciada no reaparece al reabrir", ruta_no_reaparece)
