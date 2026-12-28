@@ -108,6 +108,72 @@ def probar(nav, movil):
                 p.locator("#juego-mapa [data-sig]").click(); p.wait_for_timeout(700)
             ok(f"{donde}: juego del mapa", p.locator("#juego-mapa .final").count() == 1, k)
             p.locator("#juego-mapa [data-menu]").click(); p.wait_for_timeout(300); cerrar()
+    # Diario: fallo forzado al guardar la entrada, reintento y fallo al borrar.
+    accion("diario")
+    p.locator('#diario [data-a="nueva"]').click()
+    titulo_ci = "__CI_DIARIO_FALLO_Y_REINTENTO__"
+    p.locator('#diario input[name="titulo"]').fill(titulo_ci)
+    p.locator('#diario [data-fichero]').set_input_files({
+        "name": "ci-mini.png", "mimeType": "image/png",
+        "buffer": __import__("base64").b64decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADUlEQVR4nGP4z8AAAAMBAQDJ/pLvAAAAAElFTkSuQmCC")
+    })
+    p.wait_for_selector("#diario .form-diario .fotos-diario figure", timeout=10000)
+    p.evaluate("""() => {
+      const original = IDBObjectStore.prototype.put;
+      window.__ciFalloDiario = true;
+      IDBObjectStore.prototype.put = function(...args) {
+        if (this.name === "diario" && window.__ciFalloDiario) {
+          window.__ciFalloDiario = false;
+          throw new DOMException("Fallo de prueba al guardar diario", "QuotaExceededError");
+        }
+        return original.apply(this, args);
+      };
+    }""")
+    p.locator('#diario .form-diario button[type="submit"]').click()
+    p.wait_for_timeout(500)
+    fallo_guardado_limpio = p.evaluate("""async titulo => {
+      const db = await import('/js/db.js'), d = (await db.todos('diario')).find(x => x.titulo === titulo);
+      return !d && (await db.todos('fotos')).length === 0;
+    }""", titulo_ci)
+    ok(f"{donde}: fallo al guardar no deja fotos huérfanas", fallo_guardado_limpio)
+    p.locator('#diario .form-diario button[type="submit"]').click()
+    p.wait_for_timeout(700)
+    guardado_reintento = p.evaluate("""async titulo => {
+      const db = await import('/js/db.js'), d = (await db.todos('diario')).find(x => x.titulo === titulo);
+      const fotos = await db.todos('fotos');
+      return !!d && d.fotos?.length === 1 && fotos.length === 1 && fotos.some(x => x.id === d.fotos[0] && x.blob instanceof Blob);
+    }""", titulo_ci)
+    ok(f"{donde}: reintento guarda una entrada y una foto coherentes", guardado_reintento)
+    p.locator('#diario article button[data-a="editar"]').click()
+    p.evaluate("""() => {
+      const original = IDBObjectStore.prototype.delete;
+      window.__ciFalloBorradoDiario = true;
+      IDBObjectStore.prototype.delete = function(...args) {
+        if (this.name === "diario" && window.__ciFalloBorradoDiario) {
+          window.__ciFalloBorradoDiario = false;
+          throw new DOMException("Fallo de prueba al borrar diario", "QuotaExceededError");
+        }
+        return original.apply(this, args);
+      };
+    }""")
+    p.once("dialog", lambda dialog: dialog.accept())
+    p.locator('#diario .form-diario [data-a="borrar"]').click()
+    p.wait_for_timeout(400)
+    borrado_fallido_conserva = p.evaluate("""async titulo => {
+      const db = await import('/js/db.js'), d = (await db.todos('diario')).find(x => x.titulo === titulo);
+      const fotos = await db.todos('fotos');
+      return !!d && d.fotos?.length === 1 && fotos.some(x => x.id === d.fotos[0]);
+    }""", titulo_ci)
+    ok(f"{donde}: fallo al borrar entrada conserva sus fotos", borrado_fallido_conserva)
+    p.once("dialog", lambda dialog: dialog.accept())
+    p.locator('#diario .form-diario [data-a="borrar"]').click()
+    p.wait_for_timeout(500)
+    borrado_completo = p.evaluate("""async titulo => {
+      const db = await import('/js/db.js');
+      return !(await db.todos('diario')).some(x => x.titulo === titulo) && (await db.todos('fotos')).length === 0;
+    }""", titulo_ci)
+    ok(f"{donde}: borrado confirmado limpia entrada y foto", borrado_completo)
+    cerrar()
     ir(); accion("mis"); foto("mis")
     ok(f"{donde}: Mi atlas", p.locator(".capa").count() == 1)
     if A.get("niveles"): ok(f"{donde}: rango y sellos por categoría", p.locator(".nivel").count() == 1 and p.locator(".sellos-cat div").count() > 0)
