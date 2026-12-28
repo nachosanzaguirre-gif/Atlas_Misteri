@@ -271,6 +271,7 @@ async function abrirMiRuta() {
       const anterior = copiaMia();
       mia.items.splice(+b.dataset.quita, 1);
       await guardarMia(anterior);
+      if (!mia) [...cuerpo.querySelectorAll("[data-sel] option")].find((o) => o.value === anterior.id)?.remove();
       pintar();
       return;
     }
