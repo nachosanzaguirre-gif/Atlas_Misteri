@@ -34,18 +34,57 @@ export function aviso(texto, ms = 2600) {
   setTimeout(() => d.remove(), ms);
 }
 
-/** Crea una capa a pantalla completa con barra superior. Devuelve { capa, cuerpo, cerrar }. */
+/** Crea una capa modal a pantalla completa. Devuelve { capa, cuerpo, cerrar }. */
 export function abrirCapa(id, titulo, { clara = true } = {}) {
+  const previo = document.activeElement;
   document.getElementById(id)?.remove();
   const capa = document.createElement("div");
   capa.id = id; capa.className = "capa" + (clara ? " clara" : "");
   capa.setAttribute("role", "dialog"); capa.setAttribute("aria-label", titulo);
+  capa.setAttribute("aria-modal", "true");
   capa.innerHTML = `<div class="capa-top"><h2>${titulo}</h2><button class="btn plano" data-cerrar aria-label="Cerrar">✕</button></div><div class="capa-cuerpo"></div>`;
   document.body.appendChild(capa);
-  const cerrar = () => { capa.remove(); document.removeEventListener("keydown", esc); };
-  const esc = (ev) => { if (ev.key === "Escape" && capa === [...document.querySelectorAll(".capa")].pop()) cerrar(); };   // solo la capa de encima
-  document.addEventListener("keydown", esc);
-  capa.querySelector("[data-cerrar]").onclick = cerrar;
+
+  const superior = () => capa === [...document.querySelectorAll(".capa")].pop();
+  const enfocables = () => [...capa.querySelectorAll('a[href], area[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), iframe, object, embed, [contenteditable="true"], [tabindex]:not([tabindex="-1"])')]
+    .filter((e) => !e.hidden && e.getAttribute("aria-hidden") !== "true" && e.getClientRects().length && getComputedStyle(e).visibility !== "hidden");
+  let cerrada = false, observador;
+  const restaurarFoco = () => {
+    const siguiente = [...document.querySelectorAll(".capa")].pop();
+    if (previo?.isConnected && (!siguiente || siguiente.contains(previo))) previo.focus();
+    else siguiente?.querySelector("[data-cerrar]")?.focus();
+  };
+  const limpiar = () => {
+    if (cerrada) return;
+    cerrada = true;
+    document.removeEventListener("keydown", teclado);
+    document.removeEventListener("focusin", vigilarFoco, true);
+    observador?.disconnect();
+    restaurarFoco();
+  };
+  const cerrar = () => { if (!cerrada) { capa.remove(); limpiar(); } };
+  const teclado = (ev) => {
+    if (!superior()) return;
+    if (ev.key === "Escape") { ev.preventDefault(); cerrar(); return; }
+    if (ev.key !== "Tab") return;
+    const elementos = enfocables();
+    if (!elementos.length) { ev.preventDefault(); capa.querySelector("[data-cerrar]")?.focus(); return; }
+    const primero = elementos[0], ultimo = elementos[elementos.length - 1];
+    if (ev.shiftKey && (document.activeElement === primero || !capa.contains(document.activeElement))) {
+      ev.preventDefault(); ultimo.focus();
+    } else if (!ev.shiftKey && (document.activeElement === ultimo || !capa.contains(document.activeElement))) {
+      ev.preventDefault(); primero.focus();
+    }
+  };
+  const vigilarFoco = (ev) => {
+    if (!superior() || capa.contains(ev.target)) return;
+    (enfocables()[0] || capa.querySelector("[data-cerrar]"))?.focus();
+  };
+  document.addEventListener("keydown", teclado);
+  document.addEventListener("focusin", vigilarFoco, true);
+  observador = new MutationObserver(() => { if (!capa.isConnected) limpiar(); });
+  observador.observe(document.body, { childList: true });
+  capa.querySelector("[data-cerrar]").addEventListener("click", cerrar);
   capa.querySelector("[data-cerrar]").focus();
   return { capa, cuerpo: capa.querySelector(".capa-cuerpo"), cerrar };
 }
