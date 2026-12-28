@@ -173,7 +173,10 @@ const guardarMia = async (anterior = copiaMia()) => {
   if (!mia) return false;
   try {
     if (mia.items.length) await guardar("rutas", { ...mia, cambio: Date.now() });
-    else await borrar("rutas", mia.id);
+    else {
+      await borrar("rutas", mia.id);
+      mia = null;
+    }
     emit("datosUsuario");
     return true;
   } catch (e) {
