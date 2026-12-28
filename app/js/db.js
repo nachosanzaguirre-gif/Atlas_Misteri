@@ -61,8 +61,9 @@ export async function marcar(idElem, campo, valor) {
   if (campo === "visto") m.fechaVisto = valor ? new Date().toISOString().slice(0, 10) : undefined;
   m.cambio = Date.now();
   const vacia = !m.fav && !m.quiero && !m.visto && !m.nota && !m.leido && !m.voto && !m.fotos?.length;
-  if (vacia) { estado.marcas.delete(idElem); await borrar("marcas", idElem); }
-  else { estado.marcas.set(idElem, m); await guardar("marcas", m); }
+  // Persistir primero: si IndexedDB falla, no dejamos el estado en memoria fingiendo que se guardó.
+  if (vacia) { await borrar("marcas", idElem); estado.marcas.delete(idElem); }
+  else { await guardar("marcas", m); estado.marcas.set(idElem, m); }
   emit("marcas", idElem);
   return m;
 }
