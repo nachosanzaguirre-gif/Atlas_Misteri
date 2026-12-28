@@ -43,11 +43,31 @@ function barra(i, cont) {
   marcas.onclick = async (ev) => {
     const b = ev.target.closest("[data-m]"); if (!b) return;
     const campo = b.dataset.m;
-    await marcar(e.i, campo, !m[campo]);
-    if (campo === "visto" && !m.visto) sello(e);
+    try {
+      await marcar(e.i, campo, !m[campo]);
+      if (campo === "visto" && !m.visto) sello(e);
+    } catch (error) {
+      console.warn("No se pudo guardar la marca:", error);
+      aviso("No se pudo guardar el cambio. Comprueba el almacenamiento disponible en el navegador.", 7000);
+    }
   };
   const ta = cont.querySelector("textarea");
-  let t; ta.oninput = () => { clearTimeout(t); t = setTimeout(() => marcar(e.i, "nota", ta.value.trim()), 500); };
+  let t, falloAvisado = false;
+  ta.oninput = () => {
+    clearTimeout(t);
+    t = setTimeout(async () => {
+      try {
+        await marcar(e.i, "nota", ta.value.trim());
+        falloAvisado = false;
+      } catch (error) {
+        console.warn("No se pudo guardar la nota:", error);
+        if (!falloAvisado) {
+          aviso("No se pudo guardar tu nota. Comprueba el almacenamiento disponible en el navegador.", 7000);
+          falloAvisado = true;
+        }
+      }
+    }, 500);
+  };
   cont.querySelector(".herramientas").onclick = (ev) => {
     const b = ev.target.closest("[data-h]"); if (b) emit("herramienta", { h: b.dataset.h, i });
   };

@@ -20,7 +20,12 @@ export function iniciarFicha() {
     estado.seleccion = i;
     pintar(i);
     actualizarHash();
-    if (ATLAS.niveles && !quedarEnLista && !estado.marcas?.get(estado.datos.elementos[i].i)?.leido) marcar(estado.datos.elementos[i].i, "leido", Date.now());
+    if (ATLAS.niveles && !quedarEnLista && !estado.marcas?.get(estado.datos.elementos[i].i)?.leido) {
+      marcar(estado.datos.elementos[i].i, "leido", Date.now()).catch((error) => {
+        console.warn("No se pudo guardar el progreso de lectura:", error);
+        aviso("No se pudo guardar el progreso de lectura. Comprueba el almacenamiento del navegador.", 7000);
+      });
+    }
     if (!quedarEnLista) {
       mostrarPestana("ficha");
       if (estadoPanel() === "minimo") estadoPanel("medio");
