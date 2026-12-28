@@ -113,11 +113,18 @@ def probar(nav, movil):
     p.locator('#diario [data-a="nueva"]').click()
     titulo_ci = "__CI_DIARIO_FALLO_Y_REINTENTO__"
     p.locator('#diario input[name="titulo"]').fill(titulo_ci)
+    # Simula la decodificación y compresión de una imagen para que el test no dependa de un códec del runner.
+    p.evaluate("""() => {
+      window.createImageBitmap = async () => ({width:1, height:1, close(){}});
+      HTMLCanvasElement.prototype.getContext = () => ({drawImage(){}});
+      HTMLCanvasElement.prototype.toBlob = function(cb, tipo) {
+        cb(new Blob([new Uint8Array([1,2,3])], {type: tipo || "image/jpeg"}));
+      };
+    }""")
     p.locator('#diario [data-fichero]').set_input_files({
-        "name": "ci-mini.png", "mimeType": "image/png",
-        "buffer": __import__("base64").b64decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADUlEQVR4nGP4z8AAAAMBAQDJ/pLvAAAAAElFTkSuQmCC")
+        "name": "ci-mini.png", "mimeType": "image/png", "buffer": b"imagen-de-prueba"
     })
-    p.wait_for_selector("#diario .form-diario .fotos-diario figure", timeout=10000)
+    p.wait_for_selector("#diario .form-diario .fotos-diario figure", state="attached", timeout=10000)
     p.evaluate("""() => {
       const original = IDBObjectStore.prototype.put;
       window.__ciFalloDiario = true;
