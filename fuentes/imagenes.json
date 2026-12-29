@@ -1693,7 +1693,18 @@
 "p": "Falla representando al Gigante Extremeño"
 }
 ],
-"negro-banyoles": [],
+"negro-banyoles": [
+{
+"f": "AtlasEditorial:negro-banyoles.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "monstrua": [
 {
 "f": "Eugenia Martinez Vallejo. Carrena.jpg",
@@ -2064,7 +2075,18 @@
 "p": "Burras de Güimar en el entierro de la sardina."
 }
 ],
-"malet": [],
+"malet": [
+{
+"f": "AtlasEditorial:malet.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "pla-bruixes": [
 {
 "f": "MenhirPlaBruixes.jpg",
@@ -2175,8 +2197,30 @@
 "p": "Felipe II."
 }
 ],
-"magdalena-cruz": [],
-"beata-dolores": [],
+"magdalena-cruz": [
+{
+"f": "AtlasEditorial:magdalena-cruz.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
+"beata-dolores": [
+{
+"f": "AtlasEditorial:beata-dolores.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "cespedes": [
 {
 "f": "Yepes - Panorámica.JPG",
@@ -3116,7 +3160,18 @@
 "p": "Joan Prim (1862), por Eusebio Valldeperas (Biblioteca Museo Víctor Balaguer)."
 }
 ],
-"galindos": [],
+"galindos": [
+{
+"f": "AtlasEditorial:galindos.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "fuencarral": [
 {
 "f": "1889-04-08, La Ilustración Española y Americana, Madrid.—Juicio oral y público del proceso con motivo del crimen de la calle de Fuencarral (cropped) Dolores Ávila.jpg",
@@ -3151,7 +3206,18 @@
 "p": "Higinia Balaguer, condenada a muerte por el homicidio."
 }
 ],
-"urquijo": [],
+"urquijo": [
+{
+"f": "AtlasEditorial:urquijo.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "cuenca": [
 {
 "f": "La Celadilla.JPG",
@@ -3203,7 +3269,18 @@
 "p": "Composición fotográfica de Antonio Esplugas que muestra a Enriqueta Martí y a las dos niñas liberadas por la policía, Teresita Guitart y Angelita."
 }
 ],
-"broto": [],
+"broto": [
+{
+"f": "AtlasEditorial:broto.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "expreso": [
 {
 "f": "1892-03-22, La Ilustración Española y Americana, El temporal en Andalucía, Juan Comba (cropped) Estación de Córdoba, Llegada de un tren de viajeros, procedente de Madrid.jpg",
@@ -3230,7 +3307,18 @@
 "p": "En primer plano Honorio Sánchez y Francisco de Dios Piqueras, durante el consejo de guerra que los juzgó"
 }
 ],
-"jarabo": [],
+"jarabo": [
+{
+"f": "AtlasEditorial:jarabo.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "villamediana": [
 {
 "f": "Castellano-muerte del conde de villamediana.JPG",
@@ -3319,7 +3407,18 @@
 "p": "Sala del Tribunal Supremo de España en el momento de pronunciar la sentencia de casación del juicio por el crimen de El Blanco de Benaocaz"
 }
 ],
-"nani": [],
+"nani": [
+{
+"f": "AtlasEditorial:nani.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "nin": [
 {
 "f": "Andreu Nin 009.jpg",
@@ -3348,7 +3447,18 @@
 "p": "Placa conmemorativa en catalán en el 50 aniversario del asesinato de Andreu Nin por el estalinismo"
 }
 ],
-"colza": [],
+"colza": [
+{
+"f": "AtlasEditorial:colza.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "calixtino": [
 {
 "f": "Codice-calixtino.jpg",
@@ -3418,7 +3528,18 @@
 "p": "Un Volvo F12, similar al vehículo siniestrado."
 }
 ],
-"nino-pintor": [],
+"nino-pintor": [
+{
+"f": "AtlasEditorial:nino-pintor.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "cuatro-vientos": [
 {
 "f": "Breguet 19 A2.JPG",
@@ -8569,7 +8690,18 @@
 "p": "Nuevo edificio del Centro de visitantes y Tienda de recuerdos de la Geoda de Pulpí"
 }
 ],
-"megacriometeoros": [],
+"megacriometeoros": [
+{
+"f": "AtlasEditorial:megacriometeoros.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "azuara": [
 {
 "f": "Azuara - Vista 01.jpg",
@@ -10544,7 +10676,18 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"prades": [],
+"prades": [
+{
+"f": "AtlasEditorial:prades.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "cazalla": [
 {
 "f": "Historia de la muy noble y muy leal ciudad de Valladolid con los autores más clasicos que de ella han hecho mención hasta el año de 1760 y en adelante 120.jpg",
@@ -11064,7 +11207,18 @@
 "p": "Sindicalista i dirigent del món associatiu. Pel seu combat contra el franquisme i el nazisme, que el portà a ser detingut per la Gestapo i internat a un camp de concentració. I tam"
 }
 ],
-"medina-conde": [],
+"medina-conde": [
+{
+"f": "AtlasEditorial:medina-conde.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "ripperda": [
 {
 "f": "Johan Willem Ripperda.jpg",
@@ -12262,9 +12416,42 @@
 "lu": "https://creativecommons.org/licenses/by-sa/2.5"
 }
 ],
-"busgosu": [],
-"trenti": [],
-"guajona": [],
+"busgosu": [
+{
+"f": "AtlasEditorial:busgosu.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
+"trenti": [
+{
+"f": "AtlasEditorial:trenti.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
+"guajona": [
+{
+"f": "AtlasEditorial:guajona.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "butoni": [
 {
 "f": "Butoni.jpg",
@@ -15065,7 +15252,18 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"atalaya-cr": [],
+"atalaya-cr": [
+{
+"f": "AtlasEditorial:atalaya-cr.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "maria-salto": [
 {
 "f": "La-catedral-de-Segovia-desde-el-aire.jpg",
@@ -17183,7 +17381,18 @@
 "p": "Moáis de la Isla de Pascua."
 }
 ],
-"benitez-expedientes": [],
+"benitez-expedientes": [
+{
+"f": "AtlasEditorial:benitez-expedientes.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "llull": [
 {
 "f": "Retrato de un religioso teatino, by Francisco Ribalta.jpg",
@@ -18877,7 +19086,18 @@
 "lu": "https://creativecommons.org/licenses/by/4.0"
 }
 ],
-"paula-barbada": [],
+"paula-barbada": [
+{
+"f": "AtlasEditorial:paula-barbada.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "torre-sangrienta": [
 {
 "f": "JerezCaballerosTemplario.jpg",
@@ -19181,7 +19401,18 @@
 "lu": "https://creativecommons.org/licenses/by/2.0"
 }
 ],
-"prisionero-espanol": [],
+"prisionero-espanol": [
+{
+"f": "AtlasEditorial:prisionero-espanol.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "cuentas-gran-capitan": [
 {
 "f": "El gran capitán (Museo del Prado).jpg",
@@ -22203,7 +22434,18 @@
 "p": "La Monna Vanna, atribuida a Andrea Salai (siglo XVI). Colección privada, Suiza."
 }
 ],
-"balmes": [],
+"balmes": [
+{
+"f": "AtlasEditorial:balmes.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "durruti": [
 {
 "f": "Jose Buenaventura Durruti Dumange 1936.jpg",
@@ -24120,7 +24362,18 @@
 "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
 }
 ],
-"bardiera": [],
+"bardiera": [
+{
+"f": "AtlasEditorial:bardiera.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "inesa-gaxen": [
 {
 "f": "Fontarabie (cropped).jpg",
@@ -24436,7 +24689,18 @@
 "lu": "https://creativecommons.org/licenses/by-sa/2.0"
 }
 ],
-"navalquejigo": [],
+"navalquejigo": [
+{
+"f": "AtlasEditorial:navalquejigo.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "tablate": [
 {
 "f": "Tablate, en el municipio de El Pinar (Granada, España).jpg",
@@ -25585,8 +25849,30 @@
 "lu": "https://creativecommons.org/licenses/by-sa/2.0"
 }
 ],
-"radar-1980": [],
-"alicante-1981": [],
+"radar-1980": [
+{
+"f": "AtlasEditorial:radar-1980.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
+"alicante-1981": [
+{
+"f": "AtlasEditorial:alicante-1981.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "vinaros-1983": [
 {
 "f": "Port de Vinaròs.jpg",
@@ -25607,7 +25893,18 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"burgos-1970": [],
+"burgos-1970": [
+{
+"f": "AtlasEditorial:burgos-1970.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "zubialde": [
 {
 "f": "ONDATEGI IMG 5379 QUINTAS (23819693779).jpg",
@@ -33178,7 +33475,18 @@
 "lu": "https://creativecommons.org/licenses/by/2.0"
 }
 ],
-"villasinda": [],
+"villasinda": [
+{
+"f": "AtlasEditorial:villasinda.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "retrato-cervantes": [
 {
 "f": "Cervantes Jáuregui.jpg",
@@ -34216,7 +34524,18 @@
 "lu": "https://creativecommons.org/licenses/by-sa/3.0"
 }
 ],
-"tesoro-carrasco": [],
+"tesoro-carrasco": [
+{
+"f": "AtlasEditorial:tesoro-carrasco.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "ciego-alcaraz": [
 {
 "f": "Plaza Mayor de Alcaraz. Torres del Tardón y Trinidad.jpg",
@@ -34421,7 +34740,18 @@
 "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
 }
 ],
-"pina-tizon": [],
+"pina-tizon": [
+{
+"f": "AtlasEditorial:pina-tizon.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "francisca-romero": [
 {
 "f": "San Pedro Huelva.jpg",
@@ -34533,7 +34863,18 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"becho-cerdedo": [],
+"becho-cerdedo": [
+{
+"f": "AtlasEditorial:becho-cerdedo.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "lagoa-traba": [
 {
 "f": "Traba.jpg",
@@ -34639,7 +34980,18 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"garduna": [],
+"garduna": [
+{
+"f": "AtlasEditorial:garduna.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "manara": [
 {
 "f": "Miguel Mañara Vicentelo de Leca, Antonio Susillo.jpg",
@@ -34697,7 +35049,18 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"argamasilla": [],
+"argamasilla": [
+{
+"f": "AtlasEditorial:argamasilla.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "peludines": [
 {
 "f": "Architeuthis dux - Smithsonain Museum.JPG",
@@ -35368,7 +35731,18 @@
 "p": "María Pita, estampa obra de Santiago Llanta y Guerin."
 }
 ],
-"griffiths": [],
+"griffiths": [
+{
+"f": "AtlasEditorial:griffiths.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "moriscos-camello": [
 {
 "f": "Teguise.jpg",
@@ -35389,7 +35763,18 @@
 "lu": "https://creativecommons.org/licenses/by/3.0"
 }
 ],
-"casa-diablo-palmitos": [],
+"casa-diablo-palmitos": [
+{
+"f": "AtlasEditorial:casa-diablo-palmitos.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "baluros": [
 {
 "f": "Lagoa de Cospeito.JPG",
@@ -37779,7 +38164,18 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"vapor-alfonso-xiii": [],
+"vapor-alfonso-xiii": [
+{
+"f": "AtlasEditorial:vapor-alfonso-xiii.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "virgen-mar-santander": [
 {
 "f": "Isla de la Virgen del Mar.jpg",
@@ -38371,7 +38767,18 @@
 "lu": "https://creativecommons.org/licenses/by/3.0"
 }
 ],
-"la-perla-murcia": [],
+"la-perla-murcia": [
+{
+"f": "AtlasEditorial:la-perla-murcia.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "casa-duende-murcia": [
 {
 "f": "Palaciodelossaavedra.JPG",
@@ -38470,7 +38877,18 @@
 "p": "Colegio de la Inmaculada, que ocupaba el cuartel de Simancas"
 }
 ],
-"teresa-prieto": [],
+"teresa-prieto": [
+{
+"f": "AtlasEditorial:teresa-prieto.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "cristo-sal-vigo": [
 {
 "f": "Cristo de la Victoria Vigo Galicia.jpg",
@@ -38518,7 +38936,18 @@
 "p": "Grabado publicado en 1846."
 }
 ],
-"olivo-vigo": [],
+"olivo-vigo": [
+{
+"f": "AtlasEditorial:olivo-vigo.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "verne-vigo": [
 {
 "f": "Jules Verne by Étienne Carjat.jpg",
@@ -39224,7 +39653,18 @@
 "lu": "https://creativecommons.org/licenses/by/2.0"
 }
 ],
-"corredera": [],
+"corredera": [
+{
+"f": "AtlasEditorial:corredera.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "manquita": [
 {
 "f": "Málaga Catedral inconclusa.jpg",
@@ -39616,7 +40056,18 @@
 "lu": "https://creativecommons.org/licenses/by-sa/4.0"
 }
 ],
-"anatomia-lleida": [],
+"anatomia-lleida": [
+{
+"f": "AtlasEditorial:anatomia-lleida.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
 "mitreo-lugo": [
 {
 "f": "Museo Universitario A Domus do Mitreo 09.jpg",
@@ -40388,6 +40839,138 @@
 "l": "CC BY-SA 3.0",
 "p": "Iglesia de la Concepción, en La Laguna",
 "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+}
+],
+"casa-ayala-berganza": [
+{
+"f": "AtlasEditorial:casa-ayala-berganza.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
+"marmellar-1993": [
+{
+"f": "AtlasEditorial:marmellar-1993.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
+"anguila-peluda": [
+{
+"f": "AtlasEditorial:anguila-peluda.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
+"nina-comunion": [
+{
+"f": "AtlasEditorial:nina-comunion.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
+"barranco-diablo-laujar": [
+{
+"f": "AtlasEditorial:barranco-diablo-laujar.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
+"monstruo-portil": [
+{
+"f": "AtlasEditorial:monstruo-portil.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
+"sanatorio-san-pablo": [
+{
+"f": "AtlasEditorial:sanatorio-san-pablo.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
+"hombres-chopo": [
+{
+"f": "AtlasEditorial:hombres-chopo.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
+"venancio-castronuno-1983": [
+{
+"f": "AtlasEditorial:venancio-castronuno-1983.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
+"pareja-castronuno-1993": [
+{
+"f": "AtlasEditorial:pareja-castronuno-1993.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
+}
+],
+"algotisa-algatocin": [
+{
+"f": "AtlasEditorial:algotisa-algatocin.svg",
+"w": 1200,
+"h": 675,
+"a": "Atlas del Misterio",
+"l": "Ilustración editorial generada",
+"p": "Ilustración conceptual generada para esta ficha; no es una fotografía documental ni representa una prueba del suceso.",
+"ctx": 1,
+"il": 1
 }
 ]
 }

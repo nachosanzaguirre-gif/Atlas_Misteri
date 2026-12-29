@@ -66,6 +66,9 @@ jobs:
           done
           cat /tmp/atlas-server.log
           exit 1
+      - name: Verificar las ilustraciones nuevas en Chromium
+        run: python -X utf8 scripts/probar_imagenes.py http://127.0.0.1:8080/
+
       - name: Pruebas funcionales en móvil y escritorio
         run: python -X utf8 scripts/probar_atlas.py http://127.0.0.1:8080/
 
