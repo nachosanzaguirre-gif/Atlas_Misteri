@@ -11,8 +11,7 @@ export function abrirVisor(e, lista = []) {
   const lic = e.lic ?? T.lic[e.l], licu = e.lic ? e.licu : T.licurl[e.l];
   const { capa, cuerpo, cerrar } = abrirCapa("visor", esc(e.n), { clara: false });
   cuerpo.outerHTML = `<div class="area"><img alt="${esc(e.n)}" crossorigin="anonymous" draggable="false"></div>
-    <div class="credito">${e.propia ? esc(e.pie) : `Foto: ${esc(e.a)} · ${licu ? `<a href="${esc(licu)}" target="_blank" rel="noopener license">${esc(lic)}</a>` : esc(lic)} ·
-    <a href="${urlCommons(e)}" target="_blank" rel="noopener">ver en ${sitioFoto(e).replace("Wikimedia ", "")} (original)</a>`} · rueda o pellizco para ampliar, doble clic para ajustar</div>`;
+    <div class="credito">${e.propia ? esc(e.pie) : e.il ? "Ilustración editorial generada para esta ficha · No es una fotografía documental" : `Foto: ${esc(e.a)} · ${licu ? `<a href="${esc(licu)}" target="_blank" rel="noopener license">${esc(lic)}</a>` : esc(lic)} · <a href="${urlCommons(e)}" target="_blank" rel="noopener">ver en ${sitioFoto(e).replace("Wikimedia ", "")} (original)</a>`} · rueda o pellizco para ampliar, doble clic para ajustar</div>`;
   const area = capa.querySelector(".area"), img = area.querySelector("img");
   // Primero una versión media (rápida) y luego la grande
   if (e.propia) img.src = e.propia;
