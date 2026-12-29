@@ -47,6 +47,7 @@ export const repuesto = (url) => RESERVA.get(url);
 /** URL de la imagen del elemento con al menos 'quiero' px de ancho (o la original si es menor). */
 export function urlImagen(e, quiero) {
   if (!e.f) return "";
+  if (e.il) return miniatura(e);
   if (!e.mi) return urlRemota(e, quiero);
   if (quiero <= 330) return miniatura(e);
   const u = urlRemota(e, quiero);
