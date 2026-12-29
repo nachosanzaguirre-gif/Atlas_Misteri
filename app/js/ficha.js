@@ -117,9 +117,9 @@ function pintar(i) {
   // Enlace universal: en el móvil abre la aplicación de Google Maps con la ruta; sin ella, la web
   const llegar = `https://www.google.com/maps/dir/?api=1&destination=${e.la},${e.lo}`;
   const foto = e.f
-    ? `<div class="foto" role="button" tabindex="0" aria-label="Ampliar la foto"><img src="${urlImagen(e, 960)}" srcset="${urlImagen(e, 500)} 500w, ${urlImagen(e, 960)} 960w, ${urlImagen(e, 1280)} 1280w"
+    ? `<div class="foto" role="button" tabindex="0" aria-label="${e.il ? "Ampliar la ilustración" : "Ampliar la foto"}"><img src="${urlImagen(e, 960)}" srcset="${urlImagen(e, 500)} 500w, ${urlImagen(e, 960)} 960w, ${urlImagen(e, 1280)} 1280w"
         sizes="(min-width:900px) 420px, 100vw" alt="${esc(e.n)}" crossorigin="anonymous" decoding="async"></div>
-       <div class="credito">Foto: ${esc(e.a)} · <a href="${T.licurl[e.l] || "#"}" target="_blank" rel="noopener license">${esc(T.lic[e.l])}</a> · <a href="${urlCommons(e)}" target="_blank" rel="noopener">${sitioFoto(e)}</a></div>`
+       <div class="credito">${e.il ? "Ilustración editorial generada para esta ficha · No es una fotografía documental" : `Foto: ${esc(e.a)} · <a href="${T.licurl[e.l] || "#"}" target="_blank" rel="noopener license">${esc(T.lic[e.l])}</a> · <a href="${urlCommons(e)}" target="_blank" rel="noopener">${sitioFoto(e)}</a>`}</div>`
     : `<div class="sinfoto">${icono(ATLAS.iconos?.[T.cat[e.c]])}<span>${esc(propio.sinFoto?.(e) || "No hemos encontrado una foto libre")}</span></div>`;
   const siglo = T.siglo[e.si] === "Sin fecha" ? "Sin fecha" : mayuscula(conSiglo(T.siglo[e.si]));
   // La primera frase, si dice algo propio de este elemento, va destacada; el resto, debajo
@@ -141,7 +141,7 @@ function pintar(i) {
     /^Q\d+$/.test(e.i) && `<a class="btn chico plano" href="https://www.wikidata.org/wiki/${e.i}" target="_blank" rel="noopener">Wikidata</a>`,
     e.wp && `<a class="btn chico plano" href="${esc(e.wp)}" target="_blank" rel="noopener">Wikipedia</a>`,
     e.u && e.u !== e.wp && `<a class="btn chico plano" href="${esc(e.u)}" target="_blank" rel="noopener">Fuente</a>`,
-    e.f && `<a class="btn chico plano" href="${urlCommons(e)}" target="_blank" rel="noopener">${sitioFoto(e).replace("Wikimedia ", "")}</a>`,
+    e.f && !e.il && `<a class="btn chico plano" href="${urlCommons(e)}" target="_blank" rel="noopener">${sitioFoto(e).replace("Wikimedia ", "")}</a>`,
   ].filter(Boolean).join("");
   cont.innerHTML = `
     <div class="ficha">

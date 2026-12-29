@@ -31,7 +31,7 @@ const WB = "WikiBurgos:";
 const deWB = (e) => !!e.f && e.f.startsWith(WB);
 
 /** Nombre del sitio de origen de la foto, para los créditos. */
-export const sitioFoto = (e) => (deWB(e) ? "WikiBurgos" : "Wikimedia Commons");
+export const sitioFoto = (e) => e.il ? "Ilustración editorial del Atlas" : (deWB(e) ? "WikiBurgos" : "Wikimedia Commons");
 
 // ---------- imágenes de Wikimedia Commons ----------
 // Wikimedia solo sirve miniaturas en anchos estándar (mediawiki.org/wiki/Common_thumbnail_sizes);
@@ -41,7 +41,7 @@ const BASE = "https://upload.wikimedia.org/wikipedia/commons/";
 
 /** Miniatura guardada con la propia aplicación (app/fotos/<id>.webp): también sirve de repuesto si falla Commons. */
 const RESERVA = new Map();
-const miniatura = (e) => `fotos/${encodeURIComponent(e.i)}.webp`;
+const miniatura = (e) => `fotos/${encodeURIComponent(e.i)}.${e.il ? "svg" : "webp"}`;
 export const repuesto = (url) => RESERVA.get(url);
 
 /** URL de la imagen del elemento con al menos 'quiero' px de ancho (o la original si es menor). */
